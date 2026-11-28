@@ -52,7 +52,8 @@ $('#rl').innerHTML=R.map((r,i)=>`<div class="card" data-i="${i}"><button aria-ex
 $('#bl').innerHTML=G.map(g=>`<div class="grp">${g[0]}</div>`+g[1].map(x=>{let t=x[1],sw='';const m=t.match(/^\|(#[0-9a-f]+)\|/i);if(m){sw=`<i class="sw" style="background:${m[1]}"></i>`;t=t.slice(m[0].length)}return `<div class="row"><b>${sw}${esc(x[0])}</b><span>${esc(t)}</span></div>`}).join('')).join('');
 let C={};try{C=JSON.parse(localStorage.getItem('ra_pics')||'{}')}catch(e){}
 function pic(f){if(!f.dataset.w||f.dataset.done)return;f.dataset.done=1;const L=f.dataset.w.split('|'),im=f.querySelector('img'),cp=f.querySelector('figcaption');
- const show=o=>{im.onload=()=>{f.hidden=false};im.src=o.u;cp.innerHTML='Foto: <a href="'+o.p+'" target="_blank" rel="noopener">Wikipedia</a> · Urheber und Lizenz dort auf der Bildseite'};
+ const fp=u=>{/* 28.11.: Link direkt auf die Bildseite (Wikimedia Commons), nicht auf den Artikel */const m=String(u).match(/upload\.wikimedia\.org\/wikipedia\/([^/]+)\/(?:thumb\/)?[0-9a-f]\/[0-9a-f]{2}\/([^/]+)/);if(!m)return null;const n=m[2];return m[1]==='commons'?'https://commons.wikimedia.org/wiki/File:'+n:'https://'+m[1]+'.wikipedia.org/wiki/File:'+n};
+ const show=o=>{im.onload=()=>{f.hidden=false};im.src=o.u;const b=fp(o.u)||o.p;cp.innerHTML='Foto: <a href="'+b+'" target="_blank" rel="noopener">Bildseite auf Wikimedia</a> · Urheber, Lizenz und Download dort'};
  const k=f.dataset.w;if(C[k]){show(C[k]);return}
  const nx=i=>{if(i>=L.length)return;const q=L[i].indexOf(':'),lg=L[i].slice(0,q),t=L[i].slice(q+1);
   fetch('https://'+lg+'.wikipedia.org/api/rest_v1/page/summary/'+encodeURIComponent(t)).then(r=>r.ok?r.json():null).then(j=>{const u=j&&j.thumbnail&&j.thumbnail.source;if(u){C[k]={u:u,p:j.content_urls.desktop.page};try{localStorage.setItem('ra_pics',JSON.stringify(C))}catch(e){}show(C[k])}else nx(i+1)},()=>nx(i+1))};nx(0)}
