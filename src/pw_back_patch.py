@@ -11,14 +11,15 @@ import sys,re
 VER=sys.argv[1]
 f='index.html'
 s=open(f,encoding='utf-8').read()
-CSS='''<style id="pwback-css">/* 28.11.: Kapitel-Kopf (Pferdewissen-Themen, R1–R6): kleiner grauer Zurück-Link, darunter Titelleiste in der Farbe des Abschnitts, so breit und hoch wie die Reiter */
+CSS='''<style id="pwback-css">/* 28.11.: Kapitel-Kopf (Pferdewissen-Themen, R1–R6), seit 28.11. abends einzeilig: ← links in der Titelleiste in der Farbe des Abschnitts, so breit und hoch wie die Reiter */
 body.pwv #theo .band{display:none!important}
 #thQuest{overflow-x:hidden!important}#thQuest .score{padding-right:10px!important;box-sizing:border-box}
-body.chv .titlebar.titlebar{height:auto!important;flex-wrap:wrap!important;gap:0!important;padding:0 0 4px!important;align-items:stretch!important;justify-content:flex-start!important}
-body.chv #backBtn{flex:0 0 100%!important;height:28px!important;min-height:0!important;margin:0!important;padding:0!important;background:none!important;box-shadow:none!important;border:0!important;justify-content:flex-start!important;align-items:center!important;gap:0!important;min-width:0!important}
-body.chv #backBtn svg{display:none!important}
-body.chv #backBtn span{font-size:12px!important;font-weight:700!important;letter-spacing:.12em!important;text-transform:uppercase!important;color:#777!important;white-space:nowrap}
-body.chv .titlebar #title#title{flex:0 0 100%!important;box-sizing:border-box!important;height:32px!important;min-height:0!important;margin:0!important;padding:0 10px!important;display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:flex-start!important;background:var(--chc,#e8e8e8)!important;border-left:4px solid #1a1a1a!important;font-size:14px!important;font-weight:700!important;letter-spacing:.12em!important;text-transform:uppercase!important;color:#1a1a1a!important;line-height:1!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;text-align:left!important}
+body.chv .titlebar.titlebar{height:auto!important;flex-wrap:nowrap!important;gap:0!important;padding:0 0 4px!important;align-items:stretch!important;justify-content:flex-start!important;position:relative!important}
+body.chv .titlebar #backBtn#backBtn{position:absolute!important;left:0!important;top:0!important;z-index:5!important;width:44px!important;height:32px!important;min-height:0!important;margin:0!important;padding:0!important;background:none!important;box-shadow:none!important;border:0!important;display:flex!important;justify-content:center!important;align-items:center!important;gap:0!important;min-width:0!important;cursor:pointer}
+body.chv .titlebar #backBtn#backBtn::before{content:'\\2190';font-size:20px;line-height:1;color:#1a1a1a;font-weight:400}
+body.chv .titlebar #backBtn#backBtn::after{content:'';position:absolute;right:2px;top:7px;bottom:7px;border-right:1px solid rgba(0,0,0,.25)}
+body.chv #backBtn svg,body.chv #backBtn span{display:none!important}
+body.chv .titlebar #title#title{flex:0 0 100%!important;box-sizing:border-box!important;height:32px!important;min-height:0!important;margin:0!important;padding:0 10px 0 54px!important;display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:flex-start!important;background:var(--chc,#e8e8e8)!important;border-left:4px solid #1a1a1a!important;font-size:14px!important;font-weight:700!important;letter-spacing:.12em!important;text-transform:uppercase!important;color:#1a1a1a!important;line-height:1!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;text-align:left!important}
 body.chw{--chc:#f2e2b0}body.cha{--chc:#cfe2f9}
 </style>'''
 JS='''<script id="pwback-js">/* 28.11.: Kapitel-Kopf. Zurück führt eine Ebene hinauf: Pferdewissen-Thema -> [02], R1–R6 -> [01] (nie zur Titelseite) */
