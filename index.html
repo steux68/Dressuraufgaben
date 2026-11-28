@@ -164,7 +164,7 @@ html .agal{gap:2px!important;row-gap:2px!important;column-gap:2px!important}
 html #theo summary{background:#ebebeb!important;background-image:none!important;border:0!important;box-shadow:none!important}
 html #theo select{background-color:#ebebeb!important;border:0!important;box-shadow:none!important}
 </style></head><body>
-<meta name="app-version" content="2026-11-28-pwback"><script src="common.js?v=2026-11-28-pwback"></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
+<meta name="app-version" content="2026-11-28-kapitel"><script src="common.js?v=2026-11-28-kapitel"></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
 <style>
 /* Layout: full-screen app column — logo + title, mode switch, arena that fills the free height, controls pinned below */
 :root{--bg:#f5f6f2;--surface:#ffffff;--fg:#22281f;--muted:#5d6656;--line:#c9cec1;--sand:#ebe3d0;--accent:#2f6b4a;
@@ -4217,32 +4217,36 @@ html body .hb.on[data-i="1"],html body .hb.hit[data-i="1"]{background-color:#e6d
 html body #cockpit .rcb .dayb,html body #cockpit .rcb .errc,html body #cockpit .rcb .resume{background:#f4f4f2!important}
 </style>
 <style id="audit-rest">:focus-visible{outline:2px solid #1a1a1a;outline-offset:2px}</style>
-<style id="pwback-css">/* 28.11.: Pferdewissen-Themen ohne Themen-Raster, Zurück zu Pferdewissen */
+<style id="pwback-css">/* 28.11.: Kapitel-Kopf (Pferdewissen-Themen, R1–R6): kleiner grauer Zurück-Link, darunter Titelleiste in der Farbe des Abschnitts, so breit und hoch wie die Reiter */
 body.pwv #theo .band{display:none!important}
 #thQuest{overflow-x:hidden!important}#thQuest .score{padding-right:10px!important;box-sizing:border-box}
-body.pwv #backBtn{background:none!important;box-shadow:none!important;padding-left:0!important;padding-right:6px!important;min-width:0!important;gap:0!important}
-body.pwv #backBtn svg{display:none!important}
-body.pwv #backBtn span{font-size:14px!important;font-weight:700!important;letter-spacing:.06em!important;text-transform:uppercase!important;color:#1a1a1a!important;white-space:nowrap}
+body.chv .titlebar.titlebar{height:auto!important;flex-wrap:wrap!important;gap:0!important;padding:0 0 4px!important;align-items:stretch!important;justify-content:flex-start!important}
+body.chv #backBtn{flex:0 0 100%!important;height:28px!important;min-height:0!important;margin:0!important;padding:0!important;background:none!important;box-shadow:none!important;border:0!important;justify-content:flex-start!important;align-items:center!important;gap:0!important;min-width:0!important}
+body.chv #backBtn svg{display:none!important}
+body.chv #backBtn span{font-size:12px!important;font-weight:700!important;letter-spacing:.12em!important;text-transform:uppercase!important;color:#777!important;white-space:nowrap}
+body.chv .titlebar #title#title{flex:0 0 100%!important;box-sizing:border-box!important;height:32px!important;min-height:0!important;margin:0!important;padding:0 10px!important;display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:flex-start!important;background:var(--chc,#e8e8e8)!important;border-left:4px solid #1a1a1a!important;font-size:14px!important;font-weight:700!important;letter-spacing:.12em!important;text-transform:uppercase!important;color:#1a1a1a!important;line-height:1!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;text-align:left!important}
+body.chw{--chc:#f2e2b0}body.cha{--chc:#cfe2f9}
 </style>
-<script id="pwback-js">/* 28.11.: Pferdewissen-Themen ohne Themen-Raster; „← Pferdewissen“ führt zum Abschnitt [02] */
+<script id="pwback-js">/* 28.11.: Kapitel-Kopf. Zurück führt eine Ebene hinauf: Pferdewissen-Thema -> [02], R1–R6 -> [01] (nie zur Titelseite) */
 (function(){const $=id=>document.getElementById(id),bb=$('backBtn'),th=$('theo');if(!bb||!th)return;
  const lab=bb.querySelector('span'),T0=lab?lab.textContent:'Start',A0=bb.getAttribute('aria-label')||'';
- const isPW=()=>{try{return view==='wissen'&&!th.hidden&&th.dataset.k==='w'}catch(e){return false}};
+ const kind=()=>{try{if(view==='wissen'&&!th.hidden&&th.dataset.k==='w')return 'w';if(view==='test')return 'a';}catch(e){}return '';};
+ const SEC={w:['p-w','Pferdewissen'],a:['p-a','Dressuraufgaben']};
  const topic=()=>{const b=th.querySelector('.band .sub button[aria-pressed="true"]');return b?b.textContent.trim():'Pferdewissen';};
  let busy=false;
- function upd(){if(busy)return;busy=true;try{const on=isPW();document.body.classList.toggle('pwv',on);
-  if(on){if(lab)lab.textContent='\u2190 Pferdewissen';bb.setAttribute('aria-label','Zurück zu Pferdewissen');const t=$('title'),n=topic();if(t&&t.textContent!==n)t.textContent=n;}
+ function upd(){if(busy)return;busy=true;try{const k=kind(),B=document.body;B.classList.toggle('chv',!!k);B.classList.toggle('pwv',k==='w');B.classList.toggle('chw',k==='w');B.classList.toggle('cha',k==='a');
+  if(k){const L='← '+SEC[k][1];if(lab&&lab.textContent!==L)lab.textContent=L;bb.setAttribute('aria-label','Zurück zu '+SEC[k][1]);
+   if(k==='w'){const t=$('title'),n=topic();if(t&&t.textContent!==n)t.textContent=n;}}
   else{if(lab&&lab.textContent!==T0)lab.textContent=T0;bb.setAttribute('aria-label',A0);}}finally{busy=false}}
- /* Startseite: zum Abschnitt Pferdewissen [02] */
- function toPW(){const S=$('hscroll'),P=$('p-w');if(!S||!P||S.closest('[hidden]'))return;S.scrollTop=P.offsetTop-parseFloat(P.style.scrollMarginTop||0);}
- window.toPWsec=toPW;
- const orig=bb.onclick;bb.onclick=function(e){const pw=isPW();if(orig)orig.call(this,e);if(pw){[380,650,1000].forEach(t=>setTimeout(()=>{try{if(view==='home')toPW()}catch(x){}},t));}};
+ function toSec(id){const S=$('hscroll'),P=$(id);if(!S||!P||S.closest('[hidden]'))return;S.scrollTop=P.offsetTop-parseFloat(P.style.scrollMarginTop||0);}
+ window.toPWsec=()=>toSec('p-w');
+ const after=id=>[380,650,1000].forEach(t=>setTimeout(()=>{try{if(view==='home')toSec(id)}catch(x){}},t));
+ const orig=bb.onclick;bb.onclick=function(e){const k=kind();if(orig)orig.call(this,e);if(k)after(SEC[k][0]);};
+ addEventListener('popstate',()=>setTimeout(upd,0)); /* Handy-Zurück: die Startseite stellt die alte Scrollstelle (= der Abschnitt) selbst wieder her */
  new MutationObserver(upd).observe(th,{attributes:true,subtree:true,attributeFilter:['aria-pressed','hidden','data-k']});
  new MutationObserver(upd).observe($('title'),{childList:true,characterData:true,subtree:true});
- addEventListener('popstate',()=>setTimeout(upd,0));
  const _s=window.show;if(_s)window.show=function(v){_s.apply(this,arguments);upd();};
- /* Adresse index.html#pferdewissen (von Gangarten, Skala …) */
  if((window.START_H||'')==='#pferdewissen'){try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}
-  try{if(view!=='home')home()}catch(e){}[0,120,500].forEach(t=>setTimeout(toPW,t));}
+  try{if(view!=='home')home()}catch(e){}[0,120,500].forEach(t=>setTimeout(()=>toSec('p-w'),t));}
  upd();
 })();</script>
