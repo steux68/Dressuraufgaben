@@ -59,4 +59,5 @@ function pic(f){if(!f.dataset.w||f.dataset.done)return;f.dataset.done=1;const L=
 document.addEventListener('click',e=>{const c=e.target.closest('.card>button');if(c){const p=c.parentNode;p.classList.toggle('open');if(p.classList.contains('open')){const f=p.querySelector('.ph');if(f)pic(f)}c.setAttribute('aria-expanded',p.classList.contains('open'));return}
  const t=e.target.closest('.tabs button');if(t){document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b===t));$('#r').hidden=t.dataset.t!=='r';$('#b').hidden=t.dataset.t!=='b'}});
 </script>
+<style id="look-sub-css">/* 28.11. Look-Audit: Reiter 14 px, rote Labels 12 px .12em */.tabs button{font-size:14px!important}</style>
 </body></html>
