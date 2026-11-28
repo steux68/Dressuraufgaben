@@ -2,9 +2,11 @@
 # kleiner grauer Link „← PFERDEWISSEN“, darunter Titelleiste Sand #f2e2b0 mit schwarzem Strich, so breit und hoch (32 px) wie die Reiter.
 # Außerdem richtiger <title> für reitsprache.html und „PASSAGE Test“ -> „PASSAGE“ in den Seitentiteln.
 # Seit 28.11. abends einzeilig: das ← wandert per Skript links in die Titelleiste (h1), mit feinem Trennstrich.
+# Seitenrand 18 px wie in der App (vorher 12 px, Leiste war dadurch breiter).
 # Aufruf: python3 src/kapitel_sub_patch.py   (im Repo-Hauptordner)
 import re
 CSS='''<style id="kapitel-sub-css">/* 28.11.: Kapitel-Kopf wie in der App */
+html body{padding-left:18px!important;padding-right:18px!important}
 body h1:first-of-type{position:relative!important;padding-left:54px!important}
 h1 a.zurueck{position:absolute!important;left:0;top:0;width:44px;height:32px;display:flex!important;align-items:center;justify-content:center;margin:0!important;padding:0!important;font-size:0!important;color:#1a1a1a!important;text-decoration:none!important}
 h1 a.zurueck::before{content:'\\2190';font:400 20px/1 Carlito,Calibri,sans-serif;letter-spacing:0}
