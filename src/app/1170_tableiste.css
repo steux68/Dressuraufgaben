@@ -45,6 +45,13 @@ html .tabA button:focus-visible,html .pdfol>.pdfo:focus-visible{outline-offset:-
 /* Audit (Opus 27.11.): lange Antworten nicht kleiner setzen (sonst verrät die Größe etwas), lieber zweizeilig */
 html .opt.long{font-size:14px!important;line-height:1.25!important}
 /* Link-Kacheln (Material & Links) sind Quadrate (Steuart 29.11.) */
-html #p-m .lkgrid>.lk{aspect-ratio:1/1;box-sizing:border-box}
+html #p-m .lkgrid{container-type:inline-size}
+html #p-m .lkgrid>.lk{box-sizing:border-box;min-height:50cqw}
 /* Aufgaben-Tab: „Dressuraufgaben“ kann ganz nach oben (genug Höhe darunter) */
 #hscroll[data-tab=a]::after{content:"";display:block;height:var(--sp,0px)}
+/* Link-Kacheln: beide Spalten immer genau halb, lange Wörter brechen statt die Spalte zu sprengen */
+html #p-m .lkgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+html #p-m .lkgrid>.lk{min-width:0}
+html #p-m .lk .lkw{height:auto!important;min-height:56px}
+html #p-m .lk .lkw,html #p-m .lk .lkn,html #p-m .lk .lkd{min-width:0;max-width:100%;overflow-wrap:anywhere;hyphens:auto}
+html #p-m .lk .lkw b,html #p-m .lk .lkw small{overflow-wrap:anywhere;hyphens:auto}
