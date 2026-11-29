@@ -40,8 +40,10 @@
  nav.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;
   if(view==='gal'){pend=k;$('backBtn').click();return;}
   if(view!=='home'){home();}
-  if(k===tab){SC.scrollTo({top:0,behavior:'smooth'});return;}
-  setTab(k);});
+  /* Aufgaben: direkt zu „Dressuraufgaben“ springen (Titelseite liegt darüber) */
+  const toA=sm=>{const pa=$('p-a');if(pa){const old=parseFloat(SC.style.getPropertyValue('--sp'))||0;SC.style.setProperty('--sp',Math.max(0,Math.ceil(pa.offsetTop+SC.clientHeight-(SC.scrollHeight-old)))+'px');}if(pa)SC.scrollTo({top:pa.offsetParent===SC?pa.offsetTop:pa.getBoundingClientRect().top-SC.getBoundingClientRect().top+SC.scrollTop,behavior:sm?'smooth':'auto'});};
+  if(k===tab){if(k==='a')toA(true);else SC.scrollTo({top:0,behavior:'smooth'});return;}
+  setTab(k);if(k==='a')setTimeout(()=>toA(false),150);});
  addEventListener('popstate',()=>{
   if(skip){skip=false;return;}
   if(tg&&NAVD()<tg){tg=0;if(view==='home'&&tab!=='a'){tab='a';SC.dataset.tab='a';SC.scrollTop=0;weiter();}}

@@ -24,7 +24,7 @@ body.tabs #hscroll,body.tabs #gal{padding-bottom:84px!important;scroll-snap-type
 .tabA button{background:var(--c);background:color-mix(in srgb,var(--c) 72%,#fff)}
 .tabA button[aria-current=page]{background:var(--d);background:color-mix(in srgb,var(--d) 80%,#fff);font-weight:700;color:#111}
 .tabA button[aria-current=page]::before{content:"";position:absolute;left:0;right:0;top:-1px;height:3px;background:#1a1a1a}
-.secH{font-size:24px;line-height:1.2;font-weight:700;margin:14px 0 8px;color:#1a1a1a;letter-spacing:0;text-transform:none}
+.secH{font-size:24px;line-height:1.2;font-weight:700;margin:14px 0 8px;color:#1a1a1a;letter-spacing:.04em;text-transform:uppercase}
 .weiter{margin:4px 0 14px;padding:12px 14px;background:#fff;border:1px solid #d9dad5;display:flex;align-items:center;gap:12px;cursor:pointer}
 .weiter small{display:block;font-size:14px;color:#666}.weiter b{display:block;font-size:16px;margin:2px 0}
 .weiter .go{margin-left:auto;flex:none;font-size:14px;font-weight:700;background:#1a1a1a;color:#fff;padding:0 14px;min-height:44px;display:flex;align-items:center}
@@ -44,3 +44,7 @@ html :focus-visible{outline:2px solid #1a1a1a!important;outline-offset:2px!impor
 html .tabA button:focus-visible,html .pdfol>.pdfo:focus-visible{outline-offset:-2px!important}
 /* Audit (Opus 27.11.): lange Antworten nicht kleiner setzen (sonst verrät die Größe etwas), lieber zweizeilig */
 html .opt.long{font-size:14px!important;line-height:1.25!important}
+/* Link-Kacheln (Material & Links) sind Quadrate (Steuart 29.11.) */
+html #p-m .lkgrid>.lk{aspect-ratio:1/1;box-sizing:border-box}
+/* Aufgaben-Tab: „Dressuraufgaben“ kann ganz nach oben (genug Höhe darunter) */
+#hscroll[data-tab=a]::after{content:"";display:block;height:var(--sp,0px)}

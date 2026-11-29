@@ -68,7 +68,7 @@
   const pts=()=>[0].concat(PAGES.map((_,i)=>Math.round(secTop(i))));
   /* 25.11: ist ein Abschnitt hoeher als der freie Platz zwischen den Leisten (z. B. Geschichte mit zwei Zeitleisten), liegt sein Ende (letzter Inhalt knapp ueber den unteren Leisten) bei ends()[i]. Zwischen Anfang und Ende wird nicht eingerastet (ausser nahe an einem der beiden Enden), und das Ende ist selbst ein Rastpunkt - sonst springt das Scrollen zurueck zum Anfang, bevor man die zweite Zeitleiste sieht. */
   const ends=()=>{const V=SC.clientHeight;return PAGES.map((pg,i)=>Math.round(pg.offsetTop+pg.offsetHeight-V+(ROWS-1-i)*HB));};
-  const settle=()=>{if(touching||HBODY.hidden||document.querySelector('.tlpop:not([hidden])'))return;const y=SC.scrollTop,V=SC.clientHeight,max=SC.scrollHeight-V;let best=null,bd=1e9;
+  const settle=()=>{/* 29.11.: mit Tab-Leiste kein Einrasten mehr (jede Seite scrollt frei) */if(document.body.classList.contains('tabs'))return;if(touching||HBODY.hidden||document.querySelector('.tlpop:not([hidden])'))return;const y=SC.scrollTop,V=SC.clientHeight,max=SC.scrollHeight-V;let best=null,bd=1e9;
    const S0=PAGES.map((_,i)=>Math.round(secTop(i))),E0=ends(),over=S0.map((s,i)=>E0[i]>s+6&&E0[i]<=max+2);
    const z=S0.findIndex((s,i)=>over[i]&&y>s+2&&y<E0[i]-2);
    if(z>=0){const a=y-S0[z],b=E0[z]-y;const t=a<14?S0[z]:b<40?E0[z]:null;if(t!==null){busy=Date.now()+900;SC.scrollTo({top:t,behavior:reduceM?'auto':'smooth'});}return;}
