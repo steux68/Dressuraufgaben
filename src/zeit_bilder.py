@@ -77,6 +77,22 @@ for e in spec:
                 open(f'img/zeit/_kandidaten/{s}__{n}.jpg', 'wb').write(get(i['thumb']))
                 i.pop('thumb'); i['n'] = n; i['artikel'] = w
                 kand.setdefault(s, []).append(i)
+    for sq in e.get('suche', []):
+        try:
+            q = js('https://commons.wikimedia.org/w/api.php?action=query&format=json&list=search&srnamespace=6&srlimit=20&srsearch=' + urllib.parse.quote(sq))
+        except Exception as x:
+            log.append(f'{s}: Suche {sq} Fehler {x}'); continue
+        for r in q['query']['search']:
+            fn = r['title'].split(':', 1)[1].replace(' ', '_')
+            if fn in seen or SKIP.search(fn) or n >= 12: continue
+            seen.add(fn)
+            try: i = info(fn, 160)
+            except Exception as x: log.append(f'{s}: {fn} Fehler {x}'); continue
+            if not i or not FREE.search(i['lizenz']): continue
+            n += 1
+            open(f'img/zeit/_kandidaten/{s}__{n}.jpg', 'wb').write(get(i['thumb']))
+            i.pop('thumb'); i['n'] = n; i['artikel'] = 'suche:' + sq
+            kand.setdefault(s, []).append(i)
     log.append(f'{s}: {n} Kandidaten')
 json.dump(credits, open(cp, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 json.dump(kand, open(kp, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
