@@ -1,5 +1,6 @@
 /* Impressum-Kapitel am Ende von Material */
-#impH{margin-top:28px}
+html #impH{margin-top:44px!important}
+.impM>.ih:first-child{margin-top:8px}
 .impM{font-size:14px;line-height:1.45;color:#444}
 .impM .ih{font-size:16px;font-weight:700;color:#1a1a1a;margin:18px 0 6px;text-transform:none;letter-spacing:0}
 .impM p,.impM .small{font-size:14px!important;margin:0 0 8px}
