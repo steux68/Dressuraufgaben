@@ -11,6 +11,6 @@ function place(){var t=q('.tk.t'),b=q('.tk.b'),m=q('.tk.m');if(!t||!b)return;
  set(m,innerHeight/2-5.5,11);
  var bl=null;bars.forEach(function(x){var l=x.getBoundingClientRect().left;if(bl===null||l<bl)bl=l;});if(bl!==null)document.documentElement.style.setProperty('--tw',Math.max(4,Math.round(bl-8))+'px');if(last){var rh=Math.round(last.getBoundingClientRect().height),bt=hs&&vis(hs)&&!last.classList.contains('pbar')?hs.getBoundingClientRect().bottom:innerHeight-(parseFloat(getComputedStyle(last).bottom)||0);set(b,bt-11,11);}else set(b,null);
  /* Tab-Leiste: unteres Strich-Paar direkt über der Leiste (Spiegel des oberen), mittleres genau dazwischen */
- var tb=q('.tabA');if(document.body.classList.contains('tabs')&&tb&&!tb.hidden&&tb.getBoundingClientRect().height>0){var bt2=Math.round(tb.getBoundingClientRect().top),tt=parseFloat(t.style.top);set(b,bt2-10,11);if(!isNaN(tt))set(m,Math.round((tt+bt2-10)/2),11);}}
+ var tb=q('.tabA');if(document.body.classList.contains('tabs')&&tb&&!tb.hidden&&tb.getBoundingClientRect().height>0){var bt2=Math.round(tb.getBoundingClientRect().top),tt=parseFloat(t.style.top);set(b,bt2-11,11);if(!isNaN(tt))set(m,Math.round((tt+bt2-11)/2),11);}}
 place();addEventListener('resize',place);setInterval(place,600);
 })();
