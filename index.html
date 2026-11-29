@@ -169,7 +169,7 @@ window.ZCRED={"img/zeit/a_kikkulis_tontafeln.jpg":{"u":"Osama Shukir Muhammed Am
 window.zcred=function(p){var c=p&&window.ZCRED[p];if(!c)return "";var E=function(t){return String(t).replace(/[&<>"]/g,function(x){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[x]})};var A=function(u,t){return u?'<a href="'+E(u)+'" target="_blank" rel="noopener">'+E(t)+"</a>":E(t)};return "Bild: "+E(c.u)+(c.l?" · "+A(c.lu,c.l):"")+(c.q?" · "+A(c.q,"Original ↗"):"")+"<br>";};
 </script>
 <style id="tap44">/* 29.11. Audit P7: Tipp-Flächen ≥ 44 px, Aussehen gleich */.hitx{z-index:1}a.go{position:relative}a.go::after{content:"";position:absolute;inset:-12px -6px}html .hitx::after{height:44px!important}html .opt{min-height:44px!important}html .viIn,html #q{min-height:44px!important;box-sizing:border-box}.vl .vhit{fill:transparent!important;stroke:none!important;pointer-events:all}.rnd{position:relative}.rnd::before{content:"";position:absolute;inset:-8px}</style><style id="galerie-p8-p19">/* 29.11. Audit P8: Puls nur bis zum ersten Öffnen der Galerie; P19 zurückgenommen (Steuart 29.11.): Impressum wieder senkrecht neben dem Copyright, etwas kleiner, Tippfläche 44 px */.copy.cv .ilink{font-size:12px!important;position:relative;margin-left:8px!important}.copy.cv .ilink::after{content:"";position:absolute;left:-8px;right:-8px;top:-14px;bottom:-14px}html.gseen .wsw .tg b::after,html.gseen #msw i::after{animation:none!important;opacity:0!important}</style><script>try{if(localStorage.getItem("pa_gal"))document.documentElement.classList.add("gseen")}catch(e){}document.addEventListener("click",function(e){if(e.target.closest&&e.target.closest("#wsw")){try{localStorage.setItem("pa_gal","1")}catch(x){}document.documentElement.classList.add("gseen")}},true);</script></head><body>
-<meta name="app-version" content="2026-11-29-r"><script src="common.js?v=2026-11-29-r"></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
+<meta name="app-version" content="2026-11-29-s"><script src="common.js?v=2026-11-29-s"></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
 <style>
 /* Layout: full-screen app column — logo + title, mode switch, arena that fills the free height, controls pinned below */
 :root{--bg:#f5f6f2;--surface:#ffffff;--fg:#22281f;--muted:#5d6656;--line:#c9cec1;--sand:#ebe3d0;--accent:#2f6b4a;
@@ -2067,7 +2067,7 @@ GAL.reverse();/* neueste zuerst: neue Eintraege ans Ende der Liste schreiben */
   const pts=()=>[0].concat(PAGES.map((_,i)=>Math.round(secTop(i))));
   /* 25.11: ist ein Abschnitt hoeher als der freie Platz zwischen den Leisten (z. B. Geschichte mit zwei Zeitleisten), liegt sein Ende (letzter Inhalt knapp ueber den unteren Leisten) bei ends()[i]. Zwischen Anfang und Ende wird nicht eingerastet (ausser nahe an einem der beiden Enden), und das Ende ist selbst ein Rastpunkt - sonst springt das Scrollen zurueck zum Anfang, bevor man die zweite Zeitleiste sieht. */
   const ends=()=>{const V=SC.clientHeight;return PAGES.map((pg,i)=>Math.round(pg.offsetTop+pg.offsetHeight-V+(ROWS-1-i)*HB));};
-  const settle=()=>{if(touching||HBODY.hidden||document.querySelector('.tlpop:not([hidden])'))return;const y=SC.scrollTop,V=SC.clientHeight,max=SC.scrollHeight-V;let best=null,bd=1e9;
+  const settle=()=>{/* 29.11.: mit Tab-Leiste kein Einrasten mehr (jede Seite scrollt frei) */if(document.body.classList.contains('tabs'))return;if(touching||HBODY.hidden||document.querySelector('.tlpop:not([hidden])'))return;const y=SC.scrollTop,V=SC.clientHeight,max=SC.scrollHeight-V;let best=null,bd=1e9;
    const S0=PAGES.map((_,i)=>Math.round(secTop(i))),E0=ends(),over=S0.map((s,i)=>E0[i]>s+6&&E0[i]<=max+2);
    const z=S0.findIndex((s,i)=>over[i]&&y>s+2&&y<E0[i]-2);
    if(z>=0){const a=y-S0[z],b=E0[z]-y;const t=a<14?S0[z]:b<40?E0[z]:null;if(t!==null){busy=Date.now()+900;SC.scrollTo({top:t,behavior:reduceM?'auto':'smooth'});}return;}
@@ -4293,7 +4293,7 @@ body.tabs #hscroll,body.tabs #gal{padding-bottom:84px!important;scroll-snap-type
 .tabA button{background:var(--c);background:color-mix(in srgb,var(--c) 72%,#fff)}
 .tabA button[aria-current=page]{background:var(--d);background:color-mix(in srgb,var(--d) 80%,#fff);font-weight:700;color:#111}
 .tabA button[aria-current=page]::before{content:"";position:absolute;left:0;right:0;top:-1px;height:3px;background:#1a1a1a}
-.secH{font-size:24px;line-height:1.2;font-weight:700;margin:14px 0 8px;color:#1a1a1a;letter-spacing:0;text-transform:none}
+.secH{font-size:24px;line-height:1.2;font-weight:700;margin:14px 0 8px;color:#1a1a1a;letter-spacing:.04em;text-transform:uppercase}
 .weiter{margin:4px 0 14px;padding:12px 14px;background:#fff;border:1px solid #d9dad5;display:flex;align-items:center;gap:12px;cursor:pointer}
 .weiter small{display:block;font-size:14px;color:#666}.weiter b{display:block;font-size:16px;margin:2px 0}
 .weiter .go{margin-left:auto;flex:none;font-size:14px;font-weight:700;background:#1a1a1a;color:#fff;padding:0 14px;min-height:44px;display:flex;align-items:center}
@@ -4313,6 +4313,10 @@ html :focus-visible{outline:2px solid #1a1a1a!important;outline-offset:2px!impor
 html .tabA button:focus-visible,html .pdfol>.pdfo:focus-visible{outline-offset:-2px!important}
 /* Audit (Opus 27.11.): lange Antworten nicht kleiner setzen (sonst verrät die Größe etwas), lieber zweizeilig */
 html .opt.long{font-size:14px!important;line-height:1.25!important}
+/* Link-Kacheln (Material & Links) sind Quadrate (Steuart 29.11.) */
+html #p-m .lkgrid>.lk{aspect-ratio:1/1;box-sizing:border-box}
+/* Aufgaben-Tab: „Dressuraufgaben“ kann ganz nach oben (genug Höhe darunter) */
+#hscroll[data-tab=a]::after{content:"";display:block;height:var(--sp,0px)}
 </style>
 <script id="tableiste-js">/* 29.11. Audit P4 / Richtung A: Tab-Leiste unten (Aufgaben · Wissen · Geschichte · Zitate · Material).
    Jeder Tab zeigt seine eigene Seite. Aufgaben = Titelbild + R1–R6. Galerie bleibt am Schalter oben (#wsw).
@@ -4356,8 +4360,10 @@ html .opt.long{font-size:14px!important;line-height:1.25!important}
  nav.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;
   if(view==='gal'){pend=k;$('backBtn').click();return;}
   if(view!=='home'){home();}
-  if(k===tab){SC.scrollTo({top:0,behavior:'smooth'});return;}
-  setTab(k);});
+  /* Aufgaben: direkt zu „Dressuraufgaben“ springen (Titelseite liegt darüber) */
+  const toA=sm=>{const pa=$('p-a');if(pa){const old=parseFloat(SC.style.getPropertyValue('--sp'))||0;SC.style.setProperty('--sp',Math.max(0,Math.ceil(pa.offsetTop+SC.clientHeight-(SC.scrollHeight-old)))+'px');}if(pa)SC.scrollTo({top:pa.offsetParent===SC?pa.offsetTop:pa.getBoundingClientRect().top-SC.getBoundingClientRect().top+SC.scrollTop,behavior:sm?'smooth':'auto'});};
+  if(k===tab){if(k==='a')toA(true);else SC.scrollTo({top:0,behavior:'smooth'});return;}
+  setTab(k);if(k==='a')setTimeout(()=>toA(false),150);});
  addEventListener('popstate',()=>{
   if(skip){skip=false;return;}
   if(tg&&NAVD()<tg){tg=0;if(view==='home'&&tab!=='a'){tab='a';SC.dataset.tab='a';SC.scrollTop=0;weiter();}}
