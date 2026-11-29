@@ -29,15 +29,15 @@
  const nav=document.createElement('nav');nav.className='tabA';nav.setAttribute('aria-label','Bereiche');
  TABS.forEach(([k,n])=>{const b=document.createElement('button');b.type='button';b.dataset.k=k;b.innerHTML=ICON[k]+'<span>'+n+'</span>';nav.appendChild(b);});
  document.body.appendChild(nav);document.body.classList.add('tabs');
- let tab='a',tg=0,pend=null,skip=false;
- function mark(){nav.querySelectorAll('button').forEach(b=>{const on=tab===b.dataset.k;if(on)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});
+ let tab='a',tg=0,pend=null,skip=false,frei=true;/* frei: beim Start ist noch kein Tab gewählt, also keine Markierung */
+ function mark(){nav.querySelectorAll('button').forEach(b=>{const on=!frei&&tab===b.dataset.k;if(on)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});
   nav.hidden=!(view==='home'||view==='gal');}
- function setTab(k,keep){if(k===tab){mark();return;}
+ function setTab(k,keep){if(k!=='a')frei=false;if(k===tab){mark();return;}
   if(k!=='a'&&tab==='a'&&!tg){try{history.pushState({app:1,tab:1},'')}catch(e){}tg=NAVD();}
   if(k==='a'&&tg&&NAVD()>=tg&&!keep){skip=true;tg=0;history.back();}
   tab=k;SC.dataset.tab=k;if(!keep)SC.scrollTop=0;if(k==='a')weiter();mark();}
  window.passageTab=k=>setTab(k);
- nav.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;
+ nav.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;frei=false;const k=b.dataset.k;
   if(view==='gal'){pend=k;$('backBtn').click();return;}
   if(view!=='home'){home();}
   /* Aufgaben: direkt zu „Dressuraufgaben“ springen (Titelseite liegt darüber) */
