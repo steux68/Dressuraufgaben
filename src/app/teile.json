@@ -1,0 +1,906 @@
+[
+{
+"art": "html",
+"text": "<!doctype html><html lang=\"de\" data-theme=\"light\"><head><meta charset=utf8><meta name=viewport content=\"width=device-width,initial-scale=1,viewport-fit=cover\">"
+},
+{
+"datei": "0010_basis.css",
+"art": "style",
+"tag": "<style>"
+},
+{
+"datei": "0020_kopf.html",
+"art": "html"
+},
+{
+"datei": "0030_brand-logo.css",
+"art": "style",
+"tag": "<style id=\"brand-logo\">"
+},
+{
+"datei": "0040_info-move.css",
+"art": "style",
+"tag": "<style id=\"info-move\">"
+},
+{
+"datei": "0050_brand-dots.css",
+"art": "style",
+"tag": "<style id=\"brand-dots\">"
+},
+{
+"datei": "0060_pwhat-css.css",
+"art": "style",
+"tag": "<style id=\"pwhat-css\">"
+},
+{
+"datei": "0070_zeitpop-css.css",
+"art": "style",
+"tag": "<style id=\"zeitpop-css\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0080_scrollges-css.css",
+"art": "style",
+"tag": "<style id=\"scrollges-css\">"
+},
+{
+"art": "html",
+"text": "\n<!--type-scale-->"
+},
+{
+"datei": "0090_popedge-css.css",
+"art": "style",
+"tag": "<style id=\"popedge-css\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0100_wthumbs-css.css",
+"art": "style",
+"tag": "<style id=\"wthumbs-css\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0110_ohren-css.css",
+"art": "style",
+"tag": "<style id=\"ohren-css\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0120_ui-audit-11nov.css",
+"art": "style",
+"tag": "<style id=\"ui-audit-11nov\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0130_a11y-css.css",
+"art": "style",
+"tag": "<style id=\"a11y-css\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0140_stack-css.css",
+"art": "style",
+"tag": "<style id=\"stack-css\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0150_matlinks-css.css",
+"art": "style",
+"tag": "<style id=\"matlinks-css\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0160_safe-ui.css",
+"art": "style",
+"tag": "<style id=\"safe-ui\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0170_test-farbe.css",
+"art": "style",
+"tag": "<style id=\"test-farbe\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0180_hilfen-css.css",
+"art": "style",
+"tag": "<style id=\"hilfen-css\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0190_zitate-portrait-css.css",
+"art": "style",
+"tag": "<style id=\"zitate-portrait-css\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0200_baender-css.css",
+"art": "style",
+"tag": "<style id=\"baender-css\">"
+},
+{
+"art": "html",
+"text": "\n\n"
+},
+{
+"datei": "0210_hilfen-info-css.css",
+"art": "style",
+"tag": "<style id=\"hilfen-info-css\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0220_hilfen-ana-css.css",
+"art": "style",
+"tag": "<style id=\"hilfen-ana-css\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0230_popup-einheit-css.css",
+"art": "style",
+"tag": "<style id=\"popup-einheit-css\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0240_karten-einheit-css.css",
+"art": "style",
+"tag": "<style id=\"karten-einheit-css\">"
+},
+{
+"art": "html",
+"text": "\n<meta id=\"schriftgelb-done\" name=\"schriftgelb\" content=\"1\"><!--skala2-->"
+},
+{
+"datei": "0250_zeitpfeile-css.css",
+"art": "style",
+"tag": "<style id=\"zeitpfeile-css\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0260_info-uni.css",
+"art": "style",
+"tag": "<style id=\"info-uni\">"
+},
+{
+"datei": "0270_side-credit.css",
+"art": "style",
+"tag": "<style id=\"side-credit\">"
+},
+{
+"datei": "0280_titel-home-css.css",
+"art": "style",
+"tag": "<style id=\"titel-home-css\">"
+},
+{
+"datei": "0290_tabs-hit-css.css",
+"art": "style",
+"tag": "<style id=\"tabs-hit-css\">"
+},
+{
+"datei": "0300_fw-css.css",
+"art": "style",
+"tag": "<style id=\"fw-css\">"
+},
+{
+"datei": "0310_wgrau-css.css",
+"art": "style",
+"tag": "<style id=\"wgrau-css\">"
+},
+{
+"datei": "0320_theograu-css.css",
+"art": "style",
+"tag": "<style id=\"theograu-css\">"
+},
+{
+"datei": "0330_akomp-css.css",
+"art": "style",
+"tag": "<style id=\"akomp-css\">"
+},
+{
+"datei": "0340_lsw-css.css",
+"art": "style",
+"tag": "<style id=\"lsw-css\">"
+},
+{
+"datei": "0350_pdfsym-css.css",
+"art": "style",
+"tag": "<style id=\"pdfsym-css\">"
+},
+{
+"datei": "0360_menue-linien-css.css",
+"art": "style",
+"tag": "<style id=\"menue-linien-css\">"
+},
+{
+"datei": "0370_header-einheit-css.css",
+"art": "style",
+"tag": "<style id=\"header-einheit-css\">"
+},
+{
+"datei": "0380_reiter-linien.css",
+"art": "style",
+"tag": "<style id=\"reiter-linien\">"
+},
+{
+"datei": "0390_lines-under.css",
+"art": "style",
+"tag": "<style id=\"lines-under\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0400_zeit-credits.js",
+"art": "script",
+"tag": "<script id=\"zeit-credits\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0410_tap44.css",
+"art": "style",
+"tag": "<style id=\"tap44\">"
+},
+{
+"datei": "0420_galerie-p8-p19.css",
+"art": "style",
+"tag": "<style id=\"galerie-p8-p19\">"
+},
+{
+"datei": "0430_galerie-gesehen.js",
+"art": "script",
+"tag": "<script>"
+},
+{
+"art": "html",
+"text": "</head><body>\n<meta name=\"app-version\" content=\"{{VERSION}}\"><script src=\"common.js?v={{VERSION}}\"></script>"
+},
+{
+"datei": "0440_start-top.js",
+"art": "script",
+"tag": "<script id=\"start-top\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0450_layout.css",
+"art": "style",
+"tag": "<style>"
+},
+{
+"datei": "0460_app.html",
+"art": "html"
+},
+{
+"datei": "0470_kontextCss.css",
+"art": "style",
+"tag": "<style id=\"kontextCss\">"
+},
+{
+"datei": "0480_titelseite.html",
+"art": "html"
+},
+{
+"datei": "0490_app-kern.js",
+"art": "script",
+"tag": "<script>"
+},
+{
+"art": "html",
+"text": "\n\n"
+},
+{
+"datei": "0500_schrift-carlito.css",
+"art": "style",
+"tag": "<style>"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0510_titelseite.js",
+"art": "script",
+"tag": "<script>"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0520_titelseite.css",
+"art": "style",
+"tag": "<style>"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0530_galerie.css",
+"art": "style",
+"tag": "<style>"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0540_galerie-daten.js",
+"art": "script",
+"tag": "<script>"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0550_geschichte-zitate.css",
+"art": "style",
+"tag": "<style>"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0560_startseite.js",
+"art": "script",
+"tag": "<script>"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0570_wissen-chips.css",
+"art": "style",
+"tag": "<style>"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0580_pwbtn-css.css",
+"art": "style",
+"tag": "<style id=\"pwbtn-css\">"
+},
+{
+"art": "html",
+"text": "\n\n"
+},
+{
+"datei": "0590_zurueck-start.js",
+"art": "script",
+"tag": "<script>"
+},
+{
+"art": "html",
+"text": "\n\n"
+},
+{
+"datei": "0600_schalter-galerie.js",
+"art": "script",
+"tag": "<script>"
+},
+{
+"art": "html",
+"text": "\n\n"
+},
+{
+"datei": "0610_logos-js.js",
+"art": "script",
+"tag": "<script id=\"logos-js\">"
+},
+{
+"art": "html",
+"text": "\n\n"
+},
+{
+"datei": "0620_anim-js.js",
+"art": "script",
+"tag": "<script id=\"anim-js\">"
+},
+{
+"art": "html",
+"text": "\n\n<i class=\"rule l\" aria-hidden=\"true\"></i><i class=\"rule m\" aria-hidden=\"true\"></i><i class=\"rule r\" aria-hidden=\"true\"></i><i class=\"tk t\" aria-hidden=\"true\"></i><i class=\"tk m\" aria-hidden=\"true\"></i><i class=\"tk b\" aria-hidden=\"true\"></i>\n"
+},
+{
+"datei": "0630_dd-js.js",
+"art": "script",
+"tag": "<script id=\"dd-js\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0640_zeit-js.js",
+"art": "script",
+"tag": "<script id=\"zeit-js\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0650_qslider-js.js",
+"art": "script",
+"tag": "<script id=\"qslider-js\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0660_zitate-js.js",
+"art": "script",
+"tag": "<script id=\"zitate-js\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0670_qbox-css.css",
+"art": "style",
+"tag": "<style id=\"qbox-css\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0680_vier-js.js",
+"art": "script",
+"tag": "<script id=\"vier-js\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0690_ana-js.js",
+"art": "script",
+"tag": "<script id=\"ana-js\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0700_zm-dedup.js",
+"art": "script",
+"tag": "<script id=\"zm-dedup\">"
+},
+{
+"datei": "0710_sw-reg.js",
+"art": "script",
+"tag": "<script id=\"sw-reg\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0720_ver-js.js",
+"art": "script",
+"tag": "<script id=\"ver-js\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0730_trail-js.js",
+"art": "script",
+"tag": "<script id=\"trail-js\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0740_lkic-js.js",
+"art": "script",
+"tag": "<script id=\"lkic-js\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0750_info-close-js.js",
+"art": "script",
+"tag": "<script id=\"info-close-js\">"
+},
+{
+"datei": "0760_info-move-js.js",
+"art": "script",
+"tag": "<script id=\"info-move-js\">"
+},
+{
+"datei": "0770_update-knopf.js",
+"art": "script",
+"tag": "<script>"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0780_upd-js.js",
+"art": "script",
+"tag": "<script id=\"upd-js\">"
+},
+{
+"datei": "0790_pwhat.html",
+"art": "html"
+},
+{
+"datei": "0800_pwhat-js.js",
+"art": "script",
+"tag": "<script id=\"pwhat-js\">"
+},
+{
+"datei": "0810_popscroll-js.js",
+"art": "script",
+"tag": "<script id=\"popscroll-js\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0820_hdr-js.js",
+"art": "script",
+"tag": "<script id=\"hdr-js\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0830_pop-top.js",
+"art": "script",
+"tag": "<script id=\"pop-top\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0840_credit-corner-js.js",
+"art": "script",
+"tag": "<script id=\"credit-corner-js\">"
+},
+{
+"datei": "0850_ticks-js.js",
+"art": "script",
+"tag": "<script id=\"ticks-js\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0860_hit-areas.js",
+"art": "script",
+"tag": "<script id=\"hit-areas\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0870_cog-css.css",
+"art": "style",
+"tag": "<style id=\"cog-css\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0880_arrows-css.css",
+"art": "style",
+"tag": "<style id=\"arrows-css\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0890_ripple-css.css",
+"art": "style",
+"tag": "<style id=\"ripple-css\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0900_ripple-js.js",
+"art": "script",
+"tag": "<script id=\"ripple-js\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0910_barfx-css.css",
+"art": "style",
+"tag": "<style id=\"barfx-css\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0920_doch-uebertrag-css.css",
+"art": "style",
+"tag": "<style id=\"doch-uebertrag-css\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0930_ana-thumbs-css.css",
+"art": "style",
+"tag": "<style id=\"ana-thumbs-css\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0940_ana-cap-css.css",
+"art": "style",
+"tag": "<style id=\"ana-cap-css\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0950_ana-titel-css.css",
+"art": "style",
+"tag": "<style id=\"ana-titel-css\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0960_lnpf-css.css",
+"art": "style",
+"tag": "<style id=\"lnpf-css\">"
+},
+{
+"datei": "0970_num12-css.css",
+"art": "style",
+"tag": "<style id=\"num12-css\">"
+},
+{
+"art": "html",
+"text": "\n\n"
+},
+{
+"datei": "0980_barfx-js.js",
+"art": "script",
+"tag": "<script id=\"barfx-js\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "0990_doch-uebertrag-js.js",
+"art": "script",
+"tag": "<script id=\"doch-uebertrag-js\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "1000_ana-preload-js.js",
+"art": "script",
+"tag": "<script id=\"ana-preload-js\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "1010_lnpf-js.js",
+"art": "script",
+"tag": "<script id=\"lnpf-js\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "1020_caller-js.js",
+"art": "script",
+"tag": "<script id=\"caller-js\">"
+},
+{
+"datei": "1030_zeichnen-js.js",
+"art": "script",
+"tag": "<script id=\"zeichnen-js\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "1040_bar-inset-css.css",
+"art": "style",
+"tag": "<style id=\"bar-inset-css\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "1050_look-css.css",
+"art": "style",
+"tag": "<style id=\"look-css\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "1060_zitat-qm.css",
+"art": "style",
+"tag": "<style id=\"zitat-qm\">"
+},
+{
+"datei": "1070_ok-gruen.css",
+"art": "style",
+"tag": "<style id=\"ok-gruen\">"
+},
+{
+"art": "html",
+"text": "\n</body></html>\n"
+},
+{
+"datei": "1080_balken-index.js",
+"art": "script",
+"tag": "<script>"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "1090_titel-home-js.js",
+"art": "script",
+"tag": "<script id=\"titel-home-js\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "1100_akomp-js.js",
+"art": "script",
+"tag": "<script id=\"akomp-js\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "1110_lsw-js.js",
+"art": "script",
+"tag": "<script id=\"lsw-js\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "1120_common-wire.js",
+"art": "script",
+"tag": "<script id=\"common-wire\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "1130_aktiv2-css.css",
+"art": "style",
+"tag": "<style id=\"aktiv2-css\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "1140_audit-rest.css",
+"art": "style",
+"tag": "<style id=\"audit-rest\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "1150_pwback-css.css",
+"art": "style",
+"tag": "<style id=\"pwback-css\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "1160_pwback-js.js",
+"art": "script",
+"tag": "<script id=\"pwback-js\">"
+},
+{
+"art": "html",
+"text": "\n"
+}
+]

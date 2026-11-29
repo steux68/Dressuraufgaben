@@ -1,0 +1,21 @@
+
+/* alle Pfeile wie in DOCH/Sehen: nur der Pfeilkopf auf rundem, leicht durchsichtigem 30-px-Kreis; kein Ring, kein W/O/N */
+.ar .rg,.ar text{display:none!important}
+.tlar,#thVa,#thVe,#thFa,#thFe,#thQe{width:30px!important;height:30px!important}
+.tlar,#thVa,#thVe,#thFa,#thFe{margin-top:-15px!important}
+.tlar .ar,#thVa .ar,#thVe .ar,#thFa .ar,#thFe .ar,#thQe .ar{width:30px;height:30px}
+.aSw .ar{width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.82)}
+/* 17.11: ein einziger sehr heller Säure-Lime-Ton, durchsichtig; Antippfläche grösser, Pfeil gleich gross */
+.tlar,#thVa,#thVe,#thFa,#thFe,#thQe,.aSw .ar{background:rgba(255,255,255,.6)!important;box-shadow:0 0 0 1px rgba(0,0,0,.1)!important}
+.tlar::before,.rnd::before,.svar::before,#thQe::before{content:"";position:absolute;inset:-8px}
+.rnd,#thQe{position:relative}
+/* 17.11 (2): Kreis 26 px (Pfeil gleich gross), näher an den Rand */
+.tlar,.rnd,.svar,#thVa,#thVe,#thFa,#thFe,#thQe{width:26px!important;height:26px!important}
+.tlar,#thVa,#thVe,#thFa,#thFe{margin-top:-13px!important}
+.tlar.pw,.svar.l{left:2px!important}.tlar.pe,.svar.r{right:2px!important}
+.tlar::before,.rnd::before,.svar::before,#thQe::before{inset:-10px!important}
+.aSw .ar{background:radial-gradient(circle 13px at 50% 50%,rgba(255,255,255,.6) 0 12px,rgba(0,0,0,.1) 12px 13px,transparent 13px)!important;box-shadow:none!important;border-radius:0!important}
+/* 17.11: Reiter Lernen/Spiel/Theorie 23 px hoch wie die Menüleisten (und wie in DOCH!) */
+.seg button{height:23px!important;min-height:0!important;padding:0 10px!important;font-size:12px!important;display:flex!important;align-items:center!important;justify-content:flex-start!important}
+/* 25.11: alle Pfeilknöpfe rund (wie in DOCH!); die allgemeine Regel button{border-radius:0!important} machte sie eckig */
+.tlar,.rnd,.svar,#thVa,#thVe,#thFa,#thFe,#thQe,.tlw>.tlar,.tlpop .tlar,#gpop .tlar,#thHi .hiStage .tlar,.anapop .tlar{border-radius:50%!important}

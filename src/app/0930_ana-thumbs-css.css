@@ -1,0 +1,7 @@
+
+/* weisses Band (23 px, wie eine Menueleiste) zwischen den beiden Zeitleisten */
+#zasec+.wsec{margin-top:23px!important;position:relative}
+#zasec+.wsec::before{content:"";position:absolute;left:0;right:0;top:-23px;height:23px;background:#fff}
+/* Galerie-Kacheln: das Bild ging auf eine 1-px-Linie ein (Rahmen-Verlauf setzte background-size 100% 1px); Bild = cover, Rahmen als eigene Ebene */
+.agc .agi{background-size:cover;background-repeat:no-repeat;background-origin:padding-box}
+.agc .agi::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:1;background:var(--box)}

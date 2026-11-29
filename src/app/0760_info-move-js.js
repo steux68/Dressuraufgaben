@@ -1,0 +1,1 @@
+(function(){var b=document.getElementById("infoBtn");function o(){if(b)b.click();}var t=document.getElementById("tipInfo");if(t)t.addEventListener("click",o);var l=document.getElementById("infoLink");if(l)l.addEventListener("click",o);})();

@@ -1,0 +1,5 @@
+/* UI audit C3 (11 Nov): small buttons get an invisible tap area of about 44 px; the look stays the same */
+(function(){var st=document.createElement('style');st.textContent='.hitx{position:relative}.hitx::after{content:"";position:absolute;left:-6px;right:-6px;top:50%;height:var(--hh,44px);transform:translateY(-50%)}';document.head.appendChild(st);
+function mark(){document.querySelectorAll('button,[role=button],summary').forEach(function(e){if(e.classList.contains('hitx')||e.classList.contains('hb'))return;var r=e.getBoundingClientRect();if(!r.height||r.height>=40||r.width>200)return;var a=getComputedStyle(e,'::after');if(a.content!=='none'&&a.content!=='normal')return;if(getComputedStyle(e).position==='static')e.style.position='relative';e.style.setProperty('--hh',Math.min(44,Math.round(r.height)+14)+'px');e.classList.add('hitx');});}
+var t;function later(){clearTimeout(t);t=setTimeout(mark,300);}
+addEventListener('load',later);new MutationObserver(later).observe(document.documentElement,{childList:true,subtree:true});})();

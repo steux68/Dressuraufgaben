@@ -1,0 +1,1 @@
+try{if(localStorage.getItem("pa_gal"))document.documentElement.classList.add("gseen")}catch(e){}document.addEventListener("click",function(e){if(e.target.closest&&e.target.closest("#wsw")){try{localStorage.setItem("pa_gal","1")}catch(x){}document.documentElement.classList.add("gseen")}},true);

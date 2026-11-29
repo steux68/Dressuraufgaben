@@ -1,0 +1,6 @@
+
+/* safe-ui: unsichtbare Verbesserungen (Tippflaechen, Textgroesse, Kontrast) */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+:root{--red:#d1000f}
+.wsw::before,.ilink::before,.tls button::before,.tipbar button::before{content:"";position:absolute;left:-4px;right:-4px;top:-9px;bottom:-9px}
+.tlar::after{content:"";position:absolute;inset:-9px}

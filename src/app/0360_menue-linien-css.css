@@ -1,0 +1,1 @@
+.hb[data-i]{background-image:none!important}.hb[data-i]:not([data-i="4"])::after,.hb.first[data-i]::before{display:none!important}

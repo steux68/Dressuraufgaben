@@ -1,0 +1,1 @@
+(function(){var t=document.getElementById("title");if(t)t.addEventListener("click",function(){var i=document.getElementById("info");if(i&&!i.hidden&&window.info)window.info(false);},true);})();

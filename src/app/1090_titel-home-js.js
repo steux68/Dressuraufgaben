@@ -1,0 +1,1 @@
+(function(){var bar=document.querySelector(".titlebar"),back=document.getElementById("backBtn");if(!bar||!back)return;bar.addEventListener("click",function(e){if(e.target!==bar&&e.target.id!=="title")return;if(back.hidden)return;back.click();});})();

@@ -1,0 +1,3 @@
+
+#theo:has(#thBody:not([hidden])),#theo:has(#thGes:not([hidden])){overflow-y:auto;overflow-x:hidden;min-height:0;-webkit-overflow-scrolling:touch}
+#thBody:not([hidden]),#thGes:not([hidden]){padding-bottom:12px}
