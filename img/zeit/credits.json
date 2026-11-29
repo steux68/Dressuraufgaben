@@ -178,5 +178,35 @@
   "l": "",
   "lu": "",
   "q": ""
+ },
+ "img/zitate/bodenstedt_kolb_q.jpg": {
+  "u": "C. Kolb, Stich 1876",
+  "l": "gemeinfrei",
+  "lu": "",
+  "q": "https://commons.wikimedia.org/wiki/File:Friedrich_von_Bodenstedt_-_C._Kolb_1876.jpg"
+ },
+ "img/zitate/shakespeare_cobbe_q.jpg": {
+  "u": "Unbekannter Maler, um 1610 (Cobbe-Porträt)",
+  "l": "gemeinfrei",
+  "lu": "",
+  "q": "https://commons.wikimedia.org/wiki/File:Cobbe_portrait_of_Shakespeare.jpg"
+ },
+ "img/zitate/karl_v_tizian_q.jpg": {
+  "u": "Tizian, 1548 · Foto: GoldenArtists",
+  "l": "CC BY 4.0",
+  "lu": "https://creativecommons.org/licenses/by/4.0",
+  "q": "https://commons.wikimedia.org/wiki/File:Charles_V,_Holy_Roman_Emperor_-_Titian.jpg"
+ },
+ "img/zitate/seneca_gemaelde.jpg": {
+  "u": "Unbekannter Maler · Foto: Scotch Mist",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "q": "https://commons.wikimedia.org/wiki/File:Krakow_2024_389_Wawel_Castle_Museum_-_Seneca_Portrait_Painting.jpg"
+ },
+ "img/zitate/steinbrecht_q.jpg": {
+  "u": "Urheber unbekannt, 19. Jh.",
+  "l": "gemeinfrei (Quelle noch zu prüfen)",
+  "lu": "",
+  "q": "https://de.wikipedia.org/wiki/Gustav_Steinbrecht"
  }
 }
