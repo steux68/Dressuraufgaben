@@ -3,7 +3,7 @@ if(!f||!h||!t)return;
 function upd(){var r=t.getBoundingClientRect(),on=r.bottom>innerHeight*.6&&r.top<innerHeight*.4,
  end=h.scrollTop+h.clientHeight>=h.scrollHeight-6&&h.scrollHeight>h.clientHeight+40,ab=document.querySelector('#intro .iabc');
  if(ab){var tp=ab.getBoundingClientRect().top;if(tp>0)f.style.setProperty('--cb',Math.max(60,innerHeight-tp+10)+'px');}
- f.classList.toggle('cv',on);f.classList.toggle('ch',!on&&end);}
+ f.classList.toggle('cv',on);f.classList.toggle('ch',!on&&end&&!document.body.classList.contains('tabs'));/* Tab-Leiste: Copyright steht am Ende von Material */}
 upd();h.addEventListener('scroll',upd,{passive:true});document.addEventListener('scroll',upd,true);addEventListener('resize',upd);
 [300,1200,2500].forEach(function(ms){setTimeout(upd,ms)});
 var br=$('brand'),n=0,t0=0;

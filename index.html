@@ -169,7 +169,7 @@ window.ZCRED={"img/zeit/a_kikkulis_tontafeln.jpg":{"u":"Osama Shukir Muhammed Am
 window.zcred=function(p){var c=p&&window.ZCRED[p];if(!c)return "";var E=function(t){return String(t).replace(/[&<>"]/g,function(x){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[x]})};var A=function(u,t){return u?'<a href="'+E(u)+'" target="_blank" rel="noopener">'+E(t)+"</a>":E(t)};return "Bild: "+E(c.u)+(c.l?" · "+A(c.lu,c.l):"")+(c.q?" · "+A(c.q,"Original ↗"):"")+"<br>";};
 </script>
 <style id="tap44">/* 29.11. Audit P7: Tipp-Flächen ≥ 44 px, Aussehen gleich */.hitx{z-index:1}a.go{position:relative}a.go::after{content:"";position:absolute;inset:-12px -6px}html .hitx::after{height:44px!important}html .opt{min-height:44px!important}html .viIn,html #q{min-height:44px!important;box-sizing:border-box}.vl .vhit{fill:transparent!important;stroke:none!important;pointer-events:all}.rnd{position:relative}.rnd::before{content:"";position:absolute;inset:-8px}</style><style id="galerie-p8-p19">/* 29.11. Audit P8: Puls nur bis zum ersten Öffnen der Galerie; P19 zurückgenommen (Steuart 29.11.): Impressum wieder senkrecht neben dem Copyright, etwas kleiner, Tippfläche 44 px */.copy.cv .ilink{font-size:12px!important;position:relative;margin-left:8px!important}.copy.cv .ilink::after{content:"";position:absolute;left:-8px;right:-8px;top:-14px;bottom:-14px}html.gseen .wsw .tg b::after,html.gseen #msw i::after{animation:none!important;opacity:0!important}</style><script>try{if(localStorage.getItem("pa_gal"))document.documentElement.classList.add("gseen")}catch(e){}document.addEventListener("click",function(e){if(e.target.closest&&e.target.closest("#wsw")){try{localStorage.setItem("pa_gal","1")}catch(x){}document.documentElement.classList.add("gseen")}},true);</script></head><body>
-<meta name="app-version" content="2026-11-29-y"><script src="common.js?v=2026-11-29-y"></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
+<meta name="app-version" content="2026-11-29-z"><script src="common.js?v=2026-11-29-z"></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
 <style>
 /* Layout: full-screen app column — logo + title, mode switch, arena that fills the free height, controls pinned below */
 :root{--bg:#f5f6f2;--surface:#ffffff;--fg:#22281f;--muted:#5d6656;--line:#c9cec1;--sand:#ebe3d0;--accent:#2f6b4a;
@@ -3926,7 +3926,7 @@ if(!f||!h||!t)return;
 function upd(){var r=t.getBoundingClientRect(),on=r.bottom>innerHeight*.6&&r.top<innerHeight*.4,
  end=h.scrollTop+h.clientHeight>=h.scrollHeight-6&&h.scrollHeight>h.clientHeight+40,ab=document.querySelector('#intro .iabc');
  if(ab){var tp=ab.getBoundingClientRect().top;if(tp>0)f.style.setProperty('--cb',Math.max(60,innerHeight-tp+10)+'px');}
- f.classList.toggle('cv',on);f.classList.toggle('ch',!on&&end);}
+ f.classList.toggle('cv',on);f.classList.toggle('ch',!on&&end&&!document.body.classList.contains('tabs'));/* Tab-Leiste: Copyright steht am Ende von Material */}
 upd();h.addEventListener('scroll',upd,{passive:true});document.addEventListener('scroll',upd,true);addEventListener('resize',upd);
 [300,1200,2500].forEach(function(ms){setTimeout(upd,ms)});
 var br=$('brand'),n=0,t0=0;
@@ -4412,5 +4412,32 @@ html .tabA{border-top:0!important;width:calc(min(100%,484px) - 14px)!important;p
  window.passageScrR=req;setInterval(req,1000);
  nav.addEventListener('click',()=>setTimeout(req,50));
  mark();
+})();
+</script>
+<style id="impressum-material-css">/* Impressum-Kapitel am Ende von Material */
+#impH{margin-top:28px}
+.impM{font-size:14px;line-height:1.45;color:#444}
+.impM .ih{font-size:16px;font-weight:700;color:#1a1a1a;margin:18px 0 6px;text-transform:none;letter-spacing:0}
+.impM p,.impM .small{font-size:14px!important;margin:0 0 8px}
+.impM a{color:#1a5fd0;word-break:break-word}
+.impC{display:flex;align-items:center;gap:8px;margin:22px 0 8px;font-size:12px;color:#e30613}
+.impK{display:inline-flex;align-items:center;justify-content:center;width:24px;height:64px;flex:none}
+.impK img{height:22px;width:auto;max-width:none;transform:rotate(-90deg)}
+</style>
+<script id="impressum-material-js">/* 29.11. Steuart: Impressum als eigenes Kapitel am Ende von Material & Links, darunter das Copyright (statt unten auf jeder Seite) */
+(function(){
+ function bau(){
+  var g=document.getElementById('xyz'),src=[].filter.call(document.querySelectorAll('#info div.small'),function(d){return /Impressum/.test(d.textContent)})[0];
+  if(!g||!src||document.getElementById('impM'))return;
+  var h=document.createElement('div');h.className='lkhead';h.id='impH';h.innerHTML='<h3>Impressum</h3>';
+  var m=src.cloneNode(true);m.id='impM';m.className='impM';
+  m.querySelectorAll('[id]').forEach(function(e){e.removeAttribute('id');});
+  var c=document.createElement('p');c.className='impC';
+  var im=document.querySelector('footer.copy .cimg img');
+  c.innerHTML=(im?'<span class="impK"><img alt="steux" src="'+im.getAttribute('src')+'"></span>':'')+'<span>© Steuart JM HARRISON</span>';
+  g.appendChild(h);g.appendChild(m);g.appendChild(c);
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',bau);else bau();
+ setTimeout(bau,800);
 })();
 </script>
