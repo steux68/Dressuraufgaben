@@ -1,10 +1,6 @@
 /* 29.11. Audit P4 / Richtung A: Tab-Leiste unten, eine Seite pro Tab. Neon nur für den aktiven Tab. */
 .hb{display:none!important}
-#hscroll[data-tab=a]>section:not(#p-title):not(#p-a),
-#hscroll[data-tab=m]>section:not(#p-m),
-#hscroll[data-tab=w]>section:not(#p-w),
-#hscroll[data-tab=g]>section:not(#p-g),
-#hscroll[data-tab=z]>section:not(#p-z){display:none!important}
+/* seit 29.11. abends: alle Seiten untereinander, man scrollt durch wie auf der dasein-Website (Steuart); die Leiste springt nur */
 #hscroll>section.hsec{scroll-margin-top:0!important}
 body.tabs #hscroll,body.tabs #gal{padding-bottom:84px!important;scroll-snap-type:none!important}
 .tabA{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(100%,484px);height:64px;z-index:60;box-sizing:content-box;
@@ -30,7 +26,7 @@ body.tabs #hscroll,body.tabs #gal{padding-bottom:84px!important;scroll-snap-type
 .weiter .go{margin-left:auto;flex:none;font-size:14px;font-weight:700;background:#1a1a1a;color:#fff;padding:0 14px;min-height:44px;display:flex;align-items:center}
 body.tabs footer.copy.ch{margin-bottom:70px}
 /* Titelseite füllt den Bildschirm: der Titel „Dressuraufgaben" erscheint erst beim Scrollen */
-html body #hscroll[data-tab=a]>#p-title{min-height:var(--tph,0px)!important;height:auto!important;box-sizing:border-box}
+html body #hscroll>#p-title{min-height:var(--tph,0px)!important;height:auto!important;box-sizing:border-box}
 /* Scroll-Anzeige: kleines rotes Rechteck auf der rechten gepunkteten Linie */
 .scrR{position:fixed;width:3px;background:var(--red,#e30613);z-index:61;pointer-events:none;border-radius:0;transition:opacity .3s;opacity:0}
 .scrR.on{opacity:.9}
@@ -48,7 +44,7 @@ html .opt.long{font-size:14px!important;line-height:1.25!important}
 html #p-m .lkgrid{container-type:inline-size}
 html #p-m .lkgrid>.lk{box-sizing:border-box;min-height:50cqw}
 /* Aufgaben-Tab: „Dressuraufgaben“ kann ganz nach oben (genug Höhe darunter) */
-#hscroll[data-tab=a]::after{content:"";display:block;height:var(--sp,0px)}
+#hscroll::after{content:"";display:block;height:var(--sp,0px)}
 /* Link-Kacheln: beide Spalten immer genau halb, lange Wörter brechen statt die Spalte zu sprengen */
 html #p-m .lkgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
 html #p-m .lkgrid>.lk{min-width:0}

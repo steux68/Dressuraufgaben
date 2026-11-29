@@ -1,5 +1,5 @@
 /* 29.11. Audit P4 / Richtung A: Tab-Leiste unten (Aufgaben · Wissen · Geschichte · Zitate · Material).
-   Jeder Tab zeigt seine eigene Seite. Aufgaben = Titelbild + R1–R6. Galerie bleibt am Schalter oben (#wsw).
+   Seit 29.11. abends: alle Seiten untereinander, man scrollt durch; ein Tab springt zu seiner Seite & beim Scrollen zeigt die Leiste, wo man ist. Aufgaben = Titelbild + R1–R6. Galerie bleibt am Schalter oben (#wsw).
    Farben wie die früheren Abschnitts-Balken.
    Zurück: aus einem Wissen-Thema auf den Tab Wissen, aus R1–R6 auf Aufgaben; von einem anderen Tab zuerst auf Aufgaben. */
 (function(){
@@ -32,22 +32,29 @@
  let tab='a',tg=0,pend=null,skip=false,frei=true;/* frei: beim Start ist noch kein Tab gewählt, also keine Markierung */
  function mark(){nav.querySelectorAll('button').forEach(b=>{const on=!frei&&tab===b.dataset.k;if(on)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});
   nav.hidden=!(view==='home'||view==='gal');}
- function setTab(k,keep){if(k!=='a')frei=false;if(k===tab){mark();return;}
-  if(k!=='a'&&tab==='a'&&!tg){try{history.pushState({app:1,tab:1},'')}catch(e){}tg=NAVD();}
-  if(k==='a'&&tg&&NAVD()>=tg&&!keep){skip=true;tg=0;history.back();}
-  tab=k;SC.dataset.tab=k;if(!keep)SC.scrollTop=0;if(k==='a')weiter();mark();}
- window.passageTab=k=>setTab(k);
+ const SEC={a:'p-a',w:'p-w',g:'p-g',z:'p-z',m:'p-m'},ORD=['a','w','g','z','m'];let lock=0;
+ const topOf=el=>el.getBoundingClientRect().top-SC.getBoundingClientRect().top+SC.scrollTop;
+ /* Platz unter der letzten Seite, damit auch „Material“ ganz oben anstehen kann */
+ function sp(){const pm=$('p-m');if(!pm)return;const old=parseFloat(SC.style.getPropertyValue('--sp'))||0;SC.style.setProperty('--sp',Math.max(0,Math.ceil(SC.clientHeight-(SC.scrollHeight-old-topOf(pm))))+'px');}
+ function setTab(k,keep){if(k!=='a')frei=false;
+  if(k!=='a'&&tab==='a'&&!tg&&!keep){try{history.pushState({app:1,tab:1},'')}catch(e){}tg=NAVD();}
+  tab=k;SC.dataset.tab=k;if(k==='a')weiter();mark();}
+ function jump(k,sm){const el=$(SEC[k]);if(!el)return;sp();lock=Date.now()+1200;SC.scrollTo({top:Math.max(0,topOf(el)),behavior:sm?'smooth':'auto'});
+  const fix=()=>{if(Date.now()<lock+200&&Math.abs(el.getBoundingClientRect().top-SC.getBoundingClientRect().top)>3)SC.scrollTo({top:Math.max(0,topOf(el))});};setTimeout(fix,650);setTimeout(fix,1100);}
+ window.passageTab=k=>{setTab(k);jump(k,false);};
  nav.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;frei=false;const k=b.dataset.k;
   if(view==='gal'){pend=k;$('backBtn').click();return;}
   if(view!=='home'){home();}
-  /* Aufgaben: direkt zu „Dressuraufgaben“ springen (Titelseite liegt darüber) */
-  const toA=sm=>{const pa=$('p-a');if(pa){const old=parseFloat(SC.style.getPropertyValue('--sp'))||0;SC.style.setProperty('--sp',Math.max(0,Math.ceil(pa.offsetTop+SC.clientHeight-(SC.scrollHeight-old)))+'px');}if(pa)SC.scrollTo({top:pa.offsetParent===SC?pa.offsetTop:pa.getBoundingClientRect().top-SC.getBoundingClientRect().top+SC.scrollTop,behavior:sm?'smooth':'auto'});};
-  if(k===tab){if(k==='a')toA(true);else SC.scrollTo({top:0,behavior:'smooth'});return;}
-  setTab(k);if(k==='a')setTimeout(()=>toA(false),150);});
+  setTab(k);setTimeout(()=>jump(k,true),view==='home'?0:120);});
+ /* beim Scrollen: Leiste zeigt die Seite, in der man gerade ist */
+ let spyR=0;function spy(){spyR=0;if(Date.now()<lock||view!=='home')return;const y=SC.getBoundingClientRect().top+90;let k='a';
+  ORD.forEach(x=>{const e=$(SEC[x]);if(e&&e.offsetHeight&&e.getBoundingClientRect().top<=y)k=x;});
+  if(SC.scrollTop>SC.clientHeight*.5)frei=false;if(k!==tab){tab=k;SC.dataset.tab=k;}mark();}
+ SC.addEventListener('scroll',()=>{if(!spyR)spyR=requestAnimationFrame(spy);},{passive:true});
  addEventListener('popstate',()=>{
   if(skip){skip=false;return;}
-  if(tg&&NAVD()<tg){tg=0;if(view==='home'&&tab!=='a'){tab='a';SC.dataset.tab='a';SC.scrollTop=0;weiter();}}
-  setTimeout(()=>{if(pend&&view==='home'){const k=pend;pend=null;setTab(k);}mark();},0);});
+  if(tg&&NAVD()<tg){tg=0;if(view==='home'&&tab!=='a'){lock=Date.now()+900;SC.scrollTo({top:0,behavior:'smooth'});tab='a';SC.dataset.tab='a';weiter();}}
+  setTimeout(()=>{if(pend&&view==='home'){const k=pend;pend=null;setTab(k);jump(k,false);}mark();},0);});
  /* Rückkehr aus Unteransichten: passenden Tab zeigen */
  const _s=window.show;window.show=function(v){const was=view;_s.apply(this,arguments);
   if(v==='home'){if(was==='wissen')setTab('w',true);else if(was==='test')setTab('a',true);else if(was==='mat')setTab('m',true);if(tab==='a')weiter();}
@@ -56,13 +63,13 @@
  const H=(window.START_H||'');
  const START={'#pferdewissen':'w','#geschichte':'g','#zitate':'z','#material':'m','#links':'m'}[H];
  SC.dataset.tab='a';weiter();
- if(START){tab='a';setTimeout(()=>{if(view==='home')setTab(START);},0);}
+ if(START){tab='a';setTimeout(()=>{if(view==='home'){setTab(START,true);jump(START,false);}},0);}
  /* Titelseite = ganzer Bildschirm über der Leiste */
  function tph(){const pt=$('p-title');if(!pt||nav.hidden)return;const y=pt.getBoundingClientRect().top+SC.scrollTop-SC.getBoundingClientRect().top+SC.getBoundingClientRect().top;
   SC.style.setProperty('--tph',Math.max(0,nav.getBoundingClientRect().top-(pt.getBoundingClientRect().top+SC.scrollTop)+24)+'px');}
  if(window.visualViewport)visualViewport.addEventListener('resize',tph);
  setTimeout(tph,300);
- tph();addEventListener('resize',tph);
+ tph();addEventListener('resize',tph);addEventListener('resize',sp);setTimeout(sp,600);
  /* Scroll-Anzeige auf der rechten Linie */
  const ind=document.createElement('i');ind.className='scrR';ind.setAttribute('aria-hidden','true');document.body.appendChild(ind);
  const RR=document.querySelector('.rule.r');let raf=0;
