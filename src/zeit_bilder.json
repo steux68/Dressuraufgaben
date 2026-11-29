@@ -1,0 +1,218 @@
+[
+ {
+  "slug": "a_kikkulis_tontafeln",
+  "t": "Kikkulis Tontafeln",
+  "w": [
+   "de:Kikkuli",
+   "en:Kikkuli"
+  ]
+ },
+ {
+  "slug": "a_der_steigbugel",
+  "t": "Der Steigbügel",
+  "w": [
+   "de:Steigbügel",
+   "en:Stirrup"
+  ]
+ },
+ {
+  "slug": "a_ritter_schlachtross",
+  "t": "Ritter & Schlachtross",
+  "w": [
+   "de:Schlachtross",
+   "en:Destrier"
+  ]
+ },
+ {
+  "slug": "a_grisone_reitlehrbuch_aus_nea",
+  "t": "Grisone: Reitlehrbuch aus Neapel",
+  "w": [
+   "de:Federico_Grisone",
+   "en:Federico_Grisone"
+  ]
+ },
+ {
+  "slug": "a_spanische_hofreitschule_wien",
+  "t": "Spanische Hofreitschule Wien",
+  "w": [
+   "de:Spanische_Hofreitschule",
+   "en:Spanish_Riding_School"
+  ]
+ },
+ {
+  "slug": "a_gestut_lipica",
+  "t": "Gestüt Lipica",
+  "w": [
+   "de:Lipizzaner",
+   "en:Lipizzan"
+  ]
+ },
+ {
+  "slug": "a_pluvinel_geduld",
+  "t": "Pluvinel: Geduld",
+  "w": [
+   "de:Antoine_de_Pluvinel",
+   "en:Antoine_de_Pluvinel"
+  ]
+ },
+ {
+  "slug": "a_das_englische_vollblut_entst",
+  "t": "Das Englische Vollblut entsteht",
+  "w": [
+   "de:Englisches_Vollblut",
+   "en:Thoroughbred"
+  ]
+ },
+ {
+  "slug": "a_la_gu_rini_re_schulen",
+  "t": "La Guérinière: Schulen",
+  "w": [
+   "de:François_Robichon_de_La_Guérinière",
+   "en:François_Robichon_de_La_Guérinière"
+  ]
+ },
+ {
+  "slug": "a_dressur_wird_olympisch",
+  "t": "Dressur wird olympisch",
+  "w": [
+   "de:Olympische_Sommerspiele_1912",
+   "en:Equestrian_at_the_1912_Summer_Olympics"
+  ]
+ },
+ {
+  "slug": "a_die_fei_wird_gegrundet",
+  "t": "Die FEI wird gegründet",
+  "w": [
+   "de:Fédération_Equestre_Internationale",
+   "en:Fédération_Equestre_Internationale"
+  ]
+ },
+ {
+  "slug": "a_lis_hartel_olympia_silber",
+  "t": "Lis Hartel: Olympia-Silber",
+  "w": [
+   "de:Lis_Hartel",
+   "en:Lis_Hartel"
+  ]
+ },
+ {
+  "slug": "a_unesco_kulturerbe",
+  "t": "UNESCO-Kulturerbe",
+  "w": [
+   "de:Winterreitschule",
+   "en:Spanish_Riding_School"
+  ]
+ },
+ {
+  "slug": "b_das_urpferd_eohippus",
+  "t": "Das Urpferd Eohippus",
+  "w": [
+   "de:Eohippus",
+   "en:Eohippus",
+   "de:Hyracotherium"
+  ]
+ },
+ {
+  "slug": "b_die_gattung_equus",
+  "t": "Die Gattung Equus",
+  "w": [
+   "de:Equus_(Gattung)",
+   "en:Equus_(genus)"
+  ]
+ },
+ {
+  "slug": "b_pferde_sterben_in_amerika_au",
+  "t": "Pferde sterben in Amerika aus",
+  "w": [
+   "en:Evolution_of_the_horse",
+   "de:Pferd"
+  ]
+ },
+ {
+  "slug": "b_das_przewalski_pferd",
+  "t": "Das Przewalski-Pferd",
+  "w": [
+   "de:Przewalski-Pferd",
+   "en:Przewalski's_horse"
+  ]
+ },
+ {
+  "slug": "b_pferde_bei_den_botai",
+  "t": "Pferde bei den Botai",
+  "w": [
+   "de:Botai-Kultur",
+   "en:Botai_culture"
+  ]
+ },
+ {
+  "slug": "b_das_hauspferd_breitet_sich_a",
+  "t": "Das Hauspferd breitet sich aus",
+  "w": [
+   "de:Hauspferd",
+   "en:Domestication_of_the_horse"
+  ]
+ },
+ {
+  "slug": "b_alexander_bukephalos",
+  "t": "Alexander & Bukephalos",
+  "w": [
+   "de:Bukephalos",
+   "en:Bucephalus"
+  ]
+ },
+ {
+  "slug": "b_pferde_kehren_nach_amerika_z",
+  "t": "Pferde kehren nach Amerika zurück",
+  "w": [
+   "de:Mustang_(Pferd)",
+   "en:Mustang_horse"
+  ]
+ },
+ {
+  "slug": "b_stubbs_anatomie",
+  "t": "Stubbs: Anatomie",
+  "w": [
+   "de:George_Stubbs",
+   "en:George_Stubbs"
+  ]
+ },
+ {
+  "slug": "b_pferdeeisenbahn_budweis_linz",
+  "t": "Pferdeeisenbahn Budweis–Linz",
+  "w": [
+   "de:Pferdeeisenbahn_Budweis–Linz–Gmunden",
+   "de:Pferdeeisenbahn"
+  ]
+ },
+ {
+  "slug": "b_muybridge_pferd_in_bewegung",
+  "t": "Muybridge: Pferd in Bewegung",
+  "w": [
+   "de:Eadweard_Muybridge",
+   "en:Eadweard_Muybridge"
+  ]
+ },
+ {
+  "slug": "b_erster_weltkrieg",
+  "t": "Erster Weltkrieg",
+  "w": [
+   "de:Erster_Weltkrieg",
+   "en:World_War_I"
+  ]
+ },
+ {
+  "slug": "b_vom_arbeitspferd_zum_partner",
+  "t": "Vom Arbeitspferd zum Partner",
+  "w": [
+   "de:Arbeitspferd",
+   "de:Kaltblut"
+  ]
+ },
+ {
+  "slug": "b_58_millionen_pferde",
+  "t": "58 Millionen Pferde",
+  "w": [
+   "de:Hauspferd"
+  ]
+ }
+]
