@@ -3,7 +3,7 @@
  function bau(){
   var g=document.getElementById('xyz'),src=[].filter.call(document.querySelectorAll('#info div.small'),function(d){return /Impressum/.test(d.textContent)})[0];
   if(!g||!src||document.getElementById('impM'))return;
-  var h=document.createElement('div');h.className='lkhead';h.id='impH';h.innerHTML='<h3>Impressum</h3>';
+  var h=document.createElement('h2');h.className='secH';h.id='impH';h.textContent='Impressum';/* gleicher Seitentitel wie MATERIAL & LINKS */
   var m=src.cloneNode(true);m.id='impM';m.className='impM';
   m.querySelectorAll('[id]').forEach(function(e){e.removeAttribute('id');});
   var c=document.createElement('p');c.className='impC';
