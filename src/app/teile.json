@@ -902,5 +902,23 @@
 {
 "art": "html",
 "text": "\n"
+},
+{
+"datei": "1170_tableiste.css",
+"art": "style",
+"tag": "<style id=\"tableiste-css\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "1180_tableiste.js",
+"art": "script",
+"tag": "<script id=\"tableiste-js\">"
+},
+{
+"art": "html",
+"text": "\n"
 }
 ]

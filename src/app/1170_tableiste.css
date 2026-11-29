@@ -1,0 +1,23 @@
+/* 29.11. Audit P4 / Richtung A: Tab-Leiste unten, eine Seite pro Tab. Neon nur für den aktiven Tab. */
+.hb{display:none!important}
+#wsw{display:none!important}
+#hscroll[data-tab=a]>section:not(#p-title):not(#p-a):not(#p-m),
+#hscroll[data-tab=w]>section:not(#p-w),
+#hscroll[data-tab=g]>section:not(#p-g),
+#hscroll[data-tab=z]>section:not(#p-z){display:none!important}
+#hscroll>section.hsec{scroll-margin-top:0!important}
+body.tabs #hscroll,body.tabs #gal{padding-bottom:84px!important;scroll-snap-type:none!important}
+.tabA{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(100%,484px);height:64px;z-index:60;box-sizing:content-box;
+ background:#fbfbf8;border-top:1px dashed #b9bab5;display:grid;grid-template-columns:repeat(5,1fr);gap:2px;padding:6px 8px env(safe-area-inset-bottom,0px)}
+.tabA[hidden]{display:none}
+.tabA button{all:unset;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;margin-bottom:6px;
+ font:500 12px/1 Carlito,Lato,sans-serif;color:#3a3c37;border-radius:10px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.tabA button:focus-visible{outline:2px solid #1a1a1a;outline-offset:-2px}
+.tabA svg{width:22px;height:22px;fill:none;stroke:#2a2b27;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.tabA svg .f{fill:#2a2b27;stroke:none}
+.tabA button[aria-current=page]{background:#cdff3e;font-weight:700;color:#111}
+.secH{font-size:24px;line-height:1.2;font-weight:700;margin:14px 0 8px;color:#1a1a1a;letter-spacing:0;text-transform:none}
+.weiter{margin:4px 0 14px;padding:12px 14px;background:#fff;border:1px solid #d9dad5;display:flex;align-items:center;gap:12px;cursor:pointer}
+.weiter small{display:block;font-size:14px;color:#666}.weiter b{display:block;font-size:16px;margin:2px 0}
+.weiter .go{margin-left:auto;flex:none;font-size:14px;font-weight:700;background:#1a1a1a;color:#fff;padding:0 14px;min-height:44px;display:flex;align-items:center}
+body.tabs footer.copy.ch{margin-bottom:70px}
