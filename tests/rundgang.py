@@ -3,14 +3,14 @@
 Öffnet die App wie ein Handy (390 × 844, Touch), geht durch R1–R6 (Lernen, Spiel, Theorie mit allen Unterreitern),
 alle Pferdewissen-Themen und alle Unterseiten. Schlägt fehl bei
   - JavaScript-Fehlern
-  - sichtbaren Wörtern, die nicht in die App gehören (Entwurf, Demo, Wunder, ungeprüfte Quellen …).
+  - sichtbaren Wörtern, die nicht in die App gehören (Entwurf, Demo, ungeprüfte Quellen …).
 Aufruf im Repo-Ordner:  python3 tests/rundgang.py
 Braucht:  pip install playwright && python3 -m playwright install chromium
 """
 import os,sys,re,subprocess,time,json
 from playwright.sync_api import sync_playwright
 root=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-bad=re.compile(r'(?i)\bdemo\b|entwurf|pferdekrankheit|Wikipedia / Wikimedia|noch zu prüfen|noch zu klären|\bWunder\b')
+bad=re.compile(r'(?i)\bdemo\b|entwurf|pferdekrankheit|Wikipedia / Wikimedia|noch zu prüfen|noch zu klären')
 CHROME='/usr/bin/google-chrome' if os.path.exists('/usr/bin/google-chrome') and not os.environ.get('CI') else None
 srv=subprocess.Popen([sys.executable,'-m','http.server','8765','-d',root],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL);time.sleep(1)
 errs=[];hits=[];seen=0

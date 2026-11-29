@@ -17,7 +17,7 @@
  /* Weiterlernen: zuletzt geöffnete Aufgabe */
  const get=k=>{try{return localStorage.getItem(k)}catch(e){return null}},set=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
  function weiter(){const pa=$('p-a');if(!pa)return;let w=pa.querySelector('.weiter');const id=get('pa_last');
-  const t=id&&window.TESTS&&TESTS.find(x=>x.id===id);
+  const L=typeof TESTS!=='undefined'?TESTS:window.TESTS,t=id&&L&&L.find(x=>String(x.id).toUpperCase()===id);
   if(!t){if(w)w.remove();return;}
   if(!w){w=document.createElement('div');w.className='weiter';w.setAttribute('role','button');w.tabIndex=0;
    const h=pa.querySelector(':scope>.secH');if(h)h.after(w);else pa.prepend(w);
@@ -55,5 +55,24 @@
  const START={'#pferdewissen':'w','#geschichte':'g','#zitate':'z','#material':'m','#links':'m'}[H];
  SC.dataset.tab='a';weiter();
  if(START){tab='a';setTimeout(()=>{if(view==='home')setTab(START);},0);}
+ /* Titelseite = ganzer Bildschirm über der Leiste */
+ function tph(){const pt=$('p-title');if(!pt||nav.hidden)return;const y=pt.getBoundingClientRect().top+SC.scrollTop-SC.getBoundingClientRect().top+SC.getBoundingClientRect().top;
+  SC.style.setProperty('--tph',Math.max(0,nav.getBoundingClientRect().top-(pt.getBoundingClientRect().top+SC.scrollTop))+'px');}
+ setTimeout(tph,300);
+ tph();addEventListener('resize',tph);
+ /* Scroll-Anzeige auf der rechten Linie */
+ const ind=document.createElement('i');ind.className='scrR';ind.setAttribute('aria-hidden','true');document.body.appendChild(ind);
+ const RR=document.querySelector('.rule.r');let raf=0;
+ function upd(){raf=0;const sc=view==='gal'?$('gal'):(view==='home'?SC:null);
+  if(!sc){ind.classList.remove('on');return;}
+  const r=sc.getBoundingClientRect(),top=Math.max(r.top,0)+8,bot=Math.min(r.bottom,innerHeight)-(nav.hidden?0:nav.offsetHeight)-8,H=bot-top,
+   t=sc.scrollHeight,h=sc.clientHeight;
+  if(H<40||t<=h+4){ind.classList.remove('on');return;}
+  const th=Math.max(14,Math.min(40,H*h/t)),x=RR?RR.getBoundingClientRect().left-1:innerWidth-9;
+  ind.style.height=th+'px';ind.style.left=x+'px';ind.style.top=(top+(sc.scrollTop/(t-h))*(H-th))+'px';ind.classList.add('on');}
+ const req=()=>{if(!raf)raf=requestAnimationFrame(upd);};
+ document.addEventListener('scroll',req,{capture:true,passive:true});addEventListener('resize',req);
+ window.passageScrR=req;setInterval(req,1000);
+ nav.addEventListener('click',()=>setTimeout(req,50));
  mark();
 })();

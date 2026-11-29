@@ -17,13 +17,20 @@ body.tabs #hscroll,body.tabs #gal{padding-bottom:84px!important;scroll-snap-type
 .tabA svg .f{fill:#2a2b27;stroke:none}
 /* Farben der früheren Balken: Aufgaben, Wissen, Geschichte, Zitate, Material. Aktiv = dunklerer Ton + Strich oben */
 .tabA button{position:relative;border-radius:0;margin-bottom:6px;border:1px solid rgba(0,0,0,.08)}
-.tabA button[data-k=a]{background:#cfe2f9;--d:#9fc3ee}.tabA button[data-k=w]{background:#f2e2b0;--d:#f0d54f}
-.tabA button[data-k=g]{background:#8db5e8;--d:#5f94d8}.tabA button[data-k=z]{background:#f2c14e;--d:#e0a622}
-.tabA button[data-k=m]{background:#fff;--d:#d4d4d0;border-color:#d4d4d0}
-.tabA button[aria-current=page]{background:var(--d);font-weight:700;color:#111}
+.tabA button[data-k=a]{--c:#cfe2f9;--d:#9fc3ee}.tabA button[data-k=w]{--c:#f2e2b0;--d:#f0d54f}
+.tabA button[data-k=g]{--c:#8db5e8;--d:#5f94d8}.tabA button[data-k=z]{--c:#f2c14e;--d:#e0a622}
+.tabA button[data-k=m]{--c:#fff;--d:#d4d4d0;border-color:#d4d4d0}
+/* etwas heller & durchscheinender (Steuart 29.11.) */
+.tabA button{background:var(--c);background:color-mix(in srgb,var(--c) 72%,#fff)}
+.tabA button[aria-current=page]{background:var(--d);background:color-mix(in srgb,var(--d) 80%,#fff);font-weight:700;color:#111}
 .tabA button[aria-current=page]::before{content:"";position:absolute;left:0;right:0;top:-1px;height:3px;background:#1a1a1a}
 .secH{font-size:24px;line-height:1.2;font-weight:700;margin:14px 0 8px;color:#1a1a1a;letter-spacing:0;text-transform:none}
 .weiter{margin:4px 0 14px;padding:12px 14px;background:#fff;border:1px solid #d9dad5;display:flex;align-items:center;gap:12px;cursor:pointer}
 .weiter small{display:block;font-size:14px;color:#666}.weiter b{display:block;font-size:16px;margin:2px 0}
 .weiter .go{margin-left:auto;flex:none;font-size:14px;font-weight:700;background:#1a1a1a;color:#fff;padding:0 14px;min-height:44px;display:flex;align-items:center}
 body.tabs footer.copy.ch{margin-bottom:70px}
+/* Titelseite füllt den Bildschirm: der Titel „Dressuraufgaben" erscheint erst beim Scrollen */
+html body #hscroll[data-tab=a]>#p-title{min-height:var(--tph,0px)!important;height:auto!important;box-sizing:border-box}
+/* Scroll-Anzeige: kleines rotes Rechteck auf der rechten gepunkteten Linie */
+.scrR{position:fixed;width:3px;background:var(--red,#e30613);z-index:61;pointer-events:none;border-radius:0;transition:opacity .3s;opacity:0}
+.scrR.on{opacity:.9}
