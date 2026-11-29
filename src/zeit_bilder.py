@@ -1,56 +1,84 @@
 """PASSAGE · Zeitleiste: Bilder einmal von Wikimedia Commons laden, mit Urheber & Lizenz.
 
-Aufruf im Repo-Ordner:  python3 src/zeit_bilder.py
-Nimmt pro Eintrag in src/zeit_bilder.json das Hauptbild des ersten Wikipedia-Artikels,
-das auf Commons liegt UND frei lizenziert ist (gemeinfrei, CC0, CC BY, CC BY-SA).
-Ergebnis: img/zeit/<slug>.jpg (640 px breit) und img/zeit/credits.json."""
-import json, os, re, html, urllib.request, urllib.parse
+Läuft als GitHub Action (.github/workflows/zeit-bilder.yml), Ergebnis auf Branch zeit-bilder.
+Zwei Schritte, gesteuert über src/zeit_bilder.json:
+  1. Einträge ohne "datei": alle frei lizenzierten Commons-Bilder der Wikipedia-Artikel
+     als Kandidaten sammeln -> img/zeit/_kandidaten/<slug>__<n>.jpg (160 px) + kandidaten.json
+  2. Einträge mit "datei": genau diese Commons-Datei laden -> img/zeit/<slug>.jpg (640 px)
+     und Urheber, Lizenz, Link in img/zeit/credits.json schreiben.
+Frei heißt: gemeinfrei, CC0, CC BY, CC BY-SA."""
+import json, os, re, html, time, urllib.request, urllib.parse
 
 UA = {'User-Agent': 'PASSAGE-a-x/1.0 (https://github.com/steux68/Dressuraufgaben; steux@steux.com)'}
 FREE = re.compile(r'(?i)public domain|^pd\b|cc0|cc[ -]by')
+SKIP = re.compile(r'(?i)\.(svg|gif|webm|ogv|ogg|oga|mp3|wav|pdf|djvu)$|logo|flag|icon|wappen|coat_of_arms|commons-|wiki|symbol|edit-|question_book|ambox|disambig|padlock|portal|loudspeaker')
 
 def get(u):
-    return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=40).read()
+    for k in range(4):
+        try:
+            return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=40).read()
+        except Exception as x:
+            if '429' in str(x) or 'timed out' in str(x):
+                time.sleep(5 * (k + 1)); continue
+            raise
+    raise RuntimeError('zu viele Versuche: ' + u)
 
+def js(u): return json.loads(get(u))
 def clean(h):
     h = re.sub(r'<[^>]+>', '', h or '')
     return re.sub(r'\s+', ' ', html.unescape(h)).strip()
 
+def info(fn, width):
+    q = js('https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo'
+           f'&iiprop=url|extmetadata|size&iiurlwidth={width}&titles=' + urllib.parse.quote('File:' + fn))
+    p = list(q['query']['pages'].values())[0]
+    if 'imageinfo' not in p: return None
+    ii = p['imageinfo'][0]; md = ii.get('extmetadata', {})
+    return {'datei': fn, 'thumb': ii.get('thumburl') or ii['url'], 'w': ii.get('width'), 'h': ii.get('height'),
+            'urheber': clean(md.get('Artist', {}).get('value', ''))[:160] or 'unbekannt',
+            'lizenz': clean(md.get('LicenseShortName', {}).get('value', '')),
+            'lizenz_url': md.get('LicenseUrl', {}).get('value', ''), 'quelle': ii.get('descriptionurl', ''),
+            'beschreibung': clean(md.get('ImageDescription', {}).get('value', ''))[:160]}
+
 spec = json.load(open('src/zeit_bilder.json', encoding='utf8'))
-os.makedirs('img/zeit', exist_ok=True)
-cp = 'img/zeit/credits.json'
+os.makedirs('img/zeit/_kandidaten', exist_ok=True)
+cp, kp = 'img/zeit/credits.json', 'img/zeit/_kandidaten/kandidaten.json'
 credits = json.load(open(cp, encoding='utf8')) if os.path.exists(cp) else {}
+kand = {}
 log = []
 for e in spec:
-    if e['slug'] in credits:
+    s = e['slug']
+    if e.get('datei'):
+        if s in credits and credits[s]['datei'] == e['datei']: continue
+        i = info(e['datei'], 640)
+        if not i or not FREE.search(i['lizenz']):
+            log.append(f"{s}: {e['datei']} nicht gefunden oder nicht frei ({i and i['lizenz']})"); continue
+        open(f'img/zeit/{s}.jpg', 'wb').write(get(i['thumb']))
+        i.pop('thumb'); i['t'] = e['t']; credits[s] = i
+        log.append(f"{s}: geladen {e['datei']} · {i['lizenz']}")
         continue
-    done = False
+    seen, n = set(), 0
     for w in e['w']:
         lg, t = w.split(':', 1)
         try:
-            j = json.loads(get(f'https://{lg}.wikipedia.org/api/rest_v1/page/summary/' + urllib.parse.quote(t, safe='')))
+            q = js(f'https://{lg}.wikipedia.org/w/api.php?action=query&format=json&prop=images|pageimages&piprop=name'
+                   '&imlimit=40&redirects=1&titles=' + urllib.parse.quote(t))
         except Exception as x:
-            log.append(f"{e['slug']}: {w} Fehler {x}"); continue
-        src = (j.get('originalimage') or j.get('thumbnail') or {}).get('source', '')
-        if '/wikipedia/commons/' not in src:
-            log.append(f"{e['slug']}: {w} kein Commons-Bild"); continue
-        fn = urllib.parse.unquote(re.search(r'/commons/(?:thumb/)?[0-9a-f]/[0-9a-f]{2}/([^/]+)', src).group(1))
-        q = json.loads(get('https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo'
-                           '&iiprop=url|extmetadata&iiurlwidth=640&titles=' + urllib.parse.quote('File:' + fn)))
-        ii = list(q['query']['pages'].values())[0].get('imageinfo', [{}])[0]
-        md = ii.get('extmetadata', {})
-        lic = clean(md.get('LicenseShortName', {}).get('value', ''))
-        if not FREE.search(lic):
-            log.append(f"{e['slug']}: {fn} Lizenz '{lic}' nicht frei"); continue
-        data = get(ii.get('thumburl') or ii['url'])
-        open(f"img/zeit/{e['slug']}.jpg", 'wb').write(data)
-        credits[e['slug']] = {
-            't': e['t'], 'datei': fn,
-            'urheber': clean(md.get('Artist', {}).get('value', ''))[:160] or 'unbekannt',
-            'lizenz': lic, 'lizenz_url': md.get('LicenseUrl', {}).get('value', ''),
-            'quelle': ii.get('descriptionurl', ''), 'artikel': w}
-        log.append(f"{e['slug']}: OK {fn} · {lic}"); done = True; break
-    if not done:
-        log.append(f"{e['slug']}: KEIN BILD")
+            log.append(f'{s}: {w} Fehler {x}'); continue
+        for p in q['query']['pages'].values():
+            names = ([p['pageimage']] if p.get('pageimage') else []) + [i['title'].split(':', 1)[1].replace(' ', '_') for i in p.get('images', [])]
+            for fn in names:
+                if fn in seen or SKIP.search(fn) or n >= 8: continue
+                seen.add(fn)
+                try: i = info(fn, 160)
+                except Exception as x: log.append(f'{s}: {fn} Fehler {x}'); continue
+                if not i or not FREE.search(i['lizenz']): continue
+                n += 1
+                open(f'img/zeit/_kandidaten/{s}__{n}.jpg', 'wb').write(get(i['thumb']))
+                i.pop('thumb'); i['n'] = n; i['artikel'] = w
+                kand.setdefault(s, []).append(i)
+    log.append(f'{s}: {n} Kandidaten')
 json.dump(credits, open(cp, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+json.dump(kand, open(kp, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+open('img/zeit/_kandidaten/log.txt', 'w', encoding='utf8').write('\n'.join(log) + '\n')
 print('\n'.join(log))
