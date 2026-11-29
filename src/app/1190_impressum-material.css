@@ -1,0 +1,9 @@
+/* Impressum-Kapitel am Ende von Material */
+#impH{margin-top:28px}
+.impM{font-size:14px;line-height:1.45;color:#444}
+.impM .ih{font-size:16px;font-weight:700;color:#1a1a1a;margin:18px 0 6px;text-transform:none;letter-spacing:0}
+.impM p,.impM .small{font-size:14px!important;margin:0 0 8px}
+.impM a{color:#1a5fd0;word-break:break-word}
+.impC{display:flex;align-items:center;gap:8px;margin:22px 0 8px;font-size:12px;color:#e30613}
+.impK{display:inline-flex;align-items:center;justify-content:center;width:24px;height:64px;flex:none}
+.impK img{height:22px;width:auto;max-width:none;transform:rotate(-90deg)}

@@ -920,5 +920,23 @@
 {
 "art": "html",
 "text": "\n"
+},
+{
+"datei": "1190_impressum-material.css",
+"art": "style",
+"tag": "<style id=\"impressum-material-css\">"
+},
+{
+"art": "html",
+"text": "\n"
+},
+{
+"datei": "1190_impressum-material.js",
+"art": "script",
+"tag": "<script id=\"impressum-material-js\">"
+},
+{
+"art": "html",
+"text": "\n"
 }
 ]
