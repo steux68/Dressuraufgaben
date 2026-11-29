@@ -1,0 +1,17 @@
+
+/* 19.11: Tipp-Welle: schwarzer Punkt + graue Ringe (wie die Dasein-Kreise), fängt keine Berührung ab, liegt über allen Pop-ups */
+.rip{position:fixed;z-index:2000;pointer-events:none;border-radius:50%}
+.rip{width:44px;height:44px;margin:-22px 0 0 -22px;background:radial-gradient(circle,#000 0 2.5px,transparent 3px);animation:ripd 1.1s ease-out forwards}
+.rip::before,.rip::after{content:"";position:absolute;inset:0;border-radius:50%;border:1.5px solid #222;opacity:0;animation:ripr 1.1s ease-out forwards}
+.rip::after{border-color:#9a9a9a;animation-delay:.2s}
+@keyframes ripr{0%{transform:scale(.12);opacity:1}100%{transform:scale(1);opacity:0}}
+@keyframes ripd{0%{opacity:1}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.rip{animation-duration:.01s}}
+
+/* fbx */
+#theo .sub button{min-height:32px!important;line-height:1.2}
+.zch{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px!important;padding:2px 0 8px}
+.zch button{background:#ebebeb!important;color:#222;padding:6px 8px!important;min-height:32px;font-size:14px;font-weight:700!important;line-height:1.2;text-align:left;border:0!important;border-radius:0!important;box-shadow:none!important;min-width:0}
+.zch button[aria-pressed="true"]{background:#cdff3e!important}
+.wchips:not(.zch){gap:2px!important}
+.wchip{height:32px!important;padding:0 8px!important;text-align:left}

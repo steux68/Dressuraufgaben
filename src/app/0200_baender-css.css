@@ -1,0 +1,9 @@
+
+#tiles{gap:0!important}
+#tiles>.tile.tile.tile{background:#f4f4f2!important}
+#tiles>.tile.tile.tile:nth-child(4n+3),#tiles>.tile.tile.tile:nth-child(4n+4){background:#fff!important}
+#tiles>.tile.hasl{padding:8px 8px 4px!important}
+#tiles>.tile.lkrow.lkrow{margin:0!important;width:100%!important;padding:4px 10px 10px 36px!important}
+#tiles>.tile.hasl{position:relative}
+#tiles>.tile.hasl::after{content:"";position:absolute;left:23px;top:calc(50% + 17px);bottom:0;width:1px;background:repeating-linear-gradient(to bottom,#b8b8b8 0 1px,transparent 1px 3px)}
+#tiles>.tile.lkrow::before{content:"";position:absolute;left:23px!important;top:0!important;height:calc(50% - 3px)!important;width:13px!important;border:0!important;background:repeating-linear-gradient(to bottom,#b8b8b8 0 1px,transparent 1px 3px) left top/1px 100% no-repeat,repeating-linear-gradient(to right,#b8b8b8 0 1px,transparent 1px 3px) left bottom/100% 1px no-repeat!important}

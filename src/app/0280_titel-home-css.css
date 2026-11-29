@@ -1,0 +1,1 @@
+.titlebar:has(#backBtn:not([hidden])){cursor:pointer;-webkit-tap-highlight-color:transparent}

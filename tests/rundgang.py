@@ -1,0 +1,50 @@
+"""PASSAGE · Rundgang durch alle Ansichten (Audit P5, 29.11.2026).
+
+Öffnet die App wie ein Handy (390 × 844, Touch), geht durch R1–R6 (Lernen, Spiel, Theorie mit allen Unterreitern),
+alle Pferdewissen-Themen und alle Unterseiten. Schlägt fehl bei
+  - JavaScript-Fehlern
+  - sichtbaren Wörtern, die nicht in die App gehören (Entwurf, Demo, Wunder, ungeprüfte Quellen …).
+Aufruf im Repo-Ordner:  python3 tests/rundgang.py
+Braucht:  pip install playwright && python3 -m playwright install chromium
+"""
+import os,sys,re,subprocess,time,json
+from playwright.sync_api import sync_playwright
+root=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+bad=re.compile(r'(?i)\bdemo\b|entwurf|pferdekrankheit|Wikipedia / Wikimedia|noch zu prüfen|noch zu klären|\bWunder\b')
+CHROME='/usr/bin/google-chrome' if os.path.exists('/usr/bin/google-chrome') and not os.environ.get('CI') else None
+srv=subprocess.Popen([sys.executable,'-m','http.server','8765','-d',root],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL);time.sleep(1)
+errs=[];hits=[];seen=0
+try:
+ with sync_playwright() as p:
+  b=p.chromium.launch(executable_path=CHROME,args=['--no-sandbox'])
+  c=b.new_context(viewport={'width':390,'height':844},has_touch=True,reduced_motion='reduce')
+  c.route(re.compile(r'^https?://(?!localhost)'),lambda r:r.abort())
+  pg=c.new_page()
+  pg.on('pageerror',lambda e:errs.append(('pageerror',str(e))))
+  pg.on('console',lambda m:m.type=='error' and 'net::' not in m.text and 'Failed to load' not in m.text and errs.append(('console',m.text)))
+  def chk(lbl):
+   global seen
+   t=pg.evaluate('document.body.innerText');seen+=1
+   for m in bad.finditer(t): hits.append((lbl,t[max(0,m.start()-50):m.end()+30].replace('\n',' ')))
+  pg.goto('http://localhost:8765/index.html');pg.wait_for_timeout(800);chk('start')
+  for n in range(1,7):
+   pg.goto(f'http://localhost:8765/index.html#r{n}');pg.wait_for_timeout(400)
+   for bid in ['mLearn','mGame','mTheo']:
+    el=pg.query_selector('#'+bid)
+    if el and el.is_visible(): el.click();pg.wait_for_timeout(300);chk(f'r{n}/{bid}')
+    if bid=='mTheo' and el and el.is_visible():
+     for sb in pg.query_selector_all('#theo .sub button'):
+      if sb.is_visible(): sb.click();pg.wait_for_timeout(200);chk(f'r{n}/theo/'+(sb.inner_text()))
+  pg.goto('http://localhost:8765/index.html');pg.wait_for_timeout(500)
+  ids=pg.evaluate("[...document.querySelectorAll('button[id^=ths]')].map(b=>b.id)")
+  for i in ids:
+   pg.evaluate("typeof openWissen==='function'&&openWissen()");pg.wait_for_timeout(150)
+   pg.evaluate(f"document.getElementById('{i}').click()");pg.wait_for_timeout(350);chk('wissen/'+i)
+  for f in ['gangarten','rassen','skala','reitsprache','theorie']:
+   pg.goto(f'http://localhost:8765/{f}.html');pg.wait_for_timeout(500);chk(f)
+  b.close()
+finally: srv.terminate()
+print('views checked:',seen,'| ths buttons:',ids)
+print('JS errors:',len(errs));[print(' ',e) for e in errs[:10]]
+print('hits:',len(hits));[print(' ',h) for h in hits[:40]]
+sys.exit(1 if errs or hits else 0)

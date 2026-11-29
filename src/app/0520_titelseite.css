@@ -1,0 +1,13 @@
+
+#intro{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;align-items:stretch;gap:8px}
+#intro .ipic{flex:1 1 auto;min-height:0;padding:0!important;background:#fff!important;display:flex;align-items:center;justify-content:center;position:relative}
+#intro .ipic img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+#intro .iph{display:none;color:var(--muted);font-size:1rem;line-height:1.3;text-align:center;width:100%;height:100%;align-items:center;justify-content:center;
+ background:repeating-linear-gradient(to right,var(--line) 0 4px,transparent 4px 7px) left top/100% 1px no-repeat,repeating-linear-gradient(to right,var(--line) 0 4px,transparent 4px 7px) left bottom/100% 1px no-repeat,repeating-linear-gradient(to bottom,var(--line) 0 4px,transparent 4px 7px) left top/1px 100% no-repeat,repeating-linear-gradient(to bottom,var(--line) 0 4px,transparent 4px 7px) right top/1px 100% no-repeat}
+#intro .iph{flex-direction:column;gap:4px}#intro .ipic.noimg img{display:none}#intro .ipic.noimg .iph{display:flex}
+#intro .ilogo{margin:0;text-align:center;font-size:2rem;font-weight:400;color:#e30613;letter-spacing:-.01em;line-height:1.1}
+#intro .ilogo b{font-weight:700;letter-spacing:.06em}
+#intro .isub{margin:0;text-align:center;font-size:14px;color:var(--muted)}
+#intro .icred{margin:0;text-align:center;font-size:12px;color:var(--muted)}
+#intro .icred:empty{display:none}
+.dnav button:nth-child(n+3){margin-top:-1px}

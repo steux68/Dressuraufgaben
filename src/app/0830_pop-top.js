@@ -1,0 +1,1 @@
+(function(){var was=false;function chk(){var o=[].some.call(document.querySelectorAll(".tlpop"),function(e){return !e.hidden&&getComputedStyle(e).display!=="none"});if(o&&!was)window.scrollTo(0,0);was=o;}new MutationObserver(chk).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:["class","hidden","style"]});})();

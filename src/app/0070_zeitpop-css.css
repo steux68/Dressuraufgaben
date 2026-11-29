@@ -1,0 +1,7 @@
+
+#zapop .tlbody,#zbpop .tlbody{display:flex;flex-direction:column}
+#zapop .tlbody>*,#zbpop .tlbody>*{flex:none}
+#zapop .tlbody h4,#zbpop .tlbody h4{margin-top:10px}
+#zapop .tlbody p:not(.gs):not(.tline),#zbpop .tlbody p:not(.gs):not(.tline){font-size:16px;line-height:1.4;color:#222}
+#zapop .tlbody .tline,#zbpop .tlbody .tline{order:8}
+#zapop .tlbody .gs,#zbpop .tlbody .gs{order:9;margin:8px 0 0;padding-top:6px;border-top:1px solid transparent;font-size:12px;letter-spacing:0;color:#6e6e6a;background-image:repeating-linear-gradient(to right,#b8b8b8 0 1px,transparent 1px 3px);background-position:left top;background-size:100% 1px;background-repeat:no-repeat;background-origin:border-box}

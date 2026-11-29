@@ -1,0 +1,6 @@
+/* Update-Prüfung (Audit 27.11., Punkt 2): beim Öffnen und beim Zurückkehren in die App wird nur die kleine version.txt ohne Zwischenspeicher geholt (eine Zeile statt der ganzen Seite); steht dort eine andere Version, lädt die App einmal neu. version.txt muss zur meta app-version passen: nach jeder Versionsänderung python3 src/version_sync.py */
+(function(){var cur=(document.querySelector('meta[name="app-version"]')||{}).content;if(!cur||!window.fetch)return;
+function check(){fetch("version.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():"";}).then(function(t){var v=(t||"").trim();if(!v||v.length>40||v===cur)return;
+try{if(sessionStorage.getItem("app-upd")===v)return;sessionStorage.setItem("app-upd",v);}catch(e){}
+var q=new URLSearchParams(location.search);q.set("v",v);location.replace(location.pathname+"?"+q.toString()+location.hash);}).catch(function(){});}
+addEventListener("load",function(){setTimeout(check,1500);});document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")check();});})();

@@ -1,0 +1,9 @@
+
+/* Lernen: Pfeile auf dem Viereck, kein Knopf Zurück/Weiter mehr (25.11.) */
+#stage{position:relative}
+#pv,#nx{display:none!important}
+body:has(#learn.off) #lnA,body:has(#learn.off) #lnE{display:none}
+.panels:has(#learn:not(.off)){height:166px}
+@media (max-height:720px){.panels:has(#learn:not(.off)){height:152px}}
+#lnA,#lnE{z-index:3;border-radius:50%!important}
+#lnA{left:2px}#lnE{right:2px}

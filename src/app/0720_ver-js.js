@@ -1,0 +1,1 @@
+(function(){var m=document.querySelector('meta[name="app-version"]'),e=document.getElementById("verline");if(m&&e)e.textContent="Version "+m.content;})();

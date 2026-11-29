@@ -1,0 +1,40 @@
+
+.qbw{position:relative}
+.qbs{height:min(372px,58svh);overflow-y:auto;scrollbar-width:none;overscroll-behavior-y:auto}
+.qbs::-webkit-scrollbar{display:none}
+.qbs:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.qbs .zqt>:last-child{padding-right:14px!important}
+.qsl{position:absolute;top:0;bottom:0;width:14px;touch-action:none;cursor:pointer;z-index:3}
+.qsl::before{content:"";position:absolute;left:6px;top:0;bottom:0;width:1px;background:repeating-linear-gradient(to bottom,#b8b8b8 0 1px,transparent 1px 3px)}
+.qsl i{position:absolute;left:4px;top:0;width:5px;min-height:28px;background:var(--red)}
+.qbw>.qsl{right:0;width:10px}.qbw>.qsl::before{left:7px}.qbw>.qsl i{left:5px}
+.qv2 .qvc{grid-column:2;display:flex;align-items:center;gap:10px}
+.qv2 .qvc .count{font-size:14px;color:#555;letter-spacing:.06em;font-variant-numeric:tabular-nums}.qv2 .qvc .count b{color:var(--red);font-weight:400}
+.qv2 .qva{border:0;background:none;padding:6px;margin:-6px 0;display:flex;min-height:0;-webkit-tap-highlight-color:transparent}
+.qvimg{flex:none;position:relative;aspect-ratio:1/1;width:min(calc(100% - 24px),34svh);margin:0 auto 10px;background:#f4f4f2;outline:1px dotted #b8b8b8;outline-offset:-1px;display:grid;place-items:center;font-size:34px;font-weight:700;color:var(--ink);overflow:hidden}
+.qvimg i{font-style:normal}
+.qvimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;filter:grayscale(1)}
+.qvimg.has img{opacity:1}.qvimg.has i{visibility:hidden}
+.qvw{position:relative;flex:1 1 auto;min-height:0;display:flex}
+.qpop .qvw .tlbody{flex:1;padding:0 24px 12px 12px;scrollbar-width:none}
+.qpop .qvw .tlbody::-webkit-scrollbar{display:none}
+.qvw>.qsl{right:6px}
+.qpop .tlbody p.qo{font-style:italic;font-size:14px;color:#555}.qpop .tlbody p.qn{font-size:14px;color:#555}
+.tlbody dl.qd{margin:6px 0 0;padding-top:8px;display:grid;grid-template-columns:auto 1fr;gap:3px 10px;font-size:12px;line-height:1.35;background:repeating-linear-gradient(to right,#b8b8b8 0 1px,transparent 1px 3px) left top/100% 1px no-repeat}
+.tlbody dl.qd dt{color:#6e6e6a}.tlbody dl.qd dd{margin:0;color:#222}
+
+/* zitate-split */
+footer.copy.cv{background-image:none!important;border-top:0!important;padding-top:0!important}
+/* linie-breite */
+.titlebar{background-image:none!important;position:relative}
+.titlebar::after{content:"";position:absolute;left:-10px;right:-10px;bottom:0;height:1px;background:repeating-linear-gradient(to right,#b8b8b8 0 4px,transparent 4px 7px);pointer-events:none}
+/* info-credit */
+.utl{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0 4px}
+.utl button{display:flex;align-items:center;justify-content:center;gap:6px;height:36px;padding:0 10px;font:inherit;font-size:14px;color:#222;cursor:pointer;border:1px solid transparent;border-radius:0;
+ background-color:#fff!important;background-image:repeating-linear-gradient(to right,#b8b8b8 0 1px,transparent 1px 3px),repeating-linear-gradient(to right,#b8b8b8 0 1px,transparent 1px 3px),repeating-linear-gradient(to bottom,#b8b8b8 0 1px,transparent 1px 3px),repeating-linear-gradient(to bottom,#b8b8b8 0 1px,transparent 1px 3px)!important;background-position:left top,left bottom,left top,right top!important;background-size:100% 1px,100% 1px,1px 100%,1px 100%!important;background-repeat:no-repeat!important;background-origin:border-box!important}
+.utl button svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.utl button:active{background-color:#f4f4f4!important}
+.ucr{display:flex;flex-direction:column;align-items:center;gap:4px;margin:14px auto 0;max-width:200px;font-size:12px;color:#777;text-align:center;line-height:1.2}
+.ucr .bx{width:100%;height:46px;display:grid;place-items:center;padding:3px 6px;border:1px solid transparent;box-sizing:border-box;background-color:#fff!important;background-image:repeating-linear-gradient(to right,#b8b8b8 0 1px,transparent 1px 3px),repeating-linear-gradient(to right,#b8b8b8 0 1px,transparent 1px 3px),repeating-linear-gradient(to bottom,#b8b8b8 0 1px,transparent 1px 3px),repeating-linear-gradient(to bottom,#b8b8b8 0 1px,transparent 1px 3px)!important;background-position:left top,left bottom,left top,right top!important;background-size:100% 1px,100% 1px,1px 100%,1px 100%!important;background-repeat:no-repeat!important;background-origin:border-box!important}
+.ucr .bx img{max-height:38px;max-width:100%;display:block}
+.info #infoClose{display:block;width:100%;margin-top:12px}

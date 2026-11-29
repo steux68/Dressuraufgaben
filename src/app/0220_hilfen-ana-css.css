@@ -1,0 +1,13 @@
+
+#thHi .hiAna{background:#fff;padding:0 4px 10px}
+#thHi .hiAna .tltop{display:grid;grid-template-columns:1fr auto 1fr;padding:4px 4px 3px;min-height:0}
+#thHi .hiAna .tlk{grid-column:2;font-size:12px;letter-spacing:.06em;color:#555}
+#thHi .hiAna .tlk b{color:#e30613;font-weight:400}
+#thHi .hiStage{position:relative;display:flex;justify-content:center;align-items:center;padding:14px 0 8px}
+#thHi .hiStage .tlar{width:26px;height:26px;margin-top:-13px;background:rgba(255,255,255,.6);border-radius:50%!important}
+#thHi .hiStage .tlar svg{width:22px;height:22px}
+#thHi .hiAna .aTip{margin:0;text-align:center;font-size:12px;line-height:18px;color:#6e6e6a;letter-spacing:0}
+#thHi .hiAna .hiPanel{padding:8px 4px 0;min-height:0}
+#thHi .hiAna .nm{margin:0;color:#e30613;text-transform:uppercase;font-weight:700;font-size:16px;line-height:1.15;letter-spacing:0}
+#thHi .hiAna .ds{margin:5px 0 0;font-size:14px;line-height:1.4;color:#222}
+#thHi .hiAna .anaDl{margin-top:10px}

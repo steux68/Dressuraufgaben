@@ -1,0 +1,5 @@
+
+/* Jahresleiste: .tltk top calc(50% - 6px), 23 px hoch -> Mitte bei 50% + 5.5px; Pfeil 26 px, margin-top -13 px */
+.tlw>.tlar{top:calc(50% + 5.5px);background:#fff!important;box-shadow:0 0 0 1px rgba(0,0,0,.18)!important}
+.tlw>.tlar[data-off]{opacity:1}
+.tlw>.tlar[data-off] svg{opacity:.3}

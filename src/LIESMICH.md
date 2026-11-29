@@ -1,0 +1,30 @@
+# PASSAGE · So ist der Code aufgebaut (seit 29.11.2026)
+
+## Startseite (index.html)
+`index.html` wird **gebaut**, nicht direkt bearbeitet.
+
+- Die Quellen liegen in `src/app/`: je ein CSS-, JS- oder HTML-Teil, nummeriert in der Reihenfolge, in der sie in der Seite stehen.
+- `src/app/teile.json` legt diese Reihenfolge fest. Ganz kurze HTML-Stücke stehen direkt darin.
+- Die Version steht nur in `version.txt`. Beim Bauen wird `{{VERSION}}` ersetzt (Meta-Tag & `common.js?v=`).
+
+### Eine Änderung machen
+1. Den passenden Teil in `src/app/` ändern. Findest du den Teil nicht, hilft eine Suche nach einer Klasse oder ID aus der Seite, zum Beispiel `grep -l "tlar" src/app/*`.
+2. Bei einer neuen Fassung `version.txt` hochzählen.
+3. `python3 src/bauen.py`: schreibt `index.html`.
+4. `python3 tests/rundgang.py`: Rundgang durch alle 54 Ansichten.
+5. `index.html` mit committen. Bei jedem Push prüft GitHub (`.github/workflows/test.yml`), ob `index.html` zum Quellstand passt und der Rundgang fehlerfrei ist.
+
+## Unterseiten
+`gangarten.html`, `skala.html`, `rassen.html`, `reitsprache.html` und `theorie.html` werden noch direkt bearbeitet.
+`rassen.html` & `reitsprache.html` haben eigene Bauskripte (`rassen_build.py`, `reitsprache_build.py`).
+
+## Weitere Werkzeuge in src/
+| Datei | Wofür |
+|---|---|
+| `offline_liste.py` | Offline-Liste in `sw.js` neu erzeugen. Nach neuen Bildern oder Seiten laufen lassen. |
+| `zahlen.py` | Begriffe-Zahl der Reitsprache-Kachel aus der Wortliste zählen, dann bauen. |
+| `zeit_bilder.py` + `.json` | Bilder von Wikimedia Commons mit Urheber & Lizenz laden. Läuft als GitHub Action und schreibt auf den Branch `zeit-bilder`. |
+| `lernkarten.py` | Lernkarten-PDFs R1–R6 |
+| `mk_icon.py`, `icon_doch.py`, `mk_tafeln.py`, `muy_anim.py`, `rasse_cut.py`, `pferd_oben_cut.py` | Bilder & Icons vorbereiten |
+
+Die alten Patch-Skripte (über 200, bis 29.11.2026) sind gelöscht. Sie stecken in der Git-Geschichte, falls man nachsehen will, wie etwas entstanden ist.

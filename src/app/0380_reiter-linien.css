@@ -1,0 +1,16 @@
+/* 28.11.2026 Einheit "Cockpit": graue Kacheln, 2px Abstand, gewaehlt = Lime + schwarze Unterkante, volle Breite */
+html :is(.seg,#theo .sub,#thVi .viTabs,.anaSeg,.anapop .anaBar){gap:2px!important;column-gap:2px!important;row-gap:2px!important}
+html :is(.seg,#theo .sub,#thVi .viTabs,.anaSeg,.anapop .anaBar)>button{flex:1 1 0;min-width:0;height:32px!important;padding:0 10px!important;justify-content:center!important;text-align:center!important;font-size:13px!important;
+ background:#ebebeb!important;box-shadow:none!important}
+html :is(.seg,#theo .sub,#thVi .viTabs,.anaSeg,.anapop .anaBar)>button[aria-pressed="true"]{background:#cdff3e!important;font-weight:700!important;box-shadow:inset 0 -2px 0 #1a1a1a!important}
+html #theo .sub>button:last-child:nth-child(3n+1){grid-column:1/-1}
+html #theo .sub>button:last-child:nth-child(3n+2){grid-column:span 2}
+html :is(.seg,#theo .sub,#thVi .viTabs,.anaSeg,.anapop .anaBar)>button small.n,html :is(.seg,#theo .sub,#thVi .viTabs,.anaSeg,.anapop .anaBar)>button .n{display:none!important}
+html #theo,html #theo #thBody{gap:4px!important}
+html #theo .sub,html #theo .anaSeg,html #theo .anaSeg.blseg,html #theo .anaSeg.bqseg,html #theo .viTabs,html #theo #thVseg{margin:0!important}
+html #thVi .viTabs,html .anapop .anaBar{margin:4px 0!important}
+html .opts,html .bqo,html #opts{gap:2px!important;row-gap:2px!important;column-gap:2px!important}
+html .opts>*,html .bqo>*,html #opts>*{margin-top:0!important;margin-bottom:0!important}
+html .agal{gap:2px!important;row-gap:2px!important;column-gap:2px!important}
+html #theo summary{background:#ebebeb!important;background-image:none!important;border:0!important;box-shadow:none!important}
+html #theo select{background-color:#ebebeb!important;border:0!important;box-shadow:none!important}

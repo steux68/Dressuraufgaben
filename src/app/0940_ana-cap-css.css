@@ -1,0 +1,7 @@
+
+/* wie dasein-design .tile/.cap: alle Kacheln gleich gross (quadratisch), Band 70 % dunkelgrau, weisse Schrift */
+.agc{align-self:stretch}
+.agc .agi{aspect-ratio:1/1}
+.agc .agb{background:rgba(68,68,68,.7);padding:4px 6px 5px;gap:0 6px}
+.agc .agn{font-size:12px;line-height:1.15;color:#fff}
+.agc .agk{font-size:12px;line-height:1.15;color:#fff;opacity:.85}
