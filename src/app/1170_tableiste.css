@@ -34,3 +34,11 @@ html body #hscroll[data-tab=a]>#p-title{min-height:var(--tph,0px)!important;heig
 /* Scroll-Anzeige: kleines rotes Rechteck auf der rechten gepunkteten Linie */
 .scrR{position:fixed;width:3px;background:var(--red,#e30613);z-index:61;pointer-events:none;border-radius:0;transition:opacity .3s;opacity:0}
 .scrR.on{opacity:.9}
+/* Audit P17: echter PDF-Knopf über dem Symbol */
+.pdfol{position:relative;height:0}
+.pdfol>.pdfo{all:unset;position:absolute;width:44px;height:44px;z-index:2;cursor:pointer;border-radius:4px;-webkit-tap-highlight-color:transparent}
+.pdfol>.pdfo:focus-visible{outline:2px solid #1a1a1a;outline-offset:-2px}
+#tiles .pdfb{pointer-events:none}
+/* Audit (Opus 27.11.): sichtbarer Tastatur-Fokus überall, nur bei Tastatur (focus-visible) */
+html :focus-visible{outline:2px solid #1a1a1a!important;outline-offset:2px!important}
+html .tabA button:focus-visible,html .pdfol>.pdfo:focus-visible{outline-offset:-2px!important}
