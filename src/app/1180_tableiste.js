@@ -57,7 +57,8 @@
  if(START){tab='a';setTimeout(()=>{if(view==='home')setTab(START);},0);}
  /* Titelseite = ganzer Bildschirm über der Leiste */
  function tph(){const pt=$('p-title');if(!pt||nav.hidden)return;const y=pt.getBoundingClientRect().top+SC.scrollTop-SC.getBoundingClientRect().top+SC.getBoundingClientRect().top;
-  SC.style.setProperty('--tph',Math.max(0,nav.getBoundingClientRect().top-(pt.getBoundingClientRect().top+SC.scrollTop))+'px');}
+  SC.style.setProperty('--tph',Math.max(0,nav.getBoundingClientRect().top-(pt.getBoundingClientRect().top+SC.scrollTop)+24)+'px');}
+ if(window.visualViewport)visualViewport.addEventListener('resize',tph);
  setTimeout(tph,300);
  tph();addEventListener('resize',tph);
  /* Scroll-Anzeige auf der rechten Linie */
