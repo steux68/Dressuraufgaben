@@ -55,3 +55,6 @@ html #p-m .lkgrid>.lk{min-width:0}
 html #p-m .lk .lkw{height:auto!important;min-height:56px}
 html #p-m .lk .lkw,html #p-m .lk .lkn,html #p-m .lk .lkd{min-width:0;max-width:100%;overflow-wrap:anywhere;hyphens:auto}
 html #p-m .lk .lkw b,html #p-m .lk .lkw small{overflow-wrap:anywhere;hyphens:auto}
+/* Seitentitel: Oberkante auf Höhe der Markierung im Rahmen, gepunktete Linie darunter im selben Abstand */
+html .secH{font-size:20px!important;line-height:1!important;margin:-6px 0 6px!important;padding-bottom:7px;border-bottom:1.5px dotted #b8b8b8}
+html .secH+*{margin-top:0!important}
