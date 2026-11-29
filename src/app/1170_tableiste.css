@@ -42,3 +42,5 @@ html body #hscroll[data-tab=a]>#p-title{min-height:var(--tph,0px)!important;heig
 /* Audit (Opus 27.11.): sichtbarer Tastatur-Fokus überall, nur bei Tastatur (focus-visible) */
 html :focus-visible{outline:2px solid #1a1a1a!important;outline-offset:2px!important}
 html .tabA button:focus-visible,html .pdfol>.pdfo:focus-visible{outline-offset:-2px!important}
+/* Audit (Opus 27.11.): lange Antworten nicht kleiner setzen (sonst verrät die Größe etwas), lieber zweizeilig */
+html .opt.long{font-size:14px!important;line-height:1.25!important}
