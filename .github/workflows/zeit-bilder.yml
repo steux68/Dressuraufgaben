@@ -1,0 +1,24 @@
+# Lädt einmal die Zeitleisten-Bilder von Wikimedia Commons (mit Urheber & Lizenz)
+# und legt sie auf den Branch zeit-bilder. main wird nicht verändert.
+name: Zeitleiste-Bilder
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['src/zeit_bilder.json', 'src/zeit_bilder.py']
+permissions:
+  contents: write
+jobs:
+  bilder:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 src/zeit_bilder.py
+      - name: Ergebnis auf Branch zeit-bilder
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git checkout -B zeit-bilder
+          git add img/zeit
+          git commit -m "Zeitleiste: Bilder von Commons mit Credits (automatisch)" || echo "nichts Neues"
+          git push -f origin zeit-bilder
