@@ -1,0 +1,24 @@
+# Lädt einmal die Seitenfotos Größenvergleich von Wikimedia Commons (mit Urheber & Lizenz)
+# und legt sie auf den Branch groesse-bilder. main wird nicht verändert.
+name: Groesse-Bilder
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['src/groesse_bilder.json', 'src/groesse_bilder.py']
+permissions:
+  contents: write
+jobs:
+  bilder:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 src/groesse_bilder.py
+      - name: Ergebnis auf Branch groesse-bilder
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git checkout -B groesse-bilder
+          git add img/groesse
+          git commit -m "Größenvergleich: Fotos von Commons mit Credits (automatisch)" || echo "nichts Neues"
+          git push -f origin groesse-bilder
