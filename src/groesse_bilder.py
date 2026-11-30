@@ -82,6 +82,8 @@ for e in spec:
             q = js('https://commons.wikimedia.org/w/api.php?action=query&format=json&list=search&srnamespace=6&srlimit=20&srsearch=' + urllib.parse.quote(sq))
         except Exception as x:
             log.append(f'{s}: Suche {sq} Fehler {x}'); continue
+        if 'query' not in q:
+            log.append(f'{s}: Suche {sq} ohne Ergebnis {str(q)[:200]}'); time.sleep(3); continue
         for r in q['query']['search']:
             fn = r['title'].split(':', 1)[1].replace(' ', '_')
             if fn in seen or SKIP.search(fn) or n >= 32: continue
