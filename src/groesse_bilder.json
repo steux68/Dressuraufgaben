@@ -52,7 +52,8 @@
    "Arabian stallion standing",
    "Arabian mare standing",
    "Arabian horse conformation"
-  ]
+  ],
+  "datei": "WM_Nafis_-_Arabian_horse.jpg"
  },
  {
   "slug": "lipizzaner",
@@ -130,7 +131,8 @@
    "Clydesdale stallion",
    "Clydesdale mare",
    "Clydesdale horse halter"
-  ]
+  ],
+  "datei": "Best_Clydesdale_(37510533156).jpg"
  },
  {
   "slug": "percheron",
@@ -152,6 +154,7 @@
    "Shire horse standing",
    "Shire horse mare",
    "Shire horse show halter"
-  ]
+  ],
+  "datei": "Best_Shire_(37510534046).jpg"
  }
 ]
