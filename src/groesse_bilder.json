@@ -1,0 +1,142 @@
+[
+ {
+  "slug": "shetland",
+  "t": "Shetland-Pony",
+  "w": [
+   "en:Shetland_pony"
+  ],
+  "suche": [
+   "Shetland pony side"
+  ]
+ },
+ {
+  "slug": "islaender",
+  "t": "Isländer",
+  "w": [
+   "en:Icelandic_horse"
+  ],
+  "suche": [
+   "Icelandic horse side view"
+  ]
+ },
+ {
+  "slug": "haflinger",
+  "t": "Haflinger",
+  "w": [
+   "en:Haflinger_horse"
+  ],
+  "suche": [
+   "Haflinger horse side"
+  ]
+ },
+ {
+  "slug": "fjord",
+  "t": "Fjordpferd",
+  "w": [
+   "en:Fjord_horse"
+  ],
+  "suche": [
+   "Fjord horse side"
+  ]
+ },
+ {
+  "slug": "araber",
+  "t": "Araber",
+  "w": [
+   "en:Arabian_horse"
+  ],
+  "suche": [
+   "Arabian horse conformation side"
+  ]
+ },
+ {
+  "slug": "lipizzaner",
+  "t": "Lipizzaner",
+  "w": [
+   "en:Lipizzan"
+  ],
+  "suche": [
+   "Lipizzaner side view"
+  ]
+ },
+ {
+  "slug": "andalusier",
+  "t": "Andalusier",
+  "w": [
+   "en:Andalusian_horse"
+  ],
+  "suche": [
+   "Andalusian horse PRE side"
+  ]
+ },
+ {
+  "slug": "noriker",
+  "t": "Noriker",
+  "w": [
+   "en:Noriker_horse"
+  ],
+  "suche": [
+   "Noriker horse"
+  ]
+ },
+ {
+  "slug": "friese",
+  "t": "Friese",
+  "w": [
+   "en:Friesian_horse"
+  ],
+  "suche": [
+   "Friesian horse side view"
+  ]
+ },
+ {
+  "slug": "vollblut",
+  "t": "Englisches Vollblut",
+  "w": [
+   "en:Thoroughbred"
+  ],
+  "suche": [
+   "Thoroughbred conformation side"
+  ]
+ },
+ {
+  "slug": "warmblut",
+  "t": "Hannoveraner",
+  "w": [
+   "en:Hanoverian_horse"
+  ],
+  "suche": [
+   "Hanoverian horse side"
+  ]
+ },
+ {
+  "slug": "clydesdale",
+  "t": "Clydesdale",
+  "w": [
+   "en:Clydesdale_horse"
+  ],
+  "suche": [
+   "Clydesdale horse side"
+  ]
+ },
+ {
+  "slug": "percheron",
+  "t": "Percheron",
+  "w": [
+   "en:Percheron"
+  ],
+  "suche": [
+   "Percheron horse side"
+  ]
+ },
+ {
+  "slug": "shire",
+  "t": "Shire",
+  "w": [
+   "en:Shire_horse"
+  ],
+  "suche": [
+   "Shire horse side view"
+  ]
+ }
+]
