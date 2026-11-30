@@ -6,5 +6,11 @@ html #impH{margin-top:44px!important}
 .impM p,.impM .small{font-size:14px!important;margin:0 0 8px}
 .impM a{color:#1a5fd0;word-break:break-word}
 .impC{display:flex;align-items:center;gap:8px;margin:22px 0 8px;font-size:12px;color:#e30613}
-.impK{display:inline-flex;align-items:center;justify-content:center;width:24px;height:64px;flex:none}
-.impK img{height:22px;width:auto;max-width:none;transform:rotate(-90deg)}
+.impK{display:inline-flex;align-items:center;justify-content:center;flex:none}
+.impK img{height:30px;width:auto;max-width:none}
+.impM>.utl{margin:8px 0 6px}
+.impM .utl button{background:#f4f4f2;border-color:#bbb}
+/* Impressum = eigener letzter Abschnitt */
+#p-m{margin-bottom:12px!important}
+#p-i{background:#f4f4f2;padding:0 10px 40px;margin:0}
+html #p-i #impH{margin-top:14px!important}
