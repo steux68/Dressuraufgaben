@@ -46,13 +46,13 @@
  {
   "slug": "araber",
   "t": "Araber",
-  "w": [
-   "en:Arabian_horse"
-  ],
+  "w": [],
   "suche": [
-   "Arabian horse conformation side"
-  ],
-  "datei": "Halterstandingshotarabianone.jpg"
+   "Arabian horse standing side",
+   "Arabian stallion standing",
+   "Arabian mare standing",
+   "Arabian horse conformation"
+  ]
  },
  {
   "slug": "lipizzaner",
@@ -124,13 +124,13 @@
  {
   "slug": "clydesdale",
   "t": "Clydesdale",
-  "w": [
-   "en:Clydesdale_horse"
-  ],
+  "w": [],
   "suche": [
-   "Clydesdale horse side"
-  ],
-  "datei": "Best_Clydesdale_(37510533156).jpg"
+   "Clydesdale horse standing",
+   "Clydesdale stallion",
+   "Clydesdale mare",
+   "Clydesdale horse halter"
+  ]
  },
  {
   "slug": "percheron",
@@ -146,12 +146,12 @@
  {
   "slug": "shire",
   "t": "Shire",
-  "w": [
-   "en:Shire_horse"
-  ],
+  "w": [],
   "suche": [
-   "Shire horse side view"
-  ],
-  "datei": "Aa_shirehorse.jpg"
+   "Shire horse stallion",
+   "Shire horse standing",
+   "Shire horse mare",
+   "Shire horse show halter"
+  ]
  }
 ]
