@@ -84,7 +84,7 @@ for e in spec:
             log.append(f'{s}: Suche {sq} Fehler {x}'); continue
         for r in q['query']['search']:
             fn = r['title'].split(':', 1)[1].replace(' ', '_')
-            if fn in seen or SKIP.search(fn) or n >= 14: continue
+            if fn in seen or SKIP.search(fn) or n >= 24: continue
             seen.add(fn)
             try: i = info(fn, 330)
             except Exception as x: log.append(f'{s}: {fn} Fehler {x}'); continue
