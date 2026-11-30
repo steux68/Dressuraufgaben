@@ -940,36 +940,9 @@
 "text": "\n"
 },
 {
-"datei": "1200_notizbuch.css",
-"art": "style",
-"tag": "<style id=\"notizbuch-css\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "1200_notizbuch.js",
+"datei": "1200_aufraeumen.js",
 "art": "script",
-"tag": "<script id=\"notizbuch-js\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "1210_woche.css",
-"art": "style",
-"tag": "<style id=\"woche-css\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "1210_woche.js",
-"art": "script",
-"tag": "<script id=\"woche-js\">"
+"tag": "<script id=\"aufraeumen-js\">"
 },
 {
 "art": "html",
