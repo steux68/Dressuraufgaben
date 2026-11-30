@@ -7,7 +7,8 @@
   ],
   "suche": [
    "Shetland pony side"
-  ]
+  ],
+  "datei": "Shetland_pony_(2).jpg"
  },
  {
   "slug": "islaender",
@@ -17,7 +18,8 @@
   ],
   "suche": [
    "Icelandic horse side view"
-  ]
+  ],
+  "datei": "Icelandic_horse.jpg"
  },
  {
   "slug": "haflinger",
@@ -27,7 +29,8 @@
   ],
   "suche": [
    "Haflinger horse side"
-  ]
+  ],
+  "datei": "Haflinger_3607_by_Flominator.jpg"
  },
  {
   "slug": "fjord",
@@ -37,7 +40,8 @@
   ],
   "suche": [
    "Fjord horse side"
-  ]
+  ],
+  "datei": "Cheval_fjord_00003.jpg"
  },
  {
   "slug": "araber",
@@ -47,7 +51,8 @@
   ],
   "suche": [
    "Arabian horse conformation side"
-  ]
+  ],
+  "datei": "Halterstandingshotarabianone.jpg"
  },
  {
   "slug": "lipizzaner",
@@ -57,7 +62,8 @@
   ],
   "suche": [
    "Lipizzaner side view"
-  ]
+  ],
+  "datei": "C-Lipica_zugeschnitten.jpeg"
  },
  {
   "slug": "andalusier",
@@ -67,7 +73,8 @@
   ],
   "suche": [
    "Andalusian horse PRE side"
-  ]
+  ],
+  "datei": "I_believe_that_this_is_the_Andalusian_Stallion_Pecos_(5966346891).jpg"
  },
  {
   "slug": "noriker",
@@ -77,7 +84,8 @@
   ],
   "suche": [
    "Noriker horse"
-  ]
+  ],
+  "datei": "Noriker_horse_in_Salzburg_(state)_3336.jpg"
  },
  {
   "slug": "friese",
@@ -87,7 +95,8 @@
   ],
   "suche": [
    "Friesian horse side view"
-  ]
+  ],
+  "datei": "Friesian_Horse_Side_View_3.jpg"
  },
  {
   "slug": "vollblut",
@@ -97,16 +106,18 @@
   ],
   "suche": [
    "Thoroughbred conformation side"
-  ]
+  ],
+  "datei": "Applebite-Gentlemen.jpg"
  },
  {
   "slug": "warmblut",
   "t": "Hannoveraner",
-  "w": [
-   "en:Hanoverian_horse"
-  ],
+  "w": [],
   "suche": [
-   "Hanoverian horse side"
+   "Hanoverian horse stallion standing",
+   "Warmblood horse conformation",
+   "Trakehner stallion",
+   "Oldenburg horse standing"
   ]
  },
  {
@@ -117,7 +128,8 @@
   ],
   "suche": [
    "Clydesdale horse side"
-  ]
+  ],
+  "datei": "Best_Clydesdale_(37510533156).jpg"
  },
  {
   "slug": "percheron",
@@ -127,7 +139,8 @@
   ],
   "suche": [
    "Percheron horse side"
-  ]
+  ],
+  "datei": "Cheval-percheron-gris_SDA2014_(cropped).jpg"
  },
  {
   "slug": "shire",
@@ -137,6 +150,7 @@
   ],
   "suche": [
    "Shire horse side view"
-  ]
+  ],
+  "datei": "Aa_shirehorse.jpg"
  }
 ]
