@@ -127,12 +127,11 @@
   "t": "Clydesdale",
   "w": [],
   "suche": [
-   "Clydesdale horse standing",
-   "Clydesdale stallion",
-   "Clydesdale mare",
-   "Clydesdale horse halter"
+   "Clydesdale horse standing side",
+   "Clydesdale stallion side view",
+   "Clydesdale mare standing"
   ],
-  "datei": "Best_Clydesdale_(37510533156).jpg"
+  "alt": "Best_Clydesdale_(37510533156).jpg"
  },
  {
   "slug": "percheron",
@@ -150,11 +149,12 @@
   "t": "Shire",
   "w": [],
   "suche": [
-   "Shire horse stallion",
+   "Shire horse stallion side",
    "Shire horse standing",
    "Shire horse mare",
-   "Shire horse show halter"
+   "Shire horse black side view",
+   "Shire horse show"
   ],
-  "datei": "Best_Shire_(37510534046).jpg"
+  "alt": "Best_Shire_(37510534046).jpg"
  }
 ]
