@@ -131,7 +131,7 @@
    "Clydesdale stallion side view",
    "Clydesdale mare standing"
   ],
-  "alt": "Best_Clydesdale_(37510533156).jpg"
+  "datei": "Best_Clydesdale_(37510533156).jpg"
  },
  {
   "slug": "percheron",
@@ -155,6 +155,7 @@
    "Shire horse black side view",
    "Shire horse show"
   ],
-  "alt": "Best_Shire_(37510534046).jpg"
+  "alt": "Best_Shire_(37510534046).jpg",
+  "datei": "Goliath02.JPG"
  }
 ]
