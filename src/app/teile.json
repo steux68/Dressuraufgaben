@@ -947,5 +947,15 @@
 {
 "art": "html",
 "text": "\n"
+},
+{
+"datei": "1210_ddlang.css",
+"art": "style",
+"tag": "<style id=\"ddlang-css\">"
+},
+{
+"datei": "1220_ddlang.js",
+"art": "script",
+"tag": "<script id=\"ddlang-js\">"
 }
 ]
