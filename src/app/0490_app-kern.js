@@ -40,7 +40,7 @@ let T=null,S=[],i=0,quiz=false,all=false,shown=false,game=false;
 const P=$('paths'),ns='http://www.w3.org/2000/svg';
 function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
 try{const o=localStorage.getItem('r2best');if(o&&!localStorage.getItem('best_R2'))localStorage.setItem('best_R2',o)}catch(e){}
-function mk(d,g,cur,op){const p=document.createElementNS(ns,'path');p.setAttribute('d',d);p.setAttribute('fill','none');p.style.stroke='var('+G[g].c+')';p.setAttribute('stroke-width',cur?G[g].w+1:G[g].w-1);if(G[g].d)p.setAttribute('stroke-dasharray',G[g].d);p.setAttribute('stroke-linecap','round');p.setAttribute('opacity',op);if(cur)p.setAttribute('marker-end','url(#arrow)');P.appendChild(p)}
+function mk(d,g,cur,op){const p=document.createElementNS(ns,'path');p.setAttribute('d',d);p.setAttribute('fill','none');p.style.stroke='var('+G[g].c+')';p.setAttribute('stroke-width',cur?G[g].w+0.4:G[g].w-1);if(G[g].d)p.setAttribute('stroke-dasharray',G[g].d);p.setAttribute('stroke-linecap','round');p.setAttribute('opacity',op);if(cur)p.setAttribute('marker-end','url(#arrow)');P.appendChild(p)}
 function dot(cur,at){const e=document.createElementNS(ns,'circle');const xy=Array.isArray(at)?at:[190,200];e.setAttribute('cx',xy[0]);e.setAttribute('cy',xy[1]);e.setAttribute('r',6);e.style.fill=cur?'var(--galopp)':'var(--schritt)';P.appendChild(e)}
 function draw(){P.innerHTML='';if(!S.length)return;const end=all?S.length-1:i;
 for(let k=0;k<=end;k++){const s=S[k],cur=!all&&k===i;if(s[3])mk(s[3],s[2],cur,cur||all?1:0.3);if(s[4]&&(cur||all))dot(cur,s[4])}
