@@ -1,6 +1,6 @@
 (function(){var h=document.querySelector('header.head');if(!h)return;
 var d=document.createElement('div');d.id='ddlang';d.setAttribute('role','group');d.setAttribute('aria-label','Sprache · language');
-d.innerHTML='<button type="button" data-l="de" class="on" aria-label="Deutsch">DE</button><i></i><button type="button" data-l="en" aria-label="English">EN</button>';
+d.innerHTML='<button type="button" data-l="de" class="on" aria-label="DE – Deutsch">DE</button><i></i><button type="button" data-l="en" aria-label="EN – English">EN</button>';
 h.appendChild(d);var t;
 d.addEventListener('click',function(e){var b=e.target.closest('button[data-l="en"]');if(!b)return;e.stopPropagation();
 if(!t){t=document.createElement('div');t.className='enT';t.setAttribute('role','status');t.textContent='English version coming soon';document.body.appendChild(t);}
