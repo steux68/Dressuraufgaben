@@ -1,0 +1,9 @@
+/* 6.12.2026 (UX-Pickle-Audit, wie in der dasein-App): auf breiten Bildschirmen bleiben Seitenlinien, Randleiste und Impressum-Chip in der 520-px-Spalte statt am Fensterrand */
+@media (min-width:561px){
+:root{--ci:calc((100vw - 520px) / 2)}
+.rule.l{left:calc(var(--ci) + 7px)}
+.rule.r{right:calc(var(--ci) + 7px)}
+.tk{left:calc(var(--ci) + 8px)!important;right:calc(var(--ci) + 8px)!important}
+footer.copy{right:calc(var(--ci) + 14px)!important}
+footer.copy.ch{right:calc(var(--ci) + 8px);width:520px;max-width:calc(100vw - 16px)}
+}

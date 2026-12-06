@@ -1658,6 +1658,15 @@ a[href^="mailto"],a[href^="http"]:not(.go):not(.brand){padding-block:15px}
 </style><style id="start-ruhig-css">/* 6.12.2026 UX-Pickle-Audit: die Titelseite baut sich per Script auf; bis sie steht, bleibt die lange Seite unsichtbar, damit beim Start nichts springt (Fallback: nach 2 s auf jeden Fall sichtbar) */
 body:not(.rdy) #hscroll{visibility:hidden;animation:rdyfb 0s 2s forwards}
 @keyframes rdyfb{to{visibility:visible}}
+</style><style id="spalte-breit">/* 6.12.2026 (UX-Pickle-Audit, wie in der dasein-App): auf breiten Bildschirmen bleiben Seitenlinien, Randleiste und Impressum-Chip in der 520-px-Spalte statt am Fensterrand */
+@media (min-width:561px){
+:root{--ci:calc((100vw - 520px) / 2)}
+.rule.l{left:calc(var(--ci) + 7px)}
+.rule.r{right:calc(var(--ci) + 7px)}
+.tk{left:calc(var(--ci) + 8px)!important;right:calc(var(--ci) + 8px)!important}
+footer.copy{right:calc(var(--ci) + 14px)!important}
+footer.copy.ch{right:calc(var(--ci) + 8px);width:520px;max-width:calc(100vw - 16px)}
+}
 </style></head><body>
 <meta name="app-version" content="2026-12-06-zb"><script src="common.js?v=2026-12-06-zb"></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
 
