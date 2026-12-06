@@ -977,5 +977,15 @@
 "datei": "1260_spalte-breit.css",
 "art": "style",
 "tag": "<style id=\"spalte-breit\">"
+},
+{
+"datei": "1270_baender.css",
+"art": "style",
+"tag": "<style id=\"baender-css\">"
+},
+{
+"datei": "1280_baender.js",
+"art": "script",
+"tag": "<script id=\"baender-js\">"
 }
 ]
