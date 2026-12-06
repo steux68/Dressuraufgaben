@@ -2,7 +2,7 @@
 (function(){const K={'dressuraufgaben':'a','pferdewissen':'w','geschichte':'g','zitate':'z','material & links':'m','impressum':'m'};
  let fit;function fit1(){document.querySelectorAll('.secH').forEach(h=>{if(!h.clientWidth)return;
   if(!h.firstElementChild){const t=h.textContent;h.dataset.t=t;h.dataset.k=K[t.toLowerCase()]||'m';h.innerHTML='<span>'+t.replace(/&/g,'&amp;').replace(/[äöüÄÖÜ]/g,m=>'<span class="u">'+({ä:'a',ö:'o',ü:'u',Ä:'A',Ö:'O',Ü:'U'})[m]+'</span>')+'</span>';}
-  const sp=h.firstElementChild;sp.style.transform='none';sp.style.marginLeft='0';const w=sp.getBoundingClientRect().width,av=h.clientWidth*.8,k=w>av?av/w:1;
+  const pcs=getComputedStyle(h.parentElement),gp=/flex|grid/.test(pcs.display)?(parseFloat(pcs.rowGap)||0):0;h.style.setProperty('margin-bottom',(17-gp)+'px','important');const sp=h.firstElementChild;sp.style.transform='none';sp.style.marginLeft='0';const w=sp.getBoundingClientRect().width,av=h.clientWidth*.8,k=w>av?av/w:1;
   sp.style.transform=k<1?'scaleX('+k.toFixed(3)+')':'none';
   const cs=getComputedStyle(h),F4=parseFloat(cs.fontSize)*4,cv=document.createElement('canvas');cv.width=Math.ceil(F4*1.5);cv.height=Math.ceil(F4*1.6);const c2=cv.getContext('2d');c2.font='700 '+F4+'px '+cs.fontFamily;c2.fillStyle='#000';c2.fillText(h.dataset.t.charAt(0).toUpperCase(),40,F4*1.2);
   const id=c2.getImageData(0,0,cv.width,cv.height).data;let x0=cv.width;for(let y=0;y<cv.height;y+=2){for(let x=0;x<x0;x++){if(id[(y*cv.width+x)*4+3]>128){x0=x;break;}}}
