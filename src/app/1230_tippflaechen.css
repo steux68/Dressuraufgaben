@@ -1,0 +1,2 @@
+/* 6.12.2026 UX-Pickle-Audit (aus der dasein-App übernommen): Quellen- und Mail-Links mit echter Tippfläche von mindestens 44 px; Polster ändert den Zeilenabstand nicht */
+a[href^="mailto"],a[href^="http"]:not(.go):not(.brand){padding-block:15px}

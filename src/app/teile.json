@@ -957,5 +957,10 @@
 "datei": "1220_ddlang.js",
 "art": "script",
 "tag": "<script id=\"ddlang-js\">"
+},
+{
+"datei": "1230_tippflaechen.css",
+"art": "style",
+"tag": "<style id=\"tippflaechen-css\">"
 }
 ]
