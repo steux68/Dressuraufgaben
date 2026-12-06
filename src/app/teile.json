@@ -972,5 +972,10 @@
 "datei": "1250_start-ruhig.js",
 "art": "script",
 "tag": "<script id=\"start-ruhig-js\">"
+},
+{
+"datei": "1260_spalte-breit.css",
+"art": "style",
+"tag": "<style id=\"spalte-breit\">"
 }
 ]
