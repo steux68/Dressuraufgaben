@@ -1,0 +1,3 @@
+/* 6.12.2026 UX-Pickle-Audit: die Titelseite baut sich per Script auf; bis sie steht, bleibt die lange Seite unsichtbar, damit beim Start nichts springt (Fallback: nach 2 s auf jeden Fall sichtbar) */
+body:not(.rdy) #hscroll{visibility:hidden;animation:rdyfb 0s 2s forwards}
+@keyframes rdyfb{to{visibility:visible}}

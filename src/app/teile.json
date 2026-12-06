@@ -962,5 +962,15 @@
 "datei": "1230_tippflaechen.css",
 "art": "style",
 "tag": "<style id=\"tippflaechen-css\">"
+},
+{
+"datei": "1240_start-ruhig.css",
+"art": "style",
+"tag": "<style id=\"start-ruhig-css\">"
+},
+{
+"datei": "1250_start-ruhig.js",
+"art": "script",
+"tag": "<script id=\"start-ruhig-js\">"
 }
 ]
