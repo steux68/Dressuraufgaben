@@ -16,14 +16,19 @@ app = os.path.join(root, 'src', 'app')
 version = open(os.path.join(root, 'version.txt'), encoding='utf8').read().strip()
 
 teile = json.load(open(os.path.join(app, 'teile.json'), encoding='utf8'))
-out = []
+out, spaet, im_body = [], [], False   # Styles hinter <body> kommen in den Kopf: sonst greifen sie erst nach dem ersten Zeichnen und die Seite springt (Layout-Verschiebung, UX-Pickle-Audit 6.12.2026)
 for t in teile:
     text = t['text'] if 'text' in t else open(os.path.join(app, t['datei']), encoding='utf8', newline='').read()
     if t['art'] == 'html':
         out.append(text)
+        if '<body' in text: im_body = True
+    elif t['art'] == 'style' and im_body:
+        spaet.append(t['tag'] + text + '</style>')
     else:
         out.append(t['tag'] + text + '</%s>' % t['art'])
-html = ''.join(out).replace('{{VERSION}}', version)
+html = ''.join(out)
+if spaet: html = html.replace('</head>', ''.join(spaet) + '</head>', 1)
+html = html.replace('{{VERSION}}', version)
 ziel = os.path.join(root, 'index.html')
 
 if '--pruefen' in sys.argv:
