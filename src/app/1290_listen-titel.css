@@ -1,0 +1,7 @@
+/* 7.12.2026 Listen-Titel überall gleich (wie in DOCH, mit Steuart abgestimmt):
+   weißer Streifen, Titel rot, fett, Großbuchstaben, 15 px; gepunktete Linie direkt oben auf dem Streifen,
+   kein grauer Spalt, keine Linie darunter. Gilt für .wsec (Geschichte, Zitate) & .lkhead h3 (Links). */
+html #theo2 .wsec,html #theo3 .wsec,html .wsec{margin:-1px 0 0!important;padding:24px 0 8px!important;font-size:15px!important;line-height:1.2!important;font-weight:700!important;letter-spacing:.05em!important;text-transform:uppercase!important;color:#e30613!important;background:repeating-linear-gradient(to right,#b8b8b8 0 1px,transparent 1px 3px) left top/100% 1px no-repeat,#fff!important}
+html .lkhead{background:#fff!important;padding:0!important;margin-top:0!important}
+html .lkhead h3{margin:-1px 0 0!important;padding:24px 0 8px!important;font-size:15px!important;line-height:1.2!important;font-weight:700!important;letter-spacing:.05em!important;color:#e30613!important;background:repeating-linear-gradient(to right,#b8b8b8 0 1px,transparent 1px 3px) left top/100% 1px no-repeat,#fff!important}
+html .lkhead p{margin:0!important;padding:8px 0 12px!important;background:#f4f4f2}
