@@ -25,6 +25,10 @@
     if(window.ZP_)block('Zitate: Porträts',Object.keys(window.ZP_).map(function(w){return zeile(w,window.ZP_[w])}));
     var ev=[];[typeof ZL_A!=='undefined'?ZL_A:[],typeof ZL_B!=='undefined'?ZL_B:[]].forEach(function(L){L.forEach(function(e){if(e&&e.w&&e.w[0])ev.push(zeile(e.t,e.w[0]))})});
     block('Zeitleiste',ev);
+    /* 7.12. zugeklappt: Überschrift + alles danach in <details> */
+    var dt=document.createElement('details');dt.className='bnd';var sm=document.createElement('summary');sm.className='ih';sm.textContent='Bildnachweise';dt.appendChild(sm);
+    var nx=bh.nextSibling;while(nx){var n2=nx.nextSibling;dt.appendChild(nx);nx=n2}
+    host.replaceChild(dt,bh);
    }
   }catch(err){}
   top.addEventListener('click',function(e){var b=e.target.closest('[data-orig]');if(b){var o=document.getElementById(b.getAttribute('data-orig'));if(o)o.click()}});
