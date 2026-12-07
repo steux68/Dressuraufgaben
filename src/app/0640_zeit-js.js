@@ -68,7 +68,7 @@ const ZL_B=[
  function open(i){const n=ZL.length;i=(i+n)%n;TLO.i=i;const e=ZL[i],r=eraOf(e.y);TLO.open=true;$('zapop').hidden=false;
   $('zak').innerHTML='Geschichte <b>'+String(i+1).padStart(2,'0')+'</b> / '+n;
   $('zab').innerHTML='<div class="gfig tlfig'+(e.h?' h':'')+'"><i>'+esc(e.ini)+'</i><img alt="'+esc(e.t)+'" data-w="'+e.w.join('|')+'"><button type="button" class="tlar pw" aria-label="früher">'+ARW(-1)+'</button><button type="button" class="tlar pe" aria-label="später">'+ARW(1)+'</button></div>'+
-   '<p class="gs">'+esc(e.d)+' · '+(e.h?'Zeitgeschehen':r[2])+'</p><h4>'+esc(e.t)+'</h4><p>'+esc(e.x)+'</p><p class="tline">'+window.zcred(e.w[0])+'Quelle: '+esc(e.l[1])+' · <a class="wk" href="'+esc(e.l[0])+'" target="_blank" rel="noopener" title="'+esc(e.l[1])+'" aria-label="Mehr bei '+esc(e.l[1])+'">mehr ↗</a></p>';
+   '<p class="gs">'+esc(e.d)+' · '+(e.h?'Zeitgeschehen':r[2])+'</p><h4>'+esc(e.t)+'</h4><p>'+esc(e.x)+'</p><p class="tline">'+'Quelle: '+esc(e.l[1])+' · <a class="wk" href="'+esc(e.l[0])+'" target="_blank" rel="noopener" title="'+esc(e.l[1])+'" aria-label="Mehr bei '+esc(e.l[1])+'">mehr ↗</a></p>';
   $('zab').scrollTop=0;$('zab').querySelector('.pw').onclick=()=>open(TLO.i-1);$('zab').querySelector('.pe').onclick=()=>open(TLO.i+1);
   loadPics($('zab'));$('zab').querySelectorAll('.gfig img[data-w]').forEach(im=>{const u=cache[im.dataset.w];if(u&&/\/\d+px-/.test(u)){im.onerror=()=>{im.onerror=null;im.src=u;};im.src=u.replace(/\/\d+px-/,'/800px-');}});
   $('zas').querySelectorAll('button').forEach((b,k)=>{b.classList.toggle('on',k===i);b.setAttribute('aria-current',k===i?'true':'false');});
@@ -129,7 +129,7 @@ const ZL_B=[
  function open(i){const n=ZL.length;i=(i+n)%n;TLO.i=i;const e=ZL[i],r=eraOf(e.y);TLO.open=true;$('zbpop').hidden=false;
   $('zbk').innerHTML='Geschichte <b>'+String(i+1).padStart(2,'0')+'</b> / '+n;
   $('zbb').innerHTML='<div class="gfig tlfig'+(e.h?' h':'')+'"><i>'+esc(e.ini)+'</i><img alt="'+esc(e.t)+'" data-w="'+e.w.join('|')+'"><button type="button" class="tlar pw" aria-label="früher">'+ARW(-1)+'</button><button type="button" class="tlar pe" aria-label="später">'+ARW(1)+'</button></div>'+
-   '<p class="gs">'+esc(e.d)+' · '+(e.h?'Zeitgeschehen':r[2])+'</p><h4>'+esc(e.t)+'</h4><p>'+esc(e.x)+'</p><p class="tline">'+window.zcred(e.w[0])+'Quelle: '+esc(e.l[1])+' · <a class="wk" href="'+esc(e.l[0])+'" target="_blank" rel="noopener" title="'+esc(e.l[1])+'" aria-label="Mehr bei '+esc(e.l[1])+'">mehr ↗</a></p>';
+   '<p class="gs">'+esc(e.d)+' · '+(e.h?'Zeitgeschehen':r[2])+'</p><h4>'+esc(e.t)+'</h4><p>'+esc(e.x)+'</p><p class="tline">'+'Quelle: '+esc(e.l[1])+' · <a class="wk" href="'+esc(e.l[0])+'" target="_blank" rel="noopener" title="'+esc(e.l[1])+'" aria-label="Mehr bei '+esc(e.l[1])+'">mehr ↗</a></p>';
   $('zbb').scrollTop=0;$('zbb').querySelector('.pw').onclick=()=>open(TLO.i-1);$('zbb').querySelector('.pe').onclick=()=>open(TLO.i+1);
   loadPics($('zbb'));$('zbb').querySelectorAll('.gfig img[data-w]').forEach(im=>{const u=cache[im.dataset.w];if(u&&/\/\d+px-/.test(u)){im.onerror=()=>{im.onerror=null;im.src=u;};im.src=u.replace(/\/\d+px-/,'/800px-');}});
   $('zbs').querySelectorAll('button').forEach((b,k)=>{b.classList.toggle('on',k===i);b.setAttribute('aria-current',k===i?'true':'false');});

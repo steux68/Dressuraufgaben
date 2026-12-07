@@ -860,6 +860,7 @@ function hist(){
  });
 }
 const ZP={'Xenophon':'img/zitate/xenophon_buste_q.jpg','Seneca':'img/zitate/seneca_gemaelde.jpg','William Shakespeare':'img/zitate/shakespeare_cobbe_q.jpg','Friedrich von Bodenstedt':'img/zitate/bodenstedt_kolb_q.jpg','Karl V. (zugeschrieben)':'img/zitate/karl_v_tizian_q.jpg'};
+window.ZP_=ZP;
 function zPort(p,who){const u=ZP[who];if(!u)return;const im=document.createElement('img');im.alt='';im.onload=()=>{p.textContent='';p.classList.add('has');p.appendChild(im);};im.src=u;}
 function quotes(){
  const box=g('thZl');if(box.childElementCount)return;let k=0;
@@ -888,8 +889,7 @@ function quotes(){
   const go=document.createElement('span');go.className='go';go.textContent='Quelle ↗';b.appendChild(go);
   a.append(p,b);box.appendChild(a);
  });
- /* 29.11. Audit P2: Bildnachweise der Porträts, gesammelt unter den Zitaten */
- if(window.zcred){const cr=document.createElement('p');cr.className='tline zcred';cr.innerHTML='<b>Bildnachweise</b><br>'+Object.keys(ZP).map(w=>w.replace(/&/g,'&amp;').replace(/</g,'&lt;')+': '+window.zcred(ZP[w]).replace(/^Bild: /,'').replace(/<br>$/,'')).join('<br>');box.appendChild(cr);}
+ /* 7.12. Bildnachweise der Porträts stehen jetzt im Abschnitt „Bildnachweise“ am Ende (nach Datenschutz) */
 }
 
 window.THEO_LISTS=function(){hist();quotes();};
