@@ -23,7 +23,7 @@
   QP.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty;if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.6)qGo(dx<0?1:-1);},{passive:true});}
  function qPaint(){const x=VIS[qi2];if(!x)return;const w=WIKI[x.who],qv=$('qv');
   qv.classList.remove('has');qv.innerHTML='<i>'+esc(x.ini)+'</i>'+(w?'<img alt="" data-w="'+w.join('|')+'">':'');
-  $('qb').innerHTML='<h4>'+esc(x.who)+'</h4><p class="qq">„'+esc(x.q)+'“</p>'+(x.o?'<p class="qo">'+esc(x.o)+'</p>':'')+(x.n?'<p class="qn">'+esc(x.n)+'</p>':'')+'<dl class="qd"><dt>Quelle</dt><dd>'+esc(x.when)+' <a class="wk" href="'+esc(x.u)+'" target="_blank" rel="noopener" aria-label="Quelle öffnen: '+esc(x.who)+'">mehr ↗</a></dd>'+(x.sec?'<dt>Thema</dt><dd>'+esc(x.sec)+'</dd>':'')+(w&&window.ZCRED[w[0]]?'<dt>Bild</dt><dd>'+window.zcred(w[0]).replace(/^Bild: /,'').replace(/<br>$/,'')+'</dd>':'')+'</dl>';
+  $('qb').innerHTML='<h4>'+esc(x.who)+'</h4><p class="qq">„'+esc(x.q)+'“</p>'+(x.o?'<p class="qo">'+esc(x.o)+'</p>':'')+(x.n?'<p class="qn">'+esc(x.n)+'</p>':'')+'<dl class="qd"><dt>Quelle</dt><dd>'+esc(x.when)+' <a class="wk" href="'+esc(x.u)+'" target="_blank" rel="noopener" aria-label="Quelle öffnen: '+esc(x.who)+'">mehr ↗</a></dd>'+(x.sec?'<dt>Thema</dt><dd>'+esc(x.sec)+'</dd>':'')+'</dl>';
   loadPics(qv);$('qc').innerHTML='Zitate <b>'+(qi2+1)+'</b> / '+VIS.length;$('qb').scrollTop=0;if(qUpd)qUpd();}
  function openQ(i){if(!QP)qBuild();qi2=i;qPaint();QP.hidden=false;}
  function qClose(){if(QP)QP.hidden=true;}

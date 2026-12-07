@@ -14,6 +14,19 @@
    var cl=k.cloneNode(true);
    [cl].concat([].slice.call(cl.querySelectorAll('[id]'))).forEach(function(e){if(e.id){var o=e.id;e.removeAttribute('id');if(o==='updbtn'||o==='homebtn')e.setAttribute('data-orig',o)}});
    (oben?top:m).appendChild(cl)});
+  /* 7.12. Steuart: Bildnachweise (Porträts der Zitate, Bilder der Zeitleiste) nicht mehr auf den Seiten & in den Pop-ups, sondern gesammelt am Ende, nach Datenschutz */
+  try{
+   var bh=[].slice.call(m.querySelectorAll('h3.ih')).filter(function(x){return x.textContent==='Bildnachweise'})[0];
+   if(bh&&window.zcred){
+    var host=bh.parentNode,seen={};
+    var esc=function(t){return String(t).replace(/[&<>"]/g,function(x){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[x]})};
+    var zeile=function(name,pfad){if(!pfad||seen[pfad]||!window.ZCRED||!window.ZCRED[pfad])return '';seen[pfad]=1;return esc(name)+': '+window.zcred(pfad).replace(/^Bild: /,'').replace(/<br>$/,'')};
+    var block=function(titel,zl){var z=zl.filter(Boolean);if(!z.length)return;var p=document.createElement('p');p.className='small';p.innerHTML='<b>'+titel+'</b><br>'+z.join('<br>');host.appendChild(p)};
+    if(window.ZP_)block('Zitate: Porträts',Object.keys(window.ZP_).map(function(w){return zeile(w,window.ZP_[w])}));
+    var ev=[];[typeof ZL_A!=='undefined'?ZL_A:[],typeof ZL_B!=='undefined'?ZL_B:[]].forEach(function(L){L.forEach(function(e){if(e&&e.w&&e.w[0])ev.push(zeile(e.t,e.w[0]))})});
+    block('Zeitleiste',ev);
+   }
+  }catch(err){}
   top.addEventListener('click',function(e){var b=e.target.closest('[data-orig]');if(b){var o=document.getElementById(b.getAttribute('data-orig'));if(o)o.click()}});
   m.addEventListener('click',function(e){var b=e.target.closest('[data-orig]');if(b){var o=document.getElementById(b.getAttribute('data-orig'));if(o)o.click()}});
   var vm=document.querySelector('meta[name="app-version"]');
