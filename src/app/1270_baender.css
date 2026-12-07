@@ -4,7 +4,7 @@ html .secH{--bh:34px;--b:#a8a8a4;font:600 calc(var(--bh)*1.4286)/calc(var(--bh) 
 html .secH>span,html .secH .u{font-family:inherit!important;font-weight:inherit!important}
 html .secH>span{display:inline-block;transform-origin:0 0}
 html .secH[data-k=a]{--b:#9fc3ee}html .secH[data-k=w]{--b:#f0d54f}html .secH[data-k=g]{--b:#5f94d8}html .secH[data-k=z]{--b:#e0a622}html .secH[data-k=m]{--b:#a8a8a4}
-html .secH .u{position:relative}html .secH .u::before,html .secH .u::after{content:"";position:absolute;top:8px;width:.115em;height:.115em;border-radius:50%;background:var(--b)}html .secH .u::before{left:.2em}html .secH .u::after{left:.5em}
+html .secH .u{position:relative}html .secH .u::before,html .secH .u::after{content:"";position:absolute;top:calc(var(--dy,0px) - .25em);width:.13em;height:.13em;border-radius:50%;background:var(--b)}html .secH .u::before{left:calc(33% - .065em)}html .secH .u::after{left:calc(67% - .065em)}
 html .secH:first-child{margin-top:var(--bh)!important}
 /* weißer Streifen über und unter dem Band (Buchstaben laufen oben und unten ins Weiß), danach beginnt die graue Karte */
 html #hscroll>.hsec:has(>.secH:first-child){padding-top:0!important;background:linear-gradient(#fff,#fff) 0 0/100% calc(var(--bh,34px)*3 - 1.2px) no-repeat,#f4f4f2!important}
