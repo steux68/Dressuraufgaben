@@ -5,3 +5,8 @@ html #theo2 .wsec,html #theo3 .wsec,html .wsec{margin:-1px 0 0!important;padding
 html .lkhead{background:#fff!important;padding:0!important;margin-top:0!important}
 html .lkhead h3{margin:-1px 0 0!important;padding:24px 0 8px!important;font-size:15px!important;line-height:1.2!important;font-weight:700!important;letter-spacing:.05em!important;color:#e30613!important;background:repeating-linear-gradient(to right,#b8b8b8 0 1px,transparent 1px 3px) left top/100% 1px no-repeat,#fff!important}
 html .lkhead p{margin:0!important;padding:8px 0 12px!important;background:#f4f4f2}
+/* Bildnachweise: zugeklappt, kleiner Pfeil */
+.impM details.bnd>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;font-size:16px;font-weight:700;color:#1a1a1a;margin:18px 0 6px}
+.impM details.bnd>summary::-webkit-details-marker{display:none}
+.impM details.bnd>summary::before{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);flex:none;margin:0 2px 0 1px}
+.impM details.bnd[open]>summary::before{transform:rotate(45deg)}
