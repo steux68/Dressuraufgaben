@@ -988,4 +988,9 @@
 "art": "script",
 "tag": "<script id=\"baender-js\">"
 }
+,{
+"datei": "1290_listen-titel.css",
+"art": "style",
+"tag": "<style id=\"listen-titel-css\">"
+}
 ]
