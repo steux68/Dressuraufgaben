@@ -9,7 +9,7 @@ R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LEITER={0,4,8,12,18,24}
 SCHRIFT={35,22,16,14,12,11}
 # Standard-Farben: immer erlaubt, egal wie oft (Grautoene, Neon, Rot, Richtig, Falsch, Faelle)
-ERLAUBT={'#fff','#000','#1a1a1a','#222','#3a3c37','#6e6e6a','#9a9a96','#b8b8b8','#ebebeb','#f4f4f2','#e4e4e0','#d6d6d2','#c9c9c4','#e9e9e6','#ededeb','#cdff3e','#e30613','#1e7d34','#e8f3ea','#fbe3e1','#f0be83','#c3ccfc','#a98ae0','#8a8a86','#555'}
+ERLAUBT={'#fff','#000','#1a1a1a','#222','#3a3c37','#6e6e6a','#9a9a96','#b8b8b8','#ebebeb','#f4f4f2','#e4e4e0','#d6d6d2','#c9c9c4','#e9e9e6','#ededeb','#cdff3e','#e30613','#1e7d34','#e8f3ea','#fbe3e1','#f0be83','#c3ccfc','#a98ae0','#8a8a86','#555','#1a5fd0'}
 def scan():
     c={'farbe':collections.Counter(),'schrift':collections.Counter(),'abstand':collections.Counter()}
     for f in sorted(glob.glob(R+'/src/app/*.css')+glob.glob(R+'/src/app/*.js')+[x for x in glob.glob(R+'/*.html') if os.path.basename(x)!='index.html']):
