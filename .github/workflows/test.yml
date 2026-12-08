@@ -16,6 +16,8 @@ jobs:
           python-version: '3.12'
       - name: index.html passt zum Quellstand
         run: python3 src/bauen.py --pruefen
+      - name: Design-Standard (keine neuen Farben, Schriftgrößen, Abstände)
+        run: python3 tests/standard_check.py
       - name: Playwright installieren
         run: |
           pip install playwright
