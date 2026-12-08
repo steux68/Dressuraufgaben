@@ -5,7 +5,7 @@
 /* 1 Reiter */
 :is(.seg,#theo .sub,#thVi .viTabs,.anaSeg,.anapop .anaBar){gap:0!important;column-gap:0!important;row-gap:0!important}
 :is(.seg,#theo .sub,#thVi .viTabs,.anaSeg,.anapop .anaBar)>button{
- --bt:var(--dd) left top/100% 1px no-repeat;--bb:var(--dd) left bottom/100% 1px no-repeat;--bl:var(--dv) left top/1px 100% no-repeat;--bc:#f2f2f2;
+ --bt:var(--dd) left top/100% 1px no-repeat;--bb:var(--dd) left bottom/100% 1px no-repeat;--bl:var(--dv) left top/1px 100% no-repeat;--bc:#f4f4f2;
  box-sizing:border-box;height:23px!important;min-height:0!important;margin:0!important;padding:0 10px!important;
  display:flex!important;align-items:center!important;justify-content:flex-start!important;text-align:left!important;
  font-size:12px!important;line-height:1!important;font-weight:400!important;color:#222!important;white-space:nowrap;overflow:hidden;text-transform:none;
@@ -19,7 +19,7 @@
 .anaSeg.blseg,#thVi .viTabs{margin:8px 0!important}
 .anapop .anaBar #aLang>button:first-child{--bl:var(--dv) left top/1px 100% no-repeat}
 /* Chip "Masse" (Viereck): gewaehlt = Lime statt Gelb */
-#thVi .viChip{height:23px;box-sizing:border-box;padding:0 10px!important;border:0!important;font-size:12px!important;font-weight:400;color:#222!important;background:var(--box),#f2f2f2!important}
+#thVi .viChip{height:23px;box-sizing:border-box;padding:0 10px!important;border:0!important;font-size:12px!important;font-weight:400;color:#222!important;background:var(--box),#f4f4f2!important}
 #thVi .viChip[aria-pressed="true"]{background:var(--box),#cdff3e!important;font-weight:700}
 /* Selbsttest-Schalter: an = Lime + fett */
 #qz[aria-pressed="true"]{background:#cdff3e!important;font-weight:700}

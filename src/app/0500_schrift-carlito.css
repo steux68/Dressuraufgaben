@@ -3,9 +3,9 @@
 /* Vorschau: Dressuraufgaben im Stil dasein-design / Deutsch-App.
    Weißes Blatt, gestrichelte Leitlinien links/rechts, eckige graue Balken, Lime = aktiv,
    gepunktet = Trennung, gestrichelt = Rahmen, keine Kästen im Kasten, Schrift Carlito. */
-:root{--bg:#ffffff;--surface:#ffffff;--fg:#222222;--muted:#666666;--line:#b8b8b8;--sand:#ebebeb;
+:root{--bg:#fff;--surface:#fff;--fg:#222;--muted:#6e6e6a;--line:#b8b8b8;--sand:#ebebeb;
  --ink:#3a3c37;--dot:#b8b8b8;--grey:#ebebeb;--pale:#f4f4f2;--lime:#cdff3e;--limepale:#cdff3e;--dred:#e30613;
- --theobg:#ffffff;--body:"Carlito",Calibri,"Segoe UI",system-ui,sans-serif;
+ --theobg:#fff;--body:"Carlito",Calibri,"Segoe UI",system-ui,sans-serif;
  --df:repeating-linear-gradient(to right,var(--dot) 0 1px,transparent 1px 3px);
  --dfv:repeating-linear-gradient(to bottom,var(--line) 0 4px,transparent 4px 7px)}
 body{font-family:var(--body)!important;background:#fff!important;font-size:16px}
@@ -22,7 +22,7 @@ button:disabled,#theo button:disabled{opacity:.4}
 /* Startseite: Kacheln als Zeilen, runder grauer Code */
 .tile{border:0!important;background:transparent!important;padding:10px 2px!important;background:var(--df) left bottom/100% 1px no-repeat!important}
 .tile .code,.tile.ready .code,.tile.mat .code,.tile.wis .code{border-radius:50%!important;width:46px;height:46px;min-width:0;padding:0;display:grid;place-items:center;
- background:#bdbdbd!important;color:var(--fg)!important;box-shadow:inset 0 0 0 1px var(--ink);font-size:1rem}
+ background:#b8b8b8!important;color:var(--fg)!important;box-shadow:inset 0 0 0 1px var(--ink);font-size:1rem}
 .tile.ready .code{background:var(--limepale)!important}
 .tile .st,.tile .st.ready,.tile .st.theo{background:var(--grey)!important;color:var(--fg)!important;font-weight:700}
 /* Modus-Leiste: eckige graue Balken, aktiv in den vereinbarten Farben */
@@ -70,8 +70,8 @@ button:disabled,#theo button:disabled{opacity:.4}
 /* Halbbalken-Menü unten */
 .dnav{flex:none;display:grid;grid-template-columns:1fr 1fr;margin-top:2px}
 .dnav button{height:24px;min-height:0;display:flex;align-items:center;gap:4px;padding:0 10px!important;font-size:12px;font-weight:700;color:#222;text-align:left;white-space:nowrap;overflow:hidden;
- background:repeating-linear-gradient(to right,#b8b8b8 0 1px,transparent 1px 3px) left top/100% 1px no-repeat,repeating-linear-gradient(to right,#b8b8b8 0 1px,transparent 1px 3px) left bottom/100% 1px no-repeat,#f2f2f2!important;transition:background-color .15s}
-.dnav button:nth-child(odd){background:repeating-linear-gradient(to right,#b8b8b8 0 1px,transparent 1px 3px) left top/100% 1px no-repeat,repeating-linear-gradient(to right,#b8b8b8 0 1px,transparent 1px 3px) left bottom/100% 1px no-repeat,repeating-linear-gradient(to bottom,#b8b8b8 0 1px,transparent 1px 3px) right top/1px 100% no-repeat,#f2f2f2!important}
+ background:repeating-linear-gradient(to right,#b8b8b8 0 1px,transparent 1px 3px) left top/100% 1px no-repeat,repeating-linear-gradient(to right,#b8b8b8 0 1px,transparent 1px 3px) left bottom/100% 1px no-repeat,#f4f4f2!important;transition:background-color .15s}
+.dnav button:nth-child(odd){background:repeating-linear-gradient(to right,#b8b8b8 0 1px,transparent 1px 3px) left top/100% 1px no-repeat,repeating-linear-gradient(to right,#b8b8b8 0 1px,transparent 1px 3px) left bottom/100% 1px no-repeat,repeating-linear-gradient(to bottom,#b8b8b8 0 1px,transparent 1px 3px) right top/1px 100% no-repeat,#f4f4f2!important}
 .dnav button:nth-child(n+3){margin-top:-1px}
 .dnav button small{font-size:10px;font-weight:400;color:#555}
 .dnav button.on{background-color:#cdff3e!important}

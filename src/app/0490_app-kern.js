@@ -117,7 +117,7 @@ if(DL){const fname=m.nm.replace(/ · /g,' – ')+'.pdf';try{await DL.save({filen
 else{const a=document.createElement('a');a.href='pdf/'+m.file+'?v=zzz25';a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();matNote('PDF geöffnet – über Teilen/Drucken speichern.')}}
 catch(e){matNote('Die Datei konnte nicht geladen werden.')}}
 function renderMat(){const box=$('matlist');box.innerHTML='';MATS.filter(m=>m.code==='QR').forEach(m=>{const b=document.createElement('button');b.className='tile pdf';
-b.innerHTML='<span class="code"></span><span><div class="nm"></div><div class="ds"></div></span><span class="pdfsym" aria-label="PDF"><svg viewBox="58 0 342 428" width="21" height="26" aria-hidden="true" focusable="false"><g fill="none" stroke="#4d4d4d" stroke-width="22" stroke-linejoin="round"><path d="M140 11H298L381 94V356Q381 384 353 384H140Q112 384 112 356V39Q112 11 140 11Z"/><path d="M298 11V70Q298 94 322 94H381"/></g><rect x="68" y="80" width="202" height="84" fill="#e2401c"/><text x="169" y="148" fill="#fff" font-family="inherit" font-weight="700" font-size="74" text-anchor="middle" letter-spacing="2">PDF</text><path d="M251 236H325V331H358L288 422L218 331H251Z" fill="#e2401c"/></svg></span>';
+b.innerHTML='<span class="code"></span><span><div class="nm"></div><div class="ds"></div></span><span class="pdfsym" aria-label="PDF"><svg viewBox="58 0 342 428" width="21" height="26" aria-hidden="true" focusable="false"><g fill="none" stroke="#3a3c37" stroke-width="22" stroke-linejoin="round"><path d="M140 11H298L381 94V356Q381 384 353 384H140Q112 384 112 356V39Q112 11 140 11Z"/><path d="M298 11V70Q298 94 322 94H381"/></g><rect x="68" y="80" width="202" height="84" fill="#e2401c"/><text x="169" y="148" fill="#fff" font-family="inherit" font-weight="700" font-size="74" text-anchor="middle" letter-spacing="2">PDF</text><path d="M251 236H325V331H358L288 422L218 331H251Z" fill="#e2401c"/></svg></span>';
 b.querySelector('.code').textContent=m.code;b.querySelector('.nm').textContent=m.nm;b.querySelector('.ds').textContent=m.ds;b.onclick=()=>getPdf(m);box.appendChild(b)})}
 function openMat(){show('mat');matNote('');renderMat()}
 $('backBtn').onclick=home;
@@ -720,7 +720,7 @@ const HLS={FF:'beide belastet',FH:'links belastet, rechts weniger',HH:'beide wen
 const HLL={DD:'beide treibend',DH:'links treibt, rechts verwahrt',HD:'links verwahrt, rechts treibt',HH:'beide verwahrend',XX:'beide nicht treibend'};
 const HLG=['Alle','Gangarten','Galopp','Parade & Rückwärts','Seitwärts & Wenden','Zügel'];
 const HLK=[['hT','Annehmende Zügelhilfe'],['hN','Nachgebende Zügelhilfe'],['sF','Belastende Gewichtshilfe'],['sH','Weniger belastend'],['sO','Entlastende Gewichtshilfe'],['lD','Treibender Schenkel'],['lH','Verwahrender Schenkel'],['lX','Nicht treibender Schenkel']];
-const HLC='#1b1b1b',HLW='#fff';let hlU=0;const hls={m:'l',f:'Alle',i:0};
+const HLC='#1a1a1a',HLW='#fff';let hlU=0;const hls={m:'l',f:'Alle',i:0};
 function hlHand(x,y,mir,type){
  const pts='-26,18 -18,-16 24,-16 26,18';let o='<g transform="translate('+x+','+y+') scale('+mir+',1)">';
  if(type==='T')o+='<polygon points="'+pts+'" fill="'+HLC+'"/><circle cx="-3" cy="-1" r="4" fill="'+HLW+'"/><circle cx="9" cy="-1" r="4" fill="'+HLW+'"/>';
@@ -869,7 +869,7 @@ function quotes(){
  G.forEach(z=>{
   if(z.sec){const h=document.createElement('p');h.className='wsec';h.textContent=z.sec;box.appendChild(h);k=0;return;}
   if(z.more&&z.more.length){const a=document.createElement('div');a.className='zq grp'+(k++%2?' alt':'');
-   const p=document.createElement('span');p.className='pic';p.setAttribute('aria-hidden','true');p.textContent=z.i;if(z.i==='“'){p.innerHTML='<svg width="26" height="22" viewBox="0 0 26 22" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 3c-4 1-6 4-6 7h5v12zm14 0V12c0-7 4-11 11-12l1 3c-4 1-6 4-6 7h5v12z" fill="#8a8a85"/></svg>';p.classList.add('qm');}zPort(p,z.who);
+   const p=document.createElement('span');p.className='pic';p.setAttribute('aria-hidden','true');p.textContent=z.i;if(z.i==='“'){p.innerHTML='<svg width="26" height="22" viewBox="0 0 26 22" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 3c-4 1-6 4-6 7h5v12zm14 0V12c0-7 4-11 11-12l1 3c-4 1-6 4-6 7h5v12z" fill="#9a9a96"/></svg>';p.classList.add('qm');}zPort(p,z.who);
    const b=document.createElement('span');const w=document.createElement('b');w.textContent=z.who;b.appendChild(w);
    [z].concat(z.more).forEach((m,i)=>{const d=document.createElement('span');d.className='zqq'+(i?' sep':'');
     const sm=document.createElement('small');sm.textContent=m.when;const q=document.createElement('q');q.textContent=m.q;d.append(sm,q);
@@ -878,7 +878,7 @@ function quotes(){
     const go=document.createElement('a');go.className='go';go.href=m.u;go.target='_blank';go.rel='noopener';go.textContent='Quelle ↗';d.appendChild(go);b.appendChild(d);});
    a.append(p,b);box.appendChild(a);return;}
   const a=document.createElement('a');a.className='zq'+(k++%2?' alt':'');a.href=z.u;a.target='_blank';a.rel='noopener';
-  const p=document.createElement('span');p.className='pic';p.setAttribute('aria-hidden','true');p.textContent=z.i;if(z.i==='“'){p.innerHTML='<svg width="26" height="22" viewBox="0 0 26 22" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 3c-4 1-6 4-6 7h5v12zm14 0V12c0-7 4-11 11-12l1 3c-4 1-6 4-6 7h5v12z" fill="#8a8a85"/></svg>';p.classList.add('qm');}zPort(p,z.who);
+  const p=document.createElement('span');p.className='pic';p.setAttribute('aria-hidden','true');p.textContent=z.i;if(z.i==='“'){p.innerHTML='<svg width="26" height="22" viewBox="0 0 26 22" aria-hidden="true"><path d="M0 22V12C0 5 4 1 11 0l1 3c-4 1-6 4-6 7h5v12zm14 0V12c0-7 4-11 11-12l1 3c-4 1-6 4-6 7h5v12z" fill="#9a9a96"/></svg>';p.classList.add('qm');}zPort(p,z.who);
   const b=document.createElement('span');
   const w=document.createElement('b');w.textContent=z.who;
   const s=document.createElement('small');s.textContent=z.when;

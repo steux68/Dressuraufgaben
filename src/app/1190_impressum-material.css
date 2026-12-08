@@ -1,7 +1,7 @@
 /* Impressum-Kapitel am Ende von Material */
 html #impH{margin-top:44px!important}
 .impM>.ih:first-child{margin-top:8px}
-.impM{font-size:14px;line-height:1.45;color:#444}
+.impM{font-size:14px;line-height:1.45;color:#3a3c37}
 .impM .ih{font-size:16px;font-weight:700;color:#1a1a1a;margin:18px 0 6px;text-transform:none;letter-spacing:0}
 .impM p,.impM .small{font-size:14px!important;margin:0 0 8px}
 .impM a{color:#1a5fd0;word-break:break-word}
@@ -9,7 +9,7 @@ html #impH{margin-top:44px!important}
 .impK{display:inline-flex;align-items:center;justify-content:center;flex:none}
 .impK img{height:30px;width:auto;max-width:none}
 .impM>.utl{margin:8px 0 6px}
-.impM .utl button{background:#f4f4f2;border-color:#bbb}
+.impM .utl button{background:#f4f4f2;border-color:#b8b8b8}
 /* Impressum = eigener letzter Abschnitt */
 #p-m{margin-bottom:12px!important}
 #p-i{background:#f4f4f2;padding:0 10px 40px;margin:0}
@@ -19,5 +19,5 @@ html #p-i #impH{margin-top:14px!important}
 #p-i .impTop{background:#fff;margin:0 -10px;padding:6px 10px 14px}
 #p-i .impTop .ucr{margin-top:14px}
 #p-i .impTop .utl{margin:12px 0 4px}
-#p-i .impTop .small{font-size:14px;color:#444;margin:0}
+#p-i .impTop .small{font-size:14px;color:#3a3c37;margin:0}
 html #p-i #impH{margin-top:18px!important}
