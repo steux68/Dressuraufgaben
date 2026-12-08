@@ -98,7 +98,7 @@ const ZL_B=[
   else{const w=[...box.querySelectorAll('.wsec')].find(x=>/Kleine Geschichte/.test(x.textContent));if(!w)return false;w.textContent=HEAD;w.after(c);const l=$('thHl');if(l)l.style.display='none';}
   mkPop();bind(c);return true;}
  if(!insert()){let n=0;const iv=setInterval(()=>{if(insert()||++n>40)clearInterval(iv);},250);}
-})(ZL_A,[[-4000, -500, "Vorzeit", "#ececea", "#6b6b66"], [-500, 500, "Antike", "#e3efb4", "#6f8a1a"], [500, 1500, "Mittelalter", "#f5efcf", "#9a7d0a"], [1500, 1800, "Barock", "#f4dcd8", "#a3241c"], [1800, 2100, "Neuzeit", "#d3def0", "#1d4f9e"]],"Zeitleiste: Reitkunst und Dressur","A","za");
+})(ZL_A,[[-4000, -500, "Vorzeit", "#ebebeb", "#6e6e6a"], [-500, 500, "Antike", "#e3efb4", "#6f8a1a"], [500, 1500, "Mittelalter", "#f5efcf", "#9a7d0a"], [1500, 1800, "Barock", "#f4dcd8", "#a3241c"], [1800, 2100, "Neuzeit", "#d3def0", "#1d4f9e"]],"Zeitleiste: Reitkunst und Dressur","A","za");
 (function(ZL,ERAS,HEAD,MODE,PRE){ const $=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
  const reduceM=matchMedia('(prefers-reduced-motion: reduce)').matches;
  const eraOf=y=>ERAS.find(e=>y>=e[0]&&y<e[1])||ERAS[4],tlCol=e=>e.h?"#3a3c37":eraOf(e.y)[4];
@@ -159,4 +159,4 @@ const ZL_B=[
   else{const w=[...box.querySelectorAll('.wsec')].find(x=>/Kleine Geschichte/.test(x.textContent));if(!w)return false;w.textContent=HEAD;w.after(c);const l=$('thHl');if(l)l.style.display='none';}
   mkPop();bind(c);return true;}
  if(!insert()){let n=0;const iv=setInterval(()=>{if(insert()||++n>40)clearInterval(iv);},250);}
-})(ZL_B,[[-1000000000, -9500, "Urzeit", "#ececea", "#6b6b66"], [-9500, -500, "Vorzeit", "#e3efb4", "#6f8a1a"], [-500, 500, "Antike", "#f5efcf", "#9a7d0a"], [500, 1800, "Neuzeit", "#f4dcd8", "#a3241c"], [1800, 2100, "Heute", "#d3def0", "#1d4f9e"]],"Zeitleiste: Das Pferd","B","zb");
+})(ZL_B,[[-1000000000, -9500, "Urzeit", "#ebebeb", "#6e6e6a"], [-9500, -500, "Vorzeit", "#e3efb4", "#6f8a1a"], [-500, 500, "Antike", "#f5efcf", "#9a7d0a"], [500, 1800, "Neuzeit", "#f4dcd8", "#a3241c"], [1800, 2100, "Heute", "#d3def0", "#1d4f9e"]],"Zeitleiste: Das Pferd","B","zb");

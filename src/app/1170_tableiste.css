@@ -4,25 +4,25 @@
 #hscroll>section.hsec{scroll-margin-top:0!important}
 body.tabs #hscroll,body.tabs #gal{padding-bottom:84px!important;scroll-snap-type:none!important}
 .tabA{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(100%,484px);height:64px;z-index:60;box-sizing:content-box;
- background:#fbfbf8;border-top:1px dashed #b9bab5;display:grid;grid-template-columns:repeat(5,1fr);gap:4px;padding:6px 8px env(safe-area-inset-bottom,0px)}
+ background:#fbfbf8;border-top:1px dashed #b8b8b8;display:grid;grid-template-columns:repeat(5,1fr);gap:4px;padding:6px 8px env(safe-area-inset-bottom,0px)}
 .tabA[hidden]{display:none}
 .tabA button{all:unset;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;margin-bottom:6px;
  font:500 12px/1 Carlito,Lato,sans-serif;color:#3a3c37;border-radius:10px;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .tabA button:focus-visible{outline:2px solid #1a1a1a;outline-offset:-2px}
-.tabA svg{width:22px;height:22px;fill:none;stroke:#2a2b27;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.tabA svg .f{fill:#2a2b27;stroke:none}
+.tabA svg{width:22px;height:22px;fill:none;stroke:#1a1a1a;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.tabA svg .f{fill:#1a1a1a;stroke:none}
 /* Farben der früheren Balken: Aufgaben, Wissen, Geschichte, Zitate, Material. Aktiv = dunklerer Ton + Strich oben */
 .tabA button{position:relative;border-radius:0;margin-bottom:6px;border:1px solid rgba(0,0,0,.08)}
 .tabA button[data-k=a]{--c:#cfe2f9;--d:#9fc3ee}.tabA button[data-k=w]{--c:#f2e2b0;--d:#f0d54f}
 .tabA button[data-k=g]{--c:#8db5e8;--d:#5f94d8}.tabA button[data-k=z]{--c:#f2c14e;--d:#e0a622}
-.tabA button[data-k=m]{--c:#fff;--d:#d4d4d0;border-color:#d4d4d0}
+.tabA button[data-k=m]{--c:#fff;--d:#d6d6d2;border-color:#d6d6d2}
 /* etwas heller & durchscheinender (Steuart 29.11.) */
 .tabA button{background:var(--c);background:color-mix(in srgb,var(--c) 72%,#fff)}
-.tabA button[aria-current=page]{background:var(--d);background:color-mix(in srgb,var(--d) 80%,#fff);font-weight:700;color:#111}
+.tabA button[aria-current=page]{background:var(--d);background:color-mix(in srgb,var(--d) 80%,#fff);font-weight:700;color:#1a1a1a}
 .tabA button[aria-current=page]::before{content:"";position:absolute;left:0;right:0;top:-1px;height:3px;background:#1a1a1a}
 .secH{font-size:24px;line-height:1.2;font-weight:700;margin:14px 0 8px;color:#1a1a1a;letter-spacing:.04em;text-transform:uppercase}
-.weiter{margin:4px 0 14px;padding:12px 14px;background:#fff;border:1px solid #d9dad5;display:flex;align-items:center;gap:12px;cursor:pointer}
-.weiter small{display:block;font-size:14px;color:#666}.weiter b{display:block;font-size:16px;margin:2px 0}
+.weiter{margin:4px 0 14px;padding:12px 14px;background:#fff;border:1px solid #d6d6d2;display:flex;align-items:center;gap:12px;cursor:pointer}
+.weiter small{display:block;font-size:14px;color:#6e6e6a}.weiter b{display:block;font-size:16px;margin:2px 0}
 .weiter .go{margin-left:auto;flex:none;font-size:14px;font-weight:700;background:#1a1a1a;color:#fff;padding:0 14px;min-height:44px;display:flex;align-items:center}
 body.tabs footer.copy.ch{margin-bottom:70px}
 /* Titelseite füllt den Bildschirm: der Titel „Dressuraufgaben" erscheint erst beim Scrollen */
@@ -52,7 +52,7 @@ html #p-m .lk .lkw{height:auto!important;min-height:56px}
 html #p-m .lk .lkw,html #p-m .lk .lkn,html #p-m .lk .lkd{min-width:0;max-width:100%;overflow-wrap:anywhere;hyphens:auto}
 html #p-m .lk .lkw b,html #p-m .lk .lkw small{overflow-wrap:anywhere;hyphens:auto}
 /* Seitentitel: Oberkante auf Höhe der Markierung im Rahmen, gepunktete Linie darunter im selben Abstand */
-html .secH{color:#444!important;font-size:20px!important;line-height:1!important;margin:-6px 0 6px!important;padding-bottom:7px;border-bottom:1.5px dotted #b8b8b8}
+html .secH{color:#3a3c37!important;font-size:20px!important;line-height:1!important;margin:-6px 0 6px!important;padding-bottom:7px;border-bottom:1.5px dotted #b8b8b8}
 html .secH+*{margin-top:0!important}
 /* Tab-Leiste ohne Linie oben; Knöpfe genau so breit wie der Raum zwischen den gestrichelten Rahmenlinien */
 html .tabA{border-top:0!important;width:calc(min(100%,484px) - 14px)!important;padding-left:7px!important;padding-right:7px!important}

@@ -10,7 +10,7 @@ body h1:first-of-type{box-sizing:border-box!important;height:32px!important;min-
 <script id="kapitel-sub-js">document.addEventListener('DOMContentLoaded',function(){var a=document.querySelector('a.zurueck'),h=document.querySelector('h1');if(a&&h&&a.parentNode!==h){a.setAttribute('aria-label','Zurück zu Pferdewissen');h.insertBefore(a,h.firstChild);}});</script>
 <style id="tap44">/* 29.11. Audit P7: Tipp-Flächen ≥ 44 px, Aussehen gleich */.hitx{z-index:1}a.go{position:relative}a.go::after{content:"";position:absolute;inset:-12px -6px}html .hitx::after{height:44px!important}html .opt{min-height:44px!important}html .viIn,html #q{min-height:44px!important;box-sizing:border-box}.vl .vhit{fill:transparent!important;stroke:none!important;pointer-events:all}.rnd{position:relative}
 .rnd::after{content:"";position:absolute;left:50%;top:50%;width:44px;height:44px;transform:translate(-50%,-50%)}.rnd::before{content:"";position:absolute;inset:-8px}</style></head><body><style>
-:root{--red:#e30613;--lime:#cdff3e;--line:#b8b8b8;--grey:#f2f2f2;--ink:#1a1a1a}
+:root{--red:#e30613;--lime:#cdff3e;--line:#b8b8b8;--grey:#f4f4f2;--ink:#1a1a1a}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:"Carlito",Calibri,system-ui,sans-serif;color:var(--ink);background:#fff;max-width:520px;margin:0 auto;padding:12px}
 .dot{height:1px;background:repeating-linear-gradient(to right,var(--line) 0 1px,transparent 1px 3px)}
@@ -21,15 +21,15 @@ h1{font-size:13px;letter-spacing:.08em;color:var(--red);font-weight:700;text-tra
 .sub{display:flex;gap:2px;margin:2px 0 4px}
 .sub button{flex:1;height:32px;font-size:13px;border:0;background:var(--grey);font:400 12px inherit;font-family:inherit;cursor:pointer}
 .sub button.on{background:var(--lime);font-weight:700;box-shadow:inset 0 -2px 0 var(--ink)}
-.card{position:relative;margin-top:4px;background:#fafafa}
+.card{position:relative;margin-top:4px;background:#f4f4f2}
 svg{display:block;width:100%;height:auto;max-height:372px}
 .beat{display:flex;margin-top:4px;gap:2px}
 .beat div{flex:1;height:34px;background:var(--grey);display:flex;align-items:center;justify-content:center;font-size:12px;text-align:center;line-height:1.1;transition:background .08s}
 .beat div.on{background:var(--ink);color:#fff;font-weight:700}
-.beat div.air{font-style:italic;color:#777}
+.beat div.air{font-style:italic;color:#6e6e6a}
 .beat div.air.on{background:#fff;color:var(--ink);outline:1px solid var(--ink);outline-offset:-1px}
 .ctl{display:flex;align-items:center;justify-content:space-between;margin-top:4px}
-.rnd{position:relative;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.6);border:1px solid #d8d8d8;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:14px;padding:0}
+.rnd{position:relative;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.6);border:1px solid #d6d6d2;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:14px;padding:0}
 .speed{display:flex;gap:2px}
 .speed button{height:32px;padding:0 10px;border:0;background:var(--grey);font-family:inherit;font-size:12px;cursor:pointer}
 .speed button.on{background:var(--lime);font-weight:700}
@@ -37,9 +37,9 @@ svg{display:block;width:100%;height:auto;max-height:372px}
 .rows{margin-top:8px}
 .row{display:grid;grid-template-columns:96px 1fr;gap:8px;padding:8px 0;font-size:14px;line-height:1.35}
 .row b{color:var(--red);font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding-top:2px}
-.legend{font-size:11px;color:#666;margin-top:6px;display:flex;gap:14px;align-items:center}
+.legend{font-size:11px;color:#6e6e6a;margin-top:6px;display:flex;gap:14px;align-items:center}
 .legend i{display:inline-block;width:11px;height:11px;border-radius:50%;vertical-align:-1px;margin-right:4px}
-.note{font-size:11px;color:#888;margin-top:14px}
+.note{font-size:11px;color:#9a9a96;margin-top:14px}
 #trk{transition:transform .25s linear}
 #trk g{transition:opacity .3s}
 </style>
@@ -63,20 +63,20 @@ svg{display:block;width:100%;height:auto;max-height:372px}
 <svg viewBox="0 0 320 372" id="svg" aria-label="Pferd von oben, Fußfolge">
   <!-- realistic horse from above, head at top (photo cut-out) -->
   <image href="img/pferd_oben_voll.png" x="121.2" y="22" width="77.6" height="342" opacity=".95"/>
-  <text x="160" y="12" text-anchor="middle" font-size="9" fill="#999" letter-spacing="1">KOPF</text>
+  <text x="160" y="12" text-anchor="middle" font-size="9" fill="#9a9a96" letter-spacing="1">KOPF</text>
   <g id="hooves"></g>
   <!-- 30.11. Spur: jeder Auftritt hinterlässt einen Punkt, die Spur läuft nach oben -->
   <clipPath id="trkc"><rect x="226" y="20" width="94" height="352"/></clipPath>
-  <text x="272" y="12" text-anchor="middle" font-size="9" fill="#999" letter-spacing="1">SPUR</text>
-  <line x1="254" y1="22" x2="254" y2="368" stroke="#e2e2e2" stroke-width="1" stroke-dasharray="1 3"/>
-  <line x1="290" y1="22" x2="290" y2="368" stroke="#e2e2e2" stroke-width="1" stroke-dasharray="1 3"/>
+  <text x="272" y="12" text-anchor="middle" font-size="9" fill="#9a9a96" letter-spacing="1">SPUR</text>
+  <line x1="254" y1="22" x2="254" y2="368" stroke="#e4e4e0" stroke-width="1" stroke-dasharray="1 3"/>
+  <line x1="290" y1="22" x2="290" y2="368" stroke="#e4e4e0" stroke-width="1" stroke-dasharray="1 3"/>
   <g clip-path="url(#trkc)"><g id="trk"></g></g>
 </svg>
 <div class="say" id="say">&nbsp;</div>
 </div>
 
 <div class="beat" id="beat"></div>
-<div class="legend"><span><i style="background:#1a1a1a"></i>fußt auf</span><span><i style="border:1px solid #1a1a1a"></i>in der Luft</span><span style="margin-left:auto">Spur: <i style="background:#1a1a1a;margin-left:4px"></i>vorn <i style="background:#9a9a9a;margin-left:6px"></i>hinten</span></div>
+<div class="legend"><span><i style="background:#1a1a1a"></i>fußt auf</span><span><i style="border:1px solid #1a1a1a"></i>in der Luft</span><span style="margin-left:auto">Spur: <i style="background:#1a1a1a;margin-left:4px"></i>vorn <i style="background:#9a9a96;margin-left:6px"></i>hinten</span></div>
 
 <div class="ctl">
   <button class="rnd" id="play" aria-label="Pause">❚❚</button>
@@ -123,7 +123,7 @@ function track(down){
   [...tg.children].forEach(c=>{const a=tn-+c.dataset.n;if(a>AGE)c.remove();else c.style.opacity=Math.max(0,1-a/AGE).toFixed(2)});
   const y=-tn*STEP;let h='';
   down.forEach(k=>{const x=k[1]==='L'?254:290,v=k[0]==='V',dx=v?0:(k[1]==='L'?-6:6);
-    h+=`<ellipse cx="${x+dx}" cy="${y+(v?0:5)}" rx="5" ry="6.5" fill="${v?'#1a1a1a':'#9a9a9a'}"/>`});
+    h+=`<ellipse cx="${x+dx}" cy="${y+(v?0:5)}" rx="5" ry="6.5" fill="${v?'#1a1a1a':'#9a9a96'}"/>`});
   if(h)tg.insertAdjacentHTML('beforeend',`<g data-n="${tn}">${h}</g>`);
   tg.setAttribute('transform',`translate(0 ${60+tn*STEP})`);
 }

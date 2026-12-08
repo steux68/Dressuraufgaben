@@ -25,13 +25,13 @@ function arena(onTap,noM){
  const s=document.createElementNS(NS,'svg');s.setAttribute('viewBox','0 -6 250 358');s.setAttribute('class','viSvg');s.setAttribute('role','img');s.setAttribute('aria-label','Dressurviereck 20 mal 40 Meter von oben');
  const MY=(Y0+Y1)/2;
  let h='<g class="viGit">';for(let x=X0+30;x<X1;x+=30)h+='<line x1="'+x+'" y1="'+Y0+'" x2="'+x+'" y2="'+Y1+'"/>';for(let y=Y0+30;y<Y1;y+=30)if(y!==MY)h+='<line x1="'+X0+'" y1="'+y+'" x2="'+X1+'" y2="'+y+'"/>';h+='</g>'+
- '<rect x="'+X0+'" y="'+Y0+'" width="'+(X1-X0)+'" height="'+(Y1-Y0)+'" fill="none" stroke="#6f746d" stroke-width="2.6"/>'+
- '<line x1="'+CX+'" y1="'+Y0+'" x2="'+CX+'" y2="'+Y1+'" stroke="#a5a5a5" stroke-width="1.6" stroke-dasharray="1.5 4" stroke-linecap="round"/>'+
- '<line x1="'+X0+'" y1="'+MY+'" x2="'+X1+'" y2="'+MY+'" stroke="#a5a5a5" stroke-width="1.6" stroke-dasharray="1.5 4" stroke-linecap="round"/>';
+ '<rect x="'+X0+'" y="'+Y0+'" width="'+(X1-X0)+'" height="'+(Y1-Y0)+'" fill="none" stroke="#6e6e6a" stroke-width="2.6"/>'+
+ '<line x1="'+CX+'" y1="'+Y0+'" x2="'+CX+'" y2="'+Y1+'" stroke="#9a9a96" stroke-width="1.6" stroke-dasharray="1.5 4" stroke-linecap="round"/>'+
+ '<line x1="'+X0+'" y1="'+MY+'" x2="'+X1+'" y2="'+MY+'" stroke="#9a9a96" stroke-width="1.6" stroke-dasharray="1.5 4" stroke-linecap="round"/>';
  L.forEach(l=>{if(l[0]==='X')return;const x=l[1],y=l[2];let t;
   if(x<X0)t=[X0-9,y,X0,y];else if(x>X1)t=[X1,y,X1+9,y];else if(y>Y1)t=[x,Y1,x,Y1+9];else t=[x,Y0-9,x,Y0];
-  h+='<line x1="'+t[0]+'" y1="'+t[1]+'" x2="'+t[2]+'" y2="'+t[3]+'" stroke="#6f746d" stroke-width="2.6"/>'});
- [Y0+60,Y1-60].forEach(y=>[X0,X1].forEach(x=>{h+='<circle cx="'+x+'" cy="'+y+'" r="3.3" fill="#111"/>'}));
+  h+='<line x1="'+t[0]+'" y1="'+t[1]+'" x2="'+t[2]+'" y2="'+t[3]+'" stroke="#6e6e6a" stroke-width="2.6"/>'});
+ [Y0+60,Y1-60].forEach(y=>[X0,X1].forEach(x=>{h+='<circle cx="'+x+'" cy="'+y+'" r="3.3" fill="#1a1a1a"/>'}));
  if(masse&&!noM){
   const dl=22,dr=X1+30,dt=X1+54,dy=Y1+36;
   const tk=(x,y)=>'<line x1="'+(x-4)+'" y1="'+y+'" x2="'+(x+4)+'" y2="'+y+'"/>';

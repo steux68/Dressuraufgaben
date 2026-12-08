@@ -2,7 +2,7 @@
 #tiles .tile.ready.hasl .code{width:30px!important;height:30px!important;min-width:30px!important;font-size:14px!important;padding:0!important;line-height:1!important}
 #tiles .tile.lkrow .code{width:26px!important;height:26px!important;min-width:26px!important;font-size:12px!important}
 /* /kreise2-css */
-#thHi .hiQq{margin:10px 0 8px;padding:0 4px;font-weight:700;font-size:16px;color:#111;line-height:1.3}
+#thHi .hiQq{margin:10px 0 8px;padding:0 4px;font-weight:700;font-size:16px;color:#1a1a1a;line-height:1.3}
 #thHi .hiQf{display:flex;justify-content:center;margin:4px 0 10px}#thHi .hiQg svg{width:96px;height:77px}
 #thHi .hiQo{display:flex;flex-direction:column;gap:6px}#thHi .hiQo.row{flex-direction:row}
 #thHi .hiQb{text-align:left;padding:10px 12px;font-size:16px;line-height:1.35;color:#222;background:#fff;border:0;border-radius:0;outline:1px dotted #9a9a96;outline-offset:-1px;min-height:44px}

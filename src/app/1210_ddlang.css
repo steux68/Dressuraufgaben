@@ -1,12 +1,12 @@
 /* DE | EN genau wie in der dasein-design-App (4.12.2026). Englisch folgt später. */
 header.head{position:relative}
 #ddlang{display:flex;align-items:center;font:12px/1 Carlito,Calibri,sans-serif;letter-spacing:.06em;z-index:60;position:absolute;top:calc(env(safe-area-inset-top,0px) + 4px);right:13px}
-#ddlang button{background:none;border:0;padding:3px 5px;margin:0;font:inherit;font-size:12px!important;min-width:0!important;min-height:0!important;color:#757571;cursor:pointer;position:relative}
+#ddlang button{background:none;border:0;padding:3px 5px;margin:0;font:inherit;font-size:12px!important;min-width:0!important;min-height:0!important;color:#6e6e6a;cursor:pointer;position:relative}
 #ddlang button.on{color:#e30613;font-weight:700}
 #ddlang i{width:1px;height:10px;background:#b8b8b8}
 #ddlang button::after{content:"";position:absolute;top:-1px;bottom:-5px;left:-6px;right:-3px}
 #ddlang button[data-l="en"]::after{left:-3px;right:-6px}
-.enT{position:fixed;z-index:9999;background:#333;color:#fff;font:600 13px/1.2 Carlito,Calibri,sans-serif;padding:7px 11px;border-radius:6px;opacity:0;transform:translateY(-4px);transition:opacity .2s,transform .2s;pointer-events:none;white-space:nowrap}
+.enT{position:fixed;z-index:9999;background:#3a3c37;color:#fff;font:600 13px/1.2 Carlito,Calibri,sans-serif;padding:7px 11px;border-radius:6px;opacity:0;transform:translateY(-4px);transition:opacity .2s,transform .2s;pointer-events:none;white-space:nowrap}
 .enT.on{opacity:1;transform:none}
 /* Titelleiste, gleich in allen drei Apps (4.12.2026, Variante B): Schalter etwas tiefer, mehr Abstand zu DE | EN. */
 #wsw{translate:0 7px}

@@ -71,7 +71,7 @@
   for(let k=ghosts.length-1;k>=0;k--){const g=ghosts[k];g.pos+=SPEED*dt;
    if(g.pos>g.tot+TAIL+HEAD){ghosts.splice(k,1);continue;}
    trail(g.f,g.tot,Math.min(g.pos,g.tot+HEAD));}
-  ctx.strokeStyle='#d6d6d1';part(cur,0,cur.L,.95,w*1.5);
+  ctx.strokeStyle='#d6d6d2';part(cur,0,cur.L,.95,w*1.5);
   tag.style.opacity=1;
   pos+=SPEED*dt;
   ctx.strokeStyle=RED;
