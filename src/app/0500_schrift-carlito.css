@@ -73,6 +73,6 @@ button:disabled,#theo button:disabled{opacity:.4}
  background:repeating-linear-gradient(to right,#b8b8b8 0 1px,transparent 1px 3px) left top/100% 1px no-repeat,repeating-linear-gradient(to right,#b8b8b8 0 1px,transparent 1px 3px) left bottom/100% 1px no-repeat,#f4f4f2!important;transition:background-color .15s}
 .dnav button:nth-child(odd){background:repeating-linear-gradient(to right,#b8b8b8 0 1px,transparent 1px 3px) left top/100% 1px no-repeat,repeating-linear-gradient(to right,#b8b8b8 0 1px,transparent 1px 3px) left bottom/100% 1px no-repeat,repeating-linear-gradient(to bottom,#b8b8b8 0 1px,transparent 1px 3px) right top/1px 100% no-repeat,#f4f4f2!important}
 .dnav button:nth-child(n+3){margin-top:-1px}
-.dnav button small{font-size:10px;font-weight:400;color:#555}
+.dnav button small{font-size:11px;font-weight:400;color:#555}
 .dnav button.on{background-color:#cdff3e!important}
 .dnav button.hit{background-color:#cdff3e!important}

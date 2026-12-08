@@ -76,7 +76,7 @@ body.bv #infoBtn .i{font-size:14px}
 .tl{overflow-x:auto;overflow-y:hidden;touch-action:pan-x pan-y;scrollbar-width:none;overscroll-behavior-x:contain;background:#fff}.tl::-webkit-scrollbar{display:none}
 .tlc{position:relative;height:100%}
 .tlc>i{position:absolute;display:block;font-style:normal}
-.tlera{top:calc(50% - 18px);height:14px;font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;line-height:14px;padding-left:5px;white-space:nowrap;overflow:hidden;box-sizing:border-box}
+.tlera{top:calc(50% - 18px);height:14px;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;line-height:14px;padding-left:5px;white-space:nowrap;overflow:hidden;box-sizing:border-box}
 .tlyr{display:none}
 .tlc .tltk{position:absolute;top:calc(50% - 6px);height:23px;min-width:44px;padding:0 6px;box-sizing:border-box;transform:translateX(-50%);text-align:center;font-size:12px;font-weight:700;line-height:20px;color:#555;white-space:nowrap;z-index:1;background:#f4f4f2;box-shadow:inset 0 -3px 0 var(--ec)}
 .tlc .tltk.h{background:#e4e4e0}.tlc .tltk.on{background:#cdff3e}
@@ -91,9 +91,9 @@ body.bv #infoBtn .i{font-size:14px}
 .tlcd.a1{bottom:calc(50% + 24px + var(--g))}.tlcd.a2{bottom:calc(50% + 24px + var(--g) + var(--x))}.tlcd.b1{top:calc(50% + 24px + var(--g))}.tlcd.b2{top:calc(50% + 24px + var(--g) + var(--x))}
 .tltx{width:var(--tw);display:flex;flex-direction:column;justify-content:center;gap:1px;overflow:hidden}
 
-.tltx small{font-size:10px;font-weight:700;letter-spacing:.06em;color:var(--dred);line-height:1.2}
+.tltx small{font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--dred);line-height:1.2}
 .tltx b{font-size:12px;line-height:1.15;font-weight:700;overflow-wrap:anywhere;hyphens:auto;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.tltx em{font-style:normal;font-size:10px;font-weight:700;letter-spacing:0;text-transform:none;color:#555}
+.tltx em{font-style:normal;font-size:11px;font-weight:700;letter-spacing:0;text-transform:none;color:#555}
 .tlth{position:relative;width:var(--th);height:var(--th);flex:none;background:#f4f4f2;overflow:hidden;display:grid;place-items:center}
 .tlth::after{content:"";position:absolute;inset:0;pointer-events:none;background:var(--df) left top/100% 1px no-repeat,var(--df) left bottom/100% 1px no-repeat,var(--dfv) left top/1px 100% no-repeat,var(--dfv) right top/1px 100% no-repeat}
 .tlth>i{font-style:normal;font-weight:700;font-size:calc(var(--th)*.2);color:#6e6e6a;white-space:nowrap}.tlth.has>i{visibility:hidden}
@@ -387,8 +387,8 @@ a.tile.oeps{padding-left:8px!important;padding-right:8px!important}
 .viPop .tlbody{padding:6px 14px 4px}
 #thVi .viSvg{margin:0 auto;width:min(100%,calc(52vh*.7))}
 #theo #thVi{flex:1 1 auto!important;min-height:0;overflow-y:auto;padding-bottom:14px;overscroll-behavior:contain}
-#thVi .vm{font-size:10px}#thVi .vb{font-weight:700;fill:#3a3c37}#thVi .vd line{stroke:#555;stroke-width:1}
-#thVi .vl text{font-size:10px}#thVi .vl.vx text{font-size:10px}
+#thVi .vm{font-size:11px}#thVi .vb{font-weight:700;fill:#3a3c37}#thVi .vd line{stroke:#555;stroke-width:1}
+#thVi .vl text{font-size:11px}#thVi .vl.vx text{font-size:11px}
 #thVi .viIn{width:100%;box-sizing:border-box;font:inherit;font-size:14px;padding:8px 10px;border:1px solid #3a3c37;background:#fff;color:#222;border-radius:0;margin:2px 0 8px}
 /* viPopCopy */
 .viPop .vl{cursor:pointer;outline:none}
@@ -408,8 +408,8 @@ a.tile.oeps{padding-left:8px!important;padding-right:8px!important}
 .viPop .vl.vx.on circle{stroke:#e30613}
 .viPop .vl.ok circle{stroke-width:2}.viPop .vl.bad circle{stroke-width:2}
 .viPop .vl.dim circle{fill:#f4f4f2;stroke:#c9c9c4}
-.viPop .vm{font-size:10px}.viPop .vb{font-weight:700;fill:#3a3c37}.viPop .vd line{stroke:#555;stroke-width:1}
-.viPop .vl text{font-size:10px}.viPop .vl.vx text{font-size:10px}
+.viPop .vm{font-size:11px}.viPop .vb{font-weight:700;fill:#3a3c37}.viPop .vd line{stroke:#555;stroke-width:1}
+.viPop .vl text{font-size:11px}.viPop .vl.vx text{font-size:11px}
 #thVi .vx2 line{stroke:#b8b8b8;stroke-width:.6;stroke-dasharray:1 2.2}
 #thVi .viLeg{margin:6px 0 4px;font-size:12px;line-height:1.3;color:var(--muted)}
 /* /vier-css */

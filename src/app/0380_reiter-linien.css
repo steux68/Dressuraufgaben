@@ -1,6 +1,6 @@
 /* 28.11.2026 Einheit "Cockpit": graue Kacheln, 2px Abstand, gewaehlt = Lime + schwarze Unterkante, volle Breite */
 html :is(.seg,#theo .sub,#thVi .viTabs,.anaSeg,.anapop .anaBar){gap:2px!important;column-gap:2px!important;row-gap:2px!important}
-html :is(.seg,#theo .sub,#thVi .viTabs,.anaSeg,.anapop .anaBar)>button{flex:1 1 0;min-width:0;height:32px!important;padding:0 10px!important;justify-content:center!important;text-align:center!important;font-size:13px!important;
+html :is(.seg,#theo .sub,#thVi .viTabs,.anaSeg,.anapop .anaBar)>button{flex:1 1 0;min-width:0;height:32px!important;padding:0 10px!important;justify-content:center!important;text-align:center!important;font-size:12px!important;
  background:#ebebeb!important;box-shadow:none!important}
 html :is(.seg,#theo .sub,#thVi .viTabs,.anaSeg,.anapop .anaBar)>button[aria-pressed="true"]{background:#cdff3e!important;font-weight:700!important;box-shadow:inset 0 -2px 0 #1a1a1a!important}
 html #theo .sub>button:last-child:nth-child(3n+1){grid-column:1/-1}
