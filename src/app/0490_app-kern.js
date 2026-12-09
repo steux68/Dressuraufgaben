@@ -586,7 +586,7 @@ const H=[
  ['um 2200 v. Chr.','Die Vorfahren aller heutigen <b>Hauspferde</b> leben in der Steppe an Wolga und Don. In rund 500 Jahren verbreiten sie sich über ganz Asien und Europa, mit Reitern und Streitwagen (Studie in „Nature“, 2021).','https://www.sci.news/paleontology/horse-domestication-western-eurasian-steppes-10191.html'],
  ['um 350 v. Chr.','Der Grieche <b>Xenophon</b> schreibt „Über die Reitkunst“, eines der ältesten erhaltenen Bücher über das Reiten. Vieles darin gilt bis heute.','https://www.gutenberg.org/ebooks/1176'],
  ['Antike','Der junge <b>Alexander der Große</b> zähmt das wilde Pferd <b>Bukephalos</b>: Er merkt, dass es vor seinem eigenen Schatten scheut, und dreht es zur Sonne. So erzählt es Plutarch.','https://www.livius.org/sources/content/plutarch/plutarchs-alexander/alexander-and-bucephalus/'],
- ['um 300 n. Chr.','Frühe <b>Steigbügel</b> in China. Sie geben dem Reiter Halt und kommen im frühen Mittelalter nach Europa.',WKD('Steigbügel')],
+ ['um 300 n. Chr.','Frühe <b>Steigbügel</b> in China. Sie geben dem Reiter Halt und kommen im frühen Mittelalter nach Europa.',WKD('Steigbügel (Reiten)')],
  ['ab 1493','Die Spanier bringen Pferde nach <b>Amerika</b> zurück, wo sie seit Jahrtausenden ausgestorben waren.','https://www.britannica.com/animal/horse/Evolution-of-the-horse'],
  ['1565','Erste Erwähnung der <b>Spanischen Hofreitschule</b> in Wien.','https://www.srs.at/en/about-us/geschichte'],
  ['1580','Erzherzog Karl II. gründet das Gestüt <b>Lipica</b>, die Heimat der Lipizzaner.','https://www.lipica.org/en/history-of-lipica/'],
