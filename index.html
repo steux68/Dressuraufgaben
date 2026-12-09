@@ -1691,7 +1691,7 @@ html .lkhead p{margin:0!important;padding:8px 0 12px!important;background:#f4f4f
 .impM details.bnd>summary::before{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);flex:none;margin:0 2px 0 1px}
 .impM details.bnd[open]>summary::before{transform:rotate(45deg)}
 </style></head><body>
-<meta name="app-version" content="2026-12-08-p3"><script src="common.js?v=2026-12-08-p3"></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
+<meta name="app-version" content="2026-12-09-p4"><script src="common.js?v=2026-12-09-p4"></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
 
 <div class="app">
 <header class="head">
@@ -3435,7 +3435,7 @@ const ZL_B=[
 </script>
 <script id="qslider-js">/* roter Schieber: duenne gepunktete Spur, roter Balken; ziehen oder antippen */
 window.qSlider=function(sc,sl){var th=sl.querySelector("i"),dr=false,tH=0;
- function upd(){var h=sc.clientHeight,t=sc.scrollHeight;if(!h||t<=h+2){sl.style.visibility="hidden";return;}sl.style.visibility="visible";var H=sl.clientHeight;tH=Math.max(28,h/t*H);th.style.height=tH+"px";th.style.top=(sc.scrollTop/(t-h))*(H-tH)+"px";}
+ function upd(){var h=sc.clientHeight,t=sc.scrollHeight;if(!h||t<=h*1.5){sl.style.visibility="hidden";return;}sl.style.visibility="visible";var H=sl.clientHeight;tH=Math.max(28,h/t*H);th.style.height=tH+"px";th.style.top=(sc.scrollTop/(t-h))*(H-tH)+"px";}
  function mv(e){var r=sl.getBoundingClientRect(),H=sl.clientHeight,t=sc.scrollHeight,h=sc.clientHeight,k=(e.clientY-r.top-tH/2)/Math.max(1,H-tH);k=Math.max(0,Math.min(1,k));sc.scrollTop=k*(t-h);}
  sl.addEventListener("pointerdown",function(e){dr=true;try{sl.setPointerCapture(e.pointerId);}catch(x){}mv(e);e.preventDefault();});
  sl.addEventListener("pointermove",function(e){if(dr)mv(e);});
@@ -4484,7 +4484,7 @@ document.getElementById('nx').addEventListener('click',function(){clearTimeout(t
   if(!sc){ind.classList.remove('on');return;}
   const r=sc.getBoundingClientRect(),top=Math.max(r.top,0)+8,bot=Math.min(r.bottom,innerHeight)-(nav.hidden?0:nav.offsetHeight)-8,H=bot-top,
    t=sc.scrollHeight,h=sc.clientHeight;
-  if(H<40||t<=h+4){ind.classList.remove('on');return;}
+  if(H<40||t<=h*1.5){ind.classList.remove('on');return;}
   const th=Math.max(14,Math.min(40,H*h/t)),x=RR?RR.getBoundingClientRect().left-1:innerWidth-9;
   ind.style.height=th+'px';ind.style.left=x+'px';ind.style.top=(top+(sc.scrollTop/(t-h))*(H-th))+'px';ind.classList.add('on');}
  const req=()=>{if(!raf)raf=requestAnimationFrame(upd);};

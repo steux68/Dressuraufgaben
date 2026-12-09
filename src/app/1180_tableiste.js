@@ -77,7 +77,7 @@
   if(!sc){ind.classList.remove('on');return;}
   const r=sc.getBoundingClientRect(),top=Math.max(r.top,0)+8,bot=Math.min(r.bottom,innerHeight)-(nav.hidden?0:nav.offsetHeight)-8,H=bot-top,
    t=sc.scrollHeight,h=sc.clientHeight;
-  if(H<40||t<=h+4){ind.classList.remove('on');return;}
+  if(H<40||t<=h*1.5){ind.classList.remove('on');return;}
   const th=Math.max(14,Math.min(40,H*h/t)),x=RR?RR.getBoundingClientRect().left-1:innerWidth-9;
   ind.style.height=th+'px';ind.style.left=x+'px';ind.style.top=(top+(sc.scrollTop/(t-h))*(H-th))+'px';ind.classList.add('on');}
  const req=()=>{if(!raf)raf=requestAnimationFrame(upd);};
