@@ -11,3 +11,6 @@ html body #game .score.stand{height:23px;grid-auto-rows:32px;align-content:cente
 html body #game .score.stand .stl{letter-spacing:0}
 html body #game .score.stand #gr{width:36px;font-size:12px}
 html body #game .score.stand .stb{padding:8px 4px}}
+
+/* zweizeilige Rückmeldung bleibt 36 px hoch, damit das Viereck beim Antworten nicht springt */
+html body #game .qrow>:first-child{line-height:18px}
