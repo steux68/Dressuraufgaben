@@ -76,4 +76,4 @@ $('#chips').innerHTML=cats.map(c=>'<button data-c="'+c+'"'+(c===cat?' class="on"
 $('#chips').onclick=e=>{const b=e.target.closest('button');if(!b)return;cat=b.dataset.c;[...$('#chips').children].forEach(x=>x.classList.toggle('on',x===b));draw()};
 $('#q').oninput=draw;draw();
 </script>
-<script src="wischen.js"></script>
+<script src="wischen.js"></script><script src="schieber.js"></script>

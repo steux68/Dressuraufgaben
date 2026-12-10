@@ -11,10 +11,10 @@ Aufruf im Repo-Ordner:  python3 src/offline_liste.py
 import json, os, re
 
 SEITEN = ['index.html', 'gangarten.html', 'rassen.html', 'reitsprache.html', 'skala.html', 'theorie.html']
-SHELL = ['./', 'common.js', 'wischen.js', 'manifest.webmanifest', 'favicon.ico', 'icon-192.png', 'icon-512.png',
+SHELL = ['./', 'common.js', 'wischen.js', 'schieber.js', 'manifest.webmanifest', 'favicon.ico', 'icon-192.png', 'icon-512.png',
          'apple-touch-icon.png'] + SEITEN
 
-text = ''.join(open(f, encoding='utf8').read() for f in SEITEN + ['common.js', 'wischen.js'])
+text = ''.join(open(f, encoding='utf8').read() for f in SEITEN + ['common.js', 'wischen.js', 'schieber.js'])
 rest = []
 for root, _, files in os.walk('img'):
     if 'quellen' in root or '_kandidaten' in root:
