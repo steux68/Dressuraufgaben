@@ -70,6 +70,7 @@ function pic(f){if(!f.dataset.w||f.dataset.done)return;f.dataset.done=1;const L=
 document.addEventListener('click',e=>{const c=e.target.closest('.card>button');if(c){const p=c.parentNode;p.classList.toggle('open');if(p.classList.contains('open')){const f=p.querySelector('.ph');if(f)pic(f)}c.setAttribute('aria-expanded',p.classList.contains('open'));return}
  const t=e.target.closest('.tabs button');if(t){document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b===t));$('#r').hidden=t.dataset.t!=='r';$('#b').hidden=t.dataset.t!=='b'}});
 </script>
+<script src="wischen.js"></script>
 </body></html>
 ''' % (json.dumps([[r[0],r[1],r[2],r[3],WIKI[r[0]],LOCAL.get(r[0])] for r in RASSEN],ensure_ascii=False),json.dumps(GR,ensure_ascii=False))
 open('rassen.html','w',encoding='utf-8').write(html);print(len(html))
