@@ -993,4 +993,9 @@
 "art": "style",
 "tag": "<style id=\"listen-titel-css\">"
 }
+,{
+"datei": "1300_stand-band.css",
+"art": "style",
+"tag": "<style id=\"stand-band-css\">"
+}
 ]

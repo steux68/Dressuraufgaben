@@ -1,0 +1,13 @@
+/* 10.12.2026 (Steuart): Spiel R1–R6: Stand als graues Band wie in DOCH! */
+html body #game .score.stand{display:grid!important;grid-template-columns:60px minmax(0,1fr) 48px;gap:4px;align-items:center;margin-top:0;margin-bottom:0;font-size:14px;color:#1a1a1a}
+html body #game .score.stand .stl{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--red,#e30613)}
+html body #game .score.stand .stb{min-height:32px;display:block;box-sizing:border-box;padding:8px 12px;line-height:16px;white-space:nowrap;overflow:hidden;background:#ebebeb}
+html body #game .score.stand strong{color:#1a1a1a;font-weight:700}
+html body #game .score.stand #gr{position:relative;width:48px;height:32px;margin:0;padding:0;border:0;border-radius:0;background:#ebebeb;color:#1a1a1a;font:inherit;font-size:14px;font-weight:700}
+html body #game .score.stand #gr::after{content:"";position:absolute;inset:-6px 0}
+/* 32 px sichtbar, aber nur so viel Platz wie die alte Zeile (23 px): die dritte Antwort bleibt sichtbar */
+html body #game .score.stand{height:23px;grid-auto-rows:32px;align-content:center}
+@media (max-width:340px){html body #game .score.stand{grid-template-columns:48px minmax(0,1fr) 36px;font-size:12px}
+html body #game .score.stand .stl{letter-spacing:0}
+html body #game .score.stand #gr{width:36px;font-size:12px}
+html body #game .score.stand .stb{padding:8px 4px}}

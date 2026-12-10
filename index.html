@@ -1690,8 +1690,21 @@ html .lkhead p{margin:0!important;padding:8px 0 12px!important;background:#f4f4f
 .impM details.bnd>summary::-webkit-details-marker{display:none}
 .impM details.bnd>summary::before{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);flex:none;margin:0 2px 0 1px}
 .impM details.bnd[open]>summary::before{transform:rotate(45deg)}
+</style><style id="stand-band-css">/* 10.12.2026 (Steuart): Spiel R1–R6: Stand als graues Band wie in DOCH! */
+html body #game .score.stand{display:grid!important;grid-template-columns:60px minmax(0,1fr) 48px;gap:4px;align-items:center;margin-top:0;margin-bottom:0;font-size:14px;color:#1a1a1a}
+html body #game .score.stand .stl{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--red,#e30613)}
+html body #game .score.stand .stb{min-height:32px;display:block;box-sizing:border-box;padding:8px 12px;line-height:16px;white-space:nowrap;overflow:hidden;background:#ebebeb}
+html body #game .score.stand strong{color:#1a1a1a;font-weight:700}
+html body #game .score.stand #gr{position:relative;width:48px;height:32px;margin:0;padding:0;border:0;border-radius:0;background:#ebebeb;color:#1a1a1a;font:inherit;font-size:14px;font-weight:700}
+html body #game .score.stand #gr::after{content:"";position:absolute;inset:-6px 0}
+/* 32 px sichtbar, aber nur so viel Platz wie die alte Zeile (23 px): die dritte Antwort bleibt sichtbar */
+html body #game .score.stand{height:23px;grid-auto-rows:32px;align-content:center}
+@media (max-width:340px){html body #game .score.stand{grid-template-columns:48px minmax(0,1fr) 36px;font-size:12px}
+html body #game .score.stand .stl{letter-spacing:0}
+html body #game .score.stand #gr{width:36px;font-size:12px}
+html body #game .score.stand .stb{padding:8px 4px}}
 </style></head><body>
-<meta name="app-version" content="2026-12-09-links"><script src="common.js?v=2026-12-09-links"></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
+<meta name="app-version" content="2026-12-10-stand"><script src="common.js?v=2026-12-10-stand"></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
 
 <div class="app">
 <header class="head">
@@ -1767,7 +1780,7 @@ html .lkhead p{margin:0!important;padding:8px 0 12px!important;background:#f4f4f
 </div>
 </section>
 <section class="panel off" id="game" aria-hidden="true">
-<div class="score"><span>Punkte <strong id="sc">0</strong> / <span id="mx">0</span></span><span>Serie <strong id="sr">0</strong></span><span>Beste <strong id="bs">0</strong></span><button id="gr" class="mini">↺ Neu</button></div>
+<div class="score stand"><span class="stl">Stand</span><span class="stb">Punkte <strong id="sc">0</strong> / <span id="mx">0</span> · Serie <strong id="sr">0</strong> · Beste <strong id="bs">0</strong></span><button id="gr" class="mini">Neu</button></div>
 <div class="qrow"><p id="gq" aria-live="polite">Was kommt als Nächstes?</p><button id="gn" class="primary">Weiter →</button></div>
 <div class="opts" id="opts"></div>
 </section>
