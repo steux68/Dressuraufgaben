@@ -15,7 +15,10 @@ const ZL_A=[
  {y:1912,d:"1912",lab:"1912",t:"Dressur wird olympisch",ini:"Ol",w:["img/zeit/a_dressur_wird_olympisch.jpg"],x:"Bei den Olympischen Spielen in Stockholm gibt es erstmals Dressurreiten. Starten dürfen nur Offiziere, Frauen erst ab 1952.",l:["https://de.wikipedia.org/wiki/Olympische_Sommerspiele_1912","Wikipedia"]},
  {y:1921,d:"1921",lab:"1921",t:"Die FEI wird gegründet",ini:"FEI",w:["img/zeit/a_die_fei_wird_gegrundet.jpg"],x:"Die Fédération Équestre Internationale (FEI) wird 1921 gegründet. Sie legt bis heute die internationalen Regeln für Dressur, Springen und Vielseitigkeit fest.",l:["https://de.wikipedia.org/wiki/Fédération_Equestre_Internationale","Wikipedia"]},
  {y:1952,d:"1952",lab:"1952",t:"Lis Hartel: Olympia-Silber",ini:"LH",w:["img/zeit/a_lis_hartel_olympia_silber.jpg"],x:"Die Dänin Lis Hartel, nach einer Kinderlähmung unterhalb der Knie gelähmt, gewinnt in Helsinki Silber im Dressurreiten. Sie wird zum Vorbild für den Reitsport von Menschen mit Behinderung.",l:["https://de.wikipedia.org/wiki/Lis_Hartel","Wikipedia"]},
- {y:2015,d:"2015",lab:"2015",t:"UNESCO-Kulturerbe",ini:"UN",w:["img/zeit/a_unesco_kulturerbe.jpg"],x:"Die klassische Reitkunst der Spanischen Hofreitschule wird 2015 immaterielles Kulturerbe der Menschheit der UNESCO.",l:["https://ich.unesco.org/en/RL/01106","UNESCO"]}
+ {y:2015,d:"2015",lab:"2015",t:"UNESCO-Kulturerbe",ini:"UN",w:["img/zeit/a_unesco_kulturerbe.jpg"],x:"Die klassische Reitkunst der Spanischen Hofreitschule wird 2015 immaterielles Kulturerbe der Menschheit der UNESCO.",l:["https://ich.unesco.org/en/RL/01106","UNESCO"]},
+ {y:2021,d:"2021",lab:"2021",t:"Tokio: zweimal Gold",ini:"21",x:"Bei den Olympischen Spielen von Tokio (wegen Corona erst 2021) gewinnt Deutschland Gold mit der Mannschaft. Im Einzel wird Jessica von Bredow-Werndl mit TSF Dalera Olympiasiegerin, Isabell Werth holt Silber.",l:["https://www.horseandhound.co.uk/?p=859562","Horse & Hound"]},
+ {y:2024,d:"2024",lab:"2024",t:"Olympia in Versailles",ini:"24",x:"Dressur im Schlosspark von Versailles: Deutschland holt das 15. olympische Mannschafts-Gold, ganz knapp vor Dänemark. Im Einzel siegt wieder Jessica von Bredow-Werndl mit Dalera; Isabell Werth gewinnt Silber, ihre 14. Olympia-Medaille.",l:["https://inside.fei.org/node/8320552","FEI"]},
+ {y:2026,d:"2026",lab:"2026",t:"WM in Aachen",ini:"26",x:"Bei der Heim-WM in Aachen wird Deutschland Mannschafts-Weltmeister (Katharina Hemmer, Raphael Netz, Frederic Wandres, Isabell Werth). Im Einzel gewinnt Charlotte Fry (GB) mit Glamourdale Special & Kür; Isabell Werth holt in der Kür Bronze, ihre 14. WM-Medaille.",l:["https://www.zdfheute.de/sport/reiten-wm-aachen-dressur-gold-team-100.html","ZDFheute"]}
 ];
 
 const ZL_B=[
@@ -67,7 +70,7 @@ const ZL_B=[
  const TLO={i:0,open:false};
  function open(i){const n=ZL.length;i=(i+n)%n;TLO.i=i;const e=ZL[i],r=eraOf(e.y);TLO.open=true;$('zapop').hidden=false;
   $('zak').innerHTML='Geschichte <b>'+String(i+1).padStart(2,'0')+'</b> / '+n;
-  $('zab').innerHTML='<div class="gfig tlfig'+(e.h?' h':'')+'"><i>'+esc(e.ini)+'</i><img alt="'+esc(e.t)+'" data-w="'+e.w.join('|')+'"><button type="button" class="tlar pw" aria-label="früher">'+ARW(-1)+'</button><button type="button" class="tlar pe" aria-label="später">'+ARW(1)+'</button></div>'+
+  $('zab').innerHTML='<div class="gfig tlfig'+(e.h?' h':'')+'"><i>'+esc(e.ini)+'</i>'+(e.w?'<img alt="'+esc(e.t)+'" data-w="'+e.w.join('|')+'">':'')+'<button type="button" class="tlar pw" aria-label="früher">'+ARW(-1)+'</button><button type="button" class="tlar pe" aria-label="später">'+ARW(1)+'</button></div>'+
    '<p class="gs">'+esc(e.d)+' · '+(e.h?'Zeitgeschehen':r[2])+'</p><h4>'+esc(e.t)+'</h4><p>'+esc(e.x)+'</p><p class="tline">'+'Quelle: '+esc(e.l[1])+' · <a class="wk" href="'+esc(e.l[0])+'" target="_blank" rel="noopener" title="'+esc(e.l[1])+'" aria-label="Mehr bei '+esc(e.l[1])+'">mehr ↗</a></p>';
   $('zab').scrollTop=0;$('zab').querySelector('.pw').onclick=()=>open(TLO.i-1);$('zab').querySelector('.pe').onclick=()=>open(TLO.i+1);
   loadPics($('zab'));$('zab').querySelectorAll('.gfig img[data-w]').forEach(im=>{const u=cache[im.dataset.w];if(u&&/\/\d+px-/.test(u)){im.onerror=()=>{im.onerror=null;im.src=u;};im.src=u.replace(/\/\d+px-/,'/800px-');}});
@@ -128,7 +131,7 @@ const ZL_B=[
  const TLO={i:0,open:false};
  function open(i){const n=ZL.length;i=(i+n)%n;TLO.i=i;const e=ZL[i],r=eraOf(e.y);TLO.open=true;$('zbpop').hidden=false;
   $('zbk').innerHTML='Geschichte <b>'+String(i+1).padStart(2,'0')+'</b> / '+n;
-  $('zbb').innerHTML='<div class="gfig tlfig'+(e.h?' h':'')+'"><i>'+esc(e.ini)+'</i><img alt="'+esc(e.t)+'" data-w="'+e.w.join('|')+'"><button type="button" class="tlar pw" aria-label="früher">'+ARW(-1)+'</button><button type="button" class="tlar pe" aria-label="später">'+ARW(1)+'</button></div>'+
+  $('zbb').innerHTML='<div class="gfig tlfig'+(e.h?' h':'')+'"><i>'+esc(e.ini)+'</i>'+(e.w?'<img alt="'+esc(e.t)+'" data-w="'+e.w.join('|')+'">':'')+'<button type="button" class="tlar pw" aria-label="früher">'+ARW(-1)+'</button><button type="button" class="tlar pe" aria-label="später">'+ARW(1)+'</button></div>'+
    '<p class="gs">'+esc(e.d)+' · '+(e.h?'Zeitgeschehen':r[2])+'</p><h4>'+esc(e.t)+'</h4><p>'+esc(e.x)+'</p><p class="tline">'+'Quelle: '+esc(e.l[1])+' · <a class="wk" href="'+esc(e.l[0])+'" target="_blank" rel="noopener" title="'+esc(e.l[1])+'" aria-label="Mehr bei '+esc(e.l[1])+'">mehr ↗</a></p>';
   $('zbb').scrollTop=0;$('zbb').querySelector('.pw').onclick=()=>open(TLO.i-1);$('zbb').querySelector('.pe').onclick=()=>open(TLO.i+1);
   loadPics($('zbb'));$('zbb').querySelectorAll('.gfig img[data-w]').forEach(im=>{const u=cache[im.dataset.w];if(u&&/\/\d+px-/.test(u)){im.onerror=()=>{im.onerror=null;im.src=u;};im.src=u.replace(/\/\d+px-/,'/800px-');}});

@@ -1008,4 +1008,9 @@
 "art": "script",
 "tag": "<script id=\"leicht-js\">"
 }
+,{
+"datei": "1330_titel-rest.js",
+"art": "script",
+"tag": "<script id=\"titel-rest-js\">"
+}
 ]
