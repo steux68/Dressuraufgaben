@@ -738,3 +738,6 @@ footer.copy .ilink{margin:0;padding:2px 4px;font-size:12px}
 #thQuest .schdl dd{margin:0;font-size:14px;line-height:1.4;color:#222}
 #thQuest .schnote{margin:10px 0 0;padding-top:6px;border-top:1px solid transparent;font-size:12px;color:#6e6e6a;background-image:repeating-linear-gradient(to right,#b8b8b8 0 1px,transparent 1px 3px);background-position:left top;background-size:100% 1px;background-repeat:no-repeat;background-origin:border-box}
 /* /schreck-css */
+
+/* 10.12.: Pfeile ragen sonst ein paar px hinaus und die Seite rutscht seitwärts */
+.anapop .anaStage{overflow-x:clip}
