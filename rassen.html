@@ -120,4 +120,5 @@ function draw(anim){
  [].forEach.call(ls.children,function(b,i){b.className=i===act?'on':(seen.indexOf(i)>=0?'was':'');b.setAttribute('aria-pressed',i===act)});}
 document.addEventListener('click',function(e){var t=e.target.closest('.tabs button');if(!t)return;
  document.getElementById('g').hidden=t.dataset.t!=='g';if(t.dataset.t==='g')build()});
-})();</script></body></html>
+})();</script><script src="wischen.js"></script>
+</body></html>
