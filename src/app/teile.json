@@ -303,7 +303,7 @@
 },
 {
 "art": "html",
-"text": "</head><body>\n<meta name=\"app-version\" content=\"{{VERSION}}\"><script src=\"common.js?v={{VERSION}}\"></script><script src=\"wischen.js?v={{VERSION}}\" defer></script>"
+"text": "</head><body>\n<meta name=\"app-version\" content=\"{{VERSION}}\"><script src=\"common.js?v={{VERSION}}\"></script><script src=\"wischen.js?v={{VERSION}}\" defer></script><script src=\"schieber.js?v={{VERSION}}\" defer></script>"
 },
 {
 "datei": "0440_start-top.js",
