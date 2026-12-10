@@ -998,4 +998,14 @@
 "art": "style",
 "tag": "<style id=\"stand-band-css\">"
 }
+,{
+"datei": "1310_leicht.css",
+"art": "style",
+"tag": "<style id=\"leicht-css\">"
+}
+,{
+"datei": "1320_leicht.js",
+"art": "script",
+"tag": "<script id=\"leicht-js\">"
+}
 ]
