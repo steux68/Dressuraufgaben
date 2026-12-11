@@ -13,6 +13,12 @@
   /* Abstand unter dem Schieber insgesamt 8 px; Sehen: Bild direkt darunter statt in der Mitte */
   'html body #thHi .schiebt:not(#_):not(#__):not(#___){margin-bottom:0!important}html body #thVseg.schiebt:not(#_):not(#__):not(#___){margin-bottom:4px!important}'+
   'html body #theo #thStage:not(#_){flex:0 1 auto!important;min-height:0}html body #theo #thEye:not(#_){height:auto!important;max-height:100%}'+
+  /* Gleiche Abstaende (10.12.2026, Steuart: nichts darf springen): Schieber ueberall gleich hoch, darunter 12 px sichtbare Luft */
+  'html body #seg.schiebt:not(#_):not(#__):not(#___),html body #theo #thVseg.schiebt:not(#_):not(#__),html body #theo .tp>.schiebt:first-child:not(#_):not(#__),html body #theo #thVi .viTabs.schiebt:not(#_),html body #thAna>.blseg.schiebt:not(#_):not(#__){margin-top:12px!important}'+
+  'html body>.tabs.schiebt:not(#_):not(#__):not(#___){margin-top:8px!important}html body>.tabs.schiebt:has(+.wpr):not(#_):not(#__):not(#___){margin-bottom:4px!important}'+
+  /* Anatomie: der Satz steht unter dem Schieber, damit dieser wie ueberall oben sitzt */
+  'html body #thAna>*{order:3}html body #thAna>.blseg{order:0}html body #thAna>.wpr{order:1}html body #thAna>p.intro{order:2}'+
+  'html body #theo #thVi:not(#_),html body #theo #thAna:not(#_){gap:4px!important}html body #theo .band .sub.schiebt:not(#_):not(#__):not(#___){margin-bottom:0!important}html body #theo #thHi>.schiebt:first-child:not(#_):not(#__):not(#___){margin-bottom:4px!important}'+
   '@media (prefers-reduced-motion:reduce){'+S+'.gleitet::before{transition:none}}';
  document.head.appendChild(css);
  const REIHEN='#seg, .band .sub, .viTabs, .anaSeg, div.tabs, #speed';
