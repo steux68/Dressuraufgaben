@@ -1716,8 +1716,35 @@ html body #game .qrow>:first-child{line-height:18px}
 /* Jedes Element mit Carlito ab 15 px bekommt .lt15 (leicht), darunter .kl15 (Carlito normal); setzt 1320_leicht.js */
 html.leicht .lt15{font-family:"CarlitoLeicht","Carlito",Calibri,"Segoe UI",system-ui,sans-serif!important}
 html.leicht .kl15{font-family:"Carlito",Calibri,"Segoe UI",system-ui,sans-serif!important}
+</style><style id="quiz-css">/* 11.12.2026 (Steuart): Quiz wie in DOCH!: Zähler & Weiter über der Frage, erhabene Antworten, ✓ & ✕, leise Begründung */
+html body #game#game .qrow{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;min-height:0}
+html body #game#game #gq#gq{grid-column:1/-1;grid-row:1;color:#1a1a1a!important;line-height:20px}
+html body #game#game #gq#gq .gc{display:flex;align-items:center;width:max-content;height:32px;margin:0 0 8px;padding:0 12px;background:#ebebeb;font-size:14px}
+html body .srq{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+html body #game#game #gn#gn:not([hidden]),html body #theo #thGn#thGn,html body #theo #thVnext#thVnext,html body #theo #thQn#thQn{display:block!important;position:relative;grid-column:2;grid-row:1;justify-self:end;align-self:start;width:auto;min-width:112px;height:32px;margin:0;padding:0 12px;border:0!important;background:#cdff3e!important;color:#1a1a1a!important;box-shadow:0 2px 6px rgba(0,0,0,.22),0 0 0 1px rgba(0,0,0,.06)!important;font-size:14px;font-weight:700}
+html body #game#game #gn::after,html body #theo #thGn::after,html body #theo #thVnext::after,html body #theo #thQn::after{content:"";position:absolute;inset:-6px 0}
+html body #theo #thGn#thGn:disabled,html body #theo #thVnext#thVnext:disabled,html body #theo #thQn#thQn:disabled{visibility:hidden}
+html body #theo #thGame .qrow,html body #theo #thVquiz .qrow{display:grid!important;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;min-height:36px}
+html body #theo #thGame .qrow .q,html body #theo #thVquiz .qrow .q{margin:0;font-size:16px;line-height:1.2;font-weight:700;color:#1a1a1a}
+html body #theo #thGn#thGn,html body #theo #thVnext#thVnext{align-self:center}
+html body #theo #thQuest .card .top{display:flex;justify-content:space-between;align-items:center;min-height:36px}
+html body #theo:has(#thGame:not([hidden])) #thFe,html body #theo:has(#thVquiz:not([hidden])) #thVe,html body #theo #thQe{display:none!important}
+/* Antworten */
+html body #game#game #opts#opts,html body #theo #thGame .opts,html body #theo #thQuest .opts,html body #theo #thVquiz .opts{display:flex!important;flex-direction:column!important;gap:8px!important;row-gap:8px!important}
+html body #game#game #opts .opt,html body #theo #thGame .opt,html body #theo #thQuest#thQuest .opt,html body #theo #thSee .opt{flex:0 0 auto;background:#fff!important;border:1.5px solid transparent!important;outline:0!important;box-shadow:0 2px 6px rgba(0,0,0,.22),0 0 0 1px rgba(0,0,0,.06)!important;min-height:44px!important;font-weight:400!important;background-image:none!important}
+html body #game#game #opts .opt.ok,html body #theo #thGame .opt.ok,html body #theo #thQuest#thQuest .opt.ok,html body #theo #thSee #thVopts .opt.ok{background:#e8f3ea!important;border:1.5px dotted #1e7d34!important;box-shadow:none!important}
+html body #game#game #opts .opt.bad,html body #theo #thGame .opt.bad,html body #theo #thQuest#thQuest .opt.bad,html body #theo #thSee #thVopts .opt.bad{background:#fff!important;border:1.5px dotted #e30613!important;box-shadow:none!important;color:#e30613!important}
+/* keine große Überschrift, Begründung leise darunter */
+html body #theo #thGame:has(.opt.ok) .fb,html body #theo #thQuest .card:has(.opt.ok) .fb,html body #theo #thVquiz:has(.opt.ok) .fb{position:absolute;width:1px;height:1px;min-height:0;margin:0!important;overflow:hidden;clip-path:inset(50%)}
+html body #theo #thGame .why,html body #theo #thQuest .why,html body #theo #thVquiz .why{margin:0!important;padding:8px 12px;background:#f4f4f2;color:#3a3c37!important;font-family:"CarlitoLeicht",Carlito,Lato,sans-serif!important;font-size:14px!important;line-height:1.4;font-weight:400}
+html body #theo #thGame .why:empty,html body #theo #thQuest .why:empty,html body #theo #thVquiz .why:empty{display:none!important}
+html body #theo .why b{color:inherit!important;font-weight:400!important}
+/* Schatten nicht abschneiden; Sehen: Frage nur einmal */
+html body .panels:has(#game:not(.off)),html body #game#game:not(.off){overflow:visible!important}
+html body #theo #thSee#thSee #thVopts#thVopts .opt:not(.ok):not(.bad){box-shadow:0 2px 6px rgba(0,0,0,.22),0 0 0 1px rgba(0,0,0,.06)!important;background:#fff!important}
+html body #theo:has(#thVquiz:not([hidden])) #thVhint{display:none!important}
 </style></head><body>
-<meta name="app-version" content="2026-12-11-gleich"><script src="common.js?v=2026-12-11-gleich"></script><script src="wischen.js?v=2026-12-11-gleich" defer></script><script src="schieber.js?v=2026-12-11-gleich" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
+<meta name="app-version" content="2026-12-11-quiz"><script src="common.js?v=2026-12-11-quiz"></script><script src="wischen.js?v=2026-12-11-quiz" defer></script><script src="schieber.js?v=2026-12-11-quiz" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
 
 <div class="app">
 <header class="head">
@@ -1990,7 +2017,7 @@ function gDraw(reveal){P.innerHTML='';const end=reveal?gk:gk-1;
 for(let k=0;k<=end;k++){const s=S[k],cur=reveal&&k===gk;if(s[3])mk(s[3],s[2],cur,cur?1:0.3);if(s[4]&&cur)dot(true,s[4])}}
 function shuffle(a){for(let n=a.length-1;n>0;n--){const r=Math.floor(Math.random()*(n+1));[a[n],a[r]]=[a[r],a[n]]}return a}
 function ask(){answered=false;$('gq').style.color='var(--fg)';$('gn').hidden=true;
-$('gq').innerHTML='<span class="gc"></span>';$('gq').firstChild.textContent=(gk+1)+' / '+S.length;$('gq').append(gk===0?'Wie beginnt die Aufgabe?':'Was kommt als Nächstes?');
+$('gq').innerHTML='<span class="gc"></span><span class="gt"></span><span class="srq"></span>';$('gq').firstChild.textContent=(gk+1)+' / '+S.length;$('gq').children[1].textContent=gk===0?'Wie beginnt die Aufgabe?':'Was kommt als Nächstes?';
 gDraw(false);const right=S[gk];
 const seen=new Set([right[0]+'|'+right[1]]);const pool=shuffle(S.map((s,k)=>k)).filter(k=>{const key=S[k][0]+'|'+S[k][1];if(S[k][1]===right[1]||seen.has(key))return false;seen.add(key);return true});
 const picks=shuffle([gk,pool[0],pool[1]]);const box=$('opts');box.innerHTML='';
@@ -2000,8 +2027,9 @@ b.onclick=()=>pick(b,k===gk);b.dataset.right=k===gk?'1':'';box.appendChild(b)});
 $('sc').textContent=score;$('mx').textContent=gk;$('sr').textContent=streak;$('bs').textContent=best}
 function pick(b,ok){if(answered)return;answered=true;
 document.querySelectorAll('.opt').forEach(o=>{if(o.dataset.right)o.classList.add('ok')});
-if(ok){score++;streak++;$('gq').textContent='Richtig!';$('gq').style.color='#222'}
-else{streak=0;b.classList.add('bad');$('gq').textContent='Falsch – richtig ist die Antwort mit ✓.';$('gq').style.color='var(--bad)'}
+if(ok){score++;streak++}else{streak=0;b.classList.add('bad')}
+/* 11.12.: nur ✓ & ✕ sichtbar; Ansage für Screenreader */
+$('gq').querySelector('.srq').textContent=ok?' Richtig.':' Falsch, richtig ist die Antwort mit Haken.';
 gDraw(true);$('sc').textContent=score;$('mx').textContent=gk+1;$('sr').textContent=streak;
 if(gk===S.length-1){if(score>best){best=score;ls('best_'+T.id,best)}
 $('bs').textContent=best;$('gq').style.color='var(--fg)';$('gq').textContent='Fertig! '+score+' von '+S.length+' richtig'+(score===S.length?' – perfekt geritten!':'');$('gn').hidden=true}
@@ -4631,4 +4659,8 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 var f=function(){var s=SC.getBoundingClientRect(),r=T.getBoundingClientRect(),v=Math.min(r.bottom,s.bottom)-Math.max(r.top,s.top);L.style.visibility=v<80?'hidden':'';};
 SC.addEventListener('scroll',function(){requestAnimationFrame(f)},{passive:true});addEventListener('resize',f);f();}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();
+</script><script id="quiz-js">/* 11.12.: "Nächste Frage" steht oben bei der Frage */
+(function(){const n=document.getElementById('thQn'),t=document.querySelector('#thQuest .card .top');
+if(n&&t){t.appendChild(n);n.textContent='Weiter'}
+['thGn','thVnext','gn'].forEach(id=>{const b=document.getElementById(id);if(!b)return;const f=()=>{const x=b.textContent.replace(/\s*→/,'');if(x!==b.textContent)b.textContent=x};f();new MutationObserver(f).observe(b,{childList:true})});})();
 </script>
