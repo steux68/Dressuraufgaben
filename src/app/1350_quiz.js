@@ -7,7 +7,7 @@ const fig=bar(g('thGame'),g('thGn')),fra=bar(g('thQuest'),g('thQn'));bar(g('thVq
 const set=(e,t)=>{if(e&&e.textContent!==t)e.textContent=t};
 function nums(){set(fig,g('thMx')?String(+g('thMx').textContent+(g('thGn').disabled?1:0)):'');set(fra,g('thQnum').textContent+' / '+g('thQtot').textContent)}
 /* Zeile bis an den unteren Rand schieben */
-function fit(){document.querySelectorAll('.qbar').forEach(b=>{if(!b.getClientRects().length||b.closest('#game'))return;
+function fit(){document.querySelectorAll('.qbar').forEach(b=>{if(!b.getClientRects().length||b.closest('#game'))return;if(b.classList.contains('sx-weg')){if(b.style.marginTop)b.style.marginTop='';return;}
  const r=b.getBoundingClientRect(),m=parseFloat(b.style.marginTop)||8,s=b.closest('#thAna,#aBody,.anaPop'),y=s?0:window.scrollY;
  const neu=Math.max(8,Math.round(m+innerHeight-16-(r.bottom+y)));if(Math.abs(neu-m)>1)b.style.marginTop=neu+'px';});}
 let w=0;const run=()=>{if(w)return;w=requestAnimationFrame(()=>{w=0;nums();fit()})};

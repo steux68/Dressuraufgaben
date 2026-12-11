@@ -1021,5 +1021,15 @@
 "datei": "1350_quiz.js",
 "art": "script",
 "tag": "<script id=\"quiz-js\">"
+},
+{
+"datei": "1360_sehenstil.css",
+"art": "style",
+"tag": "<style id=\"sehenstil-css\">"
+},
+{
+"datei": "1360_sehenstil.js",
+"art": "script",
+"tag": "<script id=\"sehenstil-js\">"
 }
 ]
