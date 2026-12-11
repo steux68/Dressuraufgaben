@@ -1743,8 +1743,27 @@ html body #theo .why b{color:inherit!important;font-weight:400!important}
 html body .panels:has(#game:not(.off)),html body #game#game:not(.off){overflow:visible!important}
 html body #theo #thSee#thSee #thVopts#thVopts .opt:not(.ok):not(.bad){box-shadow:0 2px 6px rgba(0,0,0,.22),0 0 0 1px rgba(0,0,0,.06)!important;background:#fff!important}
 html body #theo:has(#thVquiz:not([hidden])) #thVhint{display:none!important}
+/* 11.12. mittags: Nummer & Weiter ganz unten */
+html body #game#game #gq#gq .gt{display:block}
+html body .qbar.qbar{display:flex!important;align-items:center;justify-content:space-between;gap:8px;order:9;margin-top:8px;margin-bottom:0;min-height:36px;padding:0;border:0;background:none;flex:0 0 auto}
+html body .qbar .qnum.qnum{background:#ebebeb;color:#1a1a1a;font-size:14px;font-weight:700;line-height:32px;padding:0 12px;margin:0;white-space:nowrap}
+html body .qbar .qnum:empty{visibility:hidden}
+html body .qbar .qnext.qnext,html body #game#game .qbar #gn#gn:not([hidden]),html body #theo .qbar #thGn#thGn,html body #theo .qbar #thVnext#thVnext,html body #theo .qbar #thQn#thQn{display:block!important;position:relative;width:auto!important;min-width:112px;height:32px!important;min-height:32px!important;margin:0 0 0 auto!important;padding:0 12px!important;border:0!important;border-radius:0!important;background:#cdff3e!important;color:#1a1a1a!important;box-shadow:0 2px 6px rgba(0,0,0,.22),0 0 0 1px rgba(0,0,0,.06)!important;font-size:16px!important;font-weight:700}
+html body .qbar button::after{content:"";position:absolute;inset:-6px 0}
+html body #thBody .bqo,html body #thHi .hiQo{gap:8px!important;row-gap:8px!important}
+html body #thBody#thBody .bqb,html body #thHi#thHi .hiQb{background:#fff!important;border:1.5px solid transparent!important;outline:0!important;box-shadow:0 2px 6px rgba(0,0,0,.22),0 0 0 1px rgba(0,0,0,.06)!important;font-weight:400!important}
+html body #thBody#thBody .bqb.ok,html body #thHi#thHi .hiQb.ok,html body .anaOpts .opt.ok.ok{background:#e8f3ea!important;border:1.5px dotted #1e7d34!important;box-shadow:none!important}
+html body #thBody#thBody .bqb.bad,html body #thHi#thHi .hiQb.bad,html body .anaOpts .opt.bad.bad{background:#fff!important;border:1.5px dotted #e30613!important;box-shadow:none!important;color:#e30613!important;text-decoration:none!important}
+html body #thBody .bqb.bad::after,html body #thHi .hiQb.bad::after{content:" \2715"}
+html body #thHi .hiQb.ok::after{content:none}
+html body .anaOpts .opt:not(.ok):not(.bad){background:#fff!important;border:1.5px solid transparent!important;box-shadow:0 2px 6px rgba(0,0,0,.22),0 0 0 1px rgba(0,0,0,.06)!important}
+html body .anaOpts{gap:8px!important}
+html body #thHi .hiQr,html body .ds.why{margin:8px 0 0!important;padding:8px 12px;background:#f4f4f2;color:#3a3c37!important;font-family:"CarlitoLeicht",Carlito,Lato,sans-serif!important;font-size:14px!important;line-height:1.4}
+html body #aPanel .qbar.qbar{position:sticky;bottom:0;background:#fff;z-index:5;padding:4px 0}
+html body #thHi#thHi .qbar.qbar,html body #thBody#thBody .qbar.qbar{position:sticky;bottom:0;background:#fff;z-index:5}
+html body #theo#theo .qbar.qbar{position:sticky;bottom:0;background:#fff;z-index:5}
 </style></head><body>
-<meta name="app-version" content="2026-12-11-quiz"><script src="common.js?v=2026-12-11-quiz"></script><script src="wischen.js?v=2026-12-11-quiz" defer></script><script src="schieber.js?v=2026-12-11-quiz" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
+<meta name="app-version" content="2026-12-11-unten"><script src="common.js?v=2026-12-11-unten"></script><script src="wischen.js?v=2026-12-11-unten" defer></script><script src="schieber.js?v=2026-12-11-unten" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
 
 <div class="app">
 <header class="head">
@@ -1821,8 +1840,9 @@ html body #theo:has(#thVquiz:not([hidden])) #thVhint{display:none!important}
 </section>
 <section class="panel off" id="game" aria-hidden="true">
 <div class="score stand"><span class="stl">Stand</span><span class="stb">Punkte <strong id="sc">0</strong> / <span id="mx">0</span> · Serie <strong id="sr">0</strong> · Beste <strong id="bs">0</strong></span><button id="gr" class="mini">Neu</button></div>
-<div class="qrow"><p id="gq" aria-live="polite">Was kommt als Nächstes?</p><button id="gn" class="primary">Weiter →</button></div>
+<div class="qrow"><p id="gq" aria-live="polite">Was kommt als Nächstes?</p></div>
 <div class="opts" id="opts"></div>
+<div class="qbar"><span class="qnum" id="gqc"></span><button id="gn" class="primary">Weiter</button></div>
 </section>
 </div>
 <section id="theo" hidden aria-label="Theorie">
@@ -2017,7 +2037,7 @@ function gDraw(reveal){P.innerHTML='';const end=reveal?gk:gk-1;
 for(let k=0;k<=end;k++){const s=S[k],cur=reveal&&k===gk;if(s[3])mk(s[3],s[2],cur,cur?1:0.3);if(s[4]&&cur)dot(true,s[4])}}
 function shuffle(a){for(let n=a.length-1;n>0;n--){const r=Math.floor(Math.random()*(n+1));[a[n],a[r]]=[a[r],a[n]]}return a}
 function ask(){answered=false;$('gq').style.color='var(--fg)';$('gn').hidden=true;
-$('gq').innerHTML='<span class="gc"></span><span class="gt"></span><span class="srq"></span>';$('gq').firstChild.textContent=(gk+1)+' / '+S.length;$('gq').children[1].textContent=gk===0?'Wie beginnt die Aufgabe?':'Was kommt als Nächstes?';
+$('gq').innerHTML='<span class="gt"></span><span class="srq"></span>';$('gqc').textContent=(gk+1)+' / '+S.length;$('gq').firstChild.textContent=gk===0?'Wie beginnt die Aufgabe?':'Was kommt als Nächstes?';
 gDraw(false);const right=S[gk];
 const seen=new Set([right[0]+'|'+right[1]]);const pool=shuffle(S.map((s,k)=>k)).filter(k=>{const key=S[k][0]+'|'+S[k][1];if(S[k][1]===right[1]||seen.has(key))return false;seen.add(key);return true});
 const picks=shuffle([gk,pool[0],pool[1]]);const box=$('opts');box.innerHTML='';
@@ -2646,8 +2666,8 @@ function bodyQuiz(root){
 function bqHTML(q,done,pick,two,n){
  let h='<p class="blt">'+q.t+'</p><p class="bqq">'+q.q+'</p><div class="bqo">';
  q.o.forEach((t,i)=>{let c='bqb';if(done){if(i===q.c)c+=' ok';else if(i===pick)c+=' bad';}h+='<button type="button" class="'+c+'" data-i="'+i+'"'+(done?' disabled':'')+'>'+t+(done&&i===q.c?' ✓':'')+'</button>';});
- h+='</div><p class="bqf">'+(done?(pick===q.c?'<b class="g">Richtig.</b>':'<b class="r">Leider falsch.</b>'):'')+'</p>';
- h+='<div class="bqbar"><span>'+two(BQ.i+1)+' / '+two(n)+' · '+BQ.ok+' richtig</span>'+(done?'<button type="button" class="bqe" id="bqn" aria-label="Weiter"><svg class="ar" width="28" height="28" viewBox="-12 -12 24 24" aria-hidden="true"><circle class="tr" r="9.5"/><path class="rg" d="M7.88 5.31A9.5 9.5 0 1 1 7.88 -5.31"/><path class="dt" transform="rotate(0)" d="M5.4 0L-4.6 -4.9L-2.2 0L-4.6 4.9Z"/><text x="9.50" y="0">E</text></svg></button>':'<span></span>')+'</div>';
+ h+='</div><p class="bqf srq" aria-live="polite">'+(done?(pick===q.c?'Richtig.':'Leider falsch.'):'')+'</p>';
+ h+='<div class="bqbar qbar"><span class="qnum">'+(BQ.i+1)+' / '+n+'</span>'+(done?'<button type="button" class="qnext" id="bqn">Weiter</button>':'')+'</div>';
  return h;
 }
 
@@ -2771,8 +2791,8 @@ function hlQInner(q,done,pick){
  h+='<div class="hiQo'+(q.k==='b'?' row':'')+'">';
  q.o.forEach((t,i)=>{let c='hiQb'+(q.k==='b'?' pic':'');if(done){if(i===q.c)c+=' ok';else if(i===pick)c+=' bad';}
   h+='<button type="button" class="'+c+'" data-a="qa" data-v="'+i+'"'+(done?' disabled':'')+(q.k==='b'?' aria-label="Zeichen '+(i+1)+'"':'')+'>'+(q.k==='b'?hlPic(t,56,99):t+(done&&i===q.c?' ✓':''))+'</button>';});
- h+='</div><p class="hiQr">'+(done?(pick===q.c?'<b class="g">Richtig.</b> ':'<b class="r">Leider falsch.</b> ')+q.e:'')+'</p>';
- h+='<div class="hiDl hiQd"><span>'+two(hq.i+1)+' / '+two(n)+' · '+hq.ok+' richtig</span>'+(done?'<button type="button" class="hiAr" data-a="qn" aria-label="Weiter"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 4.5 13 10l-5.5 5.5" fill="none" stroke="#222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>':'<span></span>')+'</div>';
+ h+='</div>'+(done?'<p class="srq">'+(pick===q.c?'Richtig.':'Leider falsch.')+'</p><p class="hiQr">'+q.e+'</p>':'');
+ h+='<div class="hiDl hiQd qbar"><span class="qnum">'+(hq.i+1)+' / '+n+'</span>'+(done?'<button type="button" class="qnext" data-a="qn">Weiter</button>':'')+'</div>';
  return h;
 }
 function hlQDraw(){
@@ -4108,14 +4128,14 @@ function panel(){const B=$('aPanel'),u=t();B.textContent='';
   a.onclick=()=>{sel=(sel+P.length-1)%P.length;paint();centre(sel);};b.onclick=()=>{sel=(sel+1)%P.length;paint();centre(sel);};r.append(a,b);B.appendChild(r);return;}
  if(qi>=Q.length){B.appendChild(el('p','nm',u.fin+' '+score+' '+u.of+' '+Q.length));const b=el('button','primary',u.again);b.type='button';b.onclick=()=>{startQuiz();paint();};B.appendChild(b);return;}
  const tg=P[Q[qi]];
- B.appendChild(el('div','anaScore',u.pts+' '+score+' / '+Q.length+'   ·   '+(qi+1)+' / '+Q.length));
  B.appendChild(el('p','nm',qtype==='name'?u.qn:u.qw(nm(tg))));
  if(qtype==='where'&&!answered)B.appendChild(el('p','ds',u.qwt));
  if(qtype==='name'){const o=el('div','anaOpts');opts.forEach(i=>{const b=el('button','opt',nm(P[i]));b.type='button';b.disabled=answered;
    if(answered){if(i===Q[qi])b.classList.add('ok');else if(i===pick)b.classList.add('bad');}
    b.onclick=()=>{if(answered)return;answered=true;pick=i;const ok=i===Q[qi];if(ok)score++;result(ok,Q[qi],i);};o.appendChild(b);});B.appendChild(o);}
- if(answered){B.appendChild(el('p','fb '+(lastOk?'okt':'badt'),lastOk?u.ok:u.bad));B.appendChild(el('p','ds',nm(tg)+': '+nt(tg)));
-  const b=el('button','primary',u.nq);b.type='button';b.onclick=()=>{qi++;next();paint();};B.appendChild(b);}}
+ if(answered){B.appendChild(el('p','srq',lastOk?u.ok:u.bad));B.appendChild(el('p','ds why',nm(tg)+': '+nt(tg)));}
+ const bar=el('div','qbar');bar.appendChild(el('span','qnum',(qi+1)+' / '+Q.length));
+ if(answered){const b=el('button','qnext',lang==='en'?'Next':'Weiter');b.type='button';b.onclick=()=>{qi++;next();paint();};bar.appendChild(b);}B.appendChild(bar);}
 let opts=[],pick=-1,lastOk=false;
 function result(ok,tg,pk){lastOk=ok;pick=pk;paint();}
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
@@ -4659,8 +4679,19 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 var f=function(){var s=SC.getBoundingClientRect(),r=T.getBoundingClientRect(),v=Math.min(r.bottom,s.bottom)-Math.max(r.top,s.top);L.style.visibility=v<80?'hidden':'';};
 SC.addEventListener('scroll',function(){requestAnimationFrame(f)},{passive:true});addEventListener('resize',f);f();}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();
-</script><script id="quiz-js">/* 11.12.: "Nächste Frage" steht oben bei der Frage */
-(function(){const n=document.getElementById('thQn'),t=document.querySelector('#thQuest .card .top');
-if(n&&t){t.appendChild(n);n.textContent='Weiter'}
-['thGn','thVnext','gn'].forEach(id=>{const b=document.getElementById(id);if(!b)return;const f=()=>{const x=b.textContent.replace(/\s*→/,'');if(x!==b.textContent)b.textContent=x};f();new MutationObserver(f).observe(b,{childList:true})});})();
+</script><script id="quiz-js">/* 11.12.: Nummer & Weiter ganz unten, in allen Quizzen gleich */
+(function(){const g=id=>document.getElementById(id);
+function bar(box,btn,num){if(!box||!btn)return;const b=document.createElement('div');b.className='qbar';
+ const n=num||document.createElement('span');n.classList.add('qnum');b.append(n,btn);box.appendChild(b);return n;}
+const fig=bar(g('thGame'),g('thGn')),fra=bar(g('thQuest'),g('thQn'));bar(g('thVquiz'),g('thVnext'),g('thVn'));
+['thGn','thQn','thVnext','gn'].forEach(id=>{const b=g(id);if(!b)return;const f=()=>{let x=b.textContent.replace(/\s*→/,'');if(x==='Nächste Frage')x='Weiter';if(x!==b.textContent)b.textContent=x};f();new MutationObserver(f).observe(b,{childList:true})});
+const set=(e,t)=>{if(e&&e.textContent!==t)e.textContent=t};
+function nums(){set(fig,g('thMx')?String(+g('thMx').textContent+(g('thGn').disabled?1:0)):'');set(fra,g('thQnum').textContent+' / '+g('thQtot').textContent)}
+/* Zeile bis an den unteren Rand schieben */
+function fit(){document.querySelectorAll('.qbar').forEach(b=>{if(!b.getClientRects().length||b.closest('#game'))return;
+ const r=b.getBoundingClientRect(),m=parseFloat(b.style.marginTop)||8,s=b.closest('#thAna,#aBody,.anaPop'),y=s?0:window.scrollY;
+ const neu=Math.max(8,Math.round(m+innerHeight-16-(r.bottom+y)));if(Math.abs(neu-m)>1)b.style.marginTop=neu+'px';});}
+let w=0;const run=()=>{if(w)return;w=requestAnimationFrame(()=>{w=0;nums();fit()})};
+new MutationObserver(run).observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['hidden','class','disabled']});
+addEventListener('resize',run);document.addEventListener('load',run,true);document.addEventListener('click',()=>{setTimeout(run,350);setTimeout(run,900)},true);run();})();
 </script>
