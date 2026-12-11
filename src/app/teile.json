@@ -1012,5 +1012,14 @@
 "datei": "1330_titel-rest.js",
 "art": "script",
 "tag": "<script id=\"titel-rest-js\">"
+},{
+"datei": "1340_quiz.css",
+"art": "style",
+"tag": "<style id=\"quiz-css\">"
+}
+,{
+"datei": "1350_quiz.js",
+"art": "script",
+"tag": "<script id=\"quiz-js\">"
 }
 ]

@@ -59,7 +59,7 @@ function gDraw(reveal){P.innerHTML='';const end=reveal?gk:gk-1;
 for(let k=0;k<=end;k++){const s=S[k],cur=reveal&&k===gk;if(s[3])mk(s[3],s[2],cur,cur?1:0.3);if(s[4]&&cur)dot(true,s[4])}}
 function shuffle(a){for(let n=a.length-1;n>0;n--){const r=Math.floor(Math.random()*(n+1));[a[n],a[r]]=[a[r],a[n]]}return a}
 function ask(){answered=false;$('gq').style.color='var(--fg)';$('gn').hidden=true;
-$('gq').innerHTML='<span class="gc"></span>';$('gq').firstChild.textContent=(gk+1)+' / '+S.length;$('gq').append(gk===0?'Wie beginnt die Aufgabe?':'Was kommt als Nächstes?');
+$('gq').innerHTML='<span class="gc"></span><span class="gt"></span><span class="srq"></span>';$('gq').firstChild.textContent=(gk+1)+' / '+S.length;$('gq').children[1].textContent=gk===0?'Wie beginnt die Aufgabe?':'Was kommt als Nächstes?';
 gDraw(false);const right=S[gk];
 const seen=new Set([right[0]+'|'+right[1]]);const pool=shuffle(S.map((s,k)=>k)).filter(k=>{const key=S[k][0]+'|'+S[k][1];if(S[k][1]===right[1]||seen.has(key))return false;seen.add(key);return true});
 const picks=shuffle([gk,pool[0],pool[1]]);const box=$('opts');box.innerHTML='';
@@ -69,8 +69,9 @@ b.onclick=()=>pick(b,k===gk);b.dataset.right=k===gk?'1':'';box.appendChild(b)});
 $('sc').textContent=score;$('mx').textContent=gk;$('sr').textContent=streak;$('bs').textContent=best}
 function pick(b,ok){if(answered)return;answered=true;
 document.querySelectorAll('.opt').forEach(o=>{if(o.dataset.right)o.classList.add('ok')});
-if(ok){score++;streak++;$('gq').textContent='Richtig!';$('gq').style.color='#222'}
-else{streak=0;b.classList.add('bad');$('gq').textContent='Falsch – richtig ist die Antwort mit ✓.';$('gq').style.color='var(--bad)'}
+if(ok){score++;streak++}else{streak=0;b.classList.add('bad')}
+/* 11.12.: nur ✓ & ✕ sichtbar; Ansage für Screenreader */
+$('gq').querySelector('.srq').textContent=ok?' Richtig.':' Falsch, richtig ist die Antwort mit Haken.';
 gDraw(true);$('sc').textContent=score;$('mx').textContent=gk+1;$('sr').textContent=streak;
 if(gk===S.length-1){if(score>best){best=score;ls('best_'+T.id,best)}
 $('bs').textContent=best;$('gq').style.color='var(--fg)';$('gq').textContent='Fertig! '+score+' von '+S.length+' richtig'+(score===S.length?' – perfekt geritten!':'');$('gn').hidden=true}
