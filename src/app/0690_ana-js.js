@@ -378,14 +378,14 @@ function panel(){const B=$('aPanel'),u=t();B.textContent='';
   a.onclick=()=>{sel=(sel+P.length-1)%P.length;paint();centre(sel);};b.onclick=()=>{sel=(sel+1)%P.length;paint();centre(sel);};r.append(a,b);B.appendChild(r);return;}
  if(qi>=Q.length){B.appendChild(el('p','nm',u.fin+' '+score+' '+u.of+' '+Q.length));const b=el('button','primary',u.again);b.type='button';b.onclick=()=>{startQuiz();paint();};B.appendChild(b);return;}
  const tg=P[Q[qi]];
- B.appendChild(el('div','anaScore',u.pts+' '+score+' / '+Q.length+'   ·   '+(qi+1)+' / '+Q.length));
  B.appendChild(el('p','nm',qtype==='name'?u.qn:u.qw(nm(tg))));
  if(qtype==='where'&&!answered)B.appendChild(el('p','ds',u.qwt));
  if(qtype==='name'){const o=el('div','anaOpts');opts.forEach(i=>{const b=el('button','opt',nm(P[i]));b.type='button';b.disabled=answered;
    if(answered){if(i===Q[qi])b.classList.add('ok');else if(i===pick)b.classList.add('bad');}
    b.onclick=()=>{if(answered)return;answered=true;pick=i;const ok=i===Q[qi];if(ok)score++;result(ok,Q[qi],i);};o.appendChild(b);});B.appendChild(o);}
- if(answered){B.appendChild(el('p','fb '+(lastOk?'okt':'badt'),lastOk?u.ok:u.bad));B.appendChild(el('p','ds',nm(tg)+': '+nt(tg)));
-  const b=el('button','primary',u.nq);b.type='button';b.onclick=()=>{qi++;next();paint();};B.appendChild(b);}}
+ if(answered){B.appendChild(el('p','srq',lastOk?u.ok:u.bad));B.appendChild(el('p','ds why',nm(tg)+': '+nt(tg)));}
+ const bar=el('div','qbar');bar.appendChild(el('span','qnum',(qi+1)+' / '+Q.length));
+ if(answered){const b=el('button','qnext',lang==='en'?'Next':'Weiter');b.type='button';b.onclick=()=>{qi++;next();paint();};bar.appendChild(b);}B.appendChild(bar);}
 let opts=[],pick=-1,lastOk=false;
 function result(ok,tg,pk){lastOk=ok;pick=pk;paint();}
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}

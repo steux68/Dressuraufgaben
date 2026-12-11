@@ -59,7 +59,7 @@ function gDraw(reveal){P.innerHTML='';const end=reveal?gk:gk-1;
 for(let k=0;k<=end;k++){const s=S[k],cur=reveal&&k===gk;if(s[3])mk(s[3],s[2],cur,cur?1:0.3);if(s[4]&&cur)dot(true,s[4])}}
 function shuffle(a){for(let n=a.length-1;n>0;n--){const r=Math.floor(Math.random()*(n+1));[a[n],a[r]]=[a[r],a[n]]}return a}
 function ask(){answered=false;$('gq').style.color='var(--fg)';$('gn').hidden=true;
-$('gq').innerHTML='<span class="gc"></span><span class="gt"></span><span class="srq"></span>';$('gq').firstChild.textContent=(gk+1)+' / '+S.length;$('gq').children[1].textContent=gk===0?'Wie beginnt die Aufgabe?':'Was kommt als Nächstes?';
+$('gq').innerHTML='<span class="gt"></span><span class="srq"></span>';$('gqc').textContent=(gk+1)+' / '+S.length;$('gq').firstChild.textContent=gk===0?'Wie beginnt die Aufgabe?':'Was kommt als Nächstes?';
 gDraw(false);const right=S[gk];
 const seen=new Set([right[0]+'|'+right[1]]);const pool=shuffle(S.map((s,k)=>k)).filter(k=>{const key=S[k][0]+'|'+S[k][1];if(S[k][1]===right[1]||seen.has(key))return false;seen.add(key);return true});
 const picks=shuffle([gk,pool[0],pool[1]]);const box=$('opts');box.innerHTML='';
@@ -688,8 +688,8 @@ function bodyQuiz(root){
 function bqHTML(q,done,pick,two,n){
  let h='<p class="blt">'+q.t+'</p><p class="bqq">'+q.q+'</p><div class="bqo">';
  q.o.forEach((t,i)=>{let c='bqb';if(done){if(i===q.c)c+=' ok';else if(i===pick)c+=' bad';}h+='<button type="button" class="'+c+'" data-i="'+i+'"'+(done?' disabled':'')+'>'+t+(done&&i===q.c?' ✓':'')+'</button>';});
- h+='</div><p class="bqf">'+(done?(pick===q.c?'<b class="g">Richtig.</b>':'<b class="r">Leider falsch.</b>'):'')+'</p>';
- h+='<div class="bqbar"><span>'+two(BQ.i+1)+' / '+two(n)+' · '+BQ.ok+' richtig</span>'+(done?'<button type="button" class="bqe" id="bqn" aria-label="Weiter"><svg class="ar" width="28" height="28" viewBox="-12 -12 24 24" aria-hidden="true"><circle class="tr" r="9.5"/><path class="rg" d="M7.88 5.31A9.5 9.5 0 1 1 7.88 -5.31"/><path class="dt" transform="rotate(0)" d="M5.4 0L-4.6 -4.9L-2.2 0L-4.6 4.9Z"/><text x="9.50" y="0">E</text></svg></button>':'<span></span>')+'</div>';
+ h+='</div><p class="bqf srq" aria-live="polite">'+(done?(pick===q.c?'Richtig.':'Leider falsch.'):'')+'</p>';
+ h+='<div class="bqbar qbar"><span class="qnum">'+(BQ.i+1)+' / '+n+'</span>'+(done?'<button type="button" class="qnext" id="bqn">Weiter</button>':'')+'</div>';
  return h;
 }
 
@@ -813,8 +813,8 @@ function hlQInner(q,done,pick){
  h+='<div class="hiQo'+(q.k==='b'?' row':'')+'">';
  q.o.forEach((t,i)=>{let c='hiQb'+(q.k==='b'?' pic':'');if(done){if(i===q.c)c+=' ok';else if(i===pick)c+=' bad';}
   h+='<button type="button" class="'+c+'" data-a="qa" data-v="'+i+'"'+(done?' disabled':'')+(q.k==='b'?' aria-label="Zeichen '+(i+1)+'"':'')+'>'+(q.k==='b'?hlPic(t,56,99):t+(done&&i===q.c?' ✓':''))+'</button>';});
- h+='</div><p class="hiQr">'+(done?(pick===q.c?'<b class="g">Richtig.</b> ':'<b class="r">Leider falsch.</b> ')+q.e:'')+'</p>';
- h+='<div class="hiDl hiQd"><span>'+two(hq.i+1)+' / '+two(n)+' · '+hq.ok+' richtig</span>'+(done?'<button type="button" class="hiAr" data-a="qn" aria-label="Weiter"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 4.5 13 10l-5.5 5.5" fill="none" stroke="#222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>':'<span></span>')+'</div>';
+ h+='</div>'+(done?'<p class="srq">'+(pick===q.c?'Richtig.':'Leider falsch.')+'</p><p class="hiQr">'+q.e+'</p>':'');
+ h+='<div class="hiDl hiQd qbar"><span class="qnum">'+(hq.i+1)+' / '+n+'</span>'+(done?'<button type="button" class="qnext" data-a="qn">Weiter</button>':'')+'</div>';
  return h;
 }
 function hlQDraw(){
