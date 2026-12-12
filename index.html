@@ -1821,6 +1821,20 @@ html body .opt.opt.opt.ok:not(#q0):not(#q1):not(#q2):not(#q3):not(#q4):not(#q5):
 html body .app:has(#game:not(.off)):not(#k0):not(#k1):not(#k2):not(#k3):not(#k4):not(#k5):not(#k6):not(#k7):not(#k8):not(#k9):not(#k10):not(#k11):not(#k12):not(#k13):not(#k14):not(#k15)>#lg,html body .app:has(#game:not(.off)):not(#k0):not(#k1):not(#k2):not(#k3):not(#k4):not(#k5):not(#k6):not(#k7):not(#k8):not(#k9):not(#k10):not(#k11):not(#k12):not(#k13):not(#k14):not(#k15)>.lg{order:0!important;margin:4px 0 0!important}
 html body .app:has(#game:not(.off)):not(#k0):not(#k1):not(#k2):not(#k3):not(#k4):not(#k5):not(#k6):not(#k7):not(#k8):not(#k9):not(#k10):not(#k11):not(#k12):not(#k13):not(#k14):not(#k15)>#stage{order:0!important;flex:none!important;height:230px!important;min-height:0!important;margin:0 0 4px!important}
 html body .app:has(#game:not(.off)):not(#k0):not(#k1):not(#k2):not(#k3):not(#k4):not(#k5):not(#k6):not(#k7):not(#k8):not(#k9):not(#k10):not(#k11):not(#k12):not(#k13):not(#k14):not(#k15)>#stage svg{height:230px!important;width:100%!important}
+</style><style id="chips-css">/* 12.12.2026 Filter sind Chips, keine Slider (RAHMEN): grau #ebebeb, gewählt = Neon + fett, eckig, 12 px Abstand darunter */
+html .anaChips{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 12px!important}
+html .anaChips>button{position:relative;flex:none;height:32px;min-height:0;padding:0 12px;border:0;border-radius:0;margin:0;background:#ebebeb;color:#1a1a1a;font-size:14px;line-height:32px;box-shadow:none}
+html .anaChips>button::after{content:"";position:absolute;inset:-6px -2px}
+html .anaChips>button[aria-pressed="true"]{background:#cdff3e;font-weight:700}
+
+/* 12.12.2026 R-Aufgabe Lernen: Zähler mittig unter dem Text wie im Spiel; eine Zeile erklärt die drei Schalter */
+html #learn .card{display:flex;flex-direction:column}
+html #learn .card .top{display:contents}
+html #learn .card .badge{order:1;align-self:flex-start}
+html #learn .card #tx{order:2}
+html #learn .card #gt{order:3}
+html #learn .card .count{order:4;align-self:center;margin-top:8px;letter-spacing:.06em}
+html .btns #lhint{grid-column:1/-1;margin:0;font-size:12px;line-height:1.4;color:#6e6e6a}
 </style></head><body>
 <meta name="app-version" content="2026-12-12-farbe"><script src="common.js?v=2026-12-12-farbe"></script><script src="wischen.js?v=2026-12-12-farbe" defer></script><script src="schieber.js?v=2026-12-12-farbe" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
 
@@ -1894,7 +1908,7 @@ html body .app:has(#game:not(.off)):not(#k0):not(#k1):not(#k2):not(#k3):not(#k4)
 <button id="pv">← Zurück</button>
 <button id="nx" class="primary">Weiter →</button>
 <button id="qz">Selbsttest: aus</button><button id="dz" type="button">Zeichnen: aus</button>
-<button id="cl" type="button">Ansage: aus</button><button id="al">Ganze Aufgabe</button>
+<button id="cl" type="button">Ansage: aus</button><p id="lhint">Selbsttest: Text verbergen · Zeichnen: Weg zeichnen · Ansage: vorlesen</p><button id="al">Ganze Aufgabe</button>
 </div>
 </section>
 <section class="panel off" id="game" aria-hidden="true">
@@ -4072,7 +4086,7 @@ function gallery(){const R=$('thAna');R.textContent='';
   const bd=el('span','agb');bd.append(n,c);b.append(im,bd);b.onclick=()=>openSet(i);g.appendChild(b);});
  const ip=el('p','tline intro');const iw=el('span','inter',lang==='en'?'interactive':'interaktiv');iw.prepend(el('i','idot'));ip.append(iw,' '+t().gal);
  const GR={sk:'Körper',ex:'Körper',hz:'Beine',fe:'Beine',hf:'Huf',hr:'Huf',hg:'Huf',hi:'Huf',ko:'Kopf & Auge',uk:'Kopf & Auge',au:'Kopf & Auge',ap:'Kopf & Auge',ab:'Kopf & Auge',hl:'Beine',pk:'Kopf & Auge',ph:'Huf'};
- const GN=['Alle','Körper','Beine','Huf','Kopf & Auge'],gs=el('div','anaSeg blseg');
+ const GN=['Alle','Körper','Beine','Huf','Kopf & Auge'],gs=el('div','anaChips');
  const apply=()=>{[...g.children].forEach((b,i)=>{b.hidden=!(window.galGrp==='Alle'||GR[SETS[i].k]===window.galGrp);});[...gs.children].forEach(c=>c.setAttribute('aria-pressed',c.textContent===window.galGrp));placeDots(g);};
  if(!window.galGrp)window.galGrp='Alle';
  GN.forEach(n=>{const x=el('button',null,lang==='en'?({'Alle':'All','Körper':'Body','Beine':'Legs','Huf':'Hoof','Kopf & Auge':'Head & eye'}[n]):n);x.type='button';x.textContent=lang==='en'?x.textContent:n;x.dataset.g=n;x.onclick=()=>{window.galGrp=n;apply();};gs.appendChild(x);});

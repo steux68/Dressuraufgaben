@@ -263,7 +263,7 @@ function gallery(){const R=$('thAna');R.textContent='';
   const bd=el('span','agb');bd.append(n,c);b.append(im,bd);b.onclick=()=>openSet(i);g.appendChild(b);});
  const ip=el('p','tline intro');const iw=el('span','inter',lang==='en'?'interactive':'interaktiv');iw.prepend(el('i','idot'));ip.append(iw,' '+t().gal);
  const GR={sk:'Körper',ex:'Körper',hz:'Beine',fe:'Beine',hf:'Huf',hr:'Huf',hg:'Huf',hi:'Huf',ko:'Kopf & Auge',uk:'Kopf & Auge',au:'Kopf & Auge',ap:'Kopf & Auge',ab:'Kopf & Auge',hl:'Beine',pk:'Kopf & Auge',ph:'Huf'};
- const GN=['Alle','Körper','Beine','Huf','Kopf & Auge'],gs=el('div','anaSeg blseg');
+ const GN=['Alle','Körper','Beine','Huf','Kopf & Auge'],gs=el('div','anaChips');
  const apply=()=>{[...g.children].forEach((b,i)=>{b.hidden=!(window.galGrp==='Alle'||GR[SETS[i].k]===window.galGrp);});[...gs.children].forEach(c=>c.setAttribute('aria-pressed',c.textContent===window.galGrp));placeDots(g);};
  if(!window.galGrp)window.galGrp='Alle';
  GN.forEach(n=>{const x=el('button',null,lang==='en'?({'Alle':'All','Körper':'Body','Beine':'Legs','Huf':'Hoof','Kopf & Auge':'Head & eye'}[n]):n);x.type='button';x.textContent=lang==='en'?x.textContent:n;x.dataset.g=n;x.onclick=()=>{window.galGrp=n;apply();};gs.appendChild(x);});
