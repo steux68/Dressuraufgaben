@@ -1908,7 +1908,7 @@ html body .app:has(#game:not(.off)):not(#k0):not(#k1):not(#k2):not(#k3):not(#k4)
 <div class="band"><span style="display:none"></span>
 <div class="sub" role="group" aria-label="Theorie-Bereich">
 <button id="thsF" aria-pressed="true">Figuren</button>
-<button id="thsG" aria-pressed="false">Figuren-Quiz</button>
+<button id="thsG" aria-pressed="false">Figuren-Spiel</button>
 <button id="thsQ" aria-pressed="false">Fragen</button>
 <button id="thsB" aria-pressed="false">Viereck</button>
 <button id="thsA" aria-pressed="false">Anatomie</button>
@@ -1920,7 +1920,7 @@ html body .app:has(#game:not(.off)):not(#k0):not(#k1):not(#k2):not(#k3):not(#k4)
 <button id="thsZ" aria-pressed="false">Zitate</button>
 <button id="thsP" aria-pressed="false">Unsere Pferde</button>
 </div></div>
-<div class="anaSeg" id="thVseg" hidden><button type="button" id="thVsL" aria-pressed="true">Lernen</button><button type="button" id="thVsQ" aria-pressed="false">Quiz</button></div>
+<div class="anaSeg" id="thVseg" hidden><button type="button" id="thVsL" aria-pressed="true">Lernen</button><button type="button" id="thVsQ" aria-pressed="false">Spiel</button></div>
 <p class="vhint" id="thVhint" hidden>Wo bist du? Kann dich das Pferd sehen?</p>
 <div id="thStage">
 <svg id="thArena" viewBox="70 6 240 386" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Dressurviereck 20 × 40 m mit der Hufschlagfigur">
@@ -1972,7 +1972,7 @@ html body .app:has(#game:not(.off)):not(#k0):not(#k1):not(#k2):not(#k3):not(#k4)
 <div class="card">
 <p class="nm" id="thVnm"></p><p class="ds" id="thVds"></p><dl class="anaDl"><dt>Karte</dt><dd id="thVct"></dd><dt>Thema</dt><dd>Sehen</dd></dl>
 </div>
-<div class="btns"><button id="thVpv">← Zurück</button><button id="thVnx" class="primary">Weiter →</button><button id="thVgo" class="mini">Quiz</button></div>
+<div class="btns"><button id="thVpv">← Zurück</button><button id="thVnx" class="primary">Weiter →</button><button id="thVgo" class="mini">Spiel</button></div>
 </div>
 <div id="thVquiz" class="vq" hidden>
 <div class="score"><span>Punkte <strong id="thVsc">0</strong> / <span id="thVmx">0</span></span><span id="thVn">1 / 10</span><button id="thVback" class="mini">Erklärung</button></div>
@@ -1990,7 +1990,7 @@ html body .app:has(#game:not(.off)):not(#k0):not(#k1):not(#k2):not(#k3):not(#k4)
 
 <div class="tp" id="thHi" hidden></div>
 <div class="tp" id="thHorse" hidden>
-<div class="card wip"><p class="wipt">In Vorbereitung</p><p class="ds">Hier stellen wir die Pferde der Reitschule Steinbach vor: mit Foto, Wesen und Eigenheiten, dazu ein kleines Quiz. Die Profile kommen erst mit Zustimmung der Reitschule.</p></div>
+<div class="card wip"><p class="wipt">In Vorbereitung</p><p class="ds">Hier stellen wir die Pferde der Reitschule Steinbach vor: mit Foto, Wesen und Eigenheiten, dazu ein kleines Spiel. Die Profile kommen erst mit Zustimmung der Reitschule.</p></div>
 <div id="thHlist"></div>
 </div>
 </section>
@@ -2705,7 +2705,7 @@ function bodyLang(){
 
 let bqz=false,BQ={l:[],i:0,ok:0,done:false,pick:-1};
 function bodyModeSeg(){const seg=document.createElement('div');seg.className='anaSeg bqseg';
- [['Lernen',false],['Quiz',true]].forEach(a=>{const x=document.createElement('button');x.type='button';x.textContent=a[0];x.setAttribute('aria-pressed',bqz===a[1]);x.onclick=()=>{bqz=a[1];if(bqz)bqStart();bodyLang();};seg.appendChild(x);});return seg;}
+ [['Lernen',false],['Spiel',true]].forEach(a=>{const x=document.createElement('button');x.type='button';x.textContent=a[0];x.setAttribute('aria-pressed',bqz===a[1]);x.onclick=()=>{bqz=a[1];if(bqz)bqStart();bodyLang();};seg.appendChild(x);});return seg;}
 function bqStart(){const all=[];BL.forEach((b,gi)=>b.rows.forEach((r,ri)=>all.push({g:gi,k:b.k,t:b.t,q:r[0],a:r[1]})));
  const sh=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
  BQ.l=sh(all).slice(0,10).map(q=>{const same=sh(all.filter(x=>x.a!==q.a&&x.g===q.g)),oth=sh(all.filter(x=>x.a!==q.a&&x.g!==q.g));
@@ -2802,7 +2802,7 @@ const HLAE='<svg class="ar" width="28" height="28" viewBox="-12 -12 24 24" aria-
 function hlPanel(p,k,n){return '<p class="nm">'+p.n+'</p><p class="ds">'+p.t+'</p><p class="ds"><b>Gut zu wissen:</b> '+p.w+'</p><dl class="anaDl"><dt>Zügel</dt><dd>'+HLZ[p.h]+'</dd><dt>Sitz</dt><dd>'+HLS[p.s]+'</dd><dt>Schenkel</dt><dd>'+HLL[p.l]+'</dd><dt>Gruppe</dt><dd>'+p.g+'</dd><dt>Zeichen</dt><dd>'+(k+1)+' / '+n+'</dd></dl>';}
 function hlRender(){
  const root=g('thHi'),L=hlList();if(hls.i>=L.length)hls.i=0;
- let o='<div class="anaSeg blseg">'+[['l','Lernen'],['u','Übersicht'],['z','Zeichen'],['q','Quiz']].map(q=>'<button type="button" data-a="m" data-v="'+q[0]+'" aria-pressed="'+(hls.m===q[0])+'">'+q[1]+'</button>').join('')+'</div>';
+ let o='<div class="anaSeg blseg">'+[['l','Lernen'],['u','Übersicht'],['z','Zeichen'],['q','Spiel']].map(q=>'<button type="button" data-a="m" data-v="'+q[0]+'" aria-pressed="'+(hls.m===q[0])+'">'+q[1]+'</button>').join('')+'</div>';
  if(hls.m==='l'){
   const p=L[hls.i];
   o+='<div class="hiCard hiAna"><div class="tltop"><span class="tlk"><b>'+p.g+'</b> · '+(hls.i+1)+' / '+L.length+'</span></div><div class="hiStage"><button type="button" class="tlar pw" data-a="p" aria-label="Zurück">'+HLAW+'</button>'+hlPic(p,150,265)+'<button type="button" class="tlar pe" data-a="n" aria-label="Weiter">'+HLAE+'</button></div><p class="aTip">Pfeile tippen oder seitlich wischen</p><div class="hiPanel anaPanel">'+hlPanel(p,hls.i,L.length)+'</div></div>';
@@ -3228,8 +3228,8 @@ GAL.reverse();/* neueste zuerst: neue Eintraege ans Ende der Liste schreiben */
  /* 02 Pferdewissen: Einstiege */
  const PW=mk('p-w','hsec');
  [['thsB','Vi','Das Viereck','Buchstaben, Maße, Spiel und Geschichte der Bahn'],
-  ['thsA','An','Anatomie','Skelett des Pferdes: Knochen benennen, Quiz (Deutsch / English)'],
-  ['thsV','Se','Sehen','Wie das Pferd sieht: Gesichtsfeld, tote Winkel, Quiz'],
+  ['thsA','An','Anatomie','Skelett des Pferdes: Knochen benennen, Spiel (Deutsch / English)'],
+  ['thsV','Se','Sehen','Wie das Pferd sieht: Gesichtsfeld, tote Winkel, Spiel'],
   ['thsK','Kö','Körpersprache','Ohren, Augen, Maul, Schweif und Haltung: was dir das Pferd zeigt'],
   ['thsS','Si','Situationen','„Was tust du, wenn …?“ Reitbahn, Stall, Gelände, Straße'],
     ['thsHi','Hi','Hilfen','Zügel, Sitz und Schenkel: 21 Zeichen der Hilfentafel']].forEach(([id,c,n,d])=>{
@@ -4049,10 +4049,10 @@ const SETS=[
   alt:'Fessel und Huf des Pferdes in sechs Ansichten, Lithografie',altE:'Horse pastern and hoof in six views, lithograph',cap:'Fessel und Huf, Tafel 15 aus Ellenberger, Baum und Dittrich.',capE:'Pastern and hoof, plate 15 from Ellenberger, Baum and Dittrich.'}
 ];
 const UI={
- de:{lern:'Lernen',quiz:'Quiz',full:'⤢ Vollbild',close:'✕ Schließen',names:'Namen',tip:'Tippe auf einen pulsierenden Punkt.',prev:'← Zurück',next:'Weiter →',prevT:'Zurück',nextT:'Weiter',
+ de:{lern:'Lernen',quiz:'Spiel',full:'⤢ Vollbild',close:'✕ Schließen',names:'Namen',tip:'Tippe auf einen pulsierenden Punkt.',prev:'← Zurück',next:'Weiter →',prevT:'Zurück',nextT:'Weiter',
   qn:'Wie heißt dieser Teil?',qw:n=>'Wo liegt: '+n+'?',qwt:'Tippe den Punkt an.',ok:'Richtig!',bad:'Leider nein.',nq:'Nächste Frage →',fin:'Fertig!',again:'Noch einmal',pts:'Punkte',of:'von',
   gal:'Tippe auf ein Bild, um die Punkte zu lernen.',more:'Weitere Bilder folgen.',xs:'Schließen'},
- en:{lern:'Learn',quiz:'Quiz',full:'⤢ Full screen',close:'✕ Close',names:'Names',tip:'Tap a pulsing dot.',prev:'← Back',next:'Next →',prevT:'Back',nextT:'Next',
+ en:{lern:'Learn',quiz:'Game',full:'⤢ Full screen',close:'✕ Close',names:'Names',tip:'Tap a pulsing dot.',prev:'← Back',next:'Next →',prevT:'Back',nextT:'Next',
   qn:'What is this part called?',qw:n=>'Where is the '+n+'?',qwt:'Tap the dot.',ok:'Correct!',bad:'Not quite.',nq:'Next question →',fin:'Done!',again:'Again',pts:'Points',of:'of',
   gal:'Tap a picture to learn its points.',more:'More pictures to come.',xs:'Close'}};
 const WSVG='<svg class="ar" width="28" height="28" viewBox="-12 -12 24 24" aria-hidden="true"><circle class="tr" r="9.5"/><path class="rg" d="M-7.88 -5.31A9.5 9.5 0 1 1 -7.88 5.31"/><path class="dt" transform="rotate(180)" d="M5.4 0L-4.6 -4.9L-2.2 0L-4.6 4.9Z"/><text x="-9.50" y="0">W</text></svg>';
@@ -4632,7 +4632,7 @@ document.getElementById('nx').addEventListener('click',function(){clearTimeout(t
 </script>
 
 <script id="impressum-material-js">/* 12.12.2026 Steuart: Impressum ist kein Kapitel mehr, sondern ein Knopf auf der Titelseite ([Impressum]), der ein Fenster mit Standardkopf öffnet
-   (Impressum, Datenschutz, Bildnachweise, Version). Inhalt = der Teil „Impressum“ des Info-Fensters (ein Text, eine Quelle). */
+   (Logo, Neu laden / Start, Info & Anleitung, Hinweise, Impressum, Datenschutz, Bildnachweise, Version). Inhalt = die Info-Seite (ein Text, eine Quelle). */
 (function(){
  var $=function(i){return document.getElementById(i)};
  function bau(){
@@ -4641,8 +4641,15 @@ document.getElementById('nx').addEventListener('click',function(){clearTimeout(t
   var m=document.createElement('div');m.id='impM';m.className='impM';
   var cl=src.cloneNode(true);
   [cl].concat([].slice.call(cl.querySelectorAll('[id]'))).forEach(function(e){e.removeAttribute('id')});
-  var ih=[].slice.call(cl.children).filter(function(x){return x.tagName==='H3'&&x.textContent==='Impressum'})[0];
-  while(ih&&cl.firstChild&&cl.firstChild!==ih)cl.removeChild(cl.firstChild);
+  /* gleiche Reihenfolge wie in den anderen Apps: Logo, Neu laden / Start, Info & Anleitung, Hinweise, Impressum, Datenschutz, Bildnachweise, Version */
+  for(var ch=[].slice.call(pn.children),ci=0;ci<ch.length&&ch[ci]!==src;ci++){
+   var x=ch[ci];
+   if(x.matches('.ucr,.utl,h2.ih')||(x.tagName==='DIV'&&!x.id)){
+    var xc=x.cloneNode(true);[xc].concat([].slice.call(xc.querySelectorAll('[id]'))).forEach(function(e){e.removeAttribute('id')});
+    if(x.matches('.utl')){[].slice.call(xc.querySelectorAll('button')).forEach(function(bt,bi){var o=x.querySelectorAll('button')[bi];bt.onclick=function(){if(o)o.click()}})}
+    m.appendChild(xc);
+   }
+  }
   while(cl.firstChild)m.appendChild(cl.firstChild);
   /* 7.12. Bildnachweise (Porträts der Zitate, Bilder der Zeitleiste) gesammelt am Ende, zugeklappt */
   try{

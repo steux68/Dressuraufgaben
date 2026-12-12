@@ -16,8 +16,8 @@
  /* 02 Pferdewissen: Einstiege */
  const PW=mk('p-w','hsec');
  [['thsB','Vi','Das Viereck','Buchstaben, Maße, Spiel und Geschichte der Bahn'],
-  ['thsA','An','Anatomie','Skelett des Pferdes: Knochen benennen, Quiz (Deutsch / English)'],
-  ['thsV','Se','Sehen','Wie das Pferd sieht: Gesichtsfeld, tote Winkel, Quiz'],
+  ['thsA','An','Anatomie','Skelett des Pferdes: Knochen benennen, Spiel (Deutsch / English)'],
+  ['thsV','Se','Sehen','Wie das Pferd sieht: Gesichtsfeld, tote Winkel, Spiel'],
   ['thsK','Kö','Körpersprache','Ohren, Augen, Maul, Schweif und Haltung: was dir das Pferd zeigt'],
   ['thsS','Si','Situationen','„Was tust du, wenn …?“ Reitbahn, Stall, Gelände, Straße'],
     ['thsHi','Hi','Hilfen','Zügel, Sitz und Schenkel: 21 Zeichen der Hilfentafel']].forEach(([id,c,n,d])=>{
