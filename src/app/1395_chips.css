@@ -1,0 +1,14 @@
+/* 12.12.2026 Filter sind Chips, keine Slider (RAHMEN): grau #ebebeb, gewählt = Neon + fett, eckig, 12 px Abstand darunter */
+html .anaChips{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 12px!important}
+html .anaChips>button{position:relative;flex:none;height:32px;min-height:0;padding:0 12px;border:0;border-radius:0;margin:0;background:#ebebeb;color:#1a1a1a;font-size:14px;line-height:32px;box-shadow:none}
+html .anaChips>button::after{content:"";position:absolute;inset:-6px -2px}
+html .anaChips>button[aria-pressed="true"]{background:#cdff3e;font-weight:700}
+
+/* 12.12.2026 R-Aufgabe Lernen: Zähler mittig unter dem Text wie im Spiel; eine Zeile erklärt die drei Schalter */
+html #learn .card{display:flex;flex-direction:column}
+html #learn .card .top{display:contents}
+html #learn .card .badge{order:1;align-self:flex-start}
+html #learn .card #tx{order:2}
+html #learn .card #gt{order:3}
+html #learn .card .count{order:4;align-self:center;margin-top:8px;letter-spacing:.06em}
+html .btns #lhint{grid-column:1/-1;margin:0;font-size:12px;line-height:1.4;color:#6e6e6a}

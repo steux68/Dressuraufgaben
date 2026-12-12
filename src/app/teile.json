@@ -1041,5 +1041,10 @@
 "datei": "1390_bild-oben.css",
 "art": "style",
 "tag": "<style id=\"bild-oben-css\">"
+},
+{
+"datei": "1395_chips.css",
+"art": "style",
+"tag": "<style id=\"chips-css\">"
 }
 ]
