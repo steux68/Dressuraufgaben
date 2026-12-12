@@ -281,7 +281,7 @@ def aushang(out):
     page_frame(c, 'Aushang')
     d = DARK; m = MUTED
     c.setFillColor(HexColor(RED)); c.setFont('SS-Bold', 30); c.drawCentredString(W/2, H-142, 'DRESSURAUFGABEN R1–R6')
-    c.setFont('SS', 14); c.setFillColor(m); c.drawCentredString(W/2, H-163, 'Reiterpass bis Lizenz · Lernen und Quiz-Spiel fürs Handy')
+    c.setFont('SS', 14); c.setFillColor(m); c.drawCentredString(W/2, H-163, 'Reiterpass bis Lizenz · Lernen und Spiel fürs Handy')
     s = 250; c.drawImage(ImageReader(qr_png), (W-s)/2, H-182-s, s, s)
     c.setFillColor(d); c.setFont('SS-Bold', 16); c.drawCentredString(W/2, H-182-s-30, 'QR-Code mit der Handykamera scannen')
     c.setFont('SS', 10); c.setFillColor(m); c.drawCentredString(W/2, H-182-s-46, 'oder: steux68.github.io/Dressuraufgaben  ·  Anleitung in der App unter INFO')

@@ -668,7 +668,7 @@ function bodyLang(){
 
 let bqz=false,BQ={l:[],i:0,ok:0,done:false,pick:-1};
 function bodyModeSeg(){const seg=document.createElement('div');seg.className='anaSeg bqseg';
- [['Lernen',false],['Quiz',true]].forEach(a=>{const x=document.createElement('button');x.type='button';x.textContent=a[0];x.setAttribute('aria-pressed',bqz===a[1]);x.onclick=()=>{bqz=a[1];if(bqz)bqStart();bodyLang();};seg.appendChild(x);});return seg;}
+ [['Lernen',false],['Spiel',true]].forEach(a=>{const x=document.createElement('button');x.type='button';x.textContent=a[0];x.setAttribute('aria-pressed',bqz===a[1]);x.onclick=()=>{bqz=a[1];if(bqz)bqStart();bodyLang();};seg.appendChild(x);});return seg;}
 function bqStart(){const all=[];BL.forEach((b,gi)=>b.rows.forEach((r,ri)=>all.push({g:gi,k:b.k,t:b.t,q:r[0],a:r[1]})));
  const sh=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
  BQ.l=sh(all).slice(0,10).map(q=>{const same=sh(all.filter(x=>x.a!==q.a&&x.g===q.g)),oth=sh(all.filter(x=>x.a!==q.a&&x.g!==q.g));
@@ -765,7 +765,7 @@ const HLAE='<svg class="ar" width="28" height="28" viewBox="-12 -12 24 24" aria-
 function hlPanel(p,k,n){return '<p class="nm">'+p.n+'</p><p class="ds">'+p.t+'</p><p class="ds"><b>Gut zu wissen:</b> '+p.w+'</p><dl class="anaDl"><dt>Zügel</dt><dd>'+HLZ[p.h]+'</dd><dt>Sitz</dt><dd>'+HLS[p.s]+'</dd><dt>Schenkel</dt><dd>'+HLL[p.l]+'</dd><dt>Gruppe</dt><dd>'+p.g+'</dd><dt>Zeichen</dt><dd>'+(k+1)+' / '+n+'</dd></dl>';}
 function hlRender(){
  const root=g('thHi'),L=hlList();if(hls.i>=L.length)hls.i=0;
- let o='<div class="anaSeg blseg">'+[['l','Lernen'],['u','Übersicht'],['z','Zeichen'],['q','Quiz']].map(q=>'<button type="button" data-a="m" data-v="'+q[0]+'" aria-pressed="'+(hls.m===q[0])+'">'+q[1]+'</button>').join('')+'</div>';
+ let o='<div class="anaSeg blseg">'+[['l','Lernen'],['u','Übersicht'],['z','Zeichen'],['q','Spiel']].map(q=>'<button type="button" data-a="m" data-v="'+q[0]+'" aria-pressed="'+(hls.m===q[0])+'">'+q[1]+'</button>').join('')+'</div>';
  if(hls.m==='l'){
   const p=L[hls.i];
   o+='<div class="hiCard hiAna"><div class="tltop"><span class="tlk"><b>'+p.g+'</b> · '+(hls.i+1)+' / '+L.length+'</span></div><div class="hiStage"><button type="button" class="tlar pw" data-a="p" aria-label="Zurück">'+HLAW+'</button>'+hlPic(p,150,265)+'<button type="button" class="tlar pe" data-a="n" aria-label="Weiter">'+HLAE+'</button></div><p class="aTip">Pfeile tippen oder seitlich wischen</p><div class="hiPanel anaPanel">'+hlPanel(p,hls.i,L.length)+'</div></div>';

@@ -1,5 +1,5 @@
 /* 12.12.2026 Steuart: Impressum ist kein Kapitel mehr, sondern ein Knopf auf der Titelseite ([Impressum]), der ein Fenster mit Standardkopf öffnet
-   (Impressum, Datenschutz, Bildnachweise, Version). Inhalt = der Teil „Impressum“ des Info-Fensters (ein Text, eine Quelle). */
+   (Logo, Neu laden / Start, Info & Anleitung, Hinweise, Impressum, Datenschutz, Bildnachweise, Version). Inhalt = die Info-Seite (ein Text, eine Quelle). */
 (function(){
  var $=function(i){return document.getElementById(i)};
  function bau(){
@@ -8,8 +8,15 @@
   var m=document.createElement('div');m.id='impM';m.className='impM';
   var cl=src.cloneNode(true);
   [cl].concat([].slice.call(cl.querySelectorAll('[id]'))).forEach(function(e){e.removeAttribute('id')});
-  var ih=[].slice.call(cl.children).filter(function(x){return x.tagName==='H3'&&x.textContent==='Impressum'})[0];
-  while(ih&&cl.firstChild&&cl.firstChild!==ih)cl.removeChild(cl.firstChild);
+  /* gleiche Reihenfolge wie in den anderen Apps: Logo, Neu laden / Start, Info & Anleitung, Hinweise, Impressum, Datenschutz, Bildnachweise, Version */
+  for(var ch=[].slice.call(pn.children),ci=0;ci<ch.length&&ch[ci]!==src;ci++){
+   var x=ch[ci];
+   if(x.matches('.ucr,.utl,h2.ih')||(x.tagName==='DIV'&&!x.id)){
+    var xc=x.cloneNode(true);[xc].concat([].slice.call(xc.querySelectorAll('[id]'))).forEach(function(e){e.removeAttribute('id')});
+    if(x.matches('.utl')){[].slice.call(xc.querySelectorAll('button')).forEach(function(bt,bi){var o=x.querySelectorAll('button')[bi];bt.onclick=function(){if(o)o.click()}})}
+    m.appendChild(xc);
+   }
+  }
   while(cl.firstChild)m.appendChild(cl.firstChild);
   /* 7.12. Bildnachweise (Porträts der Zitate, Bilder der Zeitleiste) gesammelt am Ende, zugeklappt */
   try{

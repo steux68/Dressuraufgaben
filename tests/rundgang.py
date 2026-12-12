@@ -10,7 +10,7 @@ Braucht:  pip install playwright && python3 -m playwright install chromium
 import os,sys,re,subprocess,time,json
 from playwright.sync_api import sync_playwright
 root=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-bad=re.compile(r'(?i)\bdemo\b|entwurf|pferdekrankheit|Wikipedia / Wikimedia|noch zu prüfen|noch zu klären')
+bad=re.compile(r'(?i)\bdemo\b|entwurf|pferdekrankheit|Wikipedia / Wikimedia|noch zu prüfen|noch zu klären|coming soon')
 CHROME='/usr/bin/google-chrome' if os.path.exists('/usr/bin/google-chrome') and not os.environ.get('CI') else None
 srv=subprocess.Popen([sys.executable,'-m','http.server','8765','-d',root],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL);time.sleep(1)
 errs=[];hits=[];seen=0
