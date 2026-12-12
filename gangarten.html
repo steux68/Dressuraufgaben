@@ -79,7 +79,7 @@ svg{display:block;width:100%;height:auto;max-height:372px}
 <div class="legend"><span><i style="background:#1a1a1a"></i>fußt auf</span><span><i style="border:1px solid #1a1a1a"></i>in der Luft</span><span style="margin-left:auto">Spur: <i style="background:#1a1a1a;margin-left:4px"></i>vorn <i style="background:#9a9a96;margin-left:6px"></i>hinten</span></div>
 
 <div class="ctl">
-  <button class="rnd" id="play" aria-label="Pause">❚❚</button>
+  <button class="rnd" id="play" aria-label="Pause"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1h3v10H2zM7 1h3v10H7z" fill="#1a1a1a"/></svg></button>
   <div class="speed" id="speed">
     <button data-s="2.2">langsam</button>
     <button data-s="1" class="on">normal</button>
@@ -148,8 +148,8 @@ $('#sub').onclick=e=>{const b=e.target.closest('button');if(!b)return;hand=b.dat
   [...$('#sub').children].forEach(x=>x.classList.toggle('on',x===b));build();loop()};
 $('#speed').onclick=e=>{const b=e.target.closest('button');if(!b)return;slow=+b.dataset.s;
   [...$('#speed').children].forEach(x=>x.classList.toggle('on',x===b));loop()};
-$('#play').onclick=()=>{playing=!playing;$('#play').textContent=playing?'❚❚':'▶';$('#play').setAttribute('aria-label',playing?'Pause':'Abspielen');loop()};
-$('#step').onclick=()=>{playing=false;$('#play').textContent='▶';loop();tick()};
+$('#play').onclick=()=>{playing=!playing;$('#play').innerHTML=playing?'<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1h3v10H2zM7 1h3v10H7z" fill="#1a1a1a"/></svg>':'<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1l8 5-8 5z" fill="#1a1a1a"/></svg>';$('#play').setAttribute('aria-label',playing?'Pause':'Abspielen');loop()};
+$('#step').onclick=()=>{playing=false;$('#play').innerHTML='<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1l8 5-8 5z" fill="#1a1a1a"/></svg>';loop();tick()};
 build();loop();
 </script>
 <style id="look-sub-css">/* 28.11. Look-Audit: Reiter 14 px, rote Labels 12 px .12em */.tabs button{font-size:14px!important}.row b{font-size:12px!important;letter-spacing:.12em!important}</style>
