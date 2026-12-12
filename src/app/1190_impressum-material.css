@@ -1,23 +1,22 @@
-/* Impressum-Kapitel am Ende von Material */
-html #impH{margin-top:44px!important}
-.impM>.ih:first-child{margin-top:8px}
+/* 12.12.2026 Impressum als Fenster mit Standardkopf: 32 px Leiste, eckiges × links (wie DOCH! Bausteine), flach */
+#impPop{position:fixed;inset:0;z-index:100001;background:#fff}
+#impPop[hidden]{display:none}
+#impPop .ipw{display:flex;flex-direction:column;height:100%;max-width:484px;margin:0 auto;background:#fff}
+#impPop .iph{flex:none;position:relative;display:flex;align-items:center;height:32px;margin:8px 18px 0;padding:0 12px 0 0;background:#ebebeb;border-left:4px solid #1a1a1a;font-family:inherit;font-size:14px;font-weight:700;line-height:1;letter-spacing:.12em;text-transform:uppercase;color:#1a1a1a}
+#impPop .iph b{flex:1;padding-left:12px;font-weight:700}
+#impPop #impX{position:relative;flex:none;width:44px;height:32px;margin:0;padding:0;border:0;border-radius:0;background:none;font-size:22px;font-weight:400;line-height:1;color:#1a1a1a;cursor:pointer}
+#impPop #impX::before{content:"";position:absolute;inset:-6px 0}
+#impPop #impX::after{content:"";position:absolute;right:2px;top:7px;bottom:7px;border-right:1px solid rgba(0,0,0,.25)}
+#impPop .ipb{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:12px 18px 24px}
 .impM{font-size:14px;line-height:1.45;color:#3a3c37}
-.impM .ih{font-size:16px;font-weight:700;color:#1a1a1a;margin:18px 0 6px;text-transform:none;letter-spacing:0}
-.impM p,.impM .small{font-size:14px!important;margin:0 0 8px}
-.impM a{color:#1a5fd0;word-break:break-word}
-.impC{display:flex;align-items:center;gap:8px;margin:22px 0 8px;font-size:12px;color:#e30613}
+.impM p,.impM .small{font-size:14px!important;line-height:1.4;color:#555;margin:0 0 8px}
+.impM .ih{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#e30613;margin:18px 0 4px;line-height:1.3}
+.impM>.ih:first-child{margin-top:0}
+.impM a{color:#1a5fd0;word-break:break-word;text-decoration:none}
+.impM details.bnd>summary{cursor:pointer;list-style:none}
+.impC{display:flex;align-items:center;gap:8px;margin:24px 0 8px;font-size:12px;color:#e30613}
 .impK{display:inline-flex;align-items:center;justify-content:center;flex:none}
 .impK img{height:30px;width:auto;max-width:none}
-.impM>.utl{margin:8px 0 6px}
-.impM .utl button{background:#f4f4f2;border-color:#b8b8b8}
-/* Impressum = eigener letzter Abschnitt */
-#p-m{margin-bottom:12px!important}
-#p-i{background:#f4f4f2;padding:0 10px 40px;margin:0}
-html #p-i #impH{margin-top:14px!important}
-
-/* 30.11. Block über dem Impressum = wie oben im Info-Fenster */
-#p-i .impTop{background:#fff;margin:0 -10px;padding:6px 10px 14px}
-#p-i .impTop .ucr{margin-top:14px}
-#p-i .impTop .utl{margin:12px 0 4px}
-#p-i .impTop .small{font-size:14px;color:#3a3c37;margin:0}
-html #p-i #impH{margin-top:18px!important}
+#impPop .impM details.bnd>summary{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#e30613;margin:18px 0 4px}
+#impPop #impX:focus:not(:focus-visible){outline:none}
+#impPop .impM>.ih:first-child{display:none}

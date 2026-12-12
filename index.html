@@ -1621,29 +1621,28 @@ html .secH{color:#3a3c37!important;font-size:20px!important;line-height:1!import
 html .secH+*{margin-top:0!important}
 /* Tab-Leiste ohne Linie oben; Knöpfe genau so breit wie der Raum zwischen den gestrichelten Rahmenlinien */
 html .tabA{border-top:0!important;width:calc(min(100%,484px) - 14px)!important;padding-left:7px!important;padding-right:7px!important}
-</style><style id="impressum-material-css">/* Impressum-Kapitel am Ende von Material */
-html #impH{margin-top:44px!important}
-.impM>.ih:first-child{margin-top:8px}
+</style><style id="impressum-material-css">/* 12.12.2026 Impressum als Fenster mit Standardkopf: 32 px Leiste, eckiges × links (wie DOCH! Bausteine), flach */
+#impPop{position:fixed;inset:0;z-index:100001;background:#fff}
+#impPop[hidden]{display:none}
+#impPop .ipw{display:flex;flex-direction:column;height:100%;max-width:484px;margin:0 auto;background:#fff}
+#impPop .iph{flex:none;position:relative;display:flex;align-items:center;height:32px;margin:8px 18px 0;padding:0 12px 0 0;background:#ebebeb;border-left:4px solid #1a1a1a;font-family:inherit;font-size:14px;font-weight:700;line-height:1;letter-spacing:.12em;text-transform:uppercase;color:#1a1a1a}
+#impPop .iph b{flex:1;padding-left:12px;font-weight:700}
+#impPop #impX{position:relative;flex:none;width:44px;height:32px;margin:0;padding:0;border:0;border-radius:0;background:none;font-size:22px;font-weight:400;line-height:1;color:#1a1a1a;cursor:pointer}
+#impPop #impX::before{content:"";position:absolute;inset:-6px 0}
+#impPop #impX::after{content:"";position:absolute;right:2px;top:7px;bottom:7px;border-right:1px solid rgba(0,0,0,.25)}
+#impPop .ipb{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:12px 18px 24px}
 .impM{font-size:14px;line-height:1.45;color:#3a3c37}
-.impM .ih{font-size:16px;font-weight:700;color:#1a1a1a;margin:18px 0 6px;text-transform:none;letter-spacing:0}
-.impM p,.impM .small{font-size:14px!important;margin:0 0 8px}
-.impM a{color:#1a5fd0;word-break:break-word}
-.impC{display:flex;align-items:center;gap:8px;margin:22px 0 8px;font-size:12px;color:#e30613}
+.impM p,.impM .small{font-size:14px!important;line-height:1.4;color:#555;margin:0 0 8px}
+.impM .ih{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#e30613;margin:18px 0 4px;line-height:1.3}
+.impM>.ih:first-child{margin-top:0}
+.impM a{color:#1a5fd0;word-break:break-word;text-decoration:none}
+.impM details.bnd>summary{cursor:pointer;list-style:none}
+.impC{display:flex;align-items:center;gap:8px;margin:24px 0 8px;font-size:12px;color:#e30613}
 .impK{display:inline-flex;align-items:center;justify-content:center;flex:none}
 .impK img{height:30px;width:auto;max-width:none}
-.impM>.utl{margin:8px 0 6px}
-.impM .utl button{background:#f4f4f2;border-color:#b8b8b8}
-/* Impressum = eigener letzter Abschnitt */
-#p-m{margin-bottom:12px!important}
-#p-i{background:#f4f4f2;padding:0 10px 40px;margin:0}
-html #p-i #impH{margin-top:14px!important}
-
-/* 30.11. Block über dem Impressum = wie oben im Info-Fenster */
-#p-i .impTop{background:#fff;margin:0 -10px;padding:6px 10px 14px}
-#p-i .impTop .ucr{margin-top:14px}
-#p-i .impTop .utl{margin:12px 0 4px}
-#p-i .impTop .small{font-size:14px;color:#3a3c37;margin:0}
-html #p-i #impH{margin-top:18px!important}
+#impPop .impM details.bnd>summary{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#e30613;margin:18px 0 4px}
+#impPop #impX:focus:not(:focus-visible){outline:none}
+#impPop .impM>.ih:first-child{display:none}
 </style><style id="ddlang-css">/* DE | EN genau wie in der dasein-design-App (4.12.2026). Englisch folgt später. */
 header.head{position:relative}
 #ddlang{display:flex;align-items:center;font:12px/1 Carlito,Calibri,sans-serif;letter-spacing:.06em;z-index:60;position:absolute;top:calc(env(safe-area-inset-top,0px) + 4px);right:13px}
@@ -1815,8 +1814,15 @@ html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7
 html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #thStage.sx-bild svg{max-height:180px!important;max-width:100%!important;height:180px!important;width:auto!important}
 html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) .blt.sx-nach,html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) .hiN.sx-nach{font-size:12px!important;line-height:16px!important;font-weight:400!important;text-transform:none!important;letter-spacing:0!important;color:#6e6e6a!important;text-align:center!important}
 html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #thBody .card:has(.sx-q),html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #thHi .hiCard:has(.sx-q){margin-top:0!important;padding-top:0!important}
+</style><style id="ruhe-css">/* 12.12.2026 Farb-Durchgang: "richtig" = helles Grau + fett + ✓ (Neon gehoert nur zu "aktiv"). Gruen & Neon-Flaechen fuer "richtig" fallen weg. */
+html body .opt.opt.opt.ok:not(#q0):not(#q1):not(#q2):not(#q3):not(#q4):not(#q5):not(#q6):not(#q7):not(#q8):not(#q9):not(#q10):not(#q11):not(#q12):not(#q13),html body #opts .opt.ok:not(#q0):not(#q1):not(#q2):not(#q3):not(#q4):not(#q5):not(#q6):not(#q7):not(#q8):not(#q9):not(#q10):not(#q11):not(#q12):not(#q13),html body #theo .opt.ok:not(#q0):not(#q1):not(#q2):not(#q3):not(#q4):not(#q5):not(#q6):not(#q7):not(#q8):not(#q9):not(#q10):not(#q11):not(#q12):not(#q13),html body #thQuest .opt.ok:not(#q0):not(#q1):not(#q2):not(#q3):not(#q4):not(#q5):not(#q6):not(#q7):not(#q8):not(#q9):not(#q10):not(#q11):not(#q12):not(#q13),html body .anaOpts .opt.ok:not(#q0):not(#q1):not(#q2):not(#q3):not(#q4):not(#q5):not(#q6):not(#q7):not(#q8):not(#q9):not(#q10):not(#q11):not(#q12):not(#q13){background:#ebebeb!important;border-color:#b8b8b8!important;box-shadow:none!important;outline:0!important;font-weight:700!important}
+</style><style id="bild-oben-css">/* 12.12.2026 R1-R6 Spiel: die Reitbahn (worauf sich die Frage bezieht) steht ueber der Frage, nicht unter den Antworten.
+   Die Pfeile neben der Frage liegen damit fest bei 405 px (ohne Bild bleiben sie bei 239). Nur im Spiel; Lernen bleibt wie es ist. */
+html body .app:has(#game:not(.off)):not(#k0):not(#k1):not(#k2):not(#k3):not(#k4):not(#k5):not(#k6):not(#k7):not(#k8):not(#k9):not(#k10):not(#k11):not(#k12):not(#k13):not(#k14):not(#k15)>#lg,html body .app:has(#game:not(.off)):not(#k0):not(#k1):not(#k2):not(#k3):not(#k4):not(#k5):not(#k6):not(#k7):not(#k8):not(#k9):not(#k10):not(#k11):not(#k12):not(#k13):not(#k14):not(#k15)>.lg{order:0!important;margin:4px 0 0!important}
+html body .app:has(#game:not(.off)):not(#k0):not(#k1):not(#k2):not(#k3):not(#k4):not(#k5):not(#k6):not(#k7):not(#k8):not(#k9):not(#k10):not(#k11):not(#k12):not(#k13):not(#k14):not(#k15)>#stage{order:0!important;flex:none!important;height:230px!important;min-height:0!important;margin:0 0 4px!important}
+html body .app:has(#game:not(.off)):not(#k0):not(#k1):not(#k2):not(#k3):not(#k4):not(#k5):not(#k6):not(#k7):not(#k8):not(#k9):not(#k10):not(#k11):not(#k12):not(#k13):not(#k14):not(#k15)>#stage svg{height:230px!important;width:100%!important}
 </style></head><body>
-<meta name="app-version" content="2026-12-11-fest"><script src="common.js?v=2026-12-11-fest"></script><script src="wischen.js?v=2026-12-11-fest" defer></script><script src="schieber.js?v=2026-12-11-fest" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
+<meta name="app-version" content="2026-12-12-farbe"><script src="common.js?v=2026-12-12-farbe"></script><script src="wischen.js?v=2026-12-12-farbe" defer></script><script src="schieber.js?v=2026-12-12-farbe" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
 
 <div class="app">
 <header class="head">
@@ -4625,56 +4631,55 @@ document.getElementById('nx').addEventListener('click',function(){clearTimeout(t
 })();
 </script>
 
-<script id="impressum-material-js">/* 29.11. Steuart: Impressum als eigenes Kapitel am Ende von Material & Links, darunter das Copyright (statt unten auf jeder Seite) */
+<script id="impressum-material-js">/* 12.12.2026 Steuart: Impressum ist kein Kapitel mehr, sondern ein Knopf auf der Titelseite ([Impressum]), der ein Fenster mit Standardkopf öffnet
+   (Impressum, Datenschutz, Bildnachweise, Version). Inhalt = der Teil „Impressum“ des Info-Fensters (ein Text, eine Quelle). */
 (function(){
+ var $=function(i){return document.getElementById(i)};
  function bau(){
-  var g=document.getElementById('xyz'),pn=document.getElementById('info');
-  if(!g||!pn||document.getElementById('impM'))return;
-  var h=document.createElement('h2');h.className='secH';h.id='impH';h.textContent='Impressum';/* gleicher Seitentitel wie MATERIAL & LINKS */
-  /* 30.11. EIN Impressum: Inhalt = das Info-Fenster (update, home, Anleitung, Hinweise, Bildnachweise, Impressum, Version) */
+  var pn=$('info'),src=pn&&pn.querySelector('div.small');
+  if(!src||$('impPop'))return;
   var m=document.createElement('div');m.id='impM';m.className='impM';
-  /* 30.11. Steuart: über dem Impressum derselbe Block wie oben im Info-Fenster (Logo, update, home) */
-  var top=document.createElement('div');top.className='impTop';
-  [].slice.call(pn.children).forEach(function(k){
-   if(k.id==='critBox'||k.id==='infoClose'||k.id==='verline')return;
-   var oben=k.classList.contains('ucr')||k.classList.contains('utl')||(k.previousElementSibling&&k.previousElementSibling.classList.contains('utl')&&k.classList.contains('small'));
-   var cl=k.cloneNode(true);
-   [cl].concat([].slice.call(cl.querySelectorAll('[id]'))).forEach(function(e){if(e.id){var o=e.id;e.removeAttribute('id');if(o==='updbtn'||o==='homebtn')e.setAttribute('data-orig',o)}});
-   (oben?top:m).appendChild(cl)});
-  /* 7.12. Steuart: Bildnachweise (Porträts der Zitate, Bilder der Zeitleiste) nicht mehr auf den Seiten & in den Pop-ups, sondern gesammelt am Ende, nach Datenschutz */
+  var cl=src.cloneNode(true);
+  [cl].concat([].slice.call(cl.querySelectorAll('[id]'))).forEach(function(e){e.removeAttribute('id')});
+  var ih=[].slice.call(cl.children).filter(function(x){return x.tagName==='H3'&&x.textContent==='Impressum'})[0];
+  while(ih&&cl.firstChild&&cl.firstChild!==ih)cl.removeChild(cl.firstChild);
+  while(cl.firstChild)m.appendChild(cl.firstChild);
+  /* 7.12. Bildnachweise (Porträts der Zitate, Bilder der Zeitleiste) gesammelt am Ende, zugeklappt */
   try{
    var bh=[].slice.call(m.querySelectorAll('h3.ih')).filter(function(x){return x.textContent==='Bildnachweise'})[0];
-   if(bh&&window.zcred){
-    var host=bh.parentNode,seen={};
-    var esc=function(t){return String(t).replace(/[&<>"]/g,function(x){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[x]})};
-    var zeile=function(name,pfad){if(!pfad||seen[pfad]||!window.ZCRED||!window.ZCRED[pfad])return '';seen[pfad]=1;return esc(name)+': '+window.zcred(pfad).replace(/^Bild: /,'').replace(/<br>$/,'')};
-    var block=function(titel,zl){var z=zl.filter(Boolean);if(!z.length)return;var p=document.createElement('p');p.className='small';p.innerHTML='<b>'+titel+'</b><br>'+z.join('<br>');host.appendChild(p)};
-    if(window.ZP_)block('Zitate: Porträts',Object.keys(window.ZP_).map(function(w){return zeile(w,window.ZP_[w])}));
-    var ev=[];[typeof ZL_A!=='undefined'?ZL_A:[],typeof ZL_B!=='undefined'?ZL_B:[]].forEach(function(L){L.forEach(function(e){if(e&&e.w&&e.w[0])ev.push(zeile(e.t,e.w[0]))})});
-    block('Zeitleiste',ev);
-    /* 7.12. zugeklappt: Überschrift + alles danach in <details> */
+   if(bh){
+    var host=bh.parentNode;
+    if(window.zcred){
+     var seen={};
+     var esc=function(t){return String(t).replace(/[&<>"]/g,function(x){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[x]})};
+     var zeile=function(name,pfad){if(!pfad||seen[pfad]||!window.ZCRED||!window.ZCRED[pfad])return '';seen[pfad]=1;return esc(name)+': '+window.zcred(pfad).replace(/^Bild: /,'').replace(/<br>$/,'')};
+     var block=function(titel,zl){var z=zl.filter(Boolean);if(!z.length)return;var p=document.createElement('p');p.className='small';p.innerHTML='<b>'+titel+'</b><br>'+z.join('<br>');host.appendChild(p)};
+     if(window.ZP_)block('Zitate: Porträts',Object.keys(window.ZP_).map(function(w){return zeile(w,window.ZP_[w])}));
+     var ev=[];[typeof ZL_A!=='undefined'?ZL_A:[],typeof ZL_B!=='undefined'?ZL_B:[]].forEach(function(L){L.forEach(function(e){if(e&&e.w&&e.w[0])ev.push(zeile(e.t,e.w[0]))})});
+     block('Zeitleiste',ev);
+    }
     var dt=document.createElement('details');dt.className='bnd';var sm=document.createElement('summary');sm.className='ih';sm.textContent='Bildnachweise';dt.appendChild(sm);
     var nx=bh.nextSibling;while(nx){var n2=nx.nextSibling;dt.appendChild(nx);nx=n2}
     host.replaceChild(dt,bh);
    }
   }catch(err){}
-  top.addEventListener('click',function(e){var b=e.target.closest('[data-orig]');if(b){var o=document.getElementById(b.getAttribute('data-orig'));if(o)o.click()}});
-  m.addEventListener('click',function(e){var b=e.target.closest('[data-orig]');if(b){var o=document.getElementById(b.getAttribute('data-orig'));if(o)o.click()}});
   var vm=document.querySelector('meta[name="app-version"]');
   if(vm){var vp=document.createElement('p');vp.className='small';vp.textContent='Version '+vm.content;m.appendChild(vp)}
   var c=document.createElement('p');c.className='impC';
   var im=document.querySelector('footer.copy .cimg img');
   c.innerHTML=(im?'<span class="impK"><img alt="steux" src="'+im.getAttribute('src')+'"></span>':'')+'<span>© Steuart JM HARRISON</span>';
-  /* eigener letzter Abschnitt nach Material & Links (steht nicht in der Leiste; dort bleibt Material markiert) */
-  var pm=document.getElementById('p-m'),pi=document.createElement('section');pi.className='hsec';pi.id='p-i';pi.setAttribute('aria-label','Impressum');
-  pi.appendChild(top);pi.appendChild(h);pi.appendChild(m);pi.appendChild(c);
-  if(pm&&pm.parentNode)pm.parentNode.insertBefore(pi,pm.nextSibling);else g.appendChild(pi);
+  var pop=document.createElement('div');pop.id='impPop';pop.hidden=true;pop.setAttribute('role','dialog');pop.setAttribute('aria-label','Impressum');
+  pop.innerHTML='<div class="ipw"><div class="iph"><button type="button" id="impX" aria-label="Schließen">×</button><b>Impressum</b></div><div class="ipb"></div></div>';
+  var body=pop.querySelector('.ipb');body.appendChild(m);body.appendChild(c);
+  document.body.appendChild(pop);
+  $('impX').onclick=function(){if(history.state&&history.state.imp)history.back();else zu();};
  }
- /* der blaue [Impressum]-Knopf & „INFO“ im Tipp springen ans Ende von Material, zu diesem Impressum */
- document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('#infoLink,#tipInfo');if(!t)return;
-  e.preventDefault();e.stopPropagation();e.stopImmediatePropagation();
-  if(typeof home==='function'&&typeof view!=='undefined'&&view!=='home')home();
-  setTimeout(function(){var i=document.getElementById('p-i'),S=document.getElementById('hscroll');if(i&&S)S.scrollTo({top:Math.max(0,i.getBoundingClientRect().top-S.getBoundingClientRect().top+S.scrollTop),behavior:'smooth'})},typeof view!=='undefined'&&view!=='home'?150:0)},true);
+ function auf(){bau();var p=$('impPop');if(!p||!p.hidden)return;try{history.pushState({app:1,imp:1},'')}catch(e){}p.hidden=false;var b=p.querySelector('.ipb');if(b)b.scrollTop=0;$('impX').focus();}
+ function zu(){var p=$('impPop');if(p)p.hidden=true;}
+ /* der [Impressum]-Knopf der Titelseite öffnet das Fenster (der Hinweis „INFO“ im Tipp öffnet weiter die Info-Seite) */
+ document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('#infoLink');if(!t)return;e.preventDefault();e.stopPropagation();e.stopImmediatePropagation();auf();},true);
+ addEventListener('popstate',function(e){var p=$('impPop');if(p&&!p.hidden){zu();e.stopImmediatePropagation();}},true);
+ addEventListener('keydown',function(e){var p=$('impPop');if(p&&!p.hidden&&e.key==='Escape')$('impX').click();});
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',bau);else bau();
  setTimeout(bau,800);
 })();

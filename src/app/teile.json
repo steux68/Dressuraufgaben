@@ -1031,5 +1031,15 @@
 "datei": "1360_sehenstil.js",
 "art": "script",
 "tag": "<script id=\"sehenstil-js\">"
+},
+{
+"datei": "1380_ruhe.css",
+"art": "style",
+"tag": "<style id=\"ruhe-css\">"
+},
+{
+"datei": "1390_bild-oben.css",
+"art": "style",
+"tag": "<style id=\"bild-oben-css\">"
 }
 ]
