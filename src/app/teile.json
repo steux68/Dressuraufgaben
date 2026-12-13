@@ -1056,5 +1056,10 @@
 "datei": "1399_zeitleiste.css",
 "art": "style",
 "tag": "<style id=\"zeitleiste-css\">"
+},
+{
+"datei": "1400_impressum-gleiten.js",
+"art": "script",
+"tag": "<script id=\"impressum-gleiten\">"
 }
 ]

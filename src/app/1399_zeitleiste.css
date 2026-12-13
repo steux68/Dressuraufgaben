@@ -40,3 +40,9 @@ html body:not(#z0):not(#z1):not(#z2) :is(.seg,#theo .sub,#thVi .viTabs,.anaSeg,.
 /* 13.12. 23h: Impressum- & ©-Leiste nur auf dem Startbildschirm, dort voll (wie dasein-design); danach ganz weg */
 html body footer.copy.cv:not(#z0):not(#z1):not(#z2){opacity:1!important}
 html body footer.copy:not(.cv):not(#z0):not(#z1):not(#z2){display:none!important}
+/* … & beim Weiterblättern gleitet sie nach rechts aus dem Bild (wie bei dasein-design), statt umzuklappen */
+html body footer.copy:not(.inpop):not(#z0):not(#z1):not(#z2):not(#z3){transition:translate .55s cubic-bezier(.2,.8,.2,1),opacity .4s!important}
+html body footer.copy.cv:not(.inpop):not(#z0):not(#z1):not(#z2):not(#z3){translate:0 0;opacity:1!important}
+html body footer.copy:not(.cv):not(.inpop):not(#z0):not(#z1):not(#z2):not(#z3){display:flex!important;opacity:0!important;pointer-events:none!important;translate:90px 0;
+ transform:var(--cvt)!important;bottom:var(--cvb)!important;right:var(--cvr)!important;width:var(--cvw)!important;height:24px!important;background:none!important;border:0!important;box-shadow:none!important}
+html body footer.copy.cv:not(.inpop):not(#z0):not(#z1):not(#z2):not(#z3){bottom:var(--cvb,var(--cb,150px))!important}

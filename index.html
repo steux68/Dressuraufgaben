@@ -1884,6 +1884,12 @@ html body:not(#z0):not(#z1):not(#z2) :is(.seg,#theo .sub,#thVi .viTabs,.anaSeg,.
 /* 13.12. 23h: Impressum- & ©-Leiste nur auf dem Startbildschirm, dort voll (wie dasein-design); danach ganz weg */
 html body footer.copy.cv:not(#z0):not(#z1):not(#z2){opacity:1!important}
 html body footer.copy:not(.cv):not(#z0):not(#z1):not(#z2){display:none!important}
+/* … & beim Weiterblättern gleitet sie nach rechts aus dem Bild (wie bei dasein-design), statt umzuklappen */
+html body footer.copy:not(.inpop):not(#z0):not(#z1):not(#z2):not(#z3){transition:translate .55s cubic-bezier(.2,.8,.2,1),opacity .4s!important}
+html body footer.copy.cv:not(.inpop):not(#z0):not(#z1):not(#z2):not(#z3){translate:0 0;opacity:1!important}
+html body footer.copy:not(.cv):not(.inpop):not(#z0):not(#z1):not(#z2):not(#z3){display:flex!important;opacity:0!important;pointer-events:none!important;translate:90px 0;
+ transform:var(--cvt)!important;bottom:var(--cvb)!important;right:var(--cvr)!important;width:var(--cvw)!important;height:24px!important;background:none!important;border:0!important;box-shadow:none!important}
+html body footer.copy.cv:not(.inpop):not(#z0):not(#z1):not(#z2):not(#z3){bottom:var(--cvb,var(--cb,150px))!important}
 </style></head><body>
 <meta name="app-version" content="2026-12-13-impressum"><script src="common.js?v=2026-12-13-impressum"></script><script src="wischen.js?v=2026-12-13-impressum" defer></script><script src="schieber.js?v=2026-12-13-impressum" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
 
@@ -4882,5 +4888,11 @@ addEventListener('resize',run);document.addEventListener('load',run,true);docume
  }
  let t=0;new MutationObserver(()=>{if(!t)t=requestAnimationFrame(()=>{t=0;run();});}).observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['hidden','disabled','class','style']});
  setInterval(run,400);run();
+})();
+</script><script id="impressum-gleiten">/* 13.12. Impressum-Leiste: Lage auf dem Startbildschirm merken, damit sie beim Weiterblättern von genau dort nach rechts hinausgleitet */
+(function(){function merk(){var f=document.querySelector('footer.copy:not(.inpop)');if(!f||!f.classList.contains('cv')||f.style.getPropertyValue('--cvb'))return;var c=getComputedStyle(f);
+ if(c.translate!=='none'&&c.translate!=='0px')return;
+ f.style.setProperty('--cvt',c.transform);f.style.setProperty('--cvb',c.bottom);f.style.setProperty('--cvr',c.right);f.style.setProperty('--cvw',c.width);}
+ setTimeout(merk,400);setTimeout(merk,1200);addEventListener('resize',function(){var f=document.querySelector('footer.copy:not(.inpop)');if(f)f.style.removeProperty('--cvb');setTimeout(merk,300)});
 })();
 </script>
