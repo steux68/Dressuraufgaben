@@ -1051,5 +1051,10 @@
 "datei": "1398_zeilen.css",
 "art": "style",
 "tag": "<style id=\"zeilen-css\">"
+},
+{
+"datei": "1399_zeitleiste.css",
+"art": "style",
+"tag": "<style id=\"zeitleiste-css\">"
 }
 ]

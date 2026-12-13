@@ -1,0 +1,12 @@
+/* 13.12. Zeitleiste: keine doppelte Linie unter dem Rahmen, kein grauer Streifen rundherum, Epochenband & Jahre ohne Überlappung */
+html body .tc.tlsec,html body .tc.tlsec #tlbox{background:#fff!important}
+html body .tlsec .tlw{margin-top:0!important}
+html body .tlsec .tlsm{background:#fff!important;border:0!important;padding:4px 0 0!important}
+html body .tlsec .tlc .tltk{top:calc(50% - 4px)}
+html body .tlsec .tlw>.tlar{top:calc(50% + 7.5px)!important}
+html body .tlsec .tlsp.a{top:calc(50% - 23px - var(--k)*6px)}
+/* kein grauer Grund hinter den Kapiteln & Einleitungstexten: Grau nur, wo es etwas bedeutet (Zeilen im Wechsel) */
+html body #hscroll>:is(#p-a,#p-w,#p-g,#p-z,#p-m,#p-x):not(#z0){background:#fff!important}
+html body #p-m :is(.lkhead>p,p.intro):not(#z0):not(#z1){background:none!important}
+/* letzte Zeile vor einer Überschrift ohne eigene Linie: sonst stehen zwei Linien übereinander */
+html body #p-m #mat a.tile.oeps:not(#z0){background-image:none!important}
