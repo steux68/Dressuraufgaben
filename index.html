@@ -495,9 +495,9 @@ button:disabled,#theo button:disabled{opacity:.4}
 #theo .hr .d{color:var(--fg)!important;font-weight:700}
 #theo .zq .pic{color:var(--ink)!important;background:var(--pale)!important}
 #title{color:var(--dred)}
-/* Zeilen grau/weiß im Wechsel (wie Downloads/Links bei dasein-design) */
-#tiles>.tile,#matlist>.tile{padding:10px 8px!important;background:var(--df) left bottom/100% .75px no-repeat,#fff!important}
-#tiles>.tile:nth-child(odd),#matlist>.tile:nth-child(odd){background:var(--df) left bottom/100% .75px no-repeat,#f4f4f2!important}
+/* Zeilen grau/weiß im Wechsel, ohne Linie darunter (13.12., Steuart: Variante B für alle Apps; wie die Links bei dasein-design) */
+#tiles>.tile,#matlist>.tile{padding:10px 8px!important;background:#fff!important}
+#tiles>.tile:nth-child(odd),#matlist>.tile:nth-child(odd){background:#f4f4f2!important}
 #theo .hr,#theo .zq{padding:10px 8px!important;background:#fff!important}
 #theo .zq .zqq{display:block}#theo .zq .zqq.sep{margin-top:12px;padding-top:10px;border-top:1px dotted #8a8a86}
 #theo .hr.alt,#theo .zq.alt{background:#f4f4f2!important}
@@ -1835,8 +1835,15 @@ html #learn .card #tx{order:2}
 html #learn .card #gt{order:3}
 html #learn .card .count{order:4;align-self:center;margin-top:8px;letter-spacing:.06em}
 html .btns #lhint{grid-column:1/-1;margin:0;font-size:12px;line-height:1.4;color:#6e6e6a}
+</style><style id="zeilen-css">/* 13.12. Zeilen einheitlich in allen Apps (Steuart, Variante B): Listen aus Zeilen abwechselnd grau #f4f4f2 / weiß, ohne Linie unter der Zeile.
+   Hier: Pferdewissen-Liste und Zitate. Die Aufgaben-Liste steht in 0500_schrift-carlito.css. Kacheln (Material) bleiben Schachbrett. */
+html body #p-w>.tile.wrow:not(#z0):not(#z1){background:#fff!important}
+html body #p-w>.tile.wrow:nth-child(odd of .wrow):not(#z0):not(#z1){background:#f4f4f2!important}
+html body #p-w>.tile.wrow:not(#z0)::after{display:none!important}
+html body .zqt:not(#z0){background:#fff!important}
+html body .zqt.alt:not(#z0){background:#f4f4f2!important}
 </style></head><body>
-<meta name="app-version" content="2026-12-13-linien"><script src="common.js?v=2026-12-13-linien"></script><script src="wischen.js?v=2026-12-13-linien" defer></script><script src="schieber.js?v=2026-12-13-linien" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
+<meta name="app-version" content="2026-12-13-zeilen"><script src="common.js?v=2026-12-13-zeilen"></script><script src="wischen.js?v=2026-12-13-zeilen" defer></script><script src="schieber.js?v=2026-12-13-zeilen" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
 
 <div class="app">
 <header class="head">

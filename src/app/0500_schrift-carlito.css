@@ -59,9 +59,9 @@ button:disabled,#theo button:disabled{opacity:.4}
 #theo .hr .d{color:var(--fg)!important;font-weight:700}
 #theo .zq .pic{color:var(--ink)!important;background:var(--pale)!important}
 #title{color:var(--dred)}
-/* Zeilen grau/weiß im Wechsel (wie Downloads/Links bei dasein-design) */
-#tiles>.tile,#matlist>.tile{padding:10px 8px!important;background:var(--df) left bottom/100% 1px no-repeat,#fff!important}
-#tiles>.tile:nth-child(odd),#matlist>.tile:nth-child(odd){background:var(--df) left bottom/100% 1px no-repeat,#f4f4f2!important}
+/* Zeilen grau/weiß im Wechsel, ohne Linie darunter (13.12., Steuart: Variante B für alle Apps; wie die Links bei dasein-design) */
+#tiles>.tile,#matlist>.tile{padding:10px 8px!important;background:#fff!important}
+#tiles>.tile:nth-child(odd),#matlist>.tile:nth-child(odd){background:#f4f4f2!important}
 #theo .hr,#theo .zq{padding:10px 8px!important;background:#fff!important}
 #theo .zq .zqq{display:block}#theo .zq .zqq.sep{margin-top:12px;padding-top:10px;border-top:1px dotted #b8b8b8}
 #theo .hr.alt,#theo .zq.alt{background:#f4f4f2!important}

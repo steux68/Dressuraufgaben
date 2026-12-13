@@ -1,0 +1,7 @@
+/* 13.12. Zeilen einheitlich in allen Apps (Steuart, Variante B): Listen aus Zeilen abwechselnd grau #f4f4f2 / weiß, ohne Linie unter der Zeile.
+   Hier: Pferdewissen-Liste und Zitate. Die Aufgaben-Liste steht in 0500_schrift-carlito.css. Kacheln (Material) bleiben Schachbrett. */
+html body #p-w>.tile.wrow:not(#z0):not(#z1){background:#fff!important}
+html body #p-w>.tile.wrow:nth-child(odd of .wrow):not(#z0):not(#z1){background:#f4f4f2!important}
+html body #p-w>.tile.wrow:not(#z0)::after{display:none!important}
+html body .zqt:not(#z0){background:#fff!important}
+html body .zqt.alt:not(#z0){background:#f4f4f2!important}
