@@ -10,3 +10,9 @@ html body #hscroll>:is(#p-a,#p-w,#p-g,#p-z,#p-m,#p-x):not(#z0){background:#fff!i
 html body #p-m :is(.lkhead>p,p.intro):not(#z0):not(#z1){background:none!important}
 /* letzte Zeile vor einer Überschrift ohne eigene Linie: sonst stehen zwei Linien übereinander */
 html body #p-m #mat a.tile.oeps:not(#z0){background-image:none!important}
+
+/* 13.12. ruhiger: alles bleibt, nur leiser. Rahmen & Schmucklinien schwächer, Epochenfarben halb so stark */
+html body i.rule:not(#z0):not(#z1),html body i.tk:not(#z0):not(#z1),html body footer.copy:not(#z0):not(#z1){opacity:.35!important}
+html body .titlebar:not(#z0):not(#z1)::after{opacity:.35!important}
+html body span.tlth:not(#z0):not(#z1)::after,html body .tlw:not(#z0):not(#z1)::after{opacity:.4!important}
+html body .tlw i.tlwash:not(#z0):not(#z1){opacity:.22!important}
