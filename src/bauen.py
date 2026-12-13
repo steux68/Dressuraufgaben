@@ -29,6 +29,9 @@ for t in teile:
 html = ''.join(out)
 if spaet: html = html.replace('</head>', ''.join(spaet) + '</head>', 1)
 html = html.replace('{{VERSION}}', version)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from filigran import filigran
+html = filigran(html)
 ziel = os.path.join(root, 'index.html')
 
 if '--pruefen' in sys.argv:
