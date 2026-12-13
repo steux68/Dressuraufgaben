@@ -1061,5 +1061,15 @@
 "datei": "1400_impressum-gleiten.js",
 "art": "script",
 "tag": "<script id=\"impressum-gleiten\">"
+},
+{
+"datei": "1401_a11y-namen.js",
+"art": "script",
+"tag": "<script id=\"a11y-namen\">"
+},
+{
+"datei": "1402_h1-sichtbar-fuer-leser.css",
+"art": "style",
+"tag": "<style id=\"h1-leser\">"
 }
 ]

@@ -3,7 +3,7 @@
  const $=id=>document.getElementById(id),reduceM=matchMedia('(prefers-reduced-motion: reduce)').matches;
  const SECS=[['a','Dressuraufgaben'],['w','Pferdewissen'],['g','Geschichte'],['z','Zitate'],['m','Material & Links']];
  const HB=24,ROWS=SECS.length,HOME=$('home');
- const HBODY=document.createElement('div');HBODY.className='hbody';HBODY.id='hbody';
+ const HBODY=document.createElement('div');HBODY.className='hbody';HBODY.id='hbody';HBODY.setAttribute('role','main');
  const SC=document.createElement('div');SC.className='hscroll';SC.id='hscroll';HBODY.appendChild(SC);
  const sbt=document.createElement('div');sbt.className='sback t';const sbb=document.createElement('div');sbb.className='sback b';HBODY.append(sbt,sbb);
  const mk=(id,cls)=>{const s=document.createElement('section');s.id=id;s.className=cls;return s;};
