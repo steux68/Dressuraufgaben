@@ -22,3 +22,15 @@ html body .secH:not(#z0):not(#z1):not(#z2)>span{transform:none!important}
 html body .secH:not(#z0):not(#z1):not(#z2) .u::before,html body .secH:not(#z0):not(#z1):not(#z2) .u::after{background:currentColor!important}
 html body .secH:not(#z0):not(#z1):not(#z2)>span{line-height:1!important;display:block!important;height:auto!important;position:static!important}
 html body .secH:not(#z0):not(#z1):not(#z2) .u{--dy:.36em}
+/* 13.12. abends: Kapitelband genau so hoch wie die Schrift, Band blass in Kapitelfarbe, Schrift dunkle Kapitelfarbe, keine Linie */
+html body .secH:not(#z0):not(#z1):not(#z2):not(#z3){color:color-mix(in srgb,var(--b) 50%,#1a1a1a)!important;background:color-mix(in srgb,var(--b) 28%,#fff)!important;box-shadow:none!important;padding:0 8px!important;line-height:.74!important}
+html body .secH:not(#z0):not(#z1):not(#z2):not(#z3)>span{line-height:.74!important;padding-top:.06em!important}
+html body .secH:not(#z0):not(#z1):not(#z2):not(#z3) .u{--dy:.16em}
+/* aktive Knöpfe überall wie Lernen/Spiel/Theorie: Neon mit weichem Schatten statt dunkler Unterlinie, weiße Fugen bleiben */
+html body:not(#z0):not(#z1):not(#z2) :is(#seg,.seg,.wchips,.zch,.lvsel,.tlen,.tlen2,#wlv,#llv,.timer,#srow,#p-test .bk,.blseg,.hiChips,.viTabs,.anaSeg,.anaBar,#theo .sub,.dnav,.tls) button[aria-pressed="true"],
+html body:not(#z0):not(#z1):not(#z2) :is(.lvsel .lvb.on,.lvsel .lvb.act,.lvb[aria-pressed="true"],.viChip[aria-pressed="true"],.abt[aria-pressed="true"],#qz[aria-pressed="true"],.tls button.on,.dnav button.on,#bkov .bkl2 button.on,.snt .tq.sel,.nw .art.on,.sgh span.on,#srow .gc[aria-pressed="true"],.tlc .tltk.on),
+html body:not(#z0):not(#z1):not(#z2) .wchips:not(.zch):has(.off) .wchip:not(.off){box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06)!important;position:relative;z-index:1}
+/* Band nur so hoch wie die Großbuchstaben: Zeilenhöhe bleibt, nur die Fläche ist schmal gemalt */
+html body .secH:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4){line-height:1!important;padding:0 8px!important;background:linear-gradient(var(--bp),var(--bp)) 0 var(--bt,.18em)/100% var(--bk,.71em) no-repeat!important;--bp:color-mix(in srgb,var(--b) 28%,#fff)}
+html body .secH:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4)>span{line-height:1!important;padding-top:0!important}
+html body .secH:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4) .u{--dy:.36em}
