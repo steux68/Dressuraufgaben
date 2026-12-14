@@ -1081,5 +1081,10 @@
 "datei": "1404_schattenknoepfe.css",
 "art": "style",
 "tag": "<style id=\"schattenknoepfe\">"
+},
+{
+"datei": "1405_kapitelkaesten.css",
+"art": "style",
+"tag": "<style id=\"kapitelkaesten-css\">"
 }
 ]
