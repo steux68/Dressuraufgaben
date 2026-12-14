@@ -1071,5 +1071,10 @@
 "datei": "1402_h1-sichtbar-fuer-leser.css",
 "art": "style",
 "tag": "<style id=\"h1-leser\">"
+},
+{
+"datei": "1403_menue-schatten.css",
+"art": "style",
+"tag": "<style id=\"menue-schatten\">"
 }
 ]
