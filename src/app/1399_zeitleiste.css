@@ -46,3 +46,5 @@ html body footer.copy.cv:not(.inpop):not(#z0):not(#z1):not(#z2):not(#z3){transla
 html body footer.copy:not(.cv):not(.inpop):not(#z0):not(#z1):not(#z2):not(#z3){display:flex!important;opacity:0!important;pointer-events:none!important;translate:90px 0;
  transform:var(--cvt)!important;bottom:var(--cvb)!important;right:var(--cvr)!important;width:var(--cvw)!important;height:24px!important;background:none!important;border:0!important;box-shadow:none!important}
 html body footer.copy.cv:not(.inpop):not(#z0):not(#z1):not(#z2):not(#z3){bottom:var(--cvb,var(--cb,150px))!important}
+/* 14.12. Datum in der Zeitleiste bleibt frei positioniert (die Schatten-Regel für aktive Knöpfe darf ihm kein position:relative geben) */
+html body:not(#z0):not(#z1):not(#z2):not(#z3) .tlc .tltk.on{position:absolute!important;z-index:2}
