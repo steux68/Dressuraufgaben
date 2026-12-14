@@ -1,0 +1,2 @@
+/* 14.12. «Üben», «Öffnen» & PDF: weicher Schatten wie bei den anderen Knöpfen */
+html body .tile :is(.st,.pdfb,.pdfsym):not(#z0):not(#z1){box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06)!important}
