@@ -1,0 +1,4 @@
+/* 14.12. (Steuart): die drei Zeilen der Titelseite (Buchstaben, Leitsatz, Inhalt) standen halb hinter der Tab-Leiste.
+   Die Titelseite reicht 24px unter die Leiste; 36px Innenabstand unten = die letzte Zeile endet 12px darüber,
+   auf Höhe des oberen unteren Seitenstrichs. Das Viereck wird entsprechend kleiner. */
+html body #hscroll>#p-title{padding-bottom:36px!important}

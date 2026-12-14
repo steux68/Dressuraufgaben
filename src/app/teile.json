@@ -1086,5 +1086,10 @@
 "datei": "1405_kapitelkaesten.css",
 "art": "style",
 "tag": "<style id=\"kapitelkaesten-css\">"
+},
+{
+"datei": "1406_titel-texte.css",
+"art": "style",
+"tag": "<style id=\"titel-texte-css\">"
 }
 ]

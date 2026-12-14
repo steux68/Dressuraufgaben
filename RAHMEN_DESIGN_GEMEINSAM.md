@@ -11,8 +11,8 @@ Grundregel: **angleichen, nichts dazuerfinden.** Gleiche Aufgabe = gleiches Auss
 ## Aufklapp-Zeilen („Mehr …“) · Stand 14.12.2026
 - Runder Knopf immer mit **Pfeil nach unten** (offen: nach oben). Kein Plus, kein Minus. Auch bei Lebensläufen & Impressum, in Apps & Website.
 - Ein Wort überall: **„Mehr …“** (Mehr Lebenslauf, Mehr Bio, Mehr Redewendungen, Mehr Projekte), offen **„Weniger …“**. Nicht „ganz“, „ganzer“ oder „alle“.
-- **Punktlinie darüber & darunter.**
-- **Kompakt:** Zeile 44 px hoch, darunter kein zusätzlicher Abstand (rund 12–15 px bis zum nächsten Kapitelband).
+- **Punktlinie darüber & darunter**, außer die Zeile schließt einen Kapitelkasten ab: dann **keine Linien** (die Kastenkante trennt schon) & wenig Abstand zur Kante (4 px dasein App, 8 px DOCH!).
+- **Kompakt:** Zeile 44 px hoch, darunter kein zusätzlicher Abstand.
 
 ## Schrift
 35 / 22 / 16 / 14 / 12 / 11 px, Carlito (Ersatz Lato). Kopfzeile in Pop-ups: 14 px fett, Großbuchstaben, Sperrung .12em.
@@ -42,3 +42,5 @@ Bei großen Änderungen zuerst Vorher/Nachher-Bild, dann bauen, `tests/rundgang*
 - Built: PASSAGE `1405_kapitelkaesten.css`, DOCH! `2407_kapitelkaesten.css` (a shadowed strip between chapters, as they have no wrapper), dasein app `0870_kapitelkaesten.css`. The desktop website is unchanged.
 - Going back: remove the file's entry from `teile.json`, raise the version & rebuild.
 
+## Titelseite (14.12.)
+- Alle Textzeilen der Titelseite stehen ganz über der Tab-Leiste; die letzte endet auf Höhe des oberen unteren Seitenstrichs. PASSAGE: `1406_titel-texte.css`.
