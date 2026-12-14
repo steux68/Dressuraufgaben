@@ -1586,9 +1586,10 @@ body.tabs #hscroll,body.tabs #gal{padding-bottom:84px!important;scroll-snap-type
 .tabA button[aria-current=page]{background:var(--d);background:color-mix(in srgb,var(--d) 80%,#fff);font-weight:700;color:#1a1a1a}
 .tabA button[aria-current=page]::before{content:"";position:absolute;left:0;right:0;top:-1px;height:3px;background:#1a1a1a}
 .secH{font-size:24px;line-height:1.2;font-weight:700;margin:14px 0 8px;color:#1a1a1a;letter-spacing:.04em;text-transform:uppercase}
-.weiter{margin:4px 0 14px;padding:12px 14px;background:#fff;border:1px solid #d6d6d2;display:flex;align-items:center;gap:12px;cursor:pointer}
-.weiter small{display:block;font-size:14px;color:#6e6e6a}.weiter b{display:block;font-size:16px;margin:2px 0}
-.weiter .go{margin-left:auto;flex:none;font-size:14px;font-weight:700;background:#1a1a1a;color:#fff;padding:0 14px;min-height:44px;display:flex;align-items:center}
+/* 14.12. Weiterlernen wie «Weiter geht's» in DOCH!: Neon mit weichem Schatten, ganze Box antippbar, flacher */
+.weiter{margin:4px 0 12px;min-height:48px;padding:4px 12px;background:#cdff3e;box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06);display:flex;align-items:center;gap:12px;cursor:pointer}
+.weiter small{display:block;font-size:12px;line-height:16px;text-transform:uppercase;letter-spacing:.12em;color:#1a1a1a}.weiter b{display:block;font-size:16px;line-height:22px}
+.weiter .go{margin-left:auto;flex:none;font-size:22px;color:#1a1a1a}
 body.tabs footer.copy.ch{margin-bottom:70px}
 /* Titelseite füllt den Bildschirm: der Titel „Dressuraufgaben" erscheint erst beim Scrollen */
 html body #hscroll>#p-title{min-height:var(--tph,0px)!important;height:auto!important;box-sizing:border-box}
@@ -1906,7 +1907,7 @@ body.tabs footer.copy.ch{margin-bottom:78px}
 </style><style id="schattenknoepfe">/* 14.12. «Üben», «Öffnen» & PDF: weicher Schatten wie bei den anderen Knöpfen */
 html body .tile :is(.st,.pdfb,.pdfsym):not(#z0):not(#z1){box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06)!important}
 </style></head><body>
-<meta name="app-version" content="2026-12-14-schatten"><script src="common.js?v=2026-12-14-schatten"></script><script src="wischen.js?v=2026-12-14-schatten" defer></script><script src="schieber.js?v=2026-12-14-schatten" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
+<meta name="app-version" content="2026-12-14-weiter"><script src="common.js?v=2026-12-14-weiter"></script><script src="wischen.js?v=2026-12-14-weiter" defer></script><script src="schieber.js?v=2026-12-14-weiter" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
 
 <div class="app">
 <header class="head">
@@ -4649,7 +4650,7 @@ document.getElementById('nx').addEventListener('click',function(){clearTimeout(t
   if(!w){w=document.createElement('div');w.className='weiter';w.setAttribute('role','button');w.tabIndex=0;
    const h=pa.querySelector(':scope>.secH');if(h)h.after(w);else pa.prepend(w);
    const go=()=>openTest(w.dataset.id);w.onclick=go;w.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}};}
-  w.dataset.id=t.id;w.innerHTML='<span><small>Weiterlernen</small><b></b></span><span class="go">Weiter →</span>';
+  w.dataset.id=t.id;w.innerHTML='<span><small>Weiterlernen</small><b></b></span><span class="go" aria-hidden="true">→</span>';
   w.querySelector('b').textContent=t.id+' · '+(t.short||t.name||'');}
  if(typeof openTest==='function'){const _o=openTest;openTest=function(id){set('pa_last',String(id).toUpperCase());return _o.apply(this,arguments);};}
  /* Leiste */

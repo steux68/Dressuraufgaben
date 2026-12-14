@@ -22,7 +22,7 @@
   if(!w){w=document.createElement('div');w.className='weiter';w.setAttribute('role','button');w.tabIndex=0;
    const h=pa.querySelector(':scope>.secH');if(h)h.after(w);else pa.prepend(w);
    const go=()=>openTest(w.dataset.id);w.onclick=go;w.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}};}
-  w.dataset.id=t.id;w.innerHTML='<span><small>Weiterlernen</small><b></b></span><span class="go">Weiter →</span>';
+  w.dataset.id=t.id;w.innerHTML='<span><small>Weiterlernen</small><b></b></span><span class="go" aria-hidden="true">→</span>';
   w.querySelector('b').textContent=t.id+' · '+(t.short||t.name||'');}
  if(typeof openTest==='function'){const _o=openTest;openTest=function(id){set('pa_last',String(id).toUpperCase());return _o.apply(this,arguments);};}
  /* Leiste */

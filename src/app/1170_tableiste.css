@@ -21,9 +21,10 @@ body.tabs #hscroll,body.tabs #gal{padding-bottom:84px!important;scroll-snap-type
 .tabA button[aria-current=page]{background:var(--d);background:color-mix(in srgb,var(--d) 80%,#fff);font-weight:700;color:#1a1a1a}
 .tabA button[aria-current=page]::before{content:"";position:absolute;left:0;right:0;top:-1px;height:3px;background:#1a1a1a}
 .secH{font-size:24px;line-height:1.2;font-weight:700;margin:14px 0 8px;color:#1a1a1a;letter-spacing:.04em;text-transform:uppercase}
-.weiter{margin:4px 0 14px;padding:12px 14px;background:#fff;border:1px solid #d6d6d2;display:flex;align-items:center;gap:12px;cursor:pointer}
-.weiter small{display:block;font-size:14px;color:#6e6e6a}.weiter b{display:block;font-size:16px;margin:2px 0}
-.weiter .go{margin-left:auto;flex:none;font-size:14px;font-weight:700;background:#1a1a1a;color:#fff;padding:0 14px;min-height:44px;display:flex;align-items:center}
+/* 14.12. Weiterlernen wie «Weiter geht's» in DOCH!: Neon mit weichem Schatten, ganze Box antippbar, flacher */
+.weiter{margin:4px 0 12px;min-height:48px;padding:4px 12px;background:#cdff3e;box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06);display:flex;align-items:center;gap:12px;cursor:pointer}
+.weiter small{display:block;font-size:12px;line-height:16px;text-transform:uppercase;letter-spacing:.12em;color:#1a1a1a}.weiter b{display:block;font-size:16px;line-height:22px}
+.weiter .go{margin-left:auto;flex:none;font-size:22px;color:#1a1a1a}
 body.tabs footer.copy.ch{margin-bottom:70px}
 /* Titelseite füllt den Bildschirm: der Titel „Dressuraufgaben" erscheint erst beim Scrollen */
 html body #hscroll>#p-title{min-height:var(--tph,0px)!important;height:auto!important;box-sizing:border-box}
