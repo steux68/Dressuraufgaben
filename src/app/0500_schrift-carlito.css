@@ -7,9 +7,9 @@
  --ink:#3a3c37;--dot:#b8b8b8;--grey:#ebebeb;--pale:#f4f4f2;--lime:#cdff3e;--limepale:#cdff3e;--dred:#e30613;
  --theobg:#fff;--body:"Carlito",Calibri,"Segoe UI",system-ui,sans-serif;
  --df:repeating-linear-gradient(to right,var(--dot) 0 1px,transparent 1px 3px);
- --dfv:repeating-linear-gradient(to bottom,var(--line) 0 4px,transparent 4px 7px)}
+ --dfv:repeating-linear-gradient(to bottom,var(--dot) 0 1px,transparent 1px 3px)}
 body{font-family:var(--body)!important;background:#fff!important;font-size:16px}
-.app{position:relative;background:var(--dfv) 6px 0/1px 100% no-repeat,var(--dfv) calc(100% - 6px) 0/1px 100% no-repeat}
+.app{position:relative;background:repeating-linear-gradient(to bottom,var(--line) 0 4px,transparent 4px 7px) 6px 0/1px 100% no-repeat,repeating-linear-gradient(to bottom,var(--line) 0 4px,transparent 4px 7px) calc(100% - 6px) 0/1px 100% no-repeat}
 /* Ecken weg, Kästen weg */
 button,.tile,.card,.opt,select,#theo .band,.seg,#theo .sub button,.tile .st,#theo .hp .ph{border-radius:0!important}
 button{border:0!important;background:var(--grey);color:var(--fg);font-family:var(--body)}
