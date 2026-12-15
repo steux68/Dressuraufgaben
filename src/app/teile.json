@@ -987,37 +987,38 @@
 "datei": "1280_baender.js",
 "art": "script",
 "tag": "<script id=\"baender-js\">"
-}
-,{
+},
+{
 "datei": "1290_listen-titel.css",
 "art": "style",
 "tag": "<style id=\"listen-titel-css\">"
-}
-,{
+},
+{
 "datei": "1300_stand-band.css",
 "art": "style",
 "tag": "<style id=\"stand-band-css\">"
-}
-,{
+},
+{
 "datei": "1310_leicht.css",
 "art": "style",
 "tag": "<style id=\"leicht-css\">"
-}
-,{
+},
+{
 "datei": "1320_leicht.js",
 "art": "script",
 "tag": "<script id=\"leicht-js\">"
-}
-,{
+},
+{
 "datei": "1330_titel-rest.js",
 "art": "script",
 "tag": "<script id=\"titel-rest-js\">"
-},{
+},
+{
 "datei": "1340_quiz.css",
 "art": "style",
 "tag": "<style id=\"quiz-css\">"
-}
-,{
+},
+{
 "datei": "1350_quiz.js",
 "art": "script",
 "tag": "<script id=\"quiz-js\">"
@@ -1091,5 +1092,15 @@
 "datei": "1406_titel-texte.css",
 "art": "style",
 "tag": "<style id=\"titel-texte-css\">"
+},
+{
+"datei": "1410_hier-anfangen.css",
+"art": "style",
+"tag": "<style id=\"hier-anfangen-css\">"
+},
+{
+"datei": "1411_hier-anfangen.js",
+"art": "script",
+"tag": "<script id=\"hier-anfangen-js\">"
 }
 ]
