@@ -40,7 +40,7 @@ function AESTE(){
 }
 function symbol(k){const b=[...document.querySelectorAll('nav.tabA button[data-k="'+k+'"] svg')][0];if(!b)return "";const s=b.cloneNode(true);s.removeAttribute("class");s.setAttribute("aria-hidden","true");return s.outerHTML;}
 function baum(){ZIEL.length=0;const AE=AESTE();
- let h='<p class="pzi">Alles, was PASSAGE bietet. <b>Tippe ein Feld</b>: du siehst kurz, was es ist.</p><div class="pztr"><div class="pzroot"><span class="pzbaum">'+BAUM+'</span><b>PASSAGE</b><span><i>ein Wissensbaum</i><small>'+AE.length+' Kapitel · von A bis X</small></span></div><ol class="pzast">';
+ let h='<p class="pzi">Alles, was PASSAGE bietet. <b>Tippe ein Feld</b>: du siehst kurz, was es ist.</p><div class="pztr"><div class="pzroot"><span class="pzbaum">'+BAUM+'</span><b>PASSAGE</b><span><i>Wissen von A bis X</i><small>'+AE.length+' Kapitel</small></span></div><ol class="pzast">';
  AE.forEach(a=>{const ai=ZIEL.push(Object.assign({t:a.t,s:a.m,m:"Kapitel",p:"var(--pzp-"+a.k+")"},a.go))-1;
   h+='<li style="--c:var(--pzb-'+a.k+');--p:var(--pzp-'+a.k+')"><b class="pzpin" aria-hidden="true">'+a.n+'</b><div class="pzbox"><button type="button" class="pzkn" data-i="'+ai+'"><span class="pzic">'+symbol(a.k)+'</span><span class="pzkt"><b>'+esc(a.t)+'</b><small>'+esc(a.m)+'</small></span></button><div class="pzbl">';
   a.b.forEach(x=>{const i=ZIEL.push(Object.assign({t:x[0],s:x[1],m:x[2],p:"var(--pzp-"+a.k+")"},x[3]))-1;h+='<button type="button" class="pzbt" data-i="'+i+'">'+esc(x[0])+'</button>';});
@@ -89,7 +89,7 @@ function farben(pop){
 function eingang(pop){
  const H=$("home");if(!H||$("pzC"))return;
  const w=document.createElement("div");w.id="pzC";
- w.innerHTML='<button type="button" class="pzgo" aria-label="Hier anfangen: Was PASSAGE bietet – ein Wissensbaum"><span class="pzbaum">'+BAUM+'</span><span class="pzt"><small>Hier anfangen</small><b>Was PASSAGE bietet</b><i>ein Wissensbaum</i></span>'+
+ w.innerHTML='<button type="button" class="pzgo" aria-label="Hier anfangen: Was PASSAGE bietet – Wissen von A bis X"><span class="pzbaum">'+BAUM+'</span><span class="pzt"><small>Hier anfangen</small><b>Was PASSAGE bietet</b><i>Wissen von A bis X</i></span>'+
   '<span class="pzlicht" aria-hidden="true"><svg viewBox="-12 -12 24 24"><path d="M-2.2 -5.2L3 0L-2.2 5.2"></path></svg></span></button>';
  H.prepend(w);
  /* Weiterlernen (1180) steht darunter, als schmale Zeile */
