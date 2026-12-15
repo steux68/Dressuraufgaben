@@ -1,17 +1,18 @@
-/* 1412 Zitate kurz (15.12.2026): 5 Zitate, dann „Mehr Zitate“ – Zeile 1:1 wie „Mehr Redewendungen“ in DOCH!:
+/* 1412 «Mehr …»-Zeile, eine für alle (15.12.2026): 1:1 wie „Mehr Redewendungen“ in DOCH!.
+   Gilt für „Mehr Zitate“ (5 Zitate, dann Mehr) und die ältere .zmore der Zitate-Filter.
    30-px-Kreis Neon mit rotem Rand & rotem Pfeil nach unten (offen: nach oben), pulsierende Neon-Ringe,
    Text 12 px fett, Großbuchstaben, Sperrung .12em, daneben „noch N“ 12 px grau. Zeile 48 px.
    Sie schließt den Kapitelkasten ab: keine Linien, 8 px zur Kante. */
-#theo3 .pzmehr{display:flex;align-items:center;gap:12px;width:100%;min-height:48px;margin:8px 0 0;padding:8px 4px;border:0;border-radius:0;background:#fff;
+html body :is(#theo3 .pzmehr,.zmore.zmore){display:flex;align-items:center;gap:12px;width:100%;height:auto;min-height:48px;margin:8px 0 0;padding:8px 4px;border:0;border-radius:0;background:#fff;
  font:inherit;color:#222;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent;box-sizing:border-box}
-#theo3 .pzmehr[hidden]{display:none}
-#theo3 .pzmehr .cvt,#theo3 .pzmehr b{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#222}
-#theo3 .pzmehr small{margin-left:8px;font-size:12px;color:#6e6e6a;letter-spacing:0}
-#theo3 .pzmehr .zcx{flex:none;width:30px;height:30px;overflow:visible;transition:transform .2s}
-#theo3 .pzmehr .zcx .c{fill:#cdff3e;stroke:#e30613;stroke-width:1.5}
-#theo3 .pzmehr .zcx path{fill:none;stroke:#e30613;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-#theo3 .pzmehr .zcx .r1,#theo3 .pzmehr .zcx .r2{fill:none;stroke:#cdff3e;stroke-width:2.2;transform-box:fill-box;transform-origin:center;animation:zcp 1.8s ease-out infinite}
-#theo3 .pzmehr .zcx .r2{animation-delay:.9s}
-#theo3 .pzmehr[aria-expanded=true] .zcx{transform:rotate(180deg)}
-#theo3 .pzmehr[aria-expanded=true] .zcx .r1,#theo3 .pzmehr[aria-expanded=true] .zcx .r2{display:none}
-@media (prefers-reduced-motion:reduce){#theo3 .pzmehr .zcx .r1,#theo3 .pzmehr .zcx .r2{animation:none}}
+html body :is(#theo3 .pzmehr,.zmore.zmore)[hidden]{display:none}
+html body :is(#theo3 .pzmehr,.zmore.zmore) :is(.cvt,b){margin:0;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#222}
+html body :is(#theo3 .pzmehr,.zmore.zmore) small{margin-left:8px;font-size:12px;color:#6e6e6a;letter-spacing:0}
+html body :is(#theo3 .pzmehr,.zmore.zmore) .zcx{flex:none;width:30px;height:30px;overflow:visible;transition:transform .2s}
+html body :is(#theo3 .pzmehr,.zmore.zmore) .zcx .c{fill:#cdff3e;stroke:#e30613;stroke-width:1.5}
+html body :is(#theo3 .pzmehr,.zmore.zmore) .zcx path{fill:none;stroke:#e30613;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+html body :is(#theo3 .pzmehr,.zmore.zmore) .zcx :is(.r1,.r2){fill:none;stroke:#cdff3e;stroke-width:2.2;transform-box:fill-box;transform-origin:center;animation:zcp 1.8s ease-out infinite}
+html body :is(#theo3 .pzmehr,.zmore.zmore) .zcx .r2{animation-delay:.9s}
+html body :is(#theo3 .pzmehr,.zmore.zmore)[aria-expanded=true] .zcx{transform:rotate(180deg)}
+html body :is(#theo3 .pzmehr,.zmore.zmore)[aria-expanded=true] .zcx :is(.r1,.r2){display:none}
+@media (prefers-reduced-motion:reduce){html body :is(#theo3 .pzmehr,.zmore.zmore) .zcx :is(.r1,.r2){animation:none}}
