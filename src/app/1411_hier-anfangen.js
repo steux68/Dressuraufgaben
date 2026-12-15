@@ -91,9 +91,11 @@ function eingang(pop){
  const w=document.createElement("div");w.id="pzC";
  w.innerHTML='<button type="button" class="pzgo" aria-label="Hier anfangen: Was PASSAGE bietet – Wissen von A bis X"><span class="pzbaum">'+BAUM+'</span><span class="pzt"><small>Hier anfangen</small><b>Was PASSAGE bietet</b><i>Wissen von A bis X</i></span>'+
   '<span class="pzlicht" aria-hidden="true"><svg viewBox="-12 -12 24 24"><path d="M-2.2 -5.2L3 0L-2.2 5.2"></path></svg></span></button>';
- H.prepend(w);
- /* Weiterlernen (1180) steht darunter, als schmale Zeile */
- const wl=document.querySelector("#p-a .weiter");if(wl)w.after(wl);
+ /* 15.12.: Banner über dem Kapiteltitel „Dressuraufgaben“ (Titel gehört zum Kapitel, der Banner ist „schau hier zuerst“) */
+ const PA=$("p-a"),T=PA&&PA.querySelector(":scope>.secH");
+ if(T)T.before(w);else H.prepend(w);
+ /* Weiterlernen (1180, schmale Neon-Zeile) gehört zum Kapitel: gleich unter dem Titel */
+ const wl=document.querySelector("#p-a .weiter");if(wl&&T)T.after(wl);
  w.querySelector("button").onclick=()=>{farben(pop);const B=pop.querySelector(".pzpb");B.innerHTML=baum();kartezu(pop);pop.hidden=false;B.scrollTop=0;requestAnimationFrame(()=>stamm(pop));};
 }
 function los(){

@@ -1999,6 +1999,9 @@ html body #hscroll>#p-title{padding-bottom:36px!important}
 html #p-a .weiter{margin:0 0 12px;min-height:44px;padding:0 12px}
 html #p-a .weiter>span:first-child{display:flex;align-items:baseline;gap:12px;min-width:0}
 html #p-a .weiter b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* 15.12. Banner oben im Kasten Dressuraufgaben, darunter der Kapiteltitel mit normalem Abstand, dann „Weiterlernen“ */
+html body #p-a>#pzC+h2.secH:not(#z0):not(#z1):not(#z2){margin-top:18px!important}
 </style><style id="zitate-kurz-css">/* 1412 «Mehr …»-Zeile, eine für alle (15.12.2026): 1:1 wie „Mehr Redewendungen“ in DOCH!.
    Gilt für „Mehr Zitate“ (5 Zitate, dann Mehr) und die ältere .zmore der Zitate-Filter.
    30-px-Kreis Neon mit rotem Rand & rotem Pfeil nach unten (offen: nach oben), pulsierende Neon-Ringe,
@@ -2018,7 +2021,7 @@ html body :is(#theo3 .pzmehr,.zmore.zmore)[aria-expanded=true] .zcx{transform:ro
 html body :is(#theo3 .pzmehr,.zmore.zmore)[aria-expanded=true] .zcx :is(.r1,.r2){display:none}
 @media (prefers-reduced-motion:reduce){html body :is(#theo3 .pzmehr,.zmore.zmore) .zcx :is(.r1,.r2){animation:none}}
 </style></head><body>
-<meta name="app-version" content="2026-12-15-felder-schlicht"><script src="common.js?v=2026-12-15-felder-schlicht"></script><script src="wischen.js?v=2026-12-15-felder-schlicht" defer></script><script src="schieber.js?v=2026-12-15-felder-schlicht" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
+<meta name="app-version" content="2026-12-15-banner-oben"><script src="common.js?v=2026-12-15-banner-oben"></script><script src="wischen.js?v=2026-12-15-banner-oben" defer></script><script src="schieber.js?v=2026-12-15-banner-oben" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
 
 <div class="app">
 <header class="head">
@@ -4760,7 +4763,7 @@ document.getElementById('nx').addEventListener('click',function(){clearTimeout(t
   const L=typeof TESTS!=='undefined'?TESTS:window.TESTS,t=id&&L&&L.find(x=>String(x.id).toUpperCase()===id);
   if(!t){if(w)w.remove();return;}
   if(!w){w=document.createElement('div');w.className='weiter';w.setAttribute('role','button');w.tabIndex=0;
-   const h=pa.querySelector(':scope>.secH'),pz=$('pzC');if(pz)pz.after(w);else if(h)h.after(w);else pa.prepend(w);
+   const h=pa.querySelector(':scope>.secH');if(h)h.after(w);else pa.prepend(w);
    const go=()=>openTest(w.dataset.id);w.onclick=go;w.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}};}
   w.dataset.id=t.id;w.innerHTML='<span><small>Weiterlernen</small><b></b></span><span class="go" aria-hidden="true">→</span>';
   w.querySelector('b').textContent=t.id+' · '+(t.short||t.name||'');}
@@ -5128,9 +5131,11 @@ function eingang(pop){
  const w=document.createElement("div");w.id="pzC";
  w.innerHTML='<button type="button" class="pzgo" aria-label="Hier anfangen: Was PASSAGE bietet – Wissen von A bis X"><span class="pzbaum">'+BAUM+'</span><span class="pzt"><small>Hier anfangen</small><b>Was PASSAGE bietet</b><i>Wissen von A bis X</i></span>'+
   '<span class="pzlicht" aria-hidden="true"><svg viewBox="-12 -12 24 24"><path d="M-2.2 -5.2L3 0L-2.2 5.2"></path></svg></span></button>';
- H.prepend(w);
- /* Weiterlernen (1180) steht darunter, als schmale Zeile */
- const wl=document.querySelector("#p-a .weiter");if(wl)w.after(wl);
+ /* 15.12.: Banner über dem Kapiteltitel „Dressuraufgaben“ (Titel gehört zum Kapitel, der Banner ist „schau hier zuerst“) */
+ const PA=$("p-a"),T=PA&&PA.querySelector(":scope>.secH");
+ if(T)T.before(w);else H.prepend(w);
+ /* Weiterlernen (1180, schmale Neon-Zeile) gehört zum Kapitel: gleich unter dem Titel */
+ const wl=document.querySelector("#p-a .weiter");if(wl&&T)T.after(wl);
  w.querySelector("button").onclick=()=>{farben(pop);const B=pop.querySelector(".pzpb");B.innerHTML=baum();kartezu(pop);pop.hidden=false;B.scrollTop=0;requestAnimationFrame(()=>stamm(pop));};
 }
 function los(){

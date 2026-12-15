@@ -75,3 +75,6 @@
 html #p-a .weiter{margin:0 0 12px;min-height:44px;padding:0 12px}
 html #p-a .weiter>span:first-child{display:flex;align-items:baseline;gap:12px;min-width:0}
 html #p-a .weiter b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* 15.12. Banner oben im Kasten Dressuraufgaben, darunter der Kapiteltitel mit normalem Abstand, dann „Weiterlernen“ */
+html body #p-a>#pzC+h2.secH:not(#z0):not(#z1):not(#z2){margin-top:18px!important}
