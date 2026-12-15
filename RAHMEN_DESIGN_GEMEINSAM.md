@@ -13,6 +13,7 @@ Grundregel: **angleichen, nichts dazuerfinden.** Gleiche Aufgabe = gleiches Auss
 - Ein Wort überall: **„Mehr …“** (Mehr Lebenslauf, Mehr Bio, Mehr Redewendungen, Mehr Projekte), offen **„Weniger …“**. Nicht „ganz“, „ganzer“ oder „alle“.
 - **Punktlinie darüber & darunter**, außer die Zeile schließt einen Kapitelkasten ab: dann **keine Linien** (die Kastenkante trennt schon) & wenig Abstand zur Kante (4 px dasein App, 8 px DOCH!).
 - **Kompakt:** Zeile 44 px hoch, darunter kein zusätzlicher Abstand.
+- **Aussehen (Vorlage: „Mehr Redewendungen“ in DOCH!, seit 15.12.2026 auch „Mehr Zitate“ in PASSAGE):** 30-px-Kreis in Neon #cdff3e mit rotem Rand #e30613 (1,5) & rotem Pfeil (1,9, runde Enden), zwei Neon-Ringe pulsieren nach außen (1,8 s, versetzt 0,9 s; bei „weniger Bewegung“ aus). Offen: Kreis um 180° gedreht, keine Ringe. Text „MEHR …“ 12 px fett, Großbuchstaben, Sperrung .12em, #222; daneben „noch N“ 12 px grau #6e6e6a. Zeile 48 px, Abstand Kreis–Text 12 px. Bausteine: DOCH! `.mrow.rwmehr`, PASSAGE `1412_zitate-kurz.css`.
 
 ## Schrift
 35 / 22 / 16 / 14 / 12 / 11 px, Carlito (Ersatz Lato). Kopfzeile in Pop-ups: 14 px fett, Großbuchstaben, Sperrung .12em.
