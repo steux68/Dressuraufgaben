@@ -1955,7 +1955,7 @@ html body #hscroll>#p-title{padding-bottom:36px!important}
 
 /* Baum: Stamm & Äste gepunktet (1 an, 2 aus), Pins 23 px grau, gelber Punkt am Ast,
    Kapitel = weißer Kasten mit L4-Schatten & Titelband in blasser Kapitelfarbe,
-   Felder = graue Felder 32 px mit 3-px-Zugehörigkeitslinie (L3), aktiv = Neon + weicher Schatten (L4). */
+   Felder = schlichte graue Felder 32 px ohne Farbstrich, aktiv = Neon + weicher Schatten (L4). */
 #pzPop .pztr{position:relative;padding:12px 0 calc(11 * 24px)}
 #pzPop .pzroot{position:relative;display:flex;align-items:center;gap:12px;min-height:52px;margin:0 0 12px;padding-left:calc(2 * 18px + 8px)}
 #pzPop .pzbaum{position:absolute;left:-9px;bottom:0;width:41px;height:46px;color:#6e6e6a;display:flex}
@@ -1974,9 +1974,9 @@ html body #hscroll>#p-title{padding-bottom:36px!important}
 #pzPop .pzkt b{display:block;font-size:16px;font-weight:700}
 #pzPop .pzkt small{display:block;font-size:12px;color:#3a3c37;margin-top:4px}
 #pzPop .pzbl{display:flex;flex-wrap:wrap;gap:4px;padding:12px}
-#pzPop .pzbt{position:relative;height:32px;padding:0 12px;border:0;border-radius:0;background:#ebebeb;font:inherit;font-size:14px;color:#1a1a1a;cursor:pointer;box-shadow:inset 3px 0 0 var(--c)}
+#pzPop .pzbt{position:relative;height:32px;padding:0 12px;border:0;border-radius:0;background:#ebebeb;font:inherit;font-size:14px;color:#1a1a1a;cursor:pointer}
 #pzPop .pzbt::after{content:"";position:absolute;left:0;right:0;top:-6px;bottom:-6px}
-#pzPop .pzbt.on{background:#cdff3e;box-shadow:inset 3px 0 0 var(--c),0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06)}
+#pzPop .pzbt.on{background:#cdff3e;box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06)}
 #pzPop li.on>.pzpin{background:#cdff3e;box-shadow:inset 0 0 0 1px #000,0 2px 6px rgba(0,0,0,.28)}
 #pzPop .pzic{flex:none;width:22px;height:22px;display:flex}
 #pzPop .pzic svg{width:22px;height:22px;fill:none;stroke:#1a1a1a;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
@@ -2018,7 +2018,7 @@ html body :is(#theo3 .pzmehr,.zmore.zmore)[aria-expanded=true] .zcx{transform:ro
 html body :is(#theo3 .pzmehr,.zmore.zmore)[aria-expanded=true] .zcx :is(.r1,.r2){display:none}
 @media (prefers-reduced-motion:reduce){html body :is(#theo3 .pzmehr,.zmore.zmore) .zcx :is(.r1,.r2){animation:none}}
 </style></head><body>
-<meta name="app-version" content="2026-12-15-a-bis-x"><script src="common.js?v=2026-12-15-a-bis-x"></script><script src="wischen.js?v=2026-12-15-a-bis-x" defer></script><script src="schieber.js?v=2026-12-15-a-bis-x" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
+<meta name="app-version" content="2026-12-15-felder-schlicht"><script src="common.js?v=2026-12-15-felder-schlicht"></script><script src="wischen.js?v=2026-12-15-felder-schlicht" defer></script><script src="schieber.js?v=2026-12-15-felder-schlicht" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
 
 <div class="app">
 <header class="head">
