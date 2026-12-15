@@ -58,6 +58,7 @@ function geh(z){if(!z)return;
  if(t)t.click();
  if(!z.sel)return;
  setTimeout(()=>{const e=[...document.querySelectorAll(z.sel)].find(x=>!z.txt||txt(x).toUpperCase().includes(z.txt.toUpperCase()));if(!e)return;
+  if(!e.getClientRects().length){const m=document.querySelector("#theo3 .pzmehr");if(m&&m.getAttribute("aria-expanded")!=="true")m.click();}
   if(z.klick){e.click();return;}
   e.scrollIntoView({block:"center",behavior:"smooth"});},700);}
 

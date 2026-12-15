@@ -1102,5 +1102,15 @@
 "datei": "1411_hier-anfangen.js",
 "art": "script",
 "tag": "<script id=\"hier-anfangen-js\">"
+},
+{
+"datei": "1412_zitate-kurz.css",
+"art": "style",
+"tag": "<style id=\"zitate-kurz-css\">"
+},
+{
+"datei": "1413_zitate-kurz.js",
+"art": "script",
+"tag": "<script id=\"zitate-kurz-js\">"
 }
 ]
