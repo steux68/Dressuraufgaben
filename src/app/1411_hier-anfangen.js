@@ -89,6 +89,8 @@ function eingang(pop){
  w.innerHTML='<button type="button" class="pzgo" aria-label="Hier anfangen: Was PASSAGE bietet – ein Wissensbaum"><span class="pzbaum">'+BAUM+'</span><span class="pzt"><small>Hier anfangen</small><b>Was PASSAGE bietet</b><i>ein Wissensbaum</i></span>'+
   '<span class="pzlicht" aria-hidden="true"><svg viewBox="-12 -12 24 24"><path d="M-2.2 -5.2L3 0L-2.2 5.2"></path></svg></span></button>';
  H.prepend(w);
+ /* Weiterlernen (1180) steht darunter, als schmale Zeile */
+ const wl=document.querySelector("#p-a .weiter");if(wl)w.after(wl);
  w.querySelector("button").onclick=()=>{farben(pop);const B=pop.querySelector(".pzpb");B.innerHTML=baum();kartezu(pop);pop.hidden=false;B.scrollTop=0;requestAnimationFrame(()=>stamm(pop));};
 }
 function los(){
