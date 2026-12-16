@@ -7,3 +7,7 @@ html body button[aria-label*="schließen" i] svg:not(#z0):not(#z1),html body but
 html body button[aria-label*="schließen" i]:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4),html body button[aria-label*="close" i]:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4){width:32px!important;height:32px!important;min-width:32px!important;padding:0!important;display:inline-flex!important;align-items:center!important;justify-content:center!important}
 html body button[aria-label*="schließen" i]:not(#z0):not(#z1):not(#z2)::after,html body button[aria-label*="close" i]:not(#z0):not(#z1):not(#z2)::after{border-right:0!important}
 html body button[aria-label*="schließen" i] svg:not(#z0):not(#z1),html body button[aria-label*="close" i] svg:not(#z0):not(#z1){width:24px!important;height:24px!important}
+/* 17.12. Zurück-Knopf = wie Schließen-Knopf: weißes Quadrat 32 × 32, Schatten, kräftigerer Pfeil, kein Trennstrich (Antippfläche 44 px) */
+html body.chv .titlebar #backBtn#backBtn:not(#z0):not(#z1):not(#z2):not(#z3){left:4px!important;width:32px!important;height:32px!important;background:#fff!important;box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06)!important}
+html body.chv .titlebar #backBtn#backBtn:not(#z0):not(#z1):not(#z2)::before{font-size:22px!important;font-weight:700!important;color:#1a1a1a!important;-webkit-text-stroke:1.2px #1a1a1a}
+html body.chv .titlebar #backBtn#backBtn:not(#z0):not(#z1):not(#z2)::after{inset:-6px!important;border:0!important}
