@@ -6,11 +6,18 @@ html body #hscroll>section.hsec.hsec:not(#z0):not(#z1){margin:4px -18px 18px!imp
 /* Bänder & graue Zeilen: Inhalt von Linie zu Linie */
 html body #hscroll>section.hsec>.secH:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7){margin-left:-8px!important;margin-right:-8px!important;padding-left:8px!important;padding-right:8px!important}
 /* „Hier anfangen“: eigene Karte bis zum Rand, Schatten oben & unten, 24 px Abstand oben & unten */
-html body #pzC:not(#z0):not(#z1):not(#z2):not(#z3){margin:24px -8px!important;width:calc(100% + 16px)}
-html body #pzC .pzgo:not(#z0):not(#z1){padding-left:26px;padding-right:26px;box-shadow:0 3px 5px -2px rgba(0,0,0,.3),0 -3px 5px -2px rgba(0,0,0,.22),0 0 0 1px rgba(0,0,0,.06)!important}
+html body #pzC:not(#z0):not(#z1):not(#z2):not(#z3){position:relative;margin:24px -8px 0!important;width:calc(100% + 16px)}
+html body #pzC .pzgo:not(#z0):not(#z1){padding-left:26px;padding-right:26px;box-shadow:none!important}
 /* Seitenende: Unterkante des letzten Kastens steht am unteren Tick (--endpb setzt 0850_ticks-js.js) */
 html body #hscroll:not(#z0):not(#z1){padding-bottom:var(--endpb,92px)!important}
 html body #hscroll>section.hsec:last-of-type:not(#z0):not(#z1){margin-bottom:0!important}
 /* Impressum-Leiste: blauer Kasten auf der rechten Linie */
 html body footer.copy.cv:not(#z0):not(#z1):not(#z2){right:5px!important}
 html body .tabA:not(#z0):not(#z1){background:#fff!important}
+
+/* 16.12.-2: Reihenfolge wie in DOCH!/dasein: Titelseite (Kartenende) → Lücke → Karte „Was PASSAGE bietet“ (Anfang = Kopf des Kastens) → Kantenstreifen → Kapitel */
+html body #hscroll>section.tpg#p-title:not(#z0):not(#z1){margin:0 -18px 18px!important;padding-left:18px!important;padding-right:18px!important;background:#fff!important;box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06);clip-path:inset(-10px 0 -10px 0)}
+html body #pzC::after{content:"";position:absolute;left:0;right:0;top:calc(100% + 8px);height:18px;background:#fff;pointer-events:none;box-shadow:inset 0 4px 4px -2px rgba(0,0,0,.24),inset 0 1px 0 rgba(0,0,0,.06),inset 0 -2px 3px -1px rgba(0,0,0,.14),inset 0 -1px 0 rgba(0,0,0,.06)}
+html body #pzC+h2.secH:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7){margin-top:36px!important}
+/* Ticks laufen vom Bildschirmrand bis über die Linie (wie DOCH!) */
+html body .tk,html body .tk.tk{left:0!important;right:0!important;background:repeating-linear-gradient(to right,#b8b8b8 0 4px,transparent 4px 7px) left top/calc(var(--tw,7px) + 8px) 1px no-repeat,repeating-linear-gradient(to right,#b8b8b8 0 4px,transparent 4px 7px) left bottom/calc(var(--tw,7px) + 8px) 1px no-repeat,repeating-linear-gradient(to right,#b8b8b8 0 4px,transparent 4px 7px) right top/calc(var(--tw,7px) + 8px) 1px no-repeat,repeating-linear-gradient(to right,#b8b8b8 0 4px,transparent 4px 7px) right bottom/calc(var(--tw,7px) + 8px) 1px no-repeat!important}
