@@ -1,1126 +1,1131 @@
 [
-{
-"art": "html",
-"text": "<!doctype html><html lang=\"de\" data-theme=\"light\"><head><meta charset=utf8><meta name=viewport content=\"width=device-width,initial-scale=1,viewport-fit=cover\">"
-},
-{
-"datei": "0010_basis.css",
-"art": "style",
-"tag": "<style>"
-},
-{
-"datei": "0020_kopf.html",
-"art": "html"
-},
-{
-"datei": "0030_brand-logo.css",
-"art": "style",
-"tag": "<style id=\"brand-logo\">"
-},
-{
-"datei": "0040_info-move.css",
-"art": "style",
-"tag": "<style id=\"info-move\">"
-},
-{
-"datei": "0050_brand-dots.css",
-"art": "style",
-"tag": "<style id=\"brand-dots\">"
-},
-{
-"datei": "0060_pwhat-css.css",
-"art": "style",
-"tag": "<style id=\"pwhat-css\">"
-},
-{
-"datei": "0070_zeitpop-css.css",
-"art": "style",
-"tag": "<style id=\"zeitpop-css\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0080_scrollges-css.css",
-"art": "style",
-"tag": "<style id=\"scrollges-css\">"
-},
-{
-"art": "html",
-"text": "\n<!--type-scale-->"
-},
-{
-"datei": "0090_popedge-css.css",
-"art": "style",
-"tag": "<style id=\"popedge-css\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0100_wthumbs-css.css",
-"art": "style",
-"tag": "<style id=\"wthumbs-css\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0110_ohren-css.css",
-"art": "style",
-"tag": "<style id=\"ohren-css\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0120_ui-audit-11nov.css",
-"art": "style",
-"tag": "<style id=\"ui-audit-11nov\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0130_a11y-css.css",
-"art": "style",
-"tag": "<style id=\"a11y-css\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0140_stack-css.css",
-"art": "style",
-"tag": "<style id=\"stack-css\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0150_matlinks-css.css",
-"art": "style",
-"tag": "<style id=\"matlinks-css\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0160_safe-ui.css",
-"art": "style",
-"tag": "<style id=\"safe-ui\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0170_test-farbe.css",
-"art": "style",
-"tag": "<style id=\"test-farbe\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0180_hilfen-css.css",
-"art": "style",
-"tag": "<style id=\"hilfen-css\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0190_zitate-portrait-css.css",
-"art": "style",
-"tag": "<style id=\"zitate-portrait-css\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0200_baender-css.css",
-"art": "style",
-"tag": "<style id=\"baender-css\">"
-},
-{
-"art": "html",
-"text": "\n\n"
-},
-{
-"datei": "0210_hilfen-info-css.css",
-"art": "style",
-"tag": "<style id=\"hilfen-info-css\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0220_hilfen-ana-css.css",
-"art": "style",
-"tag": "<style id=\"hilfen-ana-css\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0230_popup-einheit-css.css",
-"art": "style",
-"tag": "<style id=\"popup-einheit-css\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0240_karten-einheit-css.css",
-"art": "style",
-"tag": "<style id=\"karten-einheit-css\">"
-},
-{
-"art": "html",
-"text": "\n<meta id=\"schriftgelb-done\" name=\"schriftgelb\" content=\"1\"><!--skala2-->"
-},
-{
-"datei": "0250_zeitpfeile-css.css",
-"art": "style",
-"tag": "<style id=\"zeitpfeile-css\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0260_info-uni.css",
-"art": "style",
-"tag": "<style id=\"info-uni\">"
-},
-{
-"datei": "0270_side-credit.css",
-"art": "style",
-"tag": "<style id=\"side-credit\">"
-},
-{
-"datei": "0280_titel-home-css.css",
-"art": "style",
-"tag": "<style id=\"titel-home-css\">"
-},
-{
-"datei": "0290_tabs-hit-css.css",
-"art": "style",
-"tag": "<style id=\"tabs-hit-css\">"
-},
-{
-"datei": "0300_fw-css.css",
-"art": "style",
-"tag": "<style id=\"fw-css\">"
-},
-{
-"datei": "0310_wgrau-css.css",
-"art": "style",
-"tag": "<style id=\"wgrau-css\">"
-},
-{
-"datei": "0320_theograu-css.css",
-"art": "style",
-"tag": "<style id=\"theograu-css\">"
-},
-{
-"datei": "0330_akomp-css.css",
-"art": "style",
-"tag": "<style id=\"akomp-css\">"
-},
-{
-"datei": "0340_lsw-css.css",
-"art": "style",
-"tag": "<style id=\"lsw-css\">"
-},
-{
-"datei": "0350_pdfsym-css.css",
-"art": "style",
-"tag": "<style id=\"pdfsym-css\">"
-},
-{
-"datei": "0360_menue-linien-css.css",
-"art": "style",
-"tag": "<style id=\"menue-linien-css\">"
-},
-{
-"datei": "0370_header-einheit-css.css",
-"art": "style",
-"tag": "<style id=\"header-einheit-css\">"
-},
-{
-"datei": "0380_reiter-linien.css",
-"art": "style",
-"tag": "<style id=\"reiter-linien\">"
-},
-{
-"datei": "0390_lines-under.css",
-"art": "style",
-"tag": "<style id=\"lines-under\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0400_zeit-credits.js",
-"art": "script",
-"tag": "<script id=\"zeit-credits\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0410_tap44.css",
-"art": "style",
-"tag": "<style id=\"tap44\">"
-},
-{
-"datei": "0420_galerie-p8-p19.css",
-"art": "style",
-"tag": "<style id=\"galerie-p8-p19\">"
-},
-{
-"datei": "0430_galerie-gesehen.js",
-"art": "script",
-"tag": "<script>"
-},
-{
-"art": "html",
-"text": "</head><body>\n<meta name=\"app-version\" content=\"{{VERSION}}\"><script src=\"common.js?v={{VERSION}}\"></script><script src=\"wischen.js?v={{VERSION}}\" defer></script><script src=\"schieber.js?v={{VERSION}}\" defer></script>"
-},
-{
-"datei": "0440_start-top.js",
-"art": "script",
-"tag": "<script id=\"start-top\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0450_layout.css",
-"art": "style",
-"tag": "<style>"
-},
-{
-"datei": "0460_app.html",
-"art": "html"
-},
-{
-"datei": "0470_kontextCss.css",
-"art": "style",
-"tag": "<style id=\"kontextCss\">"
-},
-{
-"datei": "0480_titelseite.html",
-"art": "html"
-},
-{
-"datei": "0490_app-kern.js",
-"art": "script",
-"tag": "<script>"
-},
-{
-"art": "html",
-"text": "\n\n"
-},
-{
-"datei": "0500_schrift-carlito.css",
-"art": "style",
-"tag": "<style>"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0510_titelseite.js",
-"art": "script",
-"tag": "<script>"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0520_titelseite.css",
-"art": "style",
-"tag": "<style>"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0530_galerie.css",
-"art": "style",
-"tag": "<style>"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0540_galerie-daten.js",
-"art": "script",
-"tag": "<script>"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0550_geschichte-zitate.css",
-"art": "style",
-"tag": "<style>"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0560_startseite.js",
-"art": "script",
-"tag": "<script>"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0570_wissen-chips.css",
-"art": "style",
-"tag": "<style>"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0580_pwbtn-css.css",
-"art": "style",
-"tag": "<style id=\"pwbtn-css\">"
-},
-{
-"art": "html",
-"text": "\n\n"
-},
-{
-"datei": "0590_zurueck-start.js",
-"art": "script",
-"tag": "<script>"
-},
-{
-"art": "html",
-"text": "\n\n"
-},
-{
-"datei": "0600_schalter-galerie.js",
-"art": "script",
-"tag": "<script>"
-},
-{
-"art": "html",
-"text": "\n\n"
-},
-{
-"datei": "0610_logos-js.js",
-"art": "script",
-"tag": "<script id=\"logos-js\">"
-},
-{
-"art": "html",
-"text": "\n\n"
-},
-{
-"datei": "0620_anim-js.js",
-"art": "script",
-"tag": "<script id=\"anim-js\">"
-},
-{
-"art": "html",
-"text": "\n\n<i class=\"rule l\" aria-hidden=\"true\"></i><i class=\"rule m\" aria-hidden=\"true\"></i><i class=\"rule r\" aria-hidden=\"true\"></i><i class=\"tk t\" aria-hidden=\"true\"></i><i class=\"tk m\" aria-hidden=\"true\"></i><i class=\"tk b\" aria-hidden=\"true\"></i>\n"
-},
-{
-"datei": "0630_dd-js.js",
-"art": "script",
-"tag": "<script id=\"dd-js\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0640_zeit-js.js",
-"art": "script",
-"tag": "<script id=\"zeit-js\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0650_qslider-js.js",
-"art": "script",
-"tag": "<script id=\"qslider-js\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0660_zitate-js.js",
-"art": "script",
-"tag": "<script id=\"zitate-js\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0670_qbox-css.css",
-"art": "style",
-"tag": "<style id=\"qbox-css\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0680_vier-js.js",
-"art": "script",
-"tag": "<script id=\"vier-js\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0690_ana-js.js",
-"art": "script",
-"tag": "<script id=\"ana-js\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0700_zm-dedup.js",
-"art": "script",
-"tag": "<script id=\"zm-dedup\">"
-},
-{
-"datei": "0710_sw-reg.js",
-"art": "script",
-"tag": "<script id=\"sw-reg\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0720_ver-js.js",
-"art": "script",
-"tag": "<script id=\"ver-js\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0730_trail-js.js",
-"art": "script",
-"tag": "<script id=\"trail-js\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0740_lkic-js.js",
-"art": "script",
-"tag": "<script id=\"lkic-js\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0750_info-close-js.js",
-"art": "script",
-"tag": "<script id=\"info-close-js\">"
-},
-{
-"datei": "0760_info-move-js.js",
-"art": "script",
-"tag": "<script id=\"info-move-js\">"
-},
-{
-"datei": "0770_update-knopf.js",
-"art": "script",
-"tag": "<script>"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0780_upd-js.js",
-"art": "script",
-"tag": "<script id=\"upd-js\">"
-},
-{
-"datei": "0790_pwhat.html",
-"art": "html"
-},
-{
-"datei": "0800_pwhat-js.js",
-"art": "script",
-"tag": "<script id=\"pwhat-js\">"
-},
-{
-"datei": "0810_popscroll-js.js",
-"art": "script",
-"tag": "<script id=\"popscroll-js\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0820_hdr-js.js",
-"art": "script",
-"tag": "<script id=\"hdr-js\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0830_pop-top.js",
-"art": "script",
-"tag": "<script id=\"pop-top\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0840_credit-corner-js.js",
-"art": "script",
-"tag": "<script id=\"credit-corner-js\">"
-},
-{
-"datei": "0850_ticks-js.js",
-"art": "script",
-"tag": "<script id=\"ticks-js\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0860_hit-areas.js",
-"art": "script",
-"tag": "<script id=\"hit-areas\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0870_cog-css.css",
-"art": "style",
-"tag": "<style id=\"cog-css\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0880_arrows-css.css",
-"art": "style",
-"tag": "<style id=\"arrows-css\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0890_ripple-css.css",
-"art": "style",
-"tag": "<style id=\"ripple-css\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0900_ripple-js.js",
-"art": "script",
-"tag": "<script id=\"ripple-js\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0910_barfx-css.css",
-"art": "style",
-"tag": "<style id=\"barfx-css\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0920_doch-uebertrag-css.css",
-"art": "style",
-"tag": "<style id=\"doch-uebertrag-css\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0930_ana-thumbs-css.css",
-"art": "style",
-"tag": "<style id=\"ana-thumbs-css\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0940_ana-cap-css.css",
-"art": "style",
-"tag": "<style id=\"ana-cap-css\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0950_ana-titel-css.css",
-"art": "style",
-"tag": "<style id=\"ana-titel-css\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0960_lnpf-css.css",
-"art": "style",
-"tag": "<style id=\"lnpf-css\">"
-},
-{
-"datei": "0970_num12-css.css",
-"art": "style",
-"tag": "<style id=\"num12-css\">"
-},
-{
-"art": "html",
-"text": "\n\n"
-},
-{
-"datei": "0980_barfx-js.js",
-"art": "script",
-"tag": "<script id=\"barfx-js\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "0990_doch-uebertrag-js.js",
-"art": "script",
-"tag": "<script id=\"doch-uebertrag-js\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "1000_ana-preload-js.js",
-"art": "script",
-"tag": "<script id=\"ana-preload-js\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "1010_lnpf-js.js",
-"art": "script",
-"tag": "<script id=\"lnpf-js\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "1020_caller-js.js",
-"art": "script",
-"tag": "<script id=\"caller-js\">"
-},
-{
-"datei": "1030_zeichnen-js.js",
-"art": "script",
-"tag": "<script id=\"zeichnen-js\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "1040_bar-inset-css.css",
-"art": "style",
-"tag": "<style id=\"bar-inset-css\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "1050_look-css.css",
-"art": "style",
-"tag": "<style id=\"look-css\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "1060_zitat-qm.css",
-"art": "style",
-"tag": "<style id=\"zitat-qm\">"
-},
-{
-"datei": "1070_ok-gruen.css",
-"art": "style",
-"tag": "<style id=\"ok-gruen\">"
-},
-{
-"art": "html",
-"text": "\n</body></html>\n"
-},
-{
-"datei": "1080_balken-index.js",
-"art": "script",
-"tag": "<script>"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "1090_titel-home-js.js",
-"art": "script",
-"tag": "<script id=\"titel-home-js\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "1100_akomp-js.js",
-"art": "script",
-"tag": "<script id=\"akomp-js\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "1110_lsw-js.js",
-"art": "script",
-"tag": "<script id=\"lsw-js\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "1120_common-wire.js",
-"art": "script",
-"tag": "<script id=\"common-wire\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "1130_aktiv2-css.css",
-"art": "style",
-"tag": "<style id=\"aktiv2-css\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "1140_audit-rest.css",
-"art": "style",
-"tag": "<style id=\"audit-rest\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "1150_pwback-css.css",
-"art": "style",
-"tag": "<style id=\"pwback-css\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "1160_pwback-js.js",
-"art": "script",
-"tag": "<script id=\"pwback-js\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "1170_tableiste.css",
-"art": "style",
-"tag": "<style id=\"tableiste-css\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "1180_tableiste.js",
-"art": "script",
-"tag": "<script id=\"tableiste-js\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "1190_impressum-material.css",
-"art": "style",
-"tag": "<style id=\"impressum-material-css\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "1190_impressum-material.js",
-"art": "script",
-"tag": "<script id=\"impressum-material-js\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "1200_aufraeumen.js",
-"art": "script",
-"tag": "<script id=\"aufraeumen-js\">"
-},
-{
-"art": "html",
-"text": "\n"
-},
-{
-"datei": "1210_ddlang.css",
-"art": "style",
-"tag": "<style id=\"ddlang-css\">"
-},
-{
-"datei": "1220_ddlang.js",
-"art": "script",
-"tag": "<script id=\"ddlang-js\">"
-},
-{
-"datei": "1230_tippflaechen.css",
-"art": "style",
-"tag": "<style id=\"tippflaechen-css\">"
-},
-{
-"datei": "1240_start-ruhig.css",
-"art": "style",
-"tag": "<style id=\"start-ruhig-css\">"
-},
-{
-"datei": "1250_start-ruhig.js",
-"art": "script",
-"tag": "<script id=\"start-ruhig-js\">"
-},
-{
-"datei": "1260_spalte-breit.css",
-"art": "style",
-"tag": "<style id=\"spalte-breit\">"
-},
-{
-"datei": "1270_baender.css",
-"art": "style",
-"tag": "<style id=\"baender-css\">"
-},
-{
-"datei": "1280_baender.js",
-"art": "script",
-"tag": "<script id=\"baender-js\">"
-},
-{
-"datei": "1290_listen-titel.css",
-"art": "style",
-"tag": "<style id=\"listen-titel-css\">"
-},
-{
-"datei": "1300_stand-band.css",
-"art": "style",
-"tag": "<style id=\"stand-band-css\">"
-},
-{
-"datei": "1310_leicht.css",
-"art": "style",
-"tag": "<style id=\"leicht-css\">"
-},
-{
-"datei": "1320_leicht.js",
-"art": "script",
-"tag": "<script id=\"leicht-js\">"
-},
-{
-"datei": "1330_titel-rest.js",
-"art": "script",
-"tag": "<script id=\"titel-rest-js\">"
-},
-{
-"datei": "1340_quiz.css",
-"art": "style",
-"tag": "<style id=\"quiz-css\">"
-},
-{
-"datei": "1350_quiz.js",
-"art": "script",
-"tag": "<script id=\"quiz-js\">"
-},
-{
-"datei": "1360_sehenstil.css",
-"art": "style",
-"tag": "<style id=\"sehenstil-css\">"
-},
-{
-"datei": "1360_sehenstil.js",
-"art": "script",
-"tag": "<script id=\"sehenstil-js\">"
-},
-{
-"datei": "1380_ruhe.css",
-"art": "style",
-"tag": "<style id=\"ruhe-css\">"
-},
-{
-"datei": "1390_bild-oben.css",
-"art": "style",
-"tag": "<style id=\"bild-oben-css\">"
-},
-{
-"datei": "1395_chips.css",
-"art": "style",
-"tag": "<style id=\"chips-css\">"
-},
-{
-"datei": "1398_zeilen.css",
-"art": "style",
-"tag": "<style id=\"zeilen-css\">"
-},
-{
-"datei": "1399_zeitleiste.css",
-"art": "style",
-"tag": "<style id=\"zeitleiste-css\">"
-},
-{
-"datei": "1400_impressum-gleiten.js",
-"art": "script",
-"tag": "<script id=\"impressum-gleiten\">"
-},
-{
-"datei": "1401_a11y-namen.js",
-"art": "script",
-"tag": "<script id=\"a11y-namen\">"
-},
-{
-"datei": "1402_h1-sichtbar-fuer-leser.css",
-"art": "style",
-"tag": "<style id=\"h1-leser\">"
-},
-{
-"datei": "1403_menue-schatten.css",
-"art": "style",
-"tag": "<style id=\"menue-schatten\">"
-},
-{
-"datei": "1404_schattenknoepfe.css",
-"art": "style",
-"tag": "<style id=\"schattenknoepfe\">"
-},
-{
-"datei": "1405_kapitelkaesten.css",
-"art": "style",
-"tag": "<style id=\"kapitelkaesten-css\">"
-},
-{
-"datei": "1406_titel-texte.css",
-"art": "style",
-"tag": "<style id=\"titel-texte-css\">"
-},
-{
-"datei": "1410_hier-anfangen.css",
-"art": "style",
-"tag": "<style id=\"hier-anfangen-css\">"
-},
-{
-"datei": "1411_hier-anfangen.js",
-"art": "script",
-"tag": "<script id=\"hier-anfangen-js\">"
-},
-{
-"datei": "1412_zitate-kurz.css",
-"art": "style",
-"tag": "<style id=\"zitate-kurz-css\">"
-},
-{
-"datei": "1413_zitate-kurz.js",
-"art": "script",
-"tag": "<script id=\"zitate-kurz-js\">"
-},
-{
-"datei": "1420_randlos.css",
-"art": "style",
-"tag": "<style id=\"randlos\">"
-},
-{
-"datei": "1430_innen-randlos.css",
-"art": "style",
-"tag": "<style id=\"innen-randlos\">"
-}
+ {
+  "art": "html",
+  "text": "<!doctype html><html lang=\"de\" data-theme=\"light\"><head><meta charset=utf8><meta name=viewport content=\"width=device-width,initial-scale=1,viewport-fit=cover\">"
+ },
+ {
+  "datei": "0010_basis.css",
+  "art": "style",
+  "tag": "<style>"
+ },
+ {
+  "datei": "0020_kopf.html",
+  "art": "html"
+ },
+ {
+  "datei": "0030_brand-logo.css",
+  "art": "style",
+  "tag": "<style id=\"brand-logo\">"
+ },
+ {
+  "datei": "0040_info-move.css",
+  "art": "style",
+  "tag": "<style id=\"info-move\">"
+ },
+ {
+  "datei": "0050_brand-dots.css",
+  "art": "style",
+  "tag": "<style id=\"brand-dots\">"
+ },
+ {
+  "datei": "0060_pwhat-css.css",
+  "art": "style",
+  "tag": "<style id=\"pwhat-css\">"
+ },
+ {
+  "datei": "0070_zeitpop-css.css",
+  "art": "style",
+  "tag": "<style id=\"zeitpop-css\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0080_scrollges-css.css",
+  "art": "style",
+  "tag": "<style id=\"scrollges-css\">"
+ },
+ {
+  "art": "html",
+  "text": "\n<!--type-scale-->"
+ },
+ {
+  "datei": "0090_popedge-css.css",
+  "art": "style",
+  "tag": "<style id=\"popedge-css\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0100_wthumbs-css.css",
+  "art": "style",
+  "tag": "<style id=\"wthumbs-css\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0110_ohren-css.css",
+  "art": "style",
+  "tag": "<style id=\"ohren-css\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0120_ui-audit-11nov.css",
+  "art": "style",
+  "tag": "<style id=\"ui-audit-11nov\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0130_a11y-css.css",
+  "art": "style",
+  "tag": "<style id=\"a11y-css\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0140_stack-css.css",
+  "art": "style",
+  "tag": "<style id=\"stack-css\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0150_matlinks-css.css",
+  "art": "style",
+  "tag": "<style id=\"matlinks-css\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0160_safe-ui.css",
+  "art": "style",
+  "tag": "<style id=\"safe-ui\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0170_test-farbe.css",
+  "art": "style",
+  "tag": "<style id=\"test-farbe\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0180_hilfen-css.css",
+  "art": "style",
+  "tag": "<style id=\"hilfen-css\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0190_zitate-portrait-css.css",
+  "art": "style",
+  "tag": "<style id=\"zitate-portrait-css\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0200_baender-css.css",
+  "art": "style",
+  "tag": "<style id=\"baender-css\">"
+ },
+ {
+  "art": "html",
+  "text": "\n\n"
+ },
+ {
+  "datei": "0210_hilfen-info-css.css",
+  "art": "style",
+  "tag": "<style id=\"hilfen-info-css\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0220_hilfen-ana-css.css",
+  "art": "style",
+  "tag": "<style id=\"hilfen-ana-css\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0230_popup-einheit-css.css",
+  "art": "style",
+  "tag": "<style id=\"popup-einheit-css\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0240_karten-einheit-css.css",
+  "art": "style",
+  "tag": "<style id=\"karten-einheit-css\">"
+ },
+ {
+  "art": "html",
+  "text": "\n<meta id=\"schriftgelb-done\" name=\"schriftgelb\" content=\"1\"><!--skala2-->"
+ },
+ {
+  "datei": "0250_zeitpfeile-css.css",
+  "art": "style",
+  "tag": "<style id=\"zeitpfeile-css\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0260_info-uni.css",
+  "art": "style",
+  "tag": "<style id=\"info-uni\">"
+ },
+ {
+  "datei": "0270_side-credit.css",
+  "art": "style",
+  "tag": "<style id=\"side-credit\">"
+ },
+ {
+  "datei": "0280_titel-home-css.css",
+  "art": "style",
+  "tag": "<style id=\"titel-home-css\">"
+ },
+ {
+  "datei": "0290_tabs-hit-css.css",
+  "art": "style",
+  "tag": "<style id=\"tabs-hit-css\">"
+ },
+ {
+  "datei": "0300_fw-css.css",
+  "art": "style",
+  "tag": "<style id=\"fw-css\">"
+ },
+ {
+  "datei": "0310_wgrau-css.css",
+  "art": "style",
+  "tag": "<style id=\"wgrau-css\">"
+ },
+ {
+  "datei": "0320_theograu-css.css",
+  "art": "style",
+  "tag": "<style id=\"theograu-css\">"
+ },
+ {
+  "datei": "0330_akomp-css.css",
+  "art": "style",
+  "tag": "<style id=\"akomp-css\">"
+ },
+ {
+  "datei": "0340_lsw-css.css",
+  "art": "style",
+  "tag": "<style id=\"lsw-css\">"
+ },
+ {
+  "datei": "0350_pdfsym-css.css",
+  "art": "style",
+  "tag": "<style id=\"pdfsym-css\">"
+ },
+ {
+  "datei": "0360_menue-linien-css.css",
+  "art": "style",
+  "tag": "<style id=\"menue-linien-css\">"
+ },
+ {
+  "datei": "0370_header-einheit-css.css",
+  "art": "style",
+  "tag": "<style id=\"header-einheit-css\">"
+ },
+ {
+  "datei": "0380_reiter-linien.css",
+  "art": "style",
+  "tag": "<style id=\"reiter-linien\">"
+ },
+ {
+  "datei": "0390_lines-under.css",
+  "art": "style",
+  "tag": "<style id=\"lines-under\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0400_zeit-credits.js",
+  "art": "script",
+  "tag": "<script id=\"zeit-credits\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0410_tap44.css",
+  "art": "style",
+  "tag": "<style id=\"tap44\">"
+ },
+ {
+  "datei": "0420_galerie-p8-p19.css",
+  "art": "style",
+  "tag": "<style id=\"galerie-p8-p19\">"
+ },
+ {
+  "datei": "0430_galerie-gesehen.js",
+  "art": "script",
+  "tag": "<script>"
+ },
+ {
+  "art": "html",
+  "text": "</head><body>\n<meta name=\"app-version\" content=\"{{VERSION}}\"><script src=\"common.js?v={{VERSION}}\"></script><script src=\"wischen.js?v={{VERSION}}\" defer></script><script src=\"schieber.js?v={{VERSION}}\" defer></script>"
+ },
+ {
+  "datei": "0440_start-top.js",
+  "art": "script",
+  "tag": "<script id=\"start-top\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0450_layout.css",
+  "art": "style",
+  "tag": "<style>"
+ },
+ {
+  "datei": "0460_app.html",
+  "art": "html"
+ },
+ {
+  "datei": "0470_kontextCss.css",
+  "art": "style",
+  "tag": "<style id=\"kontextCss\">"
+ },
+ {
+  "datei": "0480_titelseite.html",
+  "art": "html"
+ },
+ {
+  "datei": "0490_app-kern.js",
+  "art": "script",
+  "tag": "<script>"
+ },
+ {
+  "art": "html",
+  "text": "\n\n"
+ },
+ {
+  "datei": "0500_schrift-carlito.css",
+  "art": "style",
+  "tag": "<style>"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0510_titelseite.js",
+  "art": "script",
+  "tag": "<script>"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0520_titelseite.css",
+  "art": "style",
+  "tag": "<style>"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0530_galerie.css",
+  "art": "style",
+  "tag": "<style>"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0540_galerie-daten.js",
+  "art": "script",
+  "tag": "<script>"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0550_geschichte-zitate.css",
+  "art": "style",
+  "tag": "<style>"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0560_startseite.js",
+  "art": "script",
+  "tag": "<script>"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0570_wissen-chips.css",
+  "art": "style",
+  "tag": "<style>"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0580_pwbtn-css.css",
+  "art": "style",
+  "tag": "<style id=\"pwbtn-css\">"
+ },
+ {
+  "art": "html",
+  "text": "\n\n"
+ },
+ {
+  "datei": "0590_zurueck-start.js",
+  "art": "script",
+  "tag": "<script>"
+ },
+ {
+  "art": "html",
+  "text": "\n\n"
+ },
+ {
+  "datei": "0600_schalter-galerie.js",
+  "art": "script",
+  "tag": "<script>"
+ },
+ {
+  "art": "html",
+  "text": "\n\n"
+ },
+ {
+  "datei": "0610_logos-js.js",
+  "art": "script",
+  "tag": "<script id=\"logos-js\">"
+ },
+ {
+  "art": "html",
+  "text": "\n\n"
+ },
+ {
+  "datei": "0620_anim-js.js",
+  "art": "script",
+  "tag": "<script id=\"anim-js\">"
+ },
+ {
+  "art": "html",
+  "text": "\n\n<i class=\"rule l\" aria-hidden=\"true\"></i><i class=\"rule m\" aria-hidden=\"true\"></i><i class=\"rule r\" aria-hidden=\"true\"></i><i class=\"tk t\" aria-hidden=\"true\"></i><i class=\"tk m\" aria-hidden=\"true\"></i><i class=\"tk b\" aria-hidden=\"true\"></i>\n"
+ },
+ {
+  "datei": "0630_dd-js.js",
+  "art": "script",
+  "tag": "<script id=\"dd-js\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0640_zeit-js.js",
+  "art": "script",
+  "tag": "<script id=\"zeit-js\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0650_qslider-js.js",
+  "art": "script",
+  "tag": "<script id=\"qslider-js\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0660_zitate-js.js",
+  "art": "script",
+  "tag": "<script id=\"zitate-js\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0670_qbox-css.css",
+  "art": "style",
+  "tag": "<style id=\"qbox-css\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0680_vier-js.js",
+  "art": "script",
+  "tag": "<script id=\"vier-js\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0690_ana-js.js",
+  "art": "script",
+  "tag": "<script id=\"ana-js\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0700_zm-dedup.js",
+  "art": "script",
+  "tag": "<script id=\"zm-dedup\">"
+ },
+ {
+  "datei": "0710_sw-reg.js",
+  "art": "script",
+  "tag": "<script id=\"sw-reg\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0720_ver-js.js",
+  "art": "script",
+  "tag": "<script id=\"ver-js\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0730_trail-js.js",
+  "art": "script",
+  "tag": "<script id=\"trail-js\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0740_lkic-js.js",
+  "art": "script",
+  "tag": "<script id=\"lkic-js\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0750_info-close-js.js",
+  "art": "script",
+  "tag": "<script id=\"info-close-js\">"
+ },
+ {
+  "datei": "0760_info-move-js.js",
+  "art": "script",
+  "tag": "<script id=\"info-move-js\">"
+ },
+ {
+  "datei": "0770_update-knopf.js",
+  "art": "script",
+  "tag": "<script>"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0780_upd-js.js",
+  "art": "script",
+  "tag": "<script id=\"upd-js\">"
+ },
+ {
+  "datei": "0790_pwhat.html",
+  "art": "html"
+ },
+ {
+  "datei": "0800_pwhat-js.js",
+  "art": "script",
+  "tag": "<script id=\"pwhat-js\">"
+ },
+ {
+  "datei": "0810_popscroll-js.js",
+  "art": "script",
+  "tag": "<script id=\"popscroll-js\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0820_hdr-js.js",
+  "art": "script",
+  "tag": "<script id=\"hdr-js\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0830_pop-top.js",
+  "art": "script",
+  "tag": "<script id=\"pop-top\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0840_credit-corner-js.js",
+  "art": "script",
+  "tag": "<script id=\"credit-corner-js\">"
+ },
+ {
+  "datei": "0850_ticks-js.js",
+  "art": "script",
+  "tag": "<script id=\"ticks-js\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0860_hit-areas.js",
+  "art": "script",
+  "tag": "<script id=\"hit-areas\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0870_cog-css.css",
+  "art": "style",
+  "tag": "<style id=\"cog-css\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0880_arrows-css.css",
+  "art": "style",
+  "tag": "<style id=\"arrows-css\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0890_ripple-css.css",
+  "art": "style",
+  "tag": "<style id=\"ripple-css\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0900_ripple-js.js",
+  "art": "script",
+  "tag": "<script id=\"ripple-js\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0910_barfx-css.css",
+  "art": "style",
+  "tag": "<style id=\"barfx-css\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0920_doch-uebertrag-css.css",
+  "art": "style",
+  "tag": "<style id=\"doch-uebertrag-css\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0930_ana-thumbs-css.css",
+  "art": "style",
+  "tag": "<style id=\"ana-thumbs-css\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0940_ana-cap-css.css",
+  "art": "style",
+  "tag": "<style id=\"ana-cap-css\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0950_ana-titel-css.css",
+  "art": "style",
+  "tag": "<style id=\"ana-titel-css\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0960_lnpf-css.css",
+  "art": "style",
+  "tag": "<style id=\"lnpf-css\">"
+ },
+ {
+  "datei": "0970_num12-css.css",
+  "art": "style",
+  "tag": "<style id=\"num12-css\">"
+ },
+ {
+  "art": "html",
+  "text": "\n\n"
+ },
+ {
+  "datei": "0980_barfx-js.js",
+  "art": "script",
+  "tag": "<script id=\"barfx-js\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "0990_doch-uebertrag-js.js",
+  "art": "script",
+  "tag": "<script id=\"doch-uebertrag-js\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "1000_ana-preload-js.js",
+  "art": "script",
+  "tag": "<script id=\"ana-preload-js\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "1010_lnpf-js.js",
+  "art": "script",
+  "tag": "<script id=\"lnpf-js\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "1020_caller-js.js",
+  "art": "script",
+  "tag": "<script id=\"caller-js\">"
+ },
+ {
+  "datei": "1030_zeichnen-js.js",
+  "art": "script",
+  "tag": "<script id=\"zeichnen-js\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "1040_bar-inset-css.css",
+  "art": "style",
+  "tag": "<style id=\"bar-inset-css\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "1050_look-css.css",
+  "art": "style",
+  "tag": "<style id=\"look-css\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "1060_zitat-qm.css",
+  "art": "style",
+  "tag": "<style id=\"zitat-qm\">"
+ },
+ {
+  "datei": "1070_ok-gruen.css",
+  "art": "style",
+  "tag": "<style id=\"ok-gruen\">"
+ },
+ {
+  "art": "html",
+  "text": "\n</body></html>\n"
+ },
+ {
+  "datei": "1080_balken-index.js",
+  "art": "script",
+  "tag": "<script>"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "1090_titel-home-js.js",
+  "art": "script",
+  "tag": "<script id=\"titel-home-js\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "1100_akomp-js.js",
+  "art": "script",
+  "tag": "<script id=\"akomp-js\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "1110_lsw-js.js",
+  "art": "script",
+  "tag": "<script id=\"lsw-js\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "1120_common-wire.js",
+  "art": "script",
+  "tag": "<script id=\"common-wire\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "1130_aktiv2-css.css",
+  "art": "style",
+  "tag": "<style id=\"aktiv2-css\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "1140_audit-rest.css",
+  "art": "style",
+  "tag": "<style id=\"audit-rest\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "1150_pwback-css.css",
+  "art": "style",
+  "tag": "<style id=\"pwback-css\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "1160_pwback-js.js",
+  "art": "script",
+  "tag": "<script id=\"pwback-js\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "1170_tableiste.css",
+  "art": "style",
+  "tag": "<style id=\"tableiste-css\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "1180_tableiste.js",
+  "art": "script",
+  "tag": "<script id=\"tableiste-js\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "1190_impressum-material.css",
+  "art": "style",
+  "tag": "<style id=\"impressum-material-css\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "1190_impressum-material.js",
+  "art": "script",
+  "tag": "<script id=\"impressum-material-js\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "1200_aufraeumen.js",
+  "art": "script",
+  "tag": "<script id=\"aufraeumen-js\">"
+ },
+ {
+  "art": "html",
+  "text": "\n"
+ },
+ {
+  "datei": "1210_ddlang.css",
+  "art": "style",
+  "tag": "<style id=\"ddlang-css\">"
+ },
+ {
+  "datei": "1220_ddlang.js",
+  "art": "script",
+  "tag": "<script id=\"ddlang-js\">"
+ },
+ {
+  "datei": "1230_tippflaechen.css",
+  "art": "style",
+  "tag": "<style id=\"tippflaechen-css\">"
+ },
+ {
+  "datei": "1240_start-ruhig.css",
+  "art": "style",
+  "tag": "<style id=\"start-ruhig-css\">"
+ },
+ {
+  "datei": "1250_start-ruhig.js",
+  "art": "script",
+  "tag": "<script id=\"start-ruhig-js\">"
+ },
+ {
+  "datei": "1260_spalte-breit.css",
+  "art": "style",
+  "tag": "<style id=\"spalte-breit\">"
+ },
+ {
+  "datei": "1270_baender.css",
+  "art": "style",
+  "tag": "<style id=\"baender-css\">"
+ },
+ {
+  "datei": "1280_baender.js",
+  "art": "script",
+  "tag": "<script id=\"baender-js\">"
+ },
+ {
+  "datei": "1290_listen-titel.css",
+  "art": "style",
+  "tag": "<style id=\"listen-titel-css\">"
+ },
+ {
+  "datei": "1300_stand-band.css",
+  "art": "style",
+  "tag": "<style id=\"stand-band-css\">"
+ },
+ {
+  "datei": "1310_leicht.css",
+  "art": "style",
+  "tag": "<style id=\"leicht-css\">"
+ },
+ {
+  "datei": "1320_leicht.js",
+  "art": "script",
+  "tag": "<script id=\"leicht-js\">"
+ },
+ {
+  "datei": "1330_titel-rest.js",
+  "art": "script",
+  "tag": "<script id=\"titel-rest-js\">"
+ },
+ {
+  "datei": "1340_quiz.css",
+  "art": "style",
+  "tag": "<style id=\"quiz-css\">"
+ },
+ {
+  "datei": "1350_quiz.js",
+  "art": "script",
+  "tag": "<script id=\"quiz-js\">"
+ },
+ {
+  "datei": "1360_sehenstil.css",
+  "art": "style",
+  "tag": "<style id=\"sehenstil-css\">"
+ },
+ {
+  "datei": "1360_sehenstil.js",
+  "art": "script",
+  "tag": "<script id=\"sehenstil-js\">"
+ },
+ {
+  "datei": "1380_ruhe.css",
+  "art": "style",
+  "tag": "<style id=\"ruhe-css\">"
+ },
+ {
+  "datei": "1390_bild-oben.css",
+  "art": "style",
+  "tag": "<style id=\"bild-oben-css\">"
+ },
+ {
+  "datei": "1395_chips.css",
+  "art": "style",
+  "tag": "<style id=\"chips-css\">"
+ },
+ {
+  "datei": "1398_zeilen.css",
+  "art": "style",
+  "tag": "<style id=\"zeilen-css\">"
+ },
+ {
+  "datei": "1399_zeitleiste.css",
+  "art": "style",
+  "tag": "<style id=\"zeitleiste-css\">"
+ },
+ {
+  "datei": "1400_impressum-gleiten.js",
+  "art": "script",
+  "tag": "<script id=\"impressum-gleiten\">"
+ },
+ {
+  "datei": "1401_a11y-namen.js",
+  "art": "script",
+  "tag": "<script id=\"a11y-namen\">"
+ },
+ {
+  "datei": "1402_h1-sichtbar-fuer-leser.css",
+  "art": "style",
+  "tag": "<style id=\"h1-leser\">"
+ },
+ {
+  "datei": "1403_menue-schatten.css",
+  "art": "style",
+  "tag": "<style id=\"menue-schatten\">"
+ },
+ {
+  "datei": "1404_schattenknoepfe.css",
+  "art": "style",
+  "tag": "<style id=\"schattenknoepfe\">"
+ },
+ {
+  "datei": "1405_kapitelkaesten.css",
+  "art": "style",
+  "tag": "<style id=\"kapitelkaesten-css\">"
+ },
+ {
+  "datei": "1406_titel-texte.css",
+  "art": "style",
+  "tag": "<style id=\"titel-texte-css\">"
+ },
+ {
+  "datei": "1410_hier-anfangen.css",
+  "art": "style",
+  "tag": "<style id=\"hier-anfangen-css\">"
+ },
+ {
+  "datei": "1411_hier-anfangen.js",
+  "art": "script",
+  "tag": "<script id=\"hier-anfangen-js\">"
+ },
+ {
+  "datei": "1412_zitate-kurz.css",
+  "art": "style",
+  "tag": "<style id=\"zitate-kurz-css\">"
+ },
+ {
+  "datei": "1413_zitate-kurz.js",
+  "art": "script",
+  "tag": "<script id=\"zitate-kurz-js\">"
+ },
+ {
+  "datei": "1420_randlos.css",
+  "art": "style",
+  "tag": "<style id=\"randlos\">"
+ },
+ {
+  "datei": "1430_innen-randlos.css",
+  "art": "style",
+  "tag": "<style id=\"innen-randlos\">"
+ },
+ {
+  "art": "style",
+  "tag": "<style id=\"schliessen\">",
+  "datei": "1440_schliessen.css"
+ }
 ]
