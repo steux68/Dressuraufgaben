@@ -1,0 +1,5 @@
+/* 16.12.-5 Randlos auch auf den inneren Ebenen (Steuart: «B», wie DOCH! 2440): Titelbalken, Reiter & Unterreiter bis zu den Linien (8 px),
+   Inhalt & Text 8 px innerhalb der Linie (16 px vom Rand). Gilt nur in Innenansichten (body.chv), nicht auf der Startseite (body.bv). */
+html body.chv:not(.bv) .app:not(#z0):not(#z1):not(#z2):not(#z3){padding-left:8px!important;padding-right:8px!important}
+html body.chv:not(.bv) .app>*:not(.head):not(#seg):not(i):not(#z0):not(#z1):not(#z2){margin-left:8px!important;margin-right:8px!important}
+html body.chv:not(.bv) #theo .band:not(#z0):not(#z1):not(#z2){margin-left:-8px!important;margin-right:-8px!important}

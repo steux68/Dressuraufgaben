@@ -1117,5 +1117,10 @@
 "datei": "1420_randlos.css",
 "art": "style",
 "tag": "<style id=\"randlos\">"
+},
+{
+"datei": "1430_innen-randlos.css",
+"art": "style",
+"tag": "<style id=\"innen-randlos\">"
 }
 ]
