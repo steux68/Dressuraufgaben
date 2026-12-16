@@ -53,3 +53,10 @@ Bei großen Änderungen zuerst Vorher/Nachher-Bild, dann bauen, `tests/rundgang*
 - **Karte zum Feld:** unten, 32-px-Kopf in Kapitelfarbe, eckiges × links, Aktionsknopf „Öffnen →“ 48 px; schließt sich beim Scrollen.
 - Bausteine: DOCH! `2410/2411_hier-anfangen`, PASSAGE `1410/1411_hier-anfangen`.
 
+
+## Randlos in PASSAGE (16.12.2026, Version randlos-1)
+- Gleiche Regeln wie in DOCH! („Randlos, Stand 16.12.2026“), gebaut in `src/app/1420_randlos.css` + `0850_ticks-js.js`.
+- Kapitelkästen bis zum Bildschirmrand, Bänder, Text & graue Zeilen von Linie zu Linie (8 px). Linien & Ticks über allem, **vier** Ticks je Seite (oben, unten, zwei gleichmäßig dazwischen).
+- „Hier anfangen / Was PASSAGE bietet“: eigene Karte bis zum Rand, Schatten oben & unten, 24 px Abstand oben & unten.
+- Seitenende: Unterkante des letzten Kastens steht am unteren Tick, danach kein Weiß (`--endpb`). Impressum-Leiste: blauer Kasten auf der rechten Linie.
+- Noch nicht übernommen: Kopfzeile größer, „Mehr …“-Zeilen (PASSAGE hat keine).

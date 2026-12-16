@@ -1112,5 +1112,10 @@
 "datei": "1413_zitate-kurz.js",
 "art": "script",
 "tag": "<script id=\"zitate-kurz-js\">"
+},
+{
+"datei": "1420_randlos.css",
+"art": "style",
+"tag": "<style id=\"randlos\">"
 }
 ]
