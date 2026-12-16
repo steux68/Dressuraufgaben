@@ -13,3 +13,4 @@ html body #hscroll:not(#z0):not(#z1){padding-bottom:var(--endpb,92px)!important}
 html body #hscroll>section.hsec:last-of-type:not(#z0):not(#z1){margin-bottom:0!important}
 /* Impressum-Leiste: blauer Kasten auf der rechten Linie */
 html body footer.copy.cv:not(#z0):not(#z1):not(#z2){right:5px!important}
+html body .tabA:not(#z0):not(#z1){background:#fff!important}
