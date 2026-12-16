@@ -128,4 +128,11 @@ function draw(anim){
 document.addEventListener('click',function(e){var t=e.target.closest('.tabs button');if(!t)return;
  document.getElementById('g').hidden=t.dataset.t!=='g';if(t.dataset.t==='g')build()});
 })();</script><script src="wischen.js"></script><script src="schieber.js"></script>
+<style id="innen-randlos">/* 17.12.2026 Randlos & Zurück-Knopf wie in der App (Steuart): Kopfbalken, Reiter & Karten bis zu den Linien (8 px), Text 8 px innerhalb; Zurück = weißes Quadrat 32 × 32 mit Schatten, kräftigerer Pfeil */
+html body{padding-left:8px!important;padding-right:8px!important}
+html body>*:not(h1):not(.tabs):not(.card):not(.dot):not(script):not(style):not(.rule):not(.tk):not(i){margin-left:8px!important;margin-right:8px!important}
+html body h1:first-of-type a.zurueck{left:4px!important;width:32px!important;height:32px!important;background:#fff!important;box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06)!important;position:absolute!important}
+html body h1:first-of-type a.zurueck::before{font:700 22px/1 Carlito,Calibri,sans-serif!important;-webkit-text-stroke:1.2px #1a1a1a}
+html body h1:first-of-type a.zurueck::after{inset:-6px!important;border:0!important}
+</style>
 </body></html>
