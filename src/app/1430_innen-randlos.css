@@ -3,3 +3,11 @@
 html body.chv:not(.bv) .app:not(#z0):not(#z1):not(#z2):not(#z3){padding-left:8px!important;padding-right:8px!important}
 html body.chv:not(.bv) .app>*:not(.head):not(#seg):not(i):not(#z0):not(#z1):not(#z2){margin-left:8px!important;margin-right:8px!important}
 html body.chv:not(.bv) #theo .band:not(#z0):not(#z1):not(#z2){margin-left:-8px!important;margin-right:-8px!important}
+/* 17.12. Kopfbalken über die ganze Breite (die gestrichelten Linien laufen als oberste Ebene darüber, wie bei den Karten der Startseite), keine Punktlinie darunter; Bilderraster & Bilder bis zu den Linien, ohne gepunktete Einzelrahmen */
+html body.chv:not(.bv) .head:not(#z0):not(#z1):not(#z2){margin-left:-8px!important;margin-right:-8px!important}
+html body.chv:not(.bv) .titlebar:not(#z0):not(#z1):not(#z2){border-bottom:0!important}
+html body.chv:not(.bv) .titlebar:not(#z0):not(#z1):not(#z2)::after{display:none!important}
+html body.chv:not(.bv) #theo .agal:not(#z0):not(#z1):not(#z2),html body.chv:not(.bv) #theo .gfig:not(#z0):not(#z1):not(#z2){margin-left:-8px!important;margin-right:-8px!important}
+html body.chv:not(.bv) #theo .agc .agi:not(#z0):not(#z1):not(#z2)::after{display:none!important}
+html body.chv:not(.bv) #theo .agal:not(#z0):not(#z1):not(#z2){grid-template-columns:repeat(2,minmax(0,1fr))!important;justify-content:stretch!important;justify-items:stretch!important;padding-left:0!important;padding-right:0!important}
+html body.chv:not(.bv) #theo .agc:not(#z0):not(#z1):not(#z2){width:auto!important;max-width:none!important;min-width:0!important;margin-left:0!important;margin-right:0!important}
