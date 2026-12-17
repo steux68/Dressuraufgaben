@@ -1127,5 +1127,10 @@
   "art": "style",
   "tag": "<style id=\"schliessen\">",
   "datei": "1440_schliessen.css"
+ },
+ {
+  "art": "style",
+  "tag": "<style id=\"kopf\">",
+  "datei": "1450_kopf.css"
  }
 ]
