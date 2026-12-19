@@ -1132,5 +1132,15 @@
   "art": "style",
   "tag": "<style id=\"kopf\">",
   "datei": "1450_kopf.css"
+ },
+ {
+  "art": "style",
+  "tag": "<style id=\"kapitel-umriss-css\">",
+  "datei": "1460_kapitel-umriss.css"
+ },
+ {
+  "art": "script",
+  "tag": "<script id=\"kapitel-umriss-js\">",
+  "datei": "1461_kapitel-umriss.js"
  }
 ]

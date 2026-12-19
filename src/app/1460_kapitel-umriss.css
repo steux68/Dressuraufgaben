@@ -1,0 +1,15 @@
+/* 19.12.2026 (Steuart, wie dasein-App & DOCH!): Kapiteltitel links als graue gepunktete Umriss-Buchstaben ohne Band; EINE gepunktete Linie (L2)
+   am Ende jedes Kapitels, darunter der weiche Schatten (Fassung F, Streifen am Anfang des nächsten Kapitels); gleiche Abstände; blassere Reiter (38 %). */
+html body #hscroll>section.hsec:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13),html body #hscroll>section.tpg:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){box-shadow:none!important;clip-path:none!important;margin-top:0!important;margin-bottom:18px!important;position:relative;
+ background:repeating-linear-gradient(to right,#b8b8b8 0 1.5px,transparent 1.5px 4.5px) left bottom/100% 1.5px no-repeat,#fff!important}
+html body #hscroll>section.hsec:last-of-type:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){margin-bottom:0!important}
+html body #hscroll>section.hsec:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13)::before{content:"";position:absolute;left:0;right:0;top:-18.5px;height:11px;pointer-events:none;z-index:5;
+ background:linear-gradient(rgba(0,0,0,.13),rgba(0,0,0,.095) 18%,rgba(0,0,0,.06) 36%,rgba(0,0,0,.032) 54%,rgba(0,0,0,.013) 72%,rgba(0,0,0,.004) 88%,rgba(0,0,0,0))}
+html body #pzC:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13)::after{display:none!important}
+html body #hscroll>section.hsec>h2.secH:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){background:none!important;box-shadow:none!important;position:relative;margin-top:15px!important;margin-bottom:18px!important}
+html body #hscroll>section.hsec>#pzC+h2.secH:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){margin-top:18px!important}
+html body h2.secH.um>span{visibility:hidden!important}
+h2.secH>svg.umr{position:absolute;left:8px;top:0;width:calc(100% - 8px);height:100%;overflow:visible;pointer-events:none}
+h2.secH>svg.umr text{font:inherit;letter-spacing:.04em;fill:none;stroke:#6e6e6a;stroke-width:1.2px;stroke-linecap:round;stroke-dasharray:0 2.1}
+html body .tabA:not(#z0):not(#z1) button:not([aria-current=page]){background:color-mix(in srgb,var(--c) 38%,#fff)!important;color:#6e6e6a!important}
+html body .tabA:not(#z0):not(#z1) button:not([aria-current=page]) svg{stroke:#6e6e6a!important}
