@@ -13,3 +13,8 @@ h2.secH>svg.umr{position:absolute;left:8px;top:0;width:calc(100% - 8px);height:1
 h2.secH>svg.umr text{font:inherit;letter-spacing:.04em;fill:none;stroke:#6e6e6a;stroke-width:1.2px;stroke-linecap:round;stroke-dasharray:0 2.1}
 html body .tabA:not(#z0):not(#z1) button:not([aria-current=page]){background:color-mix(in srgb,var(--c) 38%,#fff)!important;color:#6e6e6a!important}
 html body .tabA:not(#z0):not(#z1) button:not([aria-current=page]) svg{stroke:#6e6e6a!important}
+/* Karte „Was PASSAGE bietet“ = eigenes Kapitel: 33 px Weiß über & unter dem Inhalt, darunter Punktlinie + Schatten, dann Titel (33 px) */
+html body #hscroll>section.hsec>#pzC:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){margin-top:33px!important;padding-bottom:33px!important}
+html body #pzC:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13)::after{display:block!important;content:"";position:absolute;left:0;right:0;top:100%;height:11.5px;box-shadow:none!important;pointer-events:none;z-index:5;
+ background:repeating-linear-gradient(to right,#b8b8b8 0 1.5px,transparent 1.5px 4.5px) left top/100% 1.5px no-repeat,linear-gradient(rgba(0,0,0,.13),rgba(0,0,0,.095) 18%,rgba(0,0,0,.06) 36%,rgba(0,0,0,.032) 54%,rgba(0,0,0,.013) 72%,rgba(0,0,0,.004) 88%,rgba(0,0,0,0)) left 1.5px/100% 10px no-repeat}
+html body #hscroll>section.hsec>#pzC+h2.secH:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){margin-top:33px!important}
