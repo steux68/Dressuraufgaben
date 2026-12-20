@@ -1,20 +1,8 @@
 /* 1410 «Hier anfangen · Was PASSAGE bietet» (15.12.2026), gleich gebaut wie in DOCH! (2410).
    Eingang oben im Kapitel Dressuraufgaben: weißer Kasten mit weichem Schatten (L4), Baum-Symbol grau,
    Kicker 12 px gesperrt, Titel 22 px fett, Zeile 16 px kursiv, rechts die Pfeilspitze im weißen Kreis. */
-#pzC{margin:0 0 12px}
-#pzC .pzgo{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:76px;padding:12px 18px;border:0;background:#fff;
- box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06);font:inherit;color:#1a1a1a;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent;border-radius:0}
-#pzC .pzt{flex:1;display:flex;flex-direction:column;gap:4px;min-width:0}
-#pzC .pzbaum{flex:none;width:52px;height:50px;color:#6e6e6a;display:flex}
-#pzC .pzbaum svg,#pzPop .pzbaum svg{width:100%;height:100%}
-#pzC .pzt small{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#3a3c37}
-#pzC .pzt b{font-size:22px;line-height:1.1;font-weight:700}
-#pzC .pzt i{font-size:16px;font-style:italic;color:#3a3c37}
-/* 20.12.: Pfeilspitze im weißen Kreis wie „Mein Ziel“ in DOCH! (= nächste Seite / Karte öffnen); still, kein Neon */
-#pzC .pzpf{flex:none;width:26px;height:26px;border-radius:50%;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.14),0 1px 3px rgba(0,0,0,.08)}
-#pzC .pzpf svg{display:block;width:26px;height:26px}
-#pzC .pzpf path{fill:#1a1a1a}
-#pzC .pzgo:active{box-shadow:0 1px 2px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06)}
+/* Eingang (Banner „Was PASSAGE bietet“): alles in 1480_banner-fest.css */
+#pzPop .pzbaum svg{width:100%;height:100%}
 
 /* Seite «Hier anfangen»: ganze Fläche, Kopf 32 px sichtbar (Tippfläche 44) wie die Themen-Seiten, ← links */
 #pzPop{position:fixed;inset:0;z-index:100001;background:#fff;display:flex;flex-direction:column}
@@ -67,7 +55,3 @@
 #pzPop .pzauf{width:100%;height:48px;border:0;border-radius:0;background:#ebebeb;font:inherit;font-size:16px;font-weight:700;color:#1a1a1a;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06);outline:0}
 #pzPop .pzauf:focus-visible{outline:2px solid #1a1a1a;outline-offset:2px}
 #pzPop .pzauf:focus:not(:focus-visible){outline:0}
-
-
-/* 15.12. Banner oben im Kasten Dressuraufgaben, darunter der Kapiteltitel mit normalem Abstand, dann „Weiterlernen“ */
-html body #p-a>#pzC+h2.secH:not(#z0):not(#z1):not(#z2){margin-top:18px!important}

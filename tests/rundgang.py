@@ -47,4 +47,5 @@ finally: srv.terminate()
 print('views checked:',seen,'| ths buttons:',ids)
 print('JS errors:',len(errs));[print(' ',e) for e in errs[:10]]
 print('hits:',len(hits));[print(' ',h) for h in hits[:40]]
-sys.exit(1 if errs or hits else 0)
+banner=subprocess.call([sys.executable,os.path.join(root,'tests','banner_check.py')])
+sys.exit(1 if errs or hits or banner else 0)

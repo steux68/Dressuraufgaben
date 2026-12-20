@@ -1147,5 +1147,10 @@
   "art": "style",
   "tag": "<style id=\"einheit-leiste-pfeil\">",
   "datei": "1470_einheit-leiste-pfeil.css"
+ },
+ {
+  "art": "style",
+  "tag": "<style id=\"banner-fest\">",
+  "datei": "1480_banner-fest.css"
  }
 ]

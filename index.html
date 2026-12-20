@@ -1921,20 +1921,8 @@ html body #hscroll>#p-title{padding-bottom:36px!important}
 </style><style id="hier-anfangen-css">/* 1410 «Hier anfangen · Was PASSAGE bietet» (15.12.2026), gleich gebaut wie in DOCH! (2410).
    Eingang oben im Kapitel Dressuraufgaben: weißer Kasten mit weichem Schatten (L4), Baum-Symbol grau,
    Kicker 12 px gesperrt, Titel 22 px fett, Zeile 16 px kursiv, rechts die Pfeilspitze im weißen Kreis. */
-#pzC{margin:0 0 12px}
-#pzC .pzgo{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:76px;padding:12px 18px;border:0;background:#fff;
- box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06);font:inherit;color:#1a1a1a;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent;border-radius:0}
-#pzC .pzt{flex:1;display:flex;flex-direction:column;gap:4px;min-width:0}
-#pzC .pzbaum{flex:none;width:52px;height:50px;color:#6e6e6a;display:flex}
-#pzC .pzbaum svg,#pzPop .pzbaum svg{width:100%;height:100%}
-#pzC .pzt small{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#3a3c37}
-#pzC .pzt b{font-size:22px;line-height:1.1;font-weight:700}
-#pzC .pzt i{font-size:16px;font-style:italic;color:#3a3c37}
-/* 20.12.: Pfeilspitze im weißen Kreis wie „Mein Ziel“ in DOCH! (= nächste Seite / Karte öffnen); still, kein Neon */
-#pzC .pzpf{flex:none;width:26px;height:26px;border-radius:50%;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.14),0 1px 3px rgba(0,0,0,.08)}
-#pzC .pzpf svg{display:block;width:26px;height:26px}
-#pzC .pzpf path{fill:#1a1a1a}
-#pzC .pzgo:active{box-shadow:0 1px 2px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06)}
+/* Eingang (Banner „Was PASSAGE bietet“): alles in 1480_banner-fest.css */
+#pzPop .pzbaum svg{width:100%;height:100%}
 
 /* Seite «Hier anfangen»: ganze Fläche, Kopf 32 px sichtbar (Tippfläche 44) wie die Themen-Seiten, ← links */
 #pzPop{position:fixed;inset:0;z-index:100001;background:#fff;display:flex;flex-direction:column}
@@ -1987,10 +1975,6 @@ html body #hscroll>#p-title{padding-bottom:36px!important}
 #pzPop .pzauf{width:100%;height:48px;border:0;border-radius:0;background:#ebebeb;font:inherit;font-size:16px;font-weight:700;color:#1a1a1a;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06);outline:0}
 #pzPop .pzauf:focus-visible{outline:2px solid #1a1a1a;outline-offset:2px}
 #pzPop .pzauf:focus:not(:focus-visible){outline:0}
-
-
-/* 15.12. Banner oben im Kasten Dressuraufgaben, darunter der Kapiteltitel mit normalem Abstand, dann „Weiterlernen“ */
-html body #p-a>#pzC+h2.secH:not(#z0):not(#z1):not(#z2){margin-top:18px!important}
 </style><style id="zitate-kurz-css">/* 1412 «Mehr …»-Zeile, eine für alle (15.12.2026): 1:1 wie „Mehr Redewendungen“ in DOCH!.
    Gilt für „Mehr Zitate“ (5 Zitate, dann Mehr) und die ältere .zmore der Zitate-Filter.
    30-px-Kreis Neon mit rotem Rand & rotem Pfeil nach unten (offen: nach oben), pulsierende Neon-Ringe,
@@ -2016,9 +2000,6 @@ html body #hbody{overflow:visible!important}
 html body #hscroll>section.hsec.hsec:not(#z0):not(#z1){margin:4px -18px 18px!important;padding-left:8px!important;padding-right:8px!important}
 /* Bänder & graue Zeilen: Inhalt von Linie zu Linie */
 html body #hscroll>section.hsec>.secH:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7){margin-left:-8px!important;margin-right:-8px!important;padding-left:8px!important;padding-right:8px!important}
-/* „Hier anfangen“: eigene Karte bis zum Rand, Schatten oben & unten, 24 px Abstand oben & unten */
-html body #pzC:not(#z0):not(#z1):not(#z2):not(#z3){position:relative;margin:-4px -8px 0!important;width:calc(100% + 16px)}
-html body #pzC .pzgo:not(#z0):not(#z1){padding-left:26px;padding-right:26px;box-shadow:none!important}
 /* Seitenende: Unterkante des letzten Kastens steht am unteren Tick (--endpb setzt 0850_ticks-js.js) */
 html body #hscroll:not(#z0):not(#z1){padding-bottom:var(--endpb,92px)!important}
 html body #hscroll>section.hsec:last-of-type:not(#z0):not(#z1){margin-bottom:0!important}
@@ -2028,8 +2009,6 @@ html body .tabA:not(#z0):not(#z1){background:#fff!important}
 
 /* 16.12.-2: Reihenfolge wie in DOCH!/dasein: Titelseite (Kartenende) → Lücke → Karte „Was PASSAGE bietet“ (Anfang = Kopf des Kastens) → Kantenstreifen → Kapitel */
 html body #hscroll>section.tpg#p-title:not(#z0):not(#z1){margin:0 -18px 18px!important;padding-left:18px!important;padding-right:18px!important;background:#fff!important;box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06);clip-path:inset(-10px 0 -10px 0)}
-html body #pzC::after{content:"";position:absolute;left:0;right:0;top:calc(100% + 8px);height:18px;background:#fff;pointer-events:none;box-shadow:inset 0 4px 4px -2px rgba(0,0,0,.24),inset 0 1px 0 rgba(0,0,0,.06),inset 0 -2px 3px -1px rgba(0,0,0,.14),inset 0 -1px 0 rgba(0,0,0,.06)}
-html body #pzC+h2.secH:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7){margin-top:36px!important}
 /* Ticks laufen vom Bildschirmrand bis über die Linie (wie DOCH!) */
 html body .tk,html body .tk.tk{left:0!important;right:0!important;background:repeating-linear-gradient(to right,#8a8a86 0 4px,transparent 4px 7px) left top/calc(var(--tw,7px) + 8px) 1px no-repeat,repeating-linear-gradient(to right,#8a8a86 0 4px,transparent 4px 7px) left bottom/calc(var(--tw,7px) + 8px) 1px no-repeat,repeating-linear-gradient(to right,#8a8a86 0 4px,transparent 4px 7px) right top/calc(var(--tw,7px) + 8px) 1px no-repeat,repeating-linear-gradient(to right,#8a8a86 0 4px,transparent 4px 7px) right bottom/calc(var(--tw,7px) + 8px) 1px no-repeat!important}
 
@@ -2084,23 +2063,14 @@ html body #hscroll>section.hsec:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not
 html body #hscroll>section.hsec:last-of-type:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){margin-bottom:0!important}
 html body #hscroll>section.hsec:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13)::before{content:"";position:absolute;left:0;right:0;top:-18.5px;height:11px;pointer-events:none;z-index:5;
  background:linear-gradient(rgba(0,0,0,.13),rgba(0,0,0,.095) 18%,rgba(0,0,0,.06) 36%,rgba(0,0,0,.032) 54%,rgba(0,0,0,.013) 72%,rgba(0,0,0,.004) 88%,rgba(0,0,0,0))}
-html body #pzC:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13)::after{display:none!important}
 html body #hscroll>section.hsec>h2.secH:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){background:none!important;box-shadow:none!important;position:relative;margin-top:15px!important;margin-bottom:18px!important}
-html body #hscroll>section.hsec>#pzC+h2.secH:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){margin-top:18px!important}
 html body h2.secH.um>span{visibility:hidden!important}
 h2.secH>svg.umr{position:absolute;left:8px;top:0;width:calc(100% - 8px);height:100%;overflow:visible;pointer-events:none}
 h2.secH>svg.umr text{font:inherit;letter-spacing:.04em;fill:none;stroke:#6e6e6a;stroke-width:1.2px;stroke-linecap:round;stroke-dasharray:0 2.1}
 html body .tabA:not(#z0):not(#z1) button:not([aria-current=page]){background:color-mix(in srgb,var(--c) 38%,#fff)!important;color:#6e6e6a!important}
 html body .tabA:not(#z0):not(#z1) button:not([aria-current=page]) svg{stroke:#6e6e6a!important}
-/* Karte „Was PASSAGE bietet“ = eigenes Kapitel: 33 px Weiß über & unter dem Inhalt, darunter Punktlinie + Schatten, dann Titel (33 px) */
-html body #hscroll>section.hsec>#pzC:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){margin-top:33px!important;padding-bottom:33px!important}
-html body #pzC:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13)::after{display:block!important;content:"";position:absolute;left:0;right:0;top:100%;height:11.5px;box-shadow:none!important;pointer-events:none;z-index:5;
- background:repeating-linear-gradient(to right,#8a8a86 0 1.5px,transparent 1.5px 4.5px) left top/100% 1.5px no-repeat,linear-gradient(rgba(0,0,0,.13),rgba(0,0,0,.095) 18%,rgba(0,0,0,.06) 36%,rgba(0,0,0,.032) 54%,rgba(0,0,0,.013) 72%,rgba(0,0,0,.004) 88%,rgba(0,0,0,0)) left 1.5px/100% 10px no-repeat}
-html body #hscroll>section.hsec>#pzC+h2.secH:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){margin-top:33px!important}
 /* Weiß über der Linie überall gleich (gemessen: sichtbarer Inhalt → Linie = 37 px, wie Linie → Titel) */
 html body #hscroll>#p-a:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){padding-bottom:30px!important;padding-top:0!important}
-html body #hscroll>section.hsec>#pzC:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){margin-top:5px!important;padding-bottom:22px!important}
-html body #hscroll>section.hsec>#pzC+h2.secH:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){margin-top:26px!important}
 html body #hscroll>#p-w:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){padding-bottom:17px!important}
 html body #hscroll>#p-g:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){padding-bottom:38px!important}
 html body #hscroll>#p-z:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13),html body #hscroll>#p-m:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){padding-bottom:22px!important}
@@ -2109,13 +2079,6 @@ html body .tabA:not(#z0):not(#z1):not(#z2) button{border:1px solid rgba(0,0,0,.0
 html body .tabA:not(#z0):not(#z1):not(#z2) button[data-k=m]{border-color:#d6d6d2!important}
 /* langer Pfeil = „los geht’s“: der gezeichnete Zurück-Pfeil, gespiegelt */
 html{--pfeilvor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231a1a1a' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12h16M13 5l7 7-7 7'/%3E%3C/svg%3E")}
-/* 20.12. Banner „Was PASSAGE bietet“ = „Mein Ziel“ in DOCH!: gleich hoch & etwas kleiner (Inhalt 60 px, 18 px Weiß oben & unten), Symbol 44 × 46, Text bei 82 px */
-html body #hscroll>section.hsec>#pzC:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){margin-top:0!important;padding-bottom:18px!important}
-#pzC .pzgo.pzgo{height:60px;min-height:60px;padding-top:0;padding-bottom:0;justify-content:flex-start}
-#pzC .pzgo .pzbaum{width:44px;height:46px}
-#pzC .pzgo .pzt{gap:0}
-#pzC .pzgo .pzt small{line-height:16px}
-#pzC .pzgo .pzt i{line-height:1.2}
 /* 20.12. „Weiterlernen“ & „Spielen“: zwei halbe Knöpfe, gleich gebaut wie „Weiter geht’s“ & „Nochmal“ in DOCH! */
 #p-a .weiter{display:flex;gap:2px;margin:0 0 18px}
 html body #p-a .weiter button:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){position:relative;display:block;flex:1 1 0;min-width:0;height:56px;margin:0;padding:8px;border:0!important;border-radius:0;font-family:inherit;text-align:left;color:#1a1a1a;background:#ebebeb;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06)}
@@ -2125,15 +2088,33 @@ html body #p-a .weiter .wl:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5)
 #p-a .weiter .go{position:absolute;right:8px;top:6px;width:24px;height:24px;background:var(--pfeilvor) center/contain no-repeat}
 /* 20.12. eine linke Kante: Titel, Zeichen, Kreise & Texte beginnen bei 16 px (8 px neben der Rahmenlinie); Flächen & Bilder gehen bis zur Linie */
 html body h2.secH:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13)>svg.umr{left:16px;width:calc(100% - 24px)}
-html body #pzC .pzgo:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){width:calc(100% - 16px);margin:0 8px;padding-left:8px;padding-right:8px;box-sizing:border-box}
 html body #hscroll :is(#p-g,#p-z) .wsec:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){padding-left:8px!important}
 html body #hscroll #mat .intro:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){margin-left:0!important;margin-right:0!important;padding-left:8px!important;padding-right:8px!important}
 html body #hscroll #xyz .lkhead:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){padding-left:8px!important;padding-right:8px!important}
 html body #hscroll #xyz .lk:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){padding-left:8px!important;padding-right:8px!important}
 html body #hscroll #p-z .pzmehr:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){padding-left:8px!important}
 html body #hscroll #p-w>.tline.intro:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){text-align:left!important;padding-left:8px!important}
+</style><style id="banner-fest">/* BANNER FEST (20.12.2026, Steuart): „Was PASSAGE bietet“ & „Mein Ziel“ sind IMMER genau gleich groß.
+   Das ist die EINZIGE Stelle für Größe, Abstand & Linien des Banners. Keine Regel zum Banner in andere Dateien schreiben.
+   Maße: Punktlinie bis Punktlinie 97,5 px = 1,5 Linie + 18 Weiß + 60 Inhalt + 18 Weiß. Symbol 44 × 46 bei 16 px, Text bei 72 px, Pfeilkreis 26 px.
+   tests/banner_check.py misst das bei jedem Push nach. Ändern nur, wenn Steuart es ausdrücklich sagt: dann hier, im Test & in der anderen App. */
+html body #hscroll>section.hsec>#pzC:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){position:relative;width:calc(100% + 16px)!important;margin:0 -8px!important;padding:0 0 18px!important}
+html body #pzC:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13)::after{content:"";position:absolute;left:0;right:0;top:100%;height:11.5px;box-shadow:none!important;pointer-events:none;z-index:5;
+ background:repeating-linear-gradient(to right,#8a8a86 0 1.5px,transparent 1.5px 4.5px) left top/100% 1.5px no-repeat,linear-gradient(rgba(0,0,0,.13),rgba(0,0,0,.095) 18%,rgba(0,0,0,.06) 36%,rgba(0,0,0,.032) 54%,rgba(0,0,0,.013) 72%,rgba(0,0,0,.004) 88%,rgba(0,0,0,0)) left 1.5px/100% 10px no-repeat}
+html body #hscroll>section.hsec>#pzC+h2.secH:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){margin-top:26px!important}
+html body #hscroll #pzC .pzgo:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){display:flex;align-items:center;justify-content:flex-start;gap:12px;box-sizing:border-box;width:calc(100% - 16px);height:60px;min-height:60px;margin:0 8px;padding:0 8px;border:0;border-radius:0;background:#fff;box-shadow:none!important;font:inherit;color:#1a1a1a;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#pzC .pzbaum{flex:none;width:44px;height:46px;color:#6e6e6a}
+#pzC .pzbaum svg{display:block;width:100%;height:100%;overflow:visible}
+#pzC .pzt{flex:1;min-width:0}
+#pzC .pzt b{display:block;font-size:22px;line-height:1.1;font-weight:700}
+#pzC .pzt i{display:block;font-size:16px;line-height:1.2;font-style:italic;color:#3a3c37}
+#pzC .pzpf{flex:none;width:26px;height:26px;border-radius:50%;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.14),0 1px 3px rgba(0,0,0,.08)}
+#pzC .pzpf svg{display:block;width:26px;height:26px}
+#pzC .pzpf path{fill:#1a1a1a}
+#pzC .pzt small{display:block;font-size:12px;line-height:16px;letter-spacing:.12em;text-transform:uppercase;color:#3a3c37}
+html body #hscroll #pzC .pzgo:active{opacity:.7}
 </style></head><body>
-<meta name="app-version" content="2026-12-20-kante-1"><script src="common.js?v=2026-12-20-kante-1"></script><script src="wischen.js?v=2026-12-20-kante-1" defer></script><script src="schieber.js?v=2026-12-20-kante-1" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
+<meta name="app-version" content="2026-12-20-banner-fest"><script src="common.js?v=2026-12-20-banner-fest"></script><script src="wischen.js?v=2026-12-20-banner-fest" defer></script><script src="schieber.js?v=2026-12-20-banner-fest" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
 
 <div class="app">
 <header class="head">

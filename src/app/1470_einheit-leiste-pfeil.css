@@ -3,13 +3,6 @@ html body .tabA:not(#z0):not(#z1):not(#z2) button{border:1px solid rgba(0,0,0,.0
 html body .tabA:not(#z0):not(#z1):not(#z2) button[data-k=m]{border-color:#d6d6d2!important}
 /* langer Pfeil = „los geht’s“: der gezeichnete Zurück-Pfeil, gespiegelt */
 html{--pfeilvor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231a1a1a' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12h16M13 5l7 7-7 7'/%3E%3C/svg%3E")}
-/* 20.12. Banner „Was PASSAGE bietet“ = „Mein Ziel“ in DOCH!: gleich hoch & etwas kleiner (Inhalt 60 px, 18 px Weiß oben & unten), Symbol 44 × 46, Text bei 82 px */
-html body #hscroll>section.hsec>#pzC:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){margin-top:0!important;padding-bottom:18px!important}
-#pzC .pzgo.pzgo{height:60px;min-height:60px;padding-top:0;padding-bottom:0;justify-content:flex-start}
-#pzC .pzgo .pzbaum{width:44px;height:46px}
-#pzC .pzgo .pzt{gap:0}
-#pzC .pzgo .pzt small{line-height:16px}
-#pzC .pzgo .pzt i{line-height:1.2}
 /* 20.12. „Weiterlernen“ & „Spielen“: zwei halbe Knöpfe, gleich gebaut wie „Weiter geht’s“ & „Nochmal“ in DOCH! */
 #p-a .weiter{display:flex;gap:2px;margin:0 0 18px}
 html body #p-a .weiter button:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){position:relative;display:block;flex:1 1 0;min-width:0;height:56px;margin:0;padding:8px;border:0!important;border-radius:0;font-family:inherit;text-align:left;color:#1a1a1a;background:#ebebeb;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06)}
@@ -19,7 +12,6 @@ html body #p-a .weiter .wl:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5)
 #p-a .weiter .go{position:absolute;right:8px;top:6px;width:24px;height:24px;background:var(--pfeilvor) center/contain no-repeat}
 /* 20.12. eine linke Kante: Titel, Zeichen, Kreise & Texte beginnen bei 16 px (8 px neben der Rahmenlinie); Flächen & Bilder gehen bis zur Linie */
 html body h2.secH:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13)>svg.umr{left:16px;width:calc(100% - 24px)}
-html body #pzC .pzgo:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){width:calc(100% - 16px);margin:0 8px;padding-left:8px;padding-right:8px;box-sizing:border-box}
 html body #hscroll :is(#p-g,#p-z) .wsec:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){padding-left:8px!important}
 html body #hscroll #mat .intro:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){margin-left:0!important;margin-right:0!important;padding-left:8px!important;padding-right:8px!important}
 html body #hscroll #xyz .lkhead:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){padding-left:8px!important;padding-right:8px!important}
