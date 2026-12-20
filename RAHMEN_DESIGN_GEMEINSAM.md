@@ -85,3 +85,9 @@ Bei großen Änderungen zuerst Vorher/Nachher-Bild, dann bauen, `tests/rundgang*
 
 ## Banner über dem ersten Kapitel · Stand 20.12.2026 (gilt vor den 37 px oben)
 - „Was PASSAGE bietet“ & „Mein Ziel“ (DOCH!) sind genau gleich hoch: Inhalt 60 px, 18 px Weiß oben & unten, Linie zu Linie 97,5 px. Symbol 44 × 46 px, Text ab 82 px, Pfeilkreis 26 px.
+
+## Eine linke Kante & zwei halbe Knöpfe · Stand 20.12.2026 (gilt vor älteren Angaben oben)
+- **Linke Kante 16 px:** Punkttitel, Zeichen, Kreise & Texte beginnen überall bei 16 px (8 px neben der Rahmenlinie), rechts genauso. Graue & grüne Flächen, Bilder & Zeitleisten gehen bis zur Linie (8 px).
+- **Punkttitel:** Größe so, dass der längste Titel zwischen 16 px links & rechts passt (Rechnung `(W-32)*1.01`).
+- **Unter dem ersten Titel zwei halbe Knöpfe**, 56 px hoch, Fuge 2 px: DOCH! „Weiter geht’s“ & „Nochmal“, PASSAGE „Weiterlernen“ & „Spielen“ (vor der ersten Aufgabe „Anfangen“ mit R1). Kein Erklärsatz darüber oder darunter.
+- **Markierung unten:** Beim Öffnen ist nichts markiert. Sobald der Banner oben ankommt, ist das erste Kapitel markiert, in beiden Apps.

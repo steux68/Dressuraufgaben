@@ -67,7 +67,7 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .opt.bad{border-color:var(--bad)!important;box-shadow:inset 0 0 0 2px var(--bad);background:color-mix(in srgb,var(--bad) 14%,var(--surface))!important}
 .back{flex:none;padding:5px 10px;font-size:14px;font-weight:700}
 .home{flex:1 1 auto;min-height:0;overflow-y:auto;display:flex;flex-direction:column;gap:8px;padding-bottom:4px}
-.home .intro{margin:2px 2px 2px;font-size:14px;color:var(--muted)}
+.home .intro{margin:4px 0;font-size:14px;color:var(--muted)}
 .tile{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:10px;text-align:left;padding:10px 12px;border-radius:14px;background:var(--surface);border:1px solid var(--line)}
 .tile .code{font-weight:700;font-size:1.25rem;min-width:2.4em;text-align:center;padding:6px 0;border-radius:10px;background:var(--sand);color:var(--fg)}
 .tile .nm{font-weight:700;font-size:1rem;line-height:1.2}
