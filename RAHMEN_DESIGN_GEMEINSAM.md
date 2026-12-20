@@ -81,6 +81,8 @@ Bei großen Änderungen zuerst Vorher/Nachher-Bild, dann bauen, `tests/rundgang*
 - **Leiste:** Alle fünf Felder haben denselben feinen Rand (1 px, rgba(0,0,0,.08)), das weiße Feld #d6d6d2. Alle Zeichen sind Linien, keines ist gefüllt (auch Zitate).
 - **„Weiterlernen“ (PASSAGE), „Weiter geht’s“ & „Nochmal“ (DOCH!):** rechts derselbe lange Pfeil, 24 px; gespiegelter Zurück-Pfeil (`--pfeilvor`). Ganze Breite = eine Zeile, halbe Breite = zwei Zeilen.
 - Bausteine: PASSAGE `1470_einheit-leiste-pfeil.css`, DOCH! `2500_einheit-leiste-pfeil.css`.
+- **Rand (Entscheidung 20.12.2026, gilt in allen drei Apps):** feiner Rand um jedes Feld der unteren Leiste (1 px rgba(0,0,0,.08)), das aktive Feld 1 px #d6d6d2 plus Schatten. Auch in der dasein-App.
+
 
 ## Pfeile: ein Zeichen = eine Aktion · Stand 20.12.2026 (gilt vor älteren Angaben oben)
 - **Langer Pfeil →** (24 px, `--pfeilvor`): Übung starten (Weiterlernen, Weiter geht’s, Nochmal, Öffnen). Gespiegelt **←**: zurück.
