@@ -94,3 +94,7 @@ Bei großen Änderungen zuerst Vorher/Nachher-Bild, dann bauen, `tests/rundgang*
 - **Punkttitel:** Größe so, dass der längste Titel zwischen 16 px links & rechts passt (Rechnung `(W-32)*1.01`).
 - **Unter dem ersten Titel zwei halbe Knöpfe**, 56 px hoch, Fuge 2 px: DOCH! „Weiter geht’s“ & „Nochmal“, PASSAGE „Weiterlernen“ & „Spielen“ (vor der ersten Aufgabe „Anfangen“ mit R1). Kein Erklärsatz darüber oder darunter.
 - **Markierung unten:** Beim Öffnen ist nichts markiert. Sobald der Banner oben ankommt, ist das erste Kapitel markiert, in beiden Apps.
+
+## Notizen · Stand 20.12.2026 (Steuart)
+- Kleine Anmerkungen (Varianten, Ausnahmen, Österreich / Deutschland) stehen **in eckigen Klammern**, 12 px, grau #6e6e6a, linke Kante 16 px, 8 px unter dem Inhalt, zu dem sie gehören. Ein kurzer Satz, höchstens eine Zeile. Nicht kleiner als 12 px, nie rot, nie fett.
+- Beispiel: [In Deutschland meist mit „haben“: ich habe gestanden]. Baustein DOCH!: Klasse `.notiz` (`2500_einheit-leiste-pfeil.css`).
