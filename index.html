@@ -1924,7 +1924,7 @@ html body #hscroll>section.hsec.hsec{margin:4px -10px 18px!important;padding:12p
 html body #hscroll>#p-title{padding-bottom:36px!important}
 </style><style id="hier-anfangen-css">/* 1410 «Hier anfangen · Was PASSAGE bietet» (15.12.2026), gleich gebaut wie in DOCH! (2410).
    Eingang oben im Kapitel Dressuraufgaben: weißer Kasten mit weichem Schatten (L4), Baum-Symbol grau,
-   Kicker 12 px gesperrt, Titel 22 px fett, Zeile 16 px kursiv, rechts der leuchtende Pfeil-Punkt wie die Käfer-Pins von dasein-design. */
+   Kicker 12 px gesperrt, Titel 22 px fett, Zeile 16 px kursiv, rechts die Pfeilspitze im weißen Kreis. */
 #pzC{margin:0 0 12px}
 #pzC .pzgo{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:76px;padding:12px 18px;border:0;background:#fff;
  box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06);font:inherit;color:#1a1a1a;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent;border-radius:0}
@@ -1934,14 +1934,11 @@ html body #hscroll>#p-title{padding-bottom:36px!important}
 #pzC .pzt small{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#3a3c37}
 #pzC .pzt b{font-size:22px;line-height:1.1;font-weight:700}
 #pzC .pzt i{font-size:16px;font-style:italic;color:#3a3c37}
-#pzC .pzlicht{position:relative;flex:none;width:36px;height:36px;border-radius:50%;background:#b8b8b8;box-shadow:inset 0 0 0 1px #000;
- display:flex;align-items:center;justify-content:center;animation:pzon 4.5s ease-in-out infinite}
-#pzC .pzlicht svg{width:22px;height:22px;fill:none;stroke:#1a1a1a;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-#pzC .pzlicht::after{content:"";position:absolute;inset:0;border-radius:50%;border:1px solid #000;opacity:0;pointer-events:none;animation:pzturn 4.5s ease-out infinite}
-@keyframes pzon{0%{background:#b8b8b8}6%{background:#cdff3e}30%{background:#cdff3e}36%{background:#b8b8b8}100%{background:#b8b8b8}}
-@keyframes pzturn{0%{transform:scale(1);opacity:.9}25%{transform:scale(2.1);opacity:0}100%{transform:scale(2.1);opacity:0}}
+/* 20.12.: Pfeilspitze im weißen Kreis wie „Mein Ziel“ in DOCH! (= nächste Seite / Karte öffnen); still, kein Neon */
+#pzC .pzpf{flex:none;width:26px;height:26px;border-radius:50%;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.14),0 1px 3px rgba(0,0,0,.08)}
+#pzC .pzpf svg{display:block;width:26px;height:26px}
+#pzC .pzpf path{fill:#1a1a1a}
 #pzC .pzgo:active{box-shadow:0 1px 2px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06)}
-@media (prefers-reduced-motion:reduce){#pzC .pzlicht,#pzC .pzlicht::after{animation:none}}
 
 /* Seite «Hier anfangen»: ganze Fläche, Kopf 32 px sichtbar (Tippfläche 44) wie die Themen-Seiten, ← links */
 #pzPop{position:fixed;inset:0;z-index:100001;background:#fff;display:flex;flex-direction:column}
@@ -2122,7 +2119,7 @@ html body .tabA:not(#z0):not(#z1):not(#z2) button[data-k=m]{border-color:#d6d6d2
 html{--pfeilvor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231a1a1a' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12h16M13 5l7 7-7 7'/%3E%3C/svg%3E")}
 html #p-a .weiter .go:not(#z0):not(#z1){width:24px;height:24px;font-size:0!important;background:var(--pfeilvor) center/contain no-repeat}
 </style></head><body>
-<meta name="app-version" content="2026-12-20-einheit-1"><script src="common.js?v=2026-12-20-einheit-1"></script><script src="wischen.js?v=2026-12-20-einheit-1" defer></script><script src="schieber.js?v=2026-12-20-einheit-1" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
+<meta name="app-version" content="2026-12-20-pfeile-1"><script src="common.js?v=2026-12-20-pfeile-1"></script><script src="wischen.js?v=2026-12-20-pfeile-1" defer></script><script src="schieber.js?v=2026-12-20-pfeile-1" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
 
 <div class="app">
 <header class="head">
@@ -5230,7 +5227,7 @@ function eingang(pop){
  const H=$("home");if(!H||$("pzC"))return;
  const w=document.createElement("div");w.id="pzC";
  w.innerHTML='<button type="button" class="pzgo" aria-label="Hier anfangen: Was PASSAGE bietet – Wissen von A bis X"><span class="pzbaum">'+BAUM+'</span><span class="pzt"><small>Hier anfangen</small><b>Was PASSAGE bietet</b><i>Wissen von A bis X</i></span>'+
-  '<span class="pzlicht" aria-hidden="true"><svg viewBox="-12 -12 24 24"><path d="M-2.2 -5.2L3 0L-2.2 5.2"></path></svg></span></button>';
+  '<span class="pzpf" aria-hidden="true"><svg viewBox="-12 -12 24 24"><path d="M5.4 0L-4.6 -4.9L-2.2 0L-4.6 4.9Z"></path></svg></span></button>';
  /* 15.12.: Banner über dem Kapiteltitel „Dressuraufgaben“ (Titel gehört zum Kapitel, der Banner ist „schau hier zuerst“) */
  const PA=$("p-a"),T=PA&&PA.querySelector(":scope>.secH");
  if(T)T.before(w);else H.prepend(w);

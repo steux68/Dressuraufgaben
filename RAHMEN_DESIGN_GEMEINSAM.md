@@ -75,3 +75,10 @@ Bei großen Änderungen zuerst Vorher/Nachher-Bild, dann bauen, `tests/rundgang*
 - **Leiste:** Alle fünf Felder haben denselben feinen Rand (1 px, rgba(0,0,0,.08)), das weiße Feld #d6d6d2. Alle Zeichen sind Linien, keines ist gefüllt (auch Zitate).
 - **„Weiterlernen“ (PASSAGE), „Weiter geht’s“ & „Nochmal“ (DOCH!):** rechts derselbe lange Pfeil, 24 px; gespiegelter Zurück-Pfeil (`--pfeilvor`). Ganze Breite = eine Zeile, halbe Breite = zwei Zeilen.
 - Bausteine: PASSAGE `1470_einheit-leiste-pfeil.css`, DOCH! `2500_einheit-leiste-pfeil.css`.
+
+## Pfeile: ein Zeichen = eine Aktion · Stand 20.12.2026 (gilt vor älteren Angaben oben)
+- **Langer Pfeil →** (24 px, `--pfeilvor`): Übung starten (Weiterlernen, Weiter geht’s, Nochmal, Öffnen). Gespiegelt **←**: zurück.
+- **Pfeilspitze im weißen 26-px-Kreis:** nächste Seite, blättern, Karte öffnen („Mein Ziel“, „Was PASSAGE bietet“). Kein Neon, kein Blinken.
+- **Winkel nach unten / oben:** auf- & zuklappen auf derselben Seite, nie nach rechts. „Mehr …“ im Neonkreis, Kapitelzeilen in DOCH! ohne Kreis (24 px, 1,8). Nie „+“ oder „–“.
+- **↗** nur klein im Text hinter Links ins Internet, nie als Knopf. **PDF** behält sein eigenes Symbol.
+- „Was DOCH bietet“ gibt es seit 18.12. nicht mehr; dort steht „Mein Ziel“.

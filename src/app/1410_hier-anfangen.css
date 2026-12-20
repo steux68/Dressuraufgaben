@@ -1,6 +1,6 @@
 /* 1410 «Hier anfangen · Was PASSAGE bietet» (15.12.2026), gleich gebaut wie in DOCH! (2410).
    Eingang oben im Kapitel Dressuraufgaben: weißer Kasten mit weichem Schatten (L4), Baum-Symbol grau,
-   Kicker 12 px gesperrt, Titel 22 px fett, Zeile 16 px kursiv, rechts der leuchtende Pfeil-Punkt wie die Käfer-Pins von dasein-design. */
+   Kicker 12 px gesperrt, Titel 22 px fett, Zeile 16 px kursiv, rechts die Pfeilspitze im weißen Kreis. */
 #pzC{margin:0 0 12px}
 #pzC .pzgo{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:76px;padding:12px 18px;border:0;background:#fff;
  box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06);font:inherit;color:#1a1a1a;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent;border-radius:0}
@@ -10,14 +10,11 @@
 #pzC .pzt small{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#3a3c37}
 #pzC .pzt b{font-size:22px;line-height:1.1;font-weight:700}
 #pzC .pzt i{font-size:16px;font-style:italic;color:#3a3c37}
-#pzC .pzlicht{position:relative;flex:none;width:36px;height:36px;border-radius:50%;background:#b8b8b8;box-shadow:inset 0 0 0 1px #000;
- display:flex;align-items:center;justify-content:center;animation:pzon 4.5s ease-in-out infinite}
-#pzC .pzlicht svg{width:22px;height:22px;fill:none;stroke:#1a1a1a;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-#pzC .pzlicht::after{content:"";position:absolute;inset:0;border-radius:50%;border:1px solid #000;opacity:0;pointer-events:none;animation:pzturn 4.5s ease-out infinite}
-@keyframes pzon{0%{background:#b8b8b8}6%{background:#cdff3e}30%{background:#cdff3e}36%{background:#b8b8b8}100%{background:#b8b8b8}}
-@keyframes pzturn{0%{transform:scale(1);opacity:.9}25%{transform:scale(2.1);opacity:0}100%{transform:scale(2.1);opacity:0}}
+/* 20.12.: Pfeilspitze im weißen Kreis wie „Mein Ziel“ in DOCH! (= nächste Seite / Karte öffnen); still, kein Neon */
+#pzC .pzpf{flex:none;width:26px;height:26px;border-radius:50%;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.14),0 1px 3px rgba(0,0,0,.08)}
+#pzC .pzpf svg{display:block;width:26px;height:26px}
+#pzC .pzpf path{fill:#1a1a1a}
 #pzC .pzgo:active{box-shadow:0 1px 2px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06)}
-@media (prefers-reduced-motion:reduce){#pzC .pzlicht,#pzC .pzlicht::after{animation:none}}
 
 /* Seite «Hier anfangen»: ganze Fläche, Kopf 32 px sichtbar (Tippfläche 44) wie die Themen-Seiten, ← links */
 #pzPop{position:fixed;inset:0;z-index:100001;background:#fff;display:flex;flex-direction:column}

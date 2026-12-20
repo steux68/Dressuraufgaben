@@ -90,7 +90,7 @@ function eingang(pop){
  const H=$("home");if(!H||$("pzC"))return;
  const w=document.createElement("div");w.id="pzC";
  w.innerHTML='<button type="button" class="pzgo" aria-label="Hier anfangen: Was PASSAGE bietet – Wissen von A bis X"><span class="pzbaum">'+BAUM+'</span><span class="pzt"><small>Hier anfangen</small><b>Was PASSAGE bietet</b><i>Wissen von A bis X</i></span>'+
-  '<span class="pzlicht" aria-hidden="true"><svg viewBox="-12 -12 24 24"><path d="M-2.2 -5.2L3 0L-2.2 5.2"></path></svg></span></button>';
+  '<span class="pzpf" aria-hidden="true"><svg viewBox="-12 -12 24 24"><path d="M5.4 0L-4.6 -4.9L-2.2 0L-4.6 4.9Z"></path></svg></span></button>';
  /* 15.12.: Banner über dem Kapiteltitel „Dressuraufgaben“ (Titel gehört zum Kapitel, der Banner ist „schau hier zuerst“) */
  const PA=$("p-a"),T=PA&&PA.querySelector(":scope>.secH");
  if(T)T.before(w);else H.prepend(w);
