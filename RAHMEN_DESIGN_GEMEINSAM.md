@@ -70,3 +70,8 @@ Bei großen Änderungen zuerst Vorher/Nachher-Bild, dann bauen, `tests/rundgang*
 - „Hier anfangen / Was PASSAGE bietet“: eigene Karte bis zum Rand, Schatten oben & unten, 24 px Abstand oben & unten.
 - Seitenende: Unterkante des letzten Kastens steht am unteren Tick, danach kein Weiß (`--endpb`). Impressum-Leiste: blauer Kasten auf der rechten Linie.
 - Noch nicht übernommen: Kopfzeile größer, „Mehr …“-Zeilen (PASSAGE hat keine).
+
+## Untere Leiste & Weiterlernen gleich · Stand 20.12.2026
+- **Leiste:** Alle fünf Felder haben denselben feinen Rand (1 px, rgba(0,0,0,.08)), das weiße Feld #d6d6d2. Alle Zeichen sind Linien, keines ist gefüllt (auch Zitate).
+- **„Weiterlernen“ (PASSAGE), „Weiter geht’s“ & „Nochmal“ (DOCH!):** rechts derselbe lange Pfeil, 24 px; gespiegelter Zurück-Pfeil (`--pfeilvor`). Ganze Breite = eine Zeile, halbe Breite = zwei Zeilen.
+- Bausteine: PASSAGE `1470_einheit-leiste-pfeil.css`, DOCH! `2500_einheit-leiste-pfeil.css`.

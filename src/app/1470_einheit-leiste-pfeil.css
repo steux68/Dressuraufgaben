@@ -1,0 +1,6 @@
+/* 20.12.2026 (Steuart): untere Leiste in PASSAGE & DOCH! gleich: jedes Feld mit demselben feinen Rand, das weiße Feld mit grauem Rand */
+html body .tabA:not(#z0):not(#z1):not(#z2) button{border:1px solid rgba(0,0,0,.08)!important;box-sizing:border-box!important}
+html body .tabA:not(#z0):not(#z1):not(#z2) button[data-k=m]{border-color:#d6d6d2!important}
+/* langer Pfeil = „los geht’s“: der gezeichnete Zurück-Pfeil, gespiegelt */
+html{--pfeilvor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231a1a1a' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12h16M13 5l7 7-7 7'/%3E%3C/svg%3E")}
+html #p-a .weiter .go:not(#z0):not(#z1){width:24px;height:24px;font-size:0!important;background:var(--pfeilvor) center/contain no-repeat}

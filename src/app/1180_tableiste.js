@@ -8,7 +8,7 @@
   a:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="1"/><path d="M7 12h10" stroke-dasharray="1.5 2"/></svg>',
   w:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1.5 5.5-1.5 8 0v14c-2.5-1.5-5-1.5-8 0zM12 5.5c2.5-1.5 5-1.5 8 0v14c-3-1.5-5.5-1.5-8 0"/></svg>',
   g:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18M6 7v3M12 14v3M18 7v3"/><circle cx="6" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="18" cy="12" r="1.8"/></svg>',
-  z:'<svg viewBox="0 0 24 24" aria-hidden="true"><path class="f" d="M4 18v-5c0-4 2-6.5 6-7l.6 1.8c-2.2.6-3.3 2-3.3 3.7H10V18zm10 0v-5c0-4 2-6.5 6-7l.6 1.8c-2.2.6-3.3 2-3.3 3.7H20V18z"/></svg>',
+  z:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18v-5c0-4 2-6.5 6-7l.6 1.8c-2.2.6-3.3 2-3.3 3.7H10V18zm10 0v-5c0-4 2-6.5 6-7l.6 1.8c-2.2.6-3.3 2-3.3 3.7H20V18z"/></svg>',
   m:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11M7.5 9.5 12 14l4.5-4.5M4 16v4h16v-4"/></svg>'};
  const TABS=[['a','Aufgaben'],['w','Wissen'],['g','Geschichte'],['z','Zitate'],['m','Material']];
  /* Seitentitel (24 px) */
