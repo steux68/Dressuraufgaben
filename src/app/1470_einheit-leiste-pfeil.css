@@ -4,3 +4,10 @@ html body .tabA:not(#z0):not(#z1):not(#z2) button[data-k=m]{border-color:#d6d6d2
 /* langer Pfeil = „los geht’s“: der gezeichnete Zurück-Pfeil, gespiegelt */
 html{--pfeilvor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231a1a1a' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12h16M13 5l7 7-7 7'/%3E%3C/svg%3E")}
 html #p-a .weiter .go:not(#z0):not(#z1){width:24px;height:24px;font-size:0!important;background:var(--pfeilvor) center/contain no-repeat}
+/* 20.12. Banner „Was PASSAGE bietet“ = „Mein Ziel“ in DOCH!: gleich hoch & etwas kleiner (Inhalt 60 px, 18 px Weiß oben & unten), Symbol 44 × 46, Text bei 82 px */
+html body #hscroll>section.hsec>#pzC:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){margin-top:0!important;padding-bottom:18px!important}
+#pzC .pzgo.pzgo{height:60px;min-height:60px;padding-top:0;padding-bottom:0;justify-content:flex-start}
+#pzC .pzgo .pzbaum{width:44px;height:46px}
+#pzC .pzgo .pzt{gap:0}
+#pzC .pzgo .pzt small{line-height:16px}
+#pzC .pzgo .pzt i{line-height:1.2}

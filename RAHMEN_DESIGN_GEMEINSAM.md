@@ -82,3 +82,6 @@ Bei großen Änderungen zuerst Vorher/Nachher-Bild, dann bauen, `tests/rundgang*
 - **Winkel nach unten / oben:** auf- & zuklappen auf derselben Seite, nie nach rechts. „Mehr …“ im Neonkreis, Kapitelzeilen in DOCH! ohne Kreis (24 px, 1,8). Nie „+“ oder „–“.
 - **↗** nur klein im Text hinter Links ins Internet, nie als Knopf. **PDF** behält sein eigenes Symbol.
 - „Was DOCH bietet“ gibt es seit 18.12. nicht mehr; dort steht „Mein Ziel“.
+
+## Banner über dem ersten Kapitel · Stand 20.12.2026 (gilt vor den 37 px oben)
+- „Was PASSAGE bietet“ & „Mein Ziel“ (DOCH!) sind genau gleich hoch: Inhalt 60 px, 18 px Weiß oben & unten, Linie zu Linie 97,5 px. Symbol 44 × 46 px, Text ab 82 px, Pfeilkreis 26 px.
