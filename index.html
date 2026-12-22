@@ -2117,23 +2117,18 @@ html body #hscroll #pzC .pzgo:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#
 html body #hscroll #pzC .pzgo:active{opacity:.7}
 </style><style id="kapitel-stand-css">/* 22.12.2026 (Steuart): Kapitelwechsel spüren. 1) Der aktive Reiter füllt sich mit seiner Kapitelfarbe, soweit das Kapitel durchgescrollt ist (--p = 0–100);
    die Kante ist eine sehr feine gepunktete Linie (L2). Sie ersetzt hier die rote Scroll-Anzeige rechts (in der Galerie bleibt sie).
-   2) Das Grau im Kapiteltitel löst sich beim Vorbeiscrollen aus der gepunkteten Hülle, steht bis zu einem Drittel Bildschirm lang still & federt dann zurück (früher, wenn der Finger loslässt). */
+   2) Das Grau im Kapiteltitel sinkt beim Vorbeiscrollen einmal 5 px in seiner gepunkteten Hülle & kommt zurück (Steuart 22.12., 18 h: nur ganz wenig Bewegung). */
 html body .tabA:not(#z0):not(#z1):not(#z2) button[aria-current=page]{background:
  repeating-linear-gradient(to bottom,#6e6e6a 0 1px,transparent 1px 3px) calc(var(--p,0)*1%) 0/.9px 100% no-repeat,
  linear-gradient(color-mix(in srgb,var(--d) 80%,#fff),color-mix(in srgb,var(--d) 80%,#fff)) 0 0/calc(var(--p,0)*1%) 100% no-repeat,
  color-mix(in srgb,var(--c) 38%,#fff)!important}
 body.kaph nav.tabA:not([hidden])~.scrR{display:none}
-/* Titel: die gepunktete Hülle bleibt stehen, das Grau (.umf) füllt sie. Gelöst (.kapw) ist die Hülle leer & das Grau steht als .kapF still am Bildschirm; beim Zurückfedern (.kapl) liegt es über dem Text. */
+/* Titel: die gepunktete Hülle bleibt stehen, das Grau (.umf) füllt sie. */
 /* linke Kante & Breite: 1470_einheit-leiste-pfeil.css, zusammen mit der Hülle */
 h2.secH>svg.umf{position:absolute;top:0;height:100%;overflow:visible;pointer-events:none}
-h2.secH>svg.umf text,.kapF text{font:inherit;letter-spacing:.04em;fill:#b8b8b8}
-h2.secH.kapw>svg.umf{visibility:hidden}
-html body #hscroll>section>h2.secH.kapl{z-index:6;mix-blend-mode:multiply}
-.kapF{position:fixed;z-index:45;pointer-events:none;mix-blend-mode:multiply;margin:0}
-.kapF[hidden]{display:none}
-.kapF svg{display:block;width:100%;height:100%;overflow:visible}
+h2.secH>svg.umf text{font:inherit;letter-spacing:.04em;fill:#b8b8b8}
 </style></head><body>
-<meta name="app-version" content="2026-12-22-punktlinie-1"><script src="common.js?v=2026-12-22-punktlinie-1"></script><script src="wischen.js?v=2026-12-22-punktlinie-1" defer></script><script src="schieber.js?v=2026-12-22-punktlinie-1" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
+<meta name="app-version" content="2026-12-22-ruhig-1"><script src="common.js?v=2026-12-22-ruhig-1"></script><script src="wischen.js?v=2026-12-22-ruhig-1" defer></script><script src="schieber.js?v=2026-12-22-ruhig-1" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
 
 <div class="app">
 <header class="head">
@@ -5305,7 +5300,7 @@ if(document.readyState==="loading")addEventListener("DOMContentLoaded",()=>setTi
 (function(){
  const SC=document.getElementById('hscroll'),nav=document.querySelector('nav.tabA');if(!SC||!nav||!window.KAP)return;
  const K=[...nav.querySelectorAll('button')],TI=[...SC.querySelectorAll(':scope>section>h2.secH')],H=TI;
- const mq=matchMedia('(prefers-reduced-motion: reduce)'),WEIT=.33;
+ const mq=matchMedia('(prefers-reduced-motion: reduce)');
  /* 1) Reiter füllen */
  let raf=0;
  function stand(){raf=0;document.body.classList.toggle('kaph',KAP.heim());const k=KAP.tab(),S=KAP.starts(),i=S.findIndex(s=>s[0]===k);
@@ -5317,38 +5312,25 @@ if(document.readyState==="loading")addEventListener("DOMContentLoaded",()=>setTi
   if(!g){g=u.cloneNode(true);g.setAttribute('class','umf');h.insertBefore(g,u);}
   const a=u.querySelector('text'),b=g.querySelector('text');if(b.getAttribute('x')!==a.getAttribute('x'))b.setAttribute('x',a.getAttribute('x'));if(b.textContent!==a.textContent)b.textContent=a.textContent;return g;}
  TI.forEach(h=>{grau(h);new MutationObserver(()=>grau(h)).observe(h,{childList:true,subtree:true,attributes:true,attributeFilter:['x']});});
- const F=document.createElement('div');F.className='kapF';F.hidden=true;F.setAttribute('aria-hidden','true');document.body.appendChild(F);
- const scharf=new Set();let los=null,sprung=0,ruhe=0,finger=false,wart=0;
+ /* Bewegung ganz klein (Steuart 22.12., 18 h): das Grau sinkt einmal TIEF px & kommt zurück, wenn der Titel vorbeikommt oder der Sprung vom Reiter ankommt */
+ const scharf=new Set(),TIEF=5,ZEIT=420;let sprung=0,wart=0;
  const oben=()=>SC.getBoundingClientRect().top,hoch=()=>nav.getBoundingClientRect().top-oben(),
-  /* Höhe, auf der das Grau stehen bleibt; das letzte Kapitel kommt nie so weit hinauf & löst sich deshalb tiefer */
-  halt=h=>{const e=h.getBoundingClientRect().top-(SC.scrollHeight-SC.clientHeight-SC.scrollTop);return Math.round(Math.min(oben()+hoch()-60,Math.max(oben()+hoch()*(WEIT+.08),e+hoch()*.2)));};
+  /* Höhe, auf der es passiert; das letzte Kapitel kommt nie so weit hinauf & bewegt sich deshalb tiefer */
+  halt=h=>{const e=h.getBoundingClientRect().top-(SC.scrollHeight-SC.clientHeight-SC.scrollTop);return Math.round(Math.min(oben()+hoch()-60,Math.max(oben()+hoch()*.41,e+hoch()*.2)));};
  const aus=()=>nav.hidden||!KAP.heim();
- function loese(h){if(los)zurueck();const g=grau(h);if(!g)return;const r=g.getBoundingClientRect(),c=getComputedStyle(h);
-  F.style.cssText='left:'+r.left+'px;top:'+halt(h)+'px;width:'+r.width+'px;height:'+r.height+'px;font:'+c.font;
-  F.replaceChildren(g.cloneNode(true));F.firstChild.removeAttribute('class');
-  const q=getComputedStyle(g.querySelector('text')),z=F.querySelector('text').style;z.font=q.font;z.letterSpacing=q.letterSpacing;z.fontKerning=q.fontKerning;z.fontStretch=q.fontStretch;F.hidden=false;h.classList.add('kapw');los=h;}
- function zurueck(){const h=los;if(!h)return;los=null;sprung=0;const g=grau(h),d=F.getBoundingClientRect().top-h.getBoundingClientRect().top;
-  F.hidden=true;h.classList.remove('kapw');if(!g||!g.animate||aus()||d<2||d>innerHeight*1.5)return;
-  h.classList.add('kapl');const t=y=>'translateY('+y+'px)';
-  const a=g.animate([{transform:t(d),easing:'cubic-bezier(.5,0,.5,1)'},{transform:t(-11),offset:.55,easing:'ease-in-out'},{transform:t(5),offset:.78,easing:'ease-in-out'},{transform:t(0)}],{duration:560});
-  a.onfinish=a.oncancel=()=>h.classList.remove('kapl');}
- function schau(){if(mq.matches)return;if(aus()){if(los)zurueck();return;}if(sprung)return;
-  const W=hoch()*WEIT,ziel=KAP.springt()?KAP.titel():null;
+ function stups(h){const g=h&&grau(h);if(!g||!g.animate||mq.matches||aus())return;
+  g.animate([{transform:'translateY(0)',easing:'ease-out'},{transform:'translateY('+TIEF+'px)',offset:.35,easing:'ease-in-out'},{transform:'translateY(0)'}],{duration:ZEIT});}
+ function schau(){if(mq.matches||aus())return;
   H.forEach(h=>{const y=h.getBoundingClientRect().top,P=halt(h);
    if(y>P+4)scharf.add(h);
-   else if(scharf.has(h)){scharf.delete(h);if(y>P-W&&(!KAP.springt()||h===ziel))loese(h);}
-   if(los===h&&(P-y>=W||y>P+4))zurueck();});}
- function fertig(){if(los&&!sprung&&!finger)zurueck();}
- /* Reiter angetippt: das Grau steht schon in der Mitte & fällt in seine Hülle, sobald die Seite angekommen ist */
+   else if(scharf.has(h)){scharf.delete(h);if(!sprung&&!KAP.springt()&&y>P-hoch()*.33)stups(h);}});}
  nav.addEventListener('click',e=>{if(!e.target.closest('button')||mq.matches)return;const h=KAP.titel();if(!h||aus())return;
-  scharf.clear();if(los)zurueck();loese(h);if(!los)return;const s=sprung=Date.now();clearInterval(wart);let still=0,y0=-1;
-  wart=setInterval(()=>{if(sprung!==s){clearInterval(wart);return;}const y=SC.scrollTop;still=y===y0?still+1:0;y0=y;const t=Date.now()-s;
-   if((t>250&&still>1&&KAP.da())||t>1500){clearInterval(wart);zurueck();}},50);});
- SC.addEventListener('scroll',()=>{req();schau();clearTimeout(ruhe);ruhe=setTimeout(fertig,130);},{passive:true});
- SC.addEventListener('touchstart',()=>{finger=true;if(sprung)zurueck();},{passive:true});
- ['touchend','touchcancel'].forEach(t=>SC.addEventListener(t,()=>{finger=false;fertig();},{passive:true}));
- new MutationObserver(()=>{if(aus()&&los)zurueck();req();}).observe(nav,{attributes:true,subtree:true,attributeFilter:['aria-current','hidden']});
- addEventListener('resize',()=>{if(los)zurueck();req();});
+  const s=sprung=Date.now();clearInterval(wart);let still=0,y0=-1;
+  wart=setInterval(()=>{const y=SC.scrollTop;still=y===y0?still+1:0;y0=y;const t=Date.now()-s;
+   if((t>250&&still>1&&KAP.da())||t>1500){clearInterval(wart);sprung=0;stups(h);}},50);});
+ SC.addEventListener('scroll',()=>{req();schau();},{passive:true});
+ new MutationObserver(req).observe(nav,{attributes:true,subtree:true,attributeFilter:['aria-current','hidden']});
+ addEventListener('resize',req);
  if(window.ResizeObserver){const ro=new ResizeObserver(req);SC.querySelectorAll(':scope>section').forEach(s=>ro.observe(s));}
  req();schau();
 })();
