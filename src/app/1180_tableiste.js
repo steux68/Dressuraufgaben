@@ -49,8 +49,15 @@
   if(view!=='home'){home();}
   setTab(k);setTimeout(()=>jump(k,true),view==='home'?0:120);});
  /* beim Scrollen: Leiste zeigt die Seite, in der man gerade ist */
- let spyR=0;function spy(){spyR=0;if(Date.now()<lock||view!=='home')return;const y=SC.getBoundingClientRect().top+90;let k='a';
-  ORD.forEach(x=>{const e=$(SEC[x]);if(e&&e.offsetHeight&&e.getBoundingClientRect().top<=y)k=x;});
+ /* 22.12.: Anfang jedes Kapitels als Scroll-Stelle [Name, ab hier aktiv, ab hier füllt sich der Reiter]; das letzte beginnt spätestens 160 px vor dem Seitenende */
+ function kapStarts(){const max=SC.scrollHeight-SC.clientHeight;return ORD.map((x,i)=>{const e=$(SEC[x]);if(!e||!e.offsetHeight)return[x,Infinity,Infinity];
+  let o=topOf(e),y=o-90;if(i===ORD.length-1){y=Math.min(y,max-160);o=Math.min(o,max-160);}return[x,y,o];});}
+ const kapTitel=()=>{const s=$(SEC[tab]);return s?s.querySelector(':scope>h2.secH'):null;};
+ window.KAP={starts:kapStarts,tab:()=>frei||view!=='home'?null:tab,titel:kapTitel,springt:()=>Date.now()<lock,heim:()=>view==='home',
+  da:()=>{const e=$(SEC[tab]);return !e||Math.abs(e.getBoundingClientRect().top-SC.getBoundingClientRect().top)<6||SC.scrollTop>=SC.scrollHeight-SC.clientHeight-2;}};
+ let spyR=0;function spy(){spyR=0;if(Date.now()<lock||view!=='home')return;const y=SC.scrollTop,alt=ORD.indexOf(tab);let k='a';
+  /* zurück erst 40 px hinter der Grenze: kein Flackern */
+  kapStarts().forEach(([x,a],i)=>{if(y>=a-(i<=alt?40:0))k=x;});
   if(SC.scrollTop>SC.clientHeight*.5)frei=false;if(k!==tab){tab=k;SC.dataset.tab=k;}mark();}
  SC.addEventListener('scroll',()=>{if(!spyR)spyR=requestAnimationFrame(spy);},{passive:true});
  addEventListener('popstate',()=>{

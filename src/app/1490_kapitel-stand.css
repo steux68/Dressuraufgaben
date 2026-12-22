@@ -1,0 +1,17 @@
+/* 22.12.2026 (Steuart): Kapitelwechsel spüren. 1) Der aktive Reiter füllt sich mit seiner Kapitelfarbe, soweit das Kapitel durchgescrollt ist (--p = 0–100);
+   die Kante ist eine sehr feine gepunktete Linie (L2). Sie ersetzt hier die rote Scroll-Anzeige rechts (in der Galerie bleibt sie).
+   2) Das Grau im Kapiteltitel löst sich beim Vorbeiscrollen aus der gepunkteten Hülle, steht bis zu einem Drittel Bildschirm lang still & federt dann zurück (früher, wenn der Finger loslässt). */
+html body .tabA:not(#z0):not(#z1):not(#z2) button[aria-current=page]{background:
+ repeating-linear-gradient(to bottom,#6e6e6a 0 1px,transparent 1px 3px) calc(var(--p,0)*1%) 0/1px 100% no-repeat,
+ linear-gradient(color-mix(in srgb,var(--d) 80%,#fff),color-mix(in srgb,var(--d) 80%,#fff)) 0 0/calc(var(--p,0)*1%) 100% no-repeat,
+ color-mix(in srgb,var(--c) 38%,#fff)!important}
+body.kaph nav.tabA:not([hidden])~.scrR{display:none}
+/* Titel: die gepunktete Hülle bleibt stehen, das Grau (.umf) füllt sie. Gelöst (.kapw) ist die Hülle leer & das Grau steht als .kapF still am Bildschirm; beim Zurückfedern (.kapl) liegt es über dem Text. */
+/* linke Kante & Breite: 1470_einheit-leiste-pfeil.css, zusammen mit der Hülle */
+h2.secH>svg.umf{position:absolute;top:0;height:100%;overflow:visible;pointer-events:none}
+h2.secH>svg.umf text,.kapF text{font:inherit;letter-spacing:.04em;fill:#b8b8b8}
+h2.secH.kapw>svg.umf{visibility:hidden}
+html body #hscroll>section>h2.secH.kapl{z-index:6;mix-blend-mode:multiply}
+.kapF{position:fixed;z-index:45;pointer-events:none;mix-blend-mode:multiply;margin:0}
+.kapF[hidden]{display:none}
+.kapF svg{display:block;width:100%;height:100%;overflow:visible}

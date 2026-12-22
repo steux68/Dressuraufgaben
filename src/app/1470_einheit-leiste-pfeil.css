@@ -11,7 +11,7 @@ html body #p-a .weiter .wl:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5)
 #p-a .weiter b{display:block;font-size:14px;line-height:20px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #p-a .weiter .go{position:absolute;right:8px;top:6px;width:24px;height:24px;background:var(--pfeilvor) center/contain no-repeat}
 /* 20.12. eine linke Kante: Titel, Zeichen, Kreise & Texte beginnen bei 16 px (8 px neben der Rahmenlinie); Flächen & Bilder gehen bis zur Linie */
-html body h2.secH:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13)>svg.umr{left:16px;width:calc(100% - 24px)}
+html body h2.secH:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13)>svg:is(.umr,.umf){left:16px;width:calc(100% - 24px)}
 html body #hscroll :is(#p-g,#p-z) .wsec:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){padding-left:8px!important}
 html body #hscroll #mat .intro:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){margin-left:0!important;margin-right:0!important;padding-left:8px!important;padding-right:8px!important}
 html body #hscroll #xyz .lkhead:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){padding-left:8px!important;padding-right:8px!important}

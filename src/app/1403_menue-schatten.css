@@ -1,5 +1,5 @@
 /* 14.12. Menüleiste: aktiver Reiter = weicher Schatten (wie die Knöpfe) statt schwarzem Balken; eine Spur größer, Reiter hebt sich 2 px ab */
-html body .tabA:not(#z0):not(#z1){height:72px!important;gap:6px!important;padding:8px 7px env(safe-area-inset-bottom,0px)!important}
+html body .tabA:not(#z0):not(#z1){height:72px!important;gap:6px!important;padding:8px 7px max(0px,env(safe-area-inset-bottom,0px) - 18px)!important}/* 22.12.: unter den Reitern rund 14 statt 32 px Luft auf Handys mit Wischleiste */
 html body .tabA:not(#z0):not(#z1) button{margin-bottom:8px!important}
 html body .tabA:not(#z0):not(#z1) svg{width:24px!important;height:24px!important}
 html body .tabA:not(#z0):not(#z1) button[aria-current=page]::before{display:none!important}

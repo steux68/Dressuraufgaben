@@ -1152,5 +1152,15 @@
   "art": "style",
   "tag": "<style id=\"banner-fest\">",
   "datei": "1480_banner-fest.css"
+ },
+ {
+  "art": "style",
+  "tag": "<style id=\"kapitel-stand-css\">",
+  "datei": "1490_kapitel-stand.css"
+ },
+ {
+  "art": "script",
+  "tag": "<script id=\"kapitel-stand-js\">",
+  "datei": "1490_kapitel-stand.js"
  }
 ]
