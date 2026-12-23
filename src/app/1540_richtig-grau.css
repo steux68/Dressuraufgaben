@@ -1,0 +1,2 @@
+/* 23.12.2026: Körpersprache & Hilfen: richtig = grau, fett & Haken (Regel: nie Grün oder Neon für richtig) */
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo :is(#thBody .bqb,#thHi .hiQb).ok.ok.ok{background:#ebebeb!important}

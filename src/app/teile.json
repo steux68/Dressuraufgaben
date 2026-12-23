@@ -1202,5 +1202,10 @@
   "art": "style",
   "tag": "<style id=\"spielkasten-css\">",
   "datei": "1530_spielkasten.css"
+ },
+ {
+  "art": "style",
+  "tag": "<style id=\"richtig-grau-css\">",
+  "datei": "1540_richtig-grau.css"
  }
 ]
