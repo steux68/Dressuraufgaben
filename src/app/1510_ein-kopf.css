@@ -12,3 +12,8 @@ html body #impPop .iph:not(#z0):not(#z1):not(#z2) b{padding:0!important;color:#e
 html body .tabA:not(#z0):not(#z1):not(#z2) button:is([data-k=g],[data-k=z]):not([aria-current=page]){background:color-mix(in srgb,var(--c) 20%,#fff)!important}
 html body.chv:not(.bv) .titlebar #title#title:not(#z0):not(#z1):not(#z2):not(#z3){background:none!important;padding-left:44px!important}
 /* obere Linie endet vor DE | EN */
+/* 23.12.2026, 19:11 (Steuart): Weiß unter dem Kopf überall gleich: 12 px von der unteren Punktlinie bis zum Inhalt */
+html body.chv:not(.bv) .titlebar.titlebar:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4){height:36px!important;min-height:0!important}
+html body.chw:not(.bv) section#theo:not(#z0):not(#z1):not(#z2){margin-top:12px!important}
+html body.chw:not(.bv) #theo:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8) :is(.viTabs,.anaSeg:first-child,#thVseg):not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8){margin-top:0!important}
+html body #impPop .iph+*:not(#z0):not(#z1):not(#z2) .ucr{margin-top:4px!important}
