@@ -15,7 +15,7 @@
   if(n.dataset.n!==num)n.dataset.n=num;
  }
  /* Feste Plätze: Pfeile immer auf Höhe 239; was vorher über der Frage stand (Zeichnung, Stand, Wahl), rückt darunter */
- const FEST=190,KOPF='.head,.seg,.band,#thVseg,.anaSeg,#anaSeg,.anaBar,.tltop';
+ const FEST=190,KOPF='.head,.seg,.band,#thVseg,.anaSeg,#anaSeg,.anaBar,.tltop,.siko';
  function ordne(qs){
   const nach=new Set(),spalte=new Set();
   qs.forEach(q=>{for(let e=q;e&&e.parentElement&&!e.classList.contains('app')&&e.parentElement!==document.body;e=e.parentElement){

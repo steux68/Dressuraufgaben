@@ -1187,5 +1187,15 @@
   "art": "style",
   "tag": "<style id=\"ein-kopf-css\">",
   "datei": "1510_ein-kopf.css"
+ },
+ {
+  "art": "style",
+  "tag": "<style id=\"situationen-css\">",
+  "datei": "1520_situationen.css"
+ },
+ {
+  "art": "script",
+  "tag": "<script id=\"situationen-js\">",
+  "datei": "1520_situationen.js"
  }
 ]

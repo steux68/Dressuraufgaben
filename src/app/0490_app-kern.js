@@ -476,10 +476,10 @@ function examEnd(){const ok=ex.ans.filter(a=>a.t===a.q.a).length,n=ex.ans.length
  g('thQq').textContent=ok+' von '+n+' richtig – '+(pass?'bestanden':'noch nicht bestanden');g('thQfb').textContent='';
  const bad=ex.ans.filter(a=>a.t!==a.q.a),w=g('thQwhy');w.style.cssText='display:block;position:static;margin-top:8px;white-space:pre-line;font-size:14px;line-height:1.4';w.textContent='Richtschnur: bestanden ab '+Math.round(EXP*100)+' % (nicht amtlich).\n\n'+(bad.length?'Das war falsch:\n'+bad.map(a=>'• '+a.q.q+'\n   → '+a.q.a).join('\n'):'Alles richtig.');
  g('thQn').disabled=false;ex=null;setTimeout(refreshDue,0);}
-g('thExam').onclick=()=>{ex={i:mix(QS.map((_,k)=>k)).slice(0,Math.min(EXN,QS.length)),n:0,ans:[]};examShow();};
+g('thExam').onclick=()=>{if(window.sitStand)sitStand(true);ex={i:mix(QS.map((_,k)=>k)).slice(0,Math.min(EXN,QS.length)),n:0,ans:[]};examShow();};
 const _fc=fillChap;fillChap=function(){_fc();refreshDue();};refreshDue();
 function qask(){
- ex=null;g('thQwhy').style.cssText='';if(!qbag.length)qbag=mix(pool());if(!qbag.length){g('thQq').textContent='Heute ist nichts zu wiederholen.';g('thQopts').textContent='';g('thQfb').textContent='';why('thQwhy','');g('thQn').disabled=true;g('thChap').value='Alle Kapitel';refreshDue();return;}
+ if(window.sitStand)sitStand(false,qs,qm);ex=null;g('thQwhy').style.cssText='';if(!qbag.length)qbag=mix(pool());if(!qbag.length){g('thQq').textContent='Heute ist nichts zu wiederholen.';g('thQopts').textContent='';g('thQfb').textContent='';why('thQwhy','');g('thQn').disabled=true;g('thChap').value='Alle Kapitel';refreshDue();return;}
  const qn=pool().length;qcur=QS[qbag.pop()];qdone=false;g('thQnum').textContent=qn-qbag.length;g('thQtot').textContent=qn;
  g('thQch').textContent=qcur.c;g('thQq').textContent=qcur.q;g('thQfb').textContent='';why('thQwhy','');g('thQn').disabled=true;
  const box=g('thQopts');box.textContent='';
@@ -491,7 +491,7 @@ function qanswer(t,b){
  else{b.classList.add('bad');[...g('thQopts').children].find(x=>x.textContent===qcur.a).classList.add('ok');g('thQfb').textContent='Leider falsch.';}
  why('thQwhy',qcur.x||'');g('thQsc').textContent=qs;g('thQmx').textContent=qm;g('thQn').disabled=false;
 }
-g('thQn').onclick=qask;
+g('thQn').onclick=window.sitSpiel=qask;
 g('thChap').onchange=()=>{qbag=[];qs=qm=0;g('thQsc').textContent=0;g('thQmx').textContent=0;qask();};
 
 /* Bereiche */
