@@ -1207,5 +1207,10 @@
   "art": "style",
   "tag": "<style id=\"richtig-grau-css\">",
   "datei": "1540_richtig-grau.css"
+ },
+ {
+  "art": "style",
+  "tag": "<style id=\"ergebnis-css\">",
+  "datei": "1550_ergebnis.css"
  }
 ]

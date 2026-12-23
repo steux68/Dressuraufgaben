@@ -534,6 +534,8 @@ const VA={b:'Mit beiden Augen',m:'Nur mit einem Auge',h:'Gar nicht, toter Winkel
 const VW={b:'Du bist vorne im Bereich beider Augen. Hier sieht dich das Pferd am besten.',m:'Du bist seitlich. Hier sieht dich nur ein Auge, Bewegungen bemerkt es aber schnell.',h:'Du bist direkt hinter dem Pferd. Hier sieht es dich nicht. Sprich es an, bevor du dich näherst.',v:'Du bist direkt vor der Stirn. So nah sieht dich das Pferd kaum.'};
 /* 23.12.2026: Kasten über der Frage in jedem Spiel (Fragen · Punkte); keine Nullen, solange nichts beantwortet ist */
 function spKasten(n,ok,von){return '<div class="siko spko"><span class="sialle">'+n+' Fragen</span><span class="sipkt">Punkte <strong>'+(von?ok+' / '+von:'–')+'</strong></span></div>';}
+/* Ergebnis nach einer Runde, in allen Spielen gleich (wie DOCH!) */
+function spErgebnis(ok,n,attr){return '<div class="sperg"><p class="spe1">'+ok+' von '+n+' richtig</p><p class="spe2">'+(ok/n>=.85?'Sehr gut!':ok/n>=.6?'Gut. Noch eine Runde?':'Schau dir Lernen noch einmal an.')+'</p><button type="button" class="spneu" '+attr+'><span>Noch eine Runde</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12H22M17 7l5 5-5 5"/></svg></button></div>';}
 function vKasten(){const q=g('thVquiz'),a=q.querySelector(':scope>.spko');if(a)a.remove();q.insertAdjacentHTML('afterbegin',spKasten(VR,vs,vm));}
 const VR=10;let vq=[],vn=0,vs=0,vm=0,vk='',vdone=false;
 function rnd(a,b){return a+Math.random()*(b-a);}
@@ -565,11 +567,10 @@ function vAnswer(t,b){
 }
 function vEnd(){
  g('thEye').classList.remove('quiz');g('thEy').textContent='';seeMark('');g('thVopts').textContent='';why('thVwhy','');
- g('thVfb').textContent='Fertig: '+vs+' von '+VR+' richtig.';
- const b=document.createElement('button');b.className='opt';b.textContent='↺ Noch einmal';b.onclick=vStart;g('thVopts').appendChild(b);
+ g('thVfb').textContent='';const q=g('thVquiz');q.classList.add('fertig');q.insertAdjacentHTML('beforeend',spErgebnis(vs,VR,'id="vNeu"'));g('vNeu').onclick=vStart;
  g('thVnext').disabled=true;
 }
-function vStart(){vq=[];vn=vs=vm=0;vKasten();g('thVsc').textContent=0;g('thVmx').textContent=0;g('thVnext').textContent='Weiter →';vAsk();}
+function vStart(){const q=g('thVquiz'),e=q.querySelector('.sperg');q.classList.remove('fertig');if(e)e.remove();vq=[];vn=vs=vm=0;vKasten();g('thVsc').textContent=0;g('thVmx').textContent=0;g('thVnext').textContent='Weiter →';vAsk();}
 function seeMode(m){vMode=m;lockSoon();seeUi();if(m==='q')seeFront(false);g('thEye').classList.remove('quiz');g('thVlearn').hidden=m!=='l';g('thVquiz').hidden=m!=='q';if(m==='q')vStart();else seeShow();}
 g('thVgo').onclick=()=>seeMode('q');g('thVback').onclick=()=>seeMode('l');g('thVnext').onclick=vAsk;
 
@@ -679,7 +680,7 @@ function bodyQuiz(root){
  root.insertAdjacentHTML('beforeend',spKasten(BQ.l.length,BQ.ok,Math.min(BQ.l.length,BQ.i+(BQ.done?1:0))));
  const card=document.createElement('div');card.className='card blcard bqcard';root.appendChild(card);
  const n=BQ.l.length,two=x=>String(x).padStart(2,'0');
- if(BQ.i>=n){card.innerHTML='<p class="blt">Ergebnis</p><p class="bqq">'+BQ.ok+' von '+n+' richtig.</p><div class="bqbar"><span>Körpersprache</span><span><button type="button" class="bqe" id="bqr" aria-label="Neu starten" style="width:auto;padding:0 10px">Neu starten</button></span></div>';
+ if(BQ.i>=n){card.innerHTML=spErgebnis(BQ.ok,n,'id="bqr"');
   card.querySelector('#bqr').onclick=()=>{bqStart();bodyLang();};return;}
  const q=BQ.l[BQ.i];
  if(!BQ.h){let m=0;BQ.l.forEach(z=>{card.innerHTML=bqHTML(z,true,z.c,two,n);m=Math.max(m,card.offsetHeight);});BQ.h=m;}
@@ -822,7 +823,7 @@ function hlQInner(q,done,pick){
 function hlQDraw(){
  const root=g('thHi'),card=root.querySelector('.hiQ');if(!card)return;
  const n=hq.l.length,alt=root.querySelector(':scope>.spko');if(alt)alt.remove();card.insertAdjacentHTML('beforebegin',spKasten(n,hq.ok,Math.min(n,hq.i+(hq.done?1:0))));
- if(hq.i>=n){card.style.minHeight=hq.h?hq.h+'px':'';card.innerHTML='<p class="hiN">Ergebnis</p><p class="hiQq">'+hq.ok+' von '+n+' richtig.</p><div class="hiDl hiQd"><span>Hilfen</span><button type="button" class="hiQb" data-a="qr" style="width:auto;min-height:0;padding:6px 12px">Neu starten</button></div>';return;}
+ if(hq.i>=n){card.style.minHeight=hq.h?hq.h+'px':'';card.innerHTML=spErgebnis(hq.ok,n,'data-a="qr"');return;}
  if(!hq.h&&root.offsetParent){card.style.minHeight='';let m=0;hq.l.forEach(z=>{card.innerHTML=hlQInner(z,true,z.c);m=Math.max(m,card.offsetHeight);});hq.h=m;}
  if(hq.h)card.style.minHeight=hq.h+'px';
  card.innerHTML=hlQInner(hq.l[hq.i],hq.done,hq.pick);
