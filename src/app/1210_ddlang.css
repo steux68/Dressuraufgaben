@@ -4,7 +4,7 @@ header.head{position:relative}
 #ddlang button{background:none;border:0;padding:3px 5px;margin:0;font:inherit;font-size:12px!important;min-width:0!important;min-height:0!important;color:#6e6e6a;cursor:pointer;position:relative}
 #ddlang button.on{color:#e30613;font-weight:700}
 #ddlang i{width:1px;height:10px;background:#b8b8b8}
-#ddlang button::after{content:"";position:absolute;top:-8px;bottom:-18px;left:-21px;right:0}
+#ddlang button::after{content:"";position:absolute;top:-8px;bottom:-7px;left:-21px;right:0} /* 23.12.: endet über dem Schalter Wissen / Wunder */
 #ddlang button[data-l="en"]::after{left:0;right:-13px}
 .enT{position:fixed;z-index:9999;background:#3a3c37;color:#fff;font:600 13px/1.2 Carlito,Calibri,sans-serif;padding:7px 11px;border-radius:6px;opacity:0;transform:translateY(-4px);transition:opacity .2s,transform .2s;pointer-events:none;white-space:nowrap}
 .enT.on{opacity:1;transform:none}

@@ -21,7 +21,10 @@
   {k:'qu',n:'Quer durch die Bahn',lab:[100,96],d:'M46 150H154'},
   {k:'hg',n:'Halbe große Tour',lab:[100,210],d:'M100 30A60 60 0 0 1 100 150'}
  ];
- F.forEach(f=>{const p=document.createElementNS(NS,'path');p.setAttribute('d',f.d);f.p=p;f.L=p.getTotalLength();});
+ F.forEach(f=>{const p=document.createElementNS(NS,'path');p.setAttribute('d',f.d);f.p=p;f.L=p.getTotalLength();
+  /* 23.12.2026: Punkte einmal vorrechnen (1 je Einheit), nicht in jedem Bild neu */
+  const n=Math.ceil(f.L);f.T=[];for(let i=0;i<=n;i++){const q=p.getPointAtLength(f.L*i/n);f.T.push([q.x,q.y]);}});
+ const at=(f,s)=>{const n=f.T.length-1,u=Math.max(0,Math.min(1,s/f.L))*n,i=Math.min(n-1,Math.floor(u)),k=u-i,a=f.T[i],b=f.T[i+1];return[a[0]+(b[0]-a[0])*k,a[1]+(b[1]-a[1])*k];};
  const cv=document.createElement('canvas');cv.setAttribute('aria-hidden','true');
  cv.style.cssText='position:absolute;inset:0;width:100%;height:100%;pointer-events:none';pic.appendChild(cv);
  const tag=document.createElement('div');tag.className='tlab';tag.hidden=true;tag.setAttribute('aria-hidden','true');pic.appendChild(tag);
@@ -29,7 +32,7 @@
  function size(){const r=pic.getBoundingClientRect();dpr=Math.min(2,devicePixelRatio||1);W=r.width;H=r.height;cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);
   const c=svg.getScreenCTM();if(!c)return;M={a:c.a,d:c.d,e:c.e-r.left,f:c.f-r.top};}
  const X=x=>M.a*x+M.e,Y=y=>M.d*y+M.f;
- function pt(f,s){const q=f.p.getPointAtLength(Math.max(0,Math.min(f.L,s)));return[X(q.x),Y(q.y)];}
+ function pt(f,s){const q=at(f,s);return[X(q[0]),Y(q[1])];}
  function part(f,s0,s1,alpha,w){s0=Math.max(0,s0);s1=Math.min(f.L,s1);if(s1<=s0)return;
   const n=Math.max(2,Math.ceil((s1-s0)/3));ctx.globalAlpha=alpha;ctx.lineWidth=w;ctx.beginPath();
   for(let i=0;i<=n;i++){const q=pt(f,s0+(s1-s0)*i/n);i?ctx.lineTo(q[0],q[1]):ctx.moveTo(q[0],q[1]);}ctx.stroke();}
@@ -39,8 +42,8 @@
  const PIN={};svg.querySelectorAll('.pin').forEach(g=>{const t=g.querySelector('text');if(t)PIN[t.textContent]=[g];});
  PIN.X=[...svg.querySelectorAll('.xr')];const near={};
  function lit(l){(PIN[l]||[]).forEach(e=>{e.classList.remove('lit');void e.getBoundingClientRect();e.classList.add('lit');});}
- function hits(u){const q=cur.p.getPointAtLength(Math.max(0,Math.min(cur.L,u)));
-  for(const l in ANCH){const a=ANCH[l],d=Math.hypot(q.x-a[0],q.y-a[1]);
+ function hits(u){const q=at(cur,u);
+  for(const l in ANCH){const a=ANCH[l],d=Math.hypot(q[0]-a[0],q[1]-a[1]);
    if(d<14&&!near[l]){near[l]=1;lit(l);}else if(d>22)near[l]=0;}}
  const SPEED=76,HEAD=16,TAIL=150,LEAD=.01,HOLD=0,FADE=.01;
  let run=0,last=0,t0=0,order=[],cur=null,phase=0,tm=0,pos=0,laps=1;const ghosts=[];
