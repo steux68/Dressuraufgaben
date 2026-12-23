@@ -532,6 +532,9 @@ g('thVpv').onclick=()=>{if(vi>0){vi--;seeShow();}};
 g('thVnx').onclick=()=>{vi=(vi+1)%V.length;seeShow();};
 const VA={b:'Mit beiden Augen',m:'Nur mit einem Auge',h:'Gar nicht, toter Winkel',v:'Gar nicht, toter Winkel'};
 const VW={b:'Du bist vorne im Bereich beider Augen. Hier sieht dich das Pferd am besten.',m:'Du bist seitlich. Hier sieht dich nur ein Auge, Bewegungen bemerkt es aber schnell.',h:'Du bist direkt hinter dem Pferd. Hier sieht es dich nicht. Sprich es an, bevor du dich näherst.',v:'Du bist direkt vor der Stirn. So nah sieht dich das Pferd kaum.'};
+/* 23.12.2026: Kasten über der Frage in jedem Spiel (Fragen · Punkte); keine Nullen, solange nichts beantwortet ist */
+function spKasten(n,ok,von){return '<div class="siko spko"><span class="sialle">'+n+' Fragen</span><span class="sipkt">Punkte <strong>'+(von?ok+' / '+von:'–')+'</strong></span></div>';}
+function vKasten(){const q=g('thVquiz'),a=q.querySelector(':scope>.spko');if(a)a.remove();q.insertAdjacentHTML('afterbegin',spKasten(VR,vs,vm));}
 const VR=10;let vq=[],vn=0,vs=0,vm=0,vk='',vdone=false;
 function rnd(a,b){return a+Math.random()*(b-a);}
 function vPlace(k){
@@ -557,7 +560,7 @@ function vAnswer(t,b){
  if(ok){vs++;b.classList.add('ok');g('thVfb').textContent='Richtig.';}
  else{b.classList.add('bad');[...g('thVopts').children].find(x=>x.textContent===VA[vk]).classList.add('ok');g('thVfb').textContent='Leider falsch.';}
  g('thEye').classList.remove('quiz');seeMark(vk);why('thVwhy',VW[vk]);
- g('thVsc').textContent=vs;g('thVmx').textContent=vm;g('thVnext').disabled=false;
+ g('thVsc').textContent=vs;g('thVmx').textContent=vm;vKasten();g('thVnext').disabled=false;
  g('thVnext').textContent=vn>=VR?'Ergebnis →':'Weiter →';
 }
 function vEnd(){
@@ -566,7 +569,7 @@ function vEnd(){
  const b=document.createElement('button');b.className='opt';b.textContent='↺ Noch einmal';b.onclick=vStart;g('thVopts').appendChild(b);
  g('thVnext').disabled=true;
 }
-function vStart(){vq=[];vn=vs=vm=0;g('thVsc').textContent=0;g('thVmx').textContent=0;g('thVnext').textContent='Weiter →';vAsk();}
+function vStart(){vq=[];vn=vs=vm=0;vKasten();g('thVsc').textContent=0;g('thVmx').textContent=0;g('thVnext').textContent='Weiter →';vAsk();}
 function seeMode(m){vMode=m;lockSoon();seeUi();if(m==='q')seeFront(false);g('thEye').classList.remove('quiz');g('thVlearn').hidden=m!=='l';g('thVquiz').hidden=m!=='q';if(m==='q')vStart();else seeShow();}
 g('thVgo').onclick=()=>seeMode('q');g('thVback').onclick=()=>seeMode('l');g('thVnext').onclick=vAsk;
 
@@ -673,6 +676,7 @@ function bqStart(){const all=[];BL.forEach((b,gi)=>b.rows.forEach((r,ri)=>all.pu
   const w=same.concat(oth).slice(0,2).map(x=>x.a);const o=sh([q.a].concat(w));q.o=o;q.c=o.indexOf(q.a);return q;});
  BQ.i=0;BQ.ok=0;BQ.done=false;BQ.pick=-1;BQ.h=0;}
 function bodyQuiz(root){
+ root.insertAdjacentHTML('beforeend',spKasten(BQ.l.length,BQ.ok,Math.min(BQ.l.length,BQ.i+(BQ.done?1:0))));
  const card=document.createElement('div');card.className='card blcard bqcard';root.appendChild(card);
  const n=BQ.l.length,two=x=>String(x).padStart(2,'0');
  if(BQ.i>=n){card.innerHTML='<p class="blt">Ergebnis</p><p class="bqq">'+BQ.ok+' von '+n+' richtig.</p><div class="bqbar"><span>Körpersprache</span><span><button type="button" class="bqe" id="bqr" aria-label="Neu starten" style="width:auto;padding:0 10px">Neu starten</button></span></div>';
@@ -817,7 +821,7 @@ function hlQInner(q,done,pick){
 }
 function hlQDraw(){
  const root=g('thHi'),card=root.querySelector('.hiQ');if(!card)return;
- const n=hq.l.length;
+ const n=hq.l.length,alt=root.querySelector(':scope>.spko');if(alt)alt.remove();card.insertAdjacentHTML('beforebegin',spKasten(n,hq.ok,Math.min(n,hq.i+(hq.done?1:0))));
  if(hq.i>=n){card.style.minHeight=hq.h?hq.h+'px':'';card.innerHTML='<p class="hiN">Ergebnis</p><p class="hiQq">'+hq.ok+' von '+n+' richtig.</p><div class="hiDl hiQd"><span>Hilfen</span><button type="button" class="hiQb" data-a="qr" style="width:auto;min-height:0;padding:6px 12px">Neu starten</button></div>';return;}
  if(!hq.h&&root.offsetParent){card.style.minHeight='';let m=0;hq.l.forEach(z=>{card.innerHTML=hlQInner(z,true,z.c);m=Math.max(m,card.offsetHeight);});hq.h=m;}
  if(hq.h)card.style.minHeight=hq.h+'px';

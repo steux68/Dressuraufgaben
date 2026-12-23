@@ -1197,5 +1197,10 @@
   "art": "script",
   "tag": "<script id=\"situationen-js\">",
   "datei": "1520_situationen.js"
+ },
+ {
+  "art": "style",
+  "tag": "<style id=\"spielkasten-css\">",
+  "datei": "1530_spielkasten.css"
  }
 ]
