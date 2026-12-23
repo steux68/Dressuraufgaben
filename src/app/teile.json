@@ -1182,5 +1182,10 @@
   "art": "script",
   "tag": "<script id=\"seitenmenue-inhalt-js\">",
   "datei": "1500_seitenmenue-inhalt.js"
+ },
+ {
+  "art": "style",
+  "tag": "<style id=\"ein-kopf-css\">",
+  "datei": "1510_ein-kopf.css"
  }
 ]

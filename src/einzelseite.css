@@ -1,0 +1,12 @@
+/* Einzelseiten (Gangarten, Skala, Reitsprache, Rassen): gleicher Kopf, Rahmen, L4 & Pfeile wie in der App (23.12.2026, Vorschlag 5) */
+html body h1:first-of-type:not(#z0){height:32px!important;margin:0 0 12px!important;padding:0 0 0 44px!important;border:0!important;background:repeating-linear-gradient(to right,#b8b8b8 0 1px,transparent 1px 3px) 0 0/100% 1px no-repeat,repeating-linear-gradient(to right,#b8b8b8 0 1px,transparent 1px 3px) 0 100%/100% 1px no-repeat!important;overflow:visible!important}
+html body h1:first-of-type:not(#z0) a.zurueck{top:0!important}
+html body h1:first-of-type:not(#z0)+.dot{display:none}
+/* L1 Rahmenlinien links & rechts, ruhig wie in der App */
+.esr{position:fixed;top:0;bottom:0;width:1px;pointer-events:none;opacity:.35;background:repeating-linear-gradient(to bottom,#8a8a86 0 4px,transparent 4px 7px)}
+.esr.l{left:max(7px,calc(50% - 253px))}.esr.r{right:max(7px,calc(50% - 253px))}
+/* L4: aktiv = Neon & weicher Schatten, keine schwarze Linie */
+html body :is(.tabs button,.sub button,.chips button,.beat div,#g .gl button).on:not(#z0){box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06)!important}
+html body #q:not(#z0){width:calc(100% - 16px)!important;max-width:none!important;margin-left:8px!important;margin-right:8px!important}
+html body #play:not(#z0) svg,html body #step:not(#z0) svg{width:12px!important;height:12px!important}
+html{overflow-x:clip}

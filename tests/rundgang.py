@@ -50,6 +50,17 @@ try:
   menue(pg.evaluate("!bmAuf()&&location.hash==='#r3'"),'Zurück schließt nicht nur das Menü')
   for f in ['gangarten','rassen','skala','reitsprache','theorie']:
    pg.goto(f'http://localhost:8765/{f}.html');pg.wait_for_timeout(500);chk(f)
+  # Einzelseiten: gleiches Seitenmenü wie auf der Startseite, Sprung in die App
+  sys.path.insert(0,os.path.join(root,'src'));from einzelseite_inhalt import JS
+  pg.goto('http://localhost:8765/index.html');pg.wait_for_function("!!window.bmAuf");nur=lambda d:[[k,n,L] for k,n,_,L in d['k']]
+  soll=nur(pg.evaluate(JS))
+  for f in ['gangarten','rassen','skala','reitsprache']:
+   pg.goto(f'http://localhost:8765/{f}.html');pg.wait_for_function("!!window.bmAuf")
+   menue(nur(pg.evaluate(JS))==soll,f+': Menü anders als auf der Startseite (src/einzelseite_inhalt.py & einzelseite_bauen.py ausführen)')
+   menue(pg.evaluate("document.querySelectorAll('#bmG').length")==1,f+': nicht genau eine Lasche')
+  pg.click('#bmG');pg.wait_for_timeout(400);pg.evaluate("document.querySelectorAll('#bmP .bmt')[2].click()");pg.wait_for_timeout(3000)
+  menue(pg.evaluate("location.hash")=='#r2','Sprung von der Einzelseite zu R2 geht nicht')
+  menue(subprocess.call([sys.executable,os.path.join(root,'src','einzelseite_bauen.py'),'--pruefen'])==0,'einzelseite.js/.css nicht neu gebaut')
   b.close()
 finally: srv.terminate()
 print('views checked:',seen,'| ths buttons:',ids)

@@ -1,0 +1,67 @@
+{
+ "logo": "<svg viewBox=\"0 0 205 52\" aria-hidden=\"true\" class=\"kl15\"><circle cx=\"24\" cy=\"25.5\" r=\"24\" fill=\"#e30613\" style=\"fill: rgb(227, 6, 19) !important; stroke: none !important; stroke-width: 1px !important; font-family: Carlito, Calibri, &quot;Segoe UI&quot;, system-ui, sans-serif !important; font-weight: 400 !important; font-size: 16px !important; letter-spacing: normal !important; paint-order: normal !important; opacity: 1 !important;\"></circle><text x=\"10.5\" y=\"35.5\" font-size=\"33\" style=\"fill: rgb(255, 255, 255) !important; stroke: none !important; stroke-width: 1px !important; font-family: Carlito, Calibri, &quot;Segoe UI&quot;, system-ui, sans-serif !important; font-weight: 700 !important; font-size: 33px !important; letter-spacing: normal !important; paint-order: normal !important; opacity: 1 !important;\">P</text><text x=\"18\" y=\"40.4\" font-size=\"13.4\" style=\"fill: rgb(255, 255, 255) !important; stroke: rgb(255, 255, 255) !important; stroke-width: 0.5px !important; font-family: Carlito, Calibri, &quot;Segoe UI&quot;, system-ui, sans-serif !important; font-weight: 700 !important; font-size: 13.4px !important; letter-spacing: 0.7px !important; paint-order: normal !important; opacity: 1 !important;\" class=\"kl15\">a–x</text><text x=\"54\" y=\"35\" font-size=\"39\" style=\"fill: rgb(255, 255, 255) !important; stroke: rgb(227, 6, 19) !important; stroke-width: 0.6px !important; font-family: Carlito, Calibri, &quot;Segoe UI&quot;, system-ui, sans-serif !important; font-weight: 700 !important; font-size: 39px !important; letter-spacing: 0.2px !important; paint-order: normal !important; opacity: 1 !important;\">PASSAGE</text><text x=\"200.8\" y=\"50\" font-size=\"15.5\" text-anchor=\"end\" style=\"fill: rgb(227, 6, 19) !important; stroke: rgb(227, 6, 19) !important; stroke-width: 0.5px !important; font-family: Carlito, Calibri, &quot;Segoe UI&quot;, system-ui, sans-serif !important; font-weight: 700 !important; font-size: 15.5px !important; letter-spacing: 0.7px !important; paint-order: normal !important; opacity: 1 !important;\">a–x</text></svg>",
+ "k": [
+  [
+   "a",
+   "Dressuraufgaben",
+   "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"7\" y=\"2.5\" width=\"10\" height=\"19\" rx=\"1\"></rect><path d=\"M7 12h10\" stroke-dasharray=\"1.5 2\"></path></svg>",
+   [
+    "Kapitel ansehen",
+    "R1 · Reiterpass",
+    "R2 · Reiterpass",
+    "R3 · Reiternadel",
+    "R4 · Dressurnadel",
+    "R5 · Lizenz R1 · Reitabzeichen",
+    "R6 · Lizenzprüfung RD1"
+   ]
+  ],
+  [
+   "w",
+   "Pferdewissen",
+   "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 5.5c3-1.5 5.5-1.5 8 0v14c-2.5-1.5-5-1.5-8 0zM12 5.5c2.5-1.5 5-1.5 8 0v14c-3-1.5-5.5-1.5-8 0\"></path></svg>",
+   [
+    "Kapitel ansehen",
+    "Das Viereck",
+    "Anatomie",
+    "Sehen",
+    "Körpersprache",
+    "Situationen",
+    "Hilfen",
+    "Gangarten",
+    "Skala der Ausbildung",
+    "Reitsprache",
+    "Rassen und Begriffe"
+   ]
+  ],
+  [
+   "g",
+   "Geschichte",
+   "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 12h18M6 7v3M12 14v3M18 7v3\"></path><circle cx=\"6\" cy=\"12\" r=\"1.8\"></circle><circle cx=\"12\" cy=\"12\" r=\"1.8\"></circle><circle cx=\"18\" cy=\"12\" r=\"1.8\"></circle></svg>",
+   [
+    "Reitkunst und Dressur",
+    "Das Pferd"
+   ]
+  ],
+  [
+   "z",
+   "Zitate",
+   "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 18v-5c0-4 2-6.5 6-7l.6 1.8c-2.2.6-3.3 2-3.3 3.7H10V18zm10 0v-5c0-4 2-6.5 6-7l.6 1.8c-2.2.6-3.3 2-3.3 3.7H20V18z\"></path></svg>",
+   [
+    "Alte Meister",
+    "Dichter & Denker",
+    "Wer hat das wirklich gesagt?"
+   ]
+  ],
+  [
+   "m",
+   "Material & Links",
+   "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3v11M7.5 9.5 12 14l4.5-4.5M4 16v4h16v-4\"></path></svg>",
+   [
+    "Kapitel ansehen",
+    "Reiten & Prüfungen",
+    "Pferde in Österreich",
+    "Bilder & Quellen"
+   ]
+  ]
+ ]
+}

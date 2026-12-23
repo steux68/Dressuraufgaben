@@ -1,0 +1,14 @@
+/* Ein Kopf für alle (23.12.2026, 17:39, Steuart): weißer Streifen, 32 px wie die alte Leiste, oben & unten je eine Punktlinie (L2),
+   links das weiße Quadrat mit Schatten, roter Titel. Gleich auf Themenseiten, in Pop-ups & im Seitenmenü. */
+html body:not(.kaph) .titlebar:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4){background:repeating-linear-gradient(to right,#b8b8b8 0 1px,transparent 1px 3px) 0 4px/calc(100% - 52px) 1px no-repeat,repeating-linear-gradient(to right,#b8b8b8 0 1px,transparent 1px 3px) 0 35px/100% 1px no-repeat!important}
+html body:not(.kaph) .titlebar:not(#z0):not(#z1)::after{display:none!important}
+html body #impPop .iph:not(#z0):not(#z1):not(#z2){position:relative!important;top:4px!important;height:32px!important;margin:8px 8px 0!important;padding:0!important;gap:0!important;border:0!important;box-shadow:none!important;background:repeating-linear-gradient(to right,#b8b8b8 0 1px,transparent 1px 3px) 0 0/100% 1px no-repeat,repeating-linear-gradient(to right,#b8b8b8 0 1px,transparent 1px 3px) 0 100%/100% 1px no-repeat!important;color:#e30613!important}
+html body #impPop .iph:not(#z0):not(#z1):not(#z2)::before{content:""!important;display:block!important;position:static!important;flex:none!important;order:-1;width:44px!important;height:1px!important;background:none!important}
+html body #impPop .iph:not(#z0):not(#z1):not(#z2) #impX{transform:none!important;position:absolute!important;left:0!important;right:auto!important;top:0!important;width:32px!important;height:32px!important;margin:0!important;padding:0!important;border:0!important;background-color:#fff!important;box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06)!important}
+html body #impPop .iph:not(#z0):not(#z1):not(#z2) b{padding:0!important;color:#e30613!important}
+#bmP .bmq{display:none}
+#bmP .bmk{height:52px;background:repeating-linear-gradient(to right,#b8b8b8 0 1px,transparent 1px 3px) 8px 12px/calc(100% - 16px) 1px no-repeat,repeating-linear-gradient(to right,#b8b8b8 0 1px,transparent 1px 3px) 8px 43px/calc(100% - 16px) 1px no-repeat}
+/* Untere Leiste: Geschichte & Zitate haben kräftigere Kapitelfarben, darum hier blasser gemischt; alle vier wirken gleich ruhig */
+html body .tabA:not(#z0):not(#z1):not(#z2) button:is([data-k=g],[data-k=z]):not([aria-current=page]){background:color-mix(in srgb,var(--c) 20%,#fff)!important}
+html body.chv:not(.bv) .titlebar #title#title:not(#z0):not(#z1):not(#z2):not(#z3){background:none!important;padding-left:44px!important}
+/* obere Linie endet vor DE | EN */

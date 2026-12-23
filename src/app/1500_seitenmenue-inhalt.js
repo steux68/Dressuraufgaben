@@ -27,4 +27,8 @@ seitenMenue({name:"PASSAGE",merk:"pass_menue_ort",start:()=>SC.scrollTo({top:0})
   if(innen())return [null];const c=NAV.querySelector("[aria-current]");return c?[c.dataset.k,0]:[null];},
  titel:()=>!innen()&&SC.scrollTop<SC.clientHeight*.6,
  popup:()=>["zapop","zbpop","pwhat","impPop","pzPop","egg"].some(i=>{const e=$(i);return !!e&&e.getClientRects().length>0;})});
+/* Sprung von einer Einzelseite: index.html#m-<Kapitel>-<Zeile> */
+const m=/^#m-([a-z])-(\d+)$/.exec(window.START_H||"");
+if(m){try{history.replaceState(null,"",location.pathname+location.search);}catch(e){}
+ const b=document.querySelectorAll('#bmP li[data-k="'+m[1]+'"] .bmt')[+m[2]];let n=0;if(b)(function w(){document.querySelector("#theo3 .pzmehr")||n++>25?setTimeout(()=>b.click(),100):setTimeout(w,120);})();}
 })();
