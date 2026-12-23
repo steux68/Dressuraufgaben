@@ -859,6 +859,11 @@
   "text": "\n"
  },
  {
+  "art": "script",
+  "tag": "<script id=\"seitenmenue-ebene-js\">",
+  "datei": "1119_seitenmenue-ebene.js"
+ },
+ {
   "datei": "1120_common-wire.js",
   "art": "script",
   "tag": "<script id=\"common-wire\">"
@@ -1162,5 +1167,20 @@
   "art": "script",
   "tag": "<script id=\"kapitel-stand-js\">",
   "datei": "1490_kapitel-stand.js"
+ },
+ {
+  "art": "style",
+  "tag": "<style id=\"seitenmenue-css\">",
+  "datei": "1500_seitenmenue.css"
+ },
+ {
+  "art": "script",
+  "tag": "<script id=\"seitenmenue-js\">",
+  "datei": "1500_seitenmenue.js"
+ },
+ {
+  "art": "script",
+  "tag": "<script id=\"seitenmenue-inhalt-js\">",
+  "datei": "1500_seitenmenue-inhalt.js"
  }
 ]

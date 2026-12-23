@@ -40,6 +40,14 @@ try:
   for i in ids:
    pg.evaluate("typeof openWissen==='function'&&openWissen()");pg.wait_for_timeout(150)
    pg.evaluate(f"document.getElementById('{i}').click()");pg.wait_for_timeout(350);chk('wissen/'+i)
+  # Seitenmenü: öffnen, aufklappen, von einer Aufgabe zur anderen springen, Zurück schließt nur das Menü
+  pg.goto('http://localhost:8765/index.html#r1');pg.wait_for_timeout(300);pg.reload()
+  pg.wait_for_function("window.bmAuf&&!document.getElementById('bmG').classList.contains('weg')",timeout=8000)
+  menue=lambda ok,l:ok or errs.append(('Seitenmenü',l))
+  pg.click('#bmG');pg.wait_for_timeout(500);chk('seitenmenue');menue(pg.evaluate("bmAuf()"),'geht nicht auf')
+  pg.evaluate("document.querySelectorAll('#bmP .bmt')[3].click()");pg.wait_for_timeout(2500);menue(pg.evaluate("location.hash")=='#r3','springt nicht zu R3')
+  pg.click('#bmG');pg.wait_for_timeout(500);pg.go_back();pg.wait_for_timeout(700)
+  menue(pg.evaluate("!bmAuf()&&location.hash==='#r3'"),'Zurück schließt nicht nur das Menü')
   for f in ['gangarten','rassen','skala','reitsprache','theorie']:
    pg.goto(f'http://localhost:8765/{f}.html');pg.wait_for_timeout(500);chk(f)
   b.close()
