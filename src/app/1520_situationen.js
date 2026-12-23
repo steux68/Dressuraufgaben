@@ -11,7 +11,7 @@
  kopf.append(wahl,alle,pkt);box.prepend(seg,kopf);alt.hidden=true;g('thExam').hidden=true;
  let an=false;
  /* keine Nullen, solange nichts geübt ist */
- const punkte=()=>{const m=g('thQmx').textContent,t=an||!+m?'–':g('thQsc').textContent+' / '+m;if(zahl.textContent!==t)zahl.textContent=t;};
+ const punkte=()=>{const m=g('thQmx').textContent,t=!+m?'–':g('thQsc').textContent+' / '+m;if(zahl.textContent!==t)zahl.textContent=t;};
  window.sitStand=(p,r=0,n=0)=>{an=p;spiel.setAttribute('aria-pressed',!p);pruef.setAttribute('aria-pressed',p);wahl.hidden=p;g('thQch').hidden=p;alle.hidden=!p;
   if(!p){g('thQsc').textContent=r;g('thQmx').textContent=n;}punkte();};
  spiel.onclick=()=>{if(an)sitSpiel();};

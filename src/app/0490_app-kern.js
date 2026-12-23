@@ -472,14 +472,19 @@ let ex=null;const EXN=20,EXP=.7;
 function examShow(){if(ex.n>=ex.i.length){examEnd();return;}const q=QS[ex.i[ex.n]];qcur=q;qdone=true;
  g('thQnum').textContent=ex.n+1;g('thQtot').textContent=ex.i.length;g('thQsc').textContent='–';g('thQmx').textContent='–';g('thQch').textContent='Prüfung';g('thQq').textContent=q.q;g('thQfb').textContent='';g('thQwhy').textContent='';g('thQn').disabled=true;
  const box=g('thQopts');box.textContent='';mix([q.a,...q.w]).forEach(t=>{const b=document.createElement('button');b.className='opt';b.textContent=t;b.onclick=()=>{mnote(q,t===q.a);ex.ans.push({q:q,t:t});ex.n++;examShow();};box.appendChild(b);});}
-function examEnd(){const ok=ex.ans.filter(a=>a.t===a.q.a).length,n=ex.ans.length,pass=ok/n>=EXP;g('thQopts').textContent='';g('thQch').textContent='Prüfung · Ergebnis';
- g('thQq').textContent=ok+' von '+n+' richtig – '+(pass?'bestanden':'noch nicht bestanden');g('thQfb').textContent='';
- const bad=ex.ans.filter(a=>a.t!==a.q.a),w=g('thQwhy');w.style.cssText='display:block;position:static;margin-top:8px;white-space:pre-line;font-size:14px;line-height:1.4';w.textContent='Richtschnur: bestanden ab '+Math.round(EXP*100)+' % (nicht amtlich).\n\n'+(bad.length?'Das war falsch:\n'+bad.map(a=>'• '+a.q.q+'\n   → '+a.q.a).join('\n'):'Alles richtig.');
- g('thQn').disabled=false;ex=null;setTimeout(refreshDue,0);}
-g('thExam').onclick=()=>{if(window.sitStand)sitStand(true);ex={i:mix(QS.map((_,k)=>k)).slice(0,Math.min(EXN,QS.length)),n:0,ans:[]};examShow();};
+function examEnd(){const ok=ex.ans.filter(a=>a.t===a.q.a).length,n=ex.ans.length,pass=ok/n>=EXP,bad=ex.ans.filter(a=>a.t!==a.q.a),Q0=g('thQuest');
+ /* Ergebnis der Prüfung: gleiche Seite wie in den anderen Spielen, darunter die Fehler als Liste */
+ g('thQopts').textContent='';g('thQfb').textContent='';g('thQsc').textContent=ok;g('thQmx').textContent=n;g('thQn').disabled=false;ex=null;examWeg();
+ Q0.classList.add('fertig');Q0.insertAdjacentHTML('beforeend',spErgebnis(ok,n,'id="exNeu"'));const e=Q0.querySelector('.sperg');
+ e.querySelector('.spe2').textContent=(pass?'Bestanden.':'Noch nicht bestanden.')+'\nRichtschnur: ab '+Math.round(EXP*100)+' % (nicht amtlich).';e.querySelector('.spneu span').textContent='Noch eine Prüfung';
+ if(bad.length){const l=document.createElement('div');l.className='spfeh';const h=document.createElement('p');h.className='spfh';h.textContent='Deine Fehler';l.append(h);
+  bad.forEach(a=>{const d=document.createElement('div'),q=document.createElement('b'),r=document.createElement('span');q.textContent=a.q.q;r.textContent='✓ '+a.q.a;d.append(q,r);l.append(d);});e.append(l);}
+ g('exNeu').onclick=()=>g('thExam').click();Q0.scrollTop=0;setTimeout(refreshDue,0);}
+function examWeg(){const q=g('thQuest'),e=q.querySelector(':scope>.sperg');q.classList.remove('fertig');if(e)e.remove();}
+g('thExam').onclick=()=>{examWeg();if(window.sitStand)sitStand(true);ex={i:mix(QS.map((_,k)=>k)).slice(0,Math.min(EXN,QS.length)),n:0,ans:[]};examShow();};
 const _fc=fillChap;fillChap=function(){_fc();refreshDue();};refreshDue();
 function qask(){
- if(window.sitStand)sitStand(false,qs,qm);ex=null;g('thQwhy').style.cssText='';if(!qbag.length)qbag=mix(pool());if(!qbag.length){g('thQq').textContent='Heute ist nichts zu wiederholen.';g('thQopts').textContent='';g('thQfb').textContent='';why('thQwhy','');g('thQn').disabled=true;g('thChap').value='Alle Kapitel';refreshDue();return;}
+ examWeg();if(window.sitStand)sitStand(false,qs,qm);ex=null;g('thQwhy').style.cssText='';if(!qbag.length)qbag=mix(pool());if(!qbag.length){g('thQq').textContent='Heute ist nichts zu wiederholen.';g('thQopts').textContent='';g('thQfb').textContent='';why('thQwhy','');g('thQn').disabled=true;g('thChap').value='Alle Kapitel';refreshDue();return;}
  const qn=pool().length;qcur=QS[qbag.pop()];qdone=false;g('thQnum').textContent=qn-qbag.length;g('thQtot').textContent=qn;
  g('thQch').textContent=qcur.c;g('thQq').textContent=qcur.q;g('thQfb').textContent='';why('thQwhy','');g('thQn').disabled=true;
  const box=g('thQopts');box.textContent='';
