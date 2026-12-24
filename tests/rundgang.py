@@ -35,6 +35,17 @@ try:
     if bid=='mTheo' and el and el.is_visible():
      for sb in pg.query_selector_all('#theo .sub button'):
       if sb.is_visible(): sb.click();pg.wait_for_timeout(200);chk(f'r{n}/theo/'+(sb.inner_text()))
+  # Viereck (24.12.2026): immer oben auf derselben Linie, beim Blättern gleich groß; Lernen = Spiel, Figuren = Figuren-Spiel (RAHMEN 12)
+  VE="""()=>{const e=[...document.querySelectorAll('#stage .arena rect,#thArena rect')].find(x=>x.getClientRects().length),r=e&&e.getBoundingClientRect();return r?[Math.round(r.top),Math.round(r.height)]:null}"""
+  for n in (1,5):
+   pg.goto(f'http://localhost:8765/index.html#r{n}');pg.reload();pg.wait_for_timeout(900);V={}
+   def mess(k,klick,mal,warte=60):
+    for z in range(mal+1):
+     V.setdefault(k,set()).add(tuple(pg.evaluate(VE) or ()))
+     if z<mal: pg.evaluate(f"document.querySelector('{klick}').click()");pg.wait_for_timeout(warte)
+   for bid,k,klick,mal in [('mLearn','R','#nx',26),('mGame','R','#opts .opt',1),('mLearn','R','#nx',3),('mTheo','F','#thNx',11),('thsG','F','#thOpts .opt',1)]:
+    pg.click('#'+bid);pg.wait_for_timeout(700);mess(k,klick,mal)
+   if len(V['R'])!=1 or len(V['F'])!=1 or len({v[:1] for v in V['R']|V['F']})!=1 or max(v[0] for v in V['R'] if v)>160: errs.append(('Viereck springt oder steht nicht oben',f'r{n} {V}'))
   pg.goto('http://localhost:8765/index.html');pg.wait_for_timeout(500)
   ids=pg.evaluate("[...document.querySelectorAll('button[id^=ths]')].map(b=>b.id)")
   for i in ids:

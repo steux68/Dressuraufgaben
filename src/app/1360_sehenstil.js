@@ -15,12 +15,12 @@
   if(n.dataset.n!==num)n.dataset.n=num;
  }
  /* Feste Plätze: Pfeile immer auf Höhe 239; was vorher über der Frage stand (Zeichnung, Stand, Wahl), rückt darunter */
- const FEST=190,KOPF='.head,.seg,.band,#thVseg,.anaSeg,#anaSeg,.anaBar,.tltop,.siko';
+ const FEST=190,KOPF='.head,.seg,.band,#lg,#stage,#thVseg,.anaSeg,#anaSeg,.anaBar,.tltop,.siko'; /* 24.12.: #lg & #stage (Viereck R1–R6) bleiben immer oben */
  function ordne(qs){
   const nach=new Set(),spalte=new Set();
   qs.forEach(q=>{for(let e=q;e&&e.parentElement&&!e.classList.contains('app')&&e.parentElement!==document.body;e=e.parentElement){
     const p=e.parentElement;if(e.classList.contains('anaPop')||e.id==='aPop')break;
-    let davor=false;for(let s=e.previousElementSibling;s;s=s.previousElementSibling){if(s.matches(KOPF)||/^(I|SCRIPT|STYLE)$/.test(s.tagName)||s.classList.contains('rule')||s.classList.contains('tk'))continue;nach.add(s);davor=true;}
+    let davor=false;for(let s=e.previousElementSibling;s;s=s.previousElementSibling){if(s.matches(KOPF)||(s.id==='thStage'&&q.closest('#thGame'))||/^(I|SCRIPT|STYLE)$/.test(s.tagName)||s.classList.contains('rule')||s.classList.contains('tk'))continue;nach.add(s);davor=true;}
     if(davor&&!/flex|grid/.test(getComputedStyle(p).display))spalte.add(p);}});
   document.querySelectorAll('.sx-nach').forEach(e=>{if(!nach.has(e))e.classList.remove('sx-nach');});
   document.querySelectorAll('.sx-spalte').forEach(e=>{if(![...e.children].some(c=>nach.has(c)))e.classList.remove('sx-spalte');});
@@ -40,7 +40,7 @@
  let heim=null;
  function bild(){
   const s=document.getElementById('thStage');if(!s)return;
-  const q=[...document.querySelectorAll('#thGame .sx-q,#thVquiz .sx-q')].find(e=>e.parentElement.getClientRects().length&&e.offsetParent);
+  const q=[...document.querySelectorAll('#thVquiz .sx-q')].find(e=>e.parentElement.getClientRects().length&&e.offsetParent);
   if(q){if(q.nextElementSibling!==s){if(!heim){heim=document.createComment('thStage');s.before(heim);}q.after(s);}s.classList.add('sx-bild');}
   else if(heim){heim.after(s);heim.remove();heim=null;s.classList.remove('sx-bild');}
  }

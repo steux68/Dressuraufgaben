@@ -967,9 +967,13 @@ function lockAll(){
   if(!g('thVlearn').hidden)lockCard(g('thVlearn').querySelector('.card'),k=>{g('thVnm').textContent=V[k].n;g('thVds').textContent=V[k].d;},V.length,()=>seeShow());
   else if(!g('thVquiz').hidden)lockQuiz();
  }
- if(!g('thLearn').hidden)lockCard(g('thLearn').querySelector('.card'),k=>{const f=F[k];g('thNm').textContent=f.n;g('thDs').textContent=f.d;g('thDe').textContent=f.g?(f.g.startsWith('Österr')?f.g:'Deutsch (FN): '+f.g):'';ctx(f);},F.length,()=>showLearn());
- if(!g('thGame').hidden)lockWhy('thFb','thWhy',F.map(f=>f.d));
+ if(!g('thLearn').hidden||!g('thGame').hidden)lockFig();
 }
+/* 24.12.: Figuren & Figuren-Spiel halten gleich viel Platz frei (der längere von beiden zählt), darum bleibt das Viereck beim Umschalten & nach der Antwort gleich groß */
+function lockFig(){const L=g('thLearn'),Q=g('thGame'),lh=L.hidden,qh=Q.hidden,w=g('thWhy'),keep=w.innerHTML;let q=0;L.style.minHeight=Q.style.minHeight=w.style.minHeight='';
+ L.hidden=false;Q.hidden=true;lockCard(L.querySelector('.card'),k=>{const f=F[k];g('thNm').textContent=f.n;g('thDs').textContent=f.d;g('thDe').textContent=f.g?(f.g.startsWith('Österr')?f.g:'Deutsch (FN): '+f.g):'';ctx(f);},F.length,()=>{if(!lh)showLearn();});const l=L.offsetHeight;
+ L.hidden=true;Q.hidden=false;F.forEach(f=>{why('thWhy',f.d);q=Math.max(q,Q.offsetHeight);});w.innerHTML=keep;
+ L.hidden=lh;Q.hidden=qh;L.style.minHeight=Q.style.minHeight=Math.max(l,q)+'px';}
 /* Sehen: Popup-Look, Schalter und Pfeile steuern die vorhandenen Knoepfe */
 function seeUi(){const on=!g('thSee').hidden,q=vMode==='q';
  g('thVseg').hidden=!on;g('thVhint').hidden=!(on&&q);g('thVa').hidden=!(on&&!q);g('thVe').hidden=!on;
