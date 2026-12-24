@@ -1,31 +1,36 @@
-/* 24.12.2026 (Steuart): Das Viereck steht in Lernen, Spiel, Figuren & Figuren-Spiel immer oben, die Oberkante überall auf derselben Linie (y 152).
-   Es ist so groß, wie der längste Text darunter es zulässt, & ändert sich beim Blättern nicht.
-   Lernen & Spiel liegen im selben Rasterfeld (.panels), darum ist das Viereck dort gleich groß; das Maß setzt 1391_viereck-mass.js.
-   Vorher (12.12.): nur im Spiel oben, fest 230 px; in Lernen unten & vom unsichtbaren Spiel-Feld zusammengedrückt. */
+/* 24.12.2026 (Steuart): Das Viereck steht in Lernen, Spiel, Figuren & Figuren-Spiel immer oben & ist überall GLEICH GROSS (Oberkante y 152).
+   Nicht das Viereck richtet sich nach dem Text, sondern der Text nach dem Viereck: Er hat in allen vier Ansichten denselben Platz (--vtxt),
+   auch der längste muss hineinpassen. Größe der Zeichnung & Buchstaben: 1391_viereck-mass.js. tests/rundgang.py misst nach. */
+html{--vtxt:293px}
+@media (max-width:355px){html{--vtxt:360px}} /* sehr schmale Handys: Texte brechen öfter um */
 html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) .app>#lg{order:0!important;flex:none!important;align-content:center!important;height:32px!important;margin-top:0!important;margin-bottom:0!important}
-html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) .app>#stage{order:0!important;flex:1 1 0!important;min-height:200px!important;margin-top:4px!important;margin-bottom:0!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) .app>#stage{order:0!important;flex:1 1 0!important;min-height:200px!important;margin-top:4px!important;margin-bottom:4px!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo:has(:is(#thLearn,#thGame):not([hidden]))>#thStage{flex:1 1 0!important;min-height:200px!important}
 html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) .app>#stage svg{width:100%!important;height:100%!important}
-html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) .app>#panels{order:0!important;padding-bottom:0!important}
-/* Der Platz für drei Antworten ist immer frei gehalten, auch bevor das Spiel zum ersten Mal offen war */
-html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #game #opts{min-height:177px!important}
-html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #thGame #thOpts{min-height:177px!important}
-/* Fragekasten: hier sind die Fragen kurz (höchstens zwei Zeilen), 72 statt 114 px */
-html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) :is(#game,#thGame) .qrow{display:block!important;box-sizing:border-box!important;height:72px!important;min-height:72px!important;max-height:72px!important;margin-top:0!important;padding-top:8px!important;padding-bottom:24px!important}
-html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) :is(#game,#thGame) .sx-q>.sx-a{top:15px!important}
-/* Lernen: Text steht oben direkt unter dem Viereck, die freie Zeile liegt vor der Nummer; darum springt nichts, wenn ein Text zwei Zeilen hat */
+/* Der Platz für den Text: überall gleich hoch */
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) .app>#panels{order:0!important;min-height:var(--vtxt)!important;padding-bottom:0!important}
+#theo #thLearn,#theo #thGame{min-height:var(--vtxt)}
+/* Lernen: Text direkt unter dem Viereck, die freie Zeile liegt vor der Nummer; darum springt nichts, wenn ein Text zwei Zeilen hat */
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #learn{margin-top:0!important}
 html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #learn .card #tx{margin-top:4px!important}
 html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #learn .card #gt{margin-bottom:auto!important}
-/* Stand: immer 32 px hoch, 12 px unter den Antworten */
-html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #game .score.stand{flex:none!important;height:32px!important;min-height:32px!important;margin-top:8px!important}
-/* Figuren-Spiel: Reihenfolge Frage, Antworten, Stand, Warum; „Richtig / Falsch“ nur für Vorleseprogramme (sichtbar sind ✓ & ✕), sonst springt das Viereck nach der Antwort */
-html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo #thGame{gap:0!important}
-html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo #thGame .score{margin-top:12px!important}
-html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo #thGame .why{margin-top:12px!important}
+/* Figuren: Karte & Aufgaben stehen immer ganz unten, die drei Fragen auf jeder Karte auf derselben Höhe */
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #thLearn .card{flex:1 1 auto!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #thLearn #thDs{min-height:39px!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #thLearn #thDe{min-height:17px!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #thLearn #thTg{min-height:18px!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #thLearn .anaDl{margin-top:auto!important}
+/* Spiel & Figuren-Spiel: Frage 72 px, Antworten 177 px, Stand 32 px, in beiden auf denselben Plätzen */
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #game#game,html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo #thGame{position:relative!important;gap:0!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) :is(#game,#thGame) .qrow{display:block!important;flex:none!important;box-sizing:border-box!important;height:72px!important;min-height:72px!important;max-height:72px!important;margin-top:0!important;padding-top:8px!important;padding-bottom:24px!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) :is(#game,#thGame) .sx-q>.sx-a{top:15px!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) :is(#game #opts,#thGame #thOpts){flex:none!important;min-height:177px!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) :is(#game .score.stand,#thGame .score){flex:none!important;box-sizing:border-box!important;height:32px!important;min-height:32px!important;margin-top:12px!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #thGame .score{background-image:none!important} /* die letzte Antwort hat schon eine Punktlinie darunter: keine doppelte */
+/* Figuren-Spiel: nach der Antwort steht die Erklärung am Platz der Frage. „Richtig / Falsch“ ist nur für Vorleseprogramme, sichtbar sind ✓ & ✕ */
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo #thGame .why:not(:empty){position:absolute!important;top:0!important;left:36px!important;right:36px!important;height:56px!important;min-height:0!important;margin:0!important;padding:0!important;display:flex!important;align-items:center!important;justify-content:center!important;text-align:center!important;line-height:18px!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo #thGame .why::before{content:none!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo #thGame:has(.why:not(:empty)) .qrow .q{visibility:hidden!important}
 html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo #thGame .fb{position:absolute!important;width:1px!important;height:1px!important;min-height:0!important;margin:0!important;overflow:hidden!important;clip-path:inset(50%)}
 /* die alte Weiter-Zeile ist durch die Pfeile ersetzt & nimmt nie Platz weg (auch nicht beim Messen, bevor das Spiel offen war) */
 html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo #thGame .qbar{position:absolute!important;width:1px!important;height:1px!important;min-height:0!important;overflow:hidden!important;opacity:0!important;pointer-events:none!important;margin:0!important;padding:0!important}
-/* nie kleiner als 160 px (kleine Handys): lieber den Text ein Stück schieben */
-html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo:has(:is(#thLearn,#thGame):not([hidden]))>#thStage{flex:1 1 0!important;min-height:200px!important}
-html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo #thGame .qrow{height:56px!important;min-height:56px!important;max-height:56px!important}
-html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo #thGame .sx-q>.sx-a{top:7px!important}
-@media (max-width:371px){html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) .app>#panels{min-height:301px!important}}

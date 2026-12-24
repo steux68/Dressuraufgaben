@@ -1813,37 +1813,42 @@ html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7
 html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #thBody .card:has(.sx-q),html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #thHi .hiCard:has(.sx-q){margin-top:0!important;padding-top:0!important}
 </style><style id="ruhe-css">/* 12.12.2026 Farb-Durchgang: "richtig" = helles Grau + fett + ✓ (Neon gehoert nur zu "aktiv"). Gruen & Neon-Flaechen fuer "richtig" fallen weg. */
 html body .opt.opt.opt.ok:not(#q0):not(#q1):not(#q2):not(#q3):not(#q4):not(#q5):not(#q6):not(#q7):not(#q8):not(#q9):not(#q10):not(#q11):not(#q12):not(#q13),html body #opts .opt.ok:not(#q0):not(#q1):not(#q2):not(#q3):not(#q4):not(#q5):not(#q6):not(#q7):not(#q8):not(#q9):not(#q10):not(#q11):not(#q12):not(#q13),html body #theo .opt.ok:not(#q0):not(#q1):not(#q2):not(#q3):not(#q4):not(#q5):not(#q6):not(#q7):not(#q8):not(#q9):not(#q10):not(#q11):not(#q12):not(#q13),html body #thQuest .opt.ok:not(#q0):not(#q1):not(#q2):not(#q3):not(#q4):not(#q5):not(#q6):not(#q7):not(#q8):not(#q9):not(#q10):not(#q11):not(#q12):not(#q13),html body .anaOpts .opt.ok:not(#q0):not(#q1):not(#q2):not(#q3):not(#q4):not(#q5):not(#q6):not(#q7):not(#q8):not(#q9):not(#q10):not(#q11):not(#q12):not(#q13){background:#ebebeb!important;border-color:#b8b8b8!important;box-shadow:none!important;outline:0!important;font-weight:700!important}
-</style><style id="bild-oben-css">/* 24.12.2026 (Steuart): Das Viereck steht in Lernen, Spiel, Figuren & Figuren-Spiel immer oben, die Oberkante überall auf derselben Linie (y 152).
-   Es ist so groß, wie der längste Text darunter es zulässt, & ändert sich beim Blättern nicht.
-   Lernen & Spiel liegen im selben Rasterfeld (.panels), darum ist das Viereck dort gleich groß; das Maß setzt 1391_viereck-mass.js.
-   Vorher (12.12.): nur im Spiel oben, fest 230 px; in Lernen unten & vom unsichtbaren Spiel-Feld zusammengedrückt. */
+</style><style id="bild-oben-css">/* 24.12.2026 (Steuart): Das Viereck steht in Lernen, Spiel, Figuren & Figuren-Spiel immer oben & ist überall GLEICH GROSS (Oberkante y 152).
+   Nicht das Viereck richtet sich nach dem Text, sondern der Text nach dem Viereck: Er hat in allen vier Ansichten denselben Platz (--vtxt),
+   auch der längste muss hineinpassen. Größe der Zeichnung & Buchstaben: 1391_viereck-mass.js. tests/rundgang.py misst nach. */
+html{--vtxt:293px}
+@media (max-width:355px){html{--vtxt:360px}} /* sehr schmale Handys: Texte brechen öfter um */
 html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) .app>#lg{order:0!important;flex:none!important;align-content:center!important;height:32px!important;margin-top:0!important;margin-bottom:0!important}
-html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) .app>#stage{order:0!important;flex:1 1 0!important;min-height:200px!important;margin-top:4px!important;margin-bottom:0!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) .app>#stage{order:0!important;flex:1 1 0!important;min-height:200px!important;margin-top:4px!important;margin-bottom:4px!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo:has(:is(#thLearn,#thGame):not([hidden]))>#thStage{flex:1 1 0!important;min-height:200px!important}
 html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) .app>#stage svg{width:100%!important;height:100%!important}
-html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) .app>#panels{order:0!important;padding-bottom:0!important}
-/* Der Platz für drei Antworten ist immer frei gehalten, auch bevor das Spiel zum ersten Mal offen war */
-html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #game #opts{min-height:177px!important}
-html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #thGame #thOpts{min-height:177px!important}
-/* Fragekasten: hier sind die Fragen kurz (höchstens zwei Zeilen), 72 statt 114 px */
-html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) :is(#game,#thGame) .qrow{display:block!important;box-sizing:border-box!important;height:72px!important;min-height:72px!important;max-height:72px!important;margin-top:0!important;padding-top:8px!important;padding-bottom:24px!important}
-html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) :is(#game,#thGame) .sx-q>.sx-a{top:15px!important}
-/* Lernen: Text steht oben direkt unter dem Viereck, die freie Zeile liegt vor der Nummer; darum springt nichts, wenn ein Text zwei Zeilen hat */
+/* Der Platz für den Text: überall gleich hoch */
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) .app>#panels{order:0!important;min-height:var(--vtxt)!important;padding-bottom:0!important}
+#theo #thLearn,#theo #thGame{min-height:var(--vtxt)}
+/* Lernen: Text direkt unter dem Viereck, die freie Zeile liegt vor der Nummer; darum springt nichts, wenn ein Text zwei Zeilen hat */
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #learn{margin-top:0!important}
 html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #learn .card #tx{margin-top:4px!important}
 html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #learn .card #gt{margin-bottom:auto!important}
-/* Stand: immer 32 px hoch, 12 px unter den Antworten */
-html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #game .score.stand{flex:none!important;height:32px!important;min-height:32px!important;margin-top:8px!important}
-/* Figuren-Spiel: Reihenfolge Frage, Antworten, Stand, Warum; „Richtig / Falsch“ nur für Vorleseprogramme (sichtbar sind ✓ & ✕), sonst springt das Viereck nach der Antwort */
-html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo #thGame{gap:0!important}
-html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo #thGame .score{margin-top:12px!important}
-html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo #thGame .why{margin-top:12px!important}
+/* Figuren: Karte & Aufgaben stehen immer ganz unten, die drei Fragen auf jeder Karte auf derselben Höhe */
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #thLearn .card{flex:1 1 auto!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #thLearn #thDs{min-height:39px!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #thLearn #thDe{min-height:17px!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #thLearn #thTg{min-height:18px!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #thLearn .anaDl{margin-top:auto!important}
+/* Spiel & Figuren-Spiel: Frage 72 px, Antworten 177 px, Stand 32 px, in beiden auf denselben Plätzen */
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #game#game,html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo #thGame{position:relative!important;gap:0!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) :is(#game,#thGame) .qrow{display:block!important;flex:none!important;box-sizing:border-box!important;height:72px!important;min-height:72px!important;max-height:72px!important;margin-top:0!important;padding-top:8px!important;padding-bottom:24px!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) :is(#game,#thGame) .sx-q>.sx-a{top:15px!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) :is(#game #opts,#thGame #thOpts){flex:none!important;min-height:177px!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) :is(#game .score.stand,#thGame .score){flex:none!important;box-sizing:border-box!important;height:32px!important;min-height:32px!important;margin-top:12px!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #thGame .score{background-image:none!important} /* die letzte Antwort hat schon eine Punktlinie darunter: keine doppelte */
+/* Figuren-Spiel: nach der Antwort steht die Erklärung am Platz der Frage. „Richtig / Falsch“ ist nur für Vorleseprogramme, sichtbar sind ✓ & ✕ */
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo #thGame .why:not(:empty){position:absolute!important;top:0!important;left:36px!important;right:36px!important;height:56px!important;min-height:0!important;margin:0!important;padding:0!important;display:flex!important;align-items:center!important;justify-content:center!important;text-align:center!important;line-height:18px!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo #thGame .why::before{content:none!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo #thGame:has(.why:not(:empty)) .qrow .q{visibility:hidden!important}
 html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo #thGame .fb{position:absolute!important;width:1px!important;height:1px!important;min-height:0!important;margin:0!important;overflow:hidden!important;clip-path:inset(50%)}
 /* die alte Weiter-Zeile ist durch die Pfeile ersetzt & nimmt nie Platz weg (auch nicht beim Messen, bevor das Spiel offen war) */
 html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo #thGame .qbar{position:absolute!important;width:1px!important;height:1px!important;min-height:0!important;overflow:hidden!important;opacity:0!important;pointer-events:none!important;margin:0!important;padding:0!important}
-/* nie kleiner als 160 px (kleine Handys): lieber den Text ein Stück schieben */
-html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo:has(:is(#thLearn,#thGame):not([hidden]))>#thStage{flex:1 1 0!important;min-height:200px!important}
-html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo #thGame .qrow{height:56px!important;min-height:56px!important;max-height:56px!important}
-html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo #thGame .sx-q>.sx-a{top:7px!important}
-@media (max-width:371px){html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) .app>#panels{min-height:301px!important}}
 </style><style id="chips-css">/* 12.12.2026 Filter sind Chips, keine Slider (RAHMEN): grau #ebebeb, gewählt = Neon + fett, eckig, 12 px Abstand darunter */
 html .anaChips{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 12px!important}
 html .anaChips>button{position:relative;flex:none;height:32px;min-height:0;padding:0 12px;border:0;border-radius:0;margin:0;background:#ebebeb;color:#1a1a1a;font-size:14px;line-height:32px;box-shadow:none}
@@ -2282,7 +2287,7 @@ html body .score.null .stb{font-size:0!important}
 html body .score.null .stb *{display:none!important}
 html body .score.null .stb::before{content:"–";font-size:14px;color:#6e6e6a}
 </style></head><body>
-<meta name="app-version" content="2026-12-24-viereck-1"><script src="common.js?v=2026-12-24-viereck-1"></script><script src="wischen.js?v=2026-12-24-viereck-1" defer></script><script src="schieber.js?v=2026-12-24-viereck-1" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
+<meta name="app-version" content="2026-12-24-viereck-2"><script src="common.js?v=2026-12-24-viereck-2"></script><script src="wischen.js?v=2026-12-24-viereck-2" defer></script><script src="schieber.js?v=2026-12-24-viereck-2" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
 
 <div class="app">
 <header class="head">
@@ -2471,7 +2476,7 @@ html body .score.null .stb::before{content:"–";font-size:14px;color:#6e6e6a}
 <div class="small">
 <h3 class="ih">Hinweise</h3>
 <p><b>Quelle:</b> <span id="src">Dressuraufgaben des Österreichischen Pferdesportverbands (OEPS).</span> Diese App ist nicht vom OEPS, sondern eine private, unabhängige Lernhilfe.</p>
-<p>Inoffizielle Lernhilfe, ohne Gewähr. Bitte vor der Prüfung die aktuelle Aufgabe auf <a href="https://www.oeps.at/dressur-aufgaben" target="_blank" rel="noopener">oeps.at (Dressur → Aufgaben)</a> prüfen – Änderungen sind möglich. Verbindlich ist immer die OEPS-Fassung.</p>
+<p>Inoffizielle Lernhilfe, ohne Gewähr. Bitte vor der Prüfung die aktuelle Aufgabe auf <a href="https://www.oeps.at/dressur-aufgaben" target="_blank" rel="noopener">oeps.at (Dressur → Aufgaben)</a> prüfen – Änderungen sind möglich. Verbindlich ist immer die OEPS-Fassung. Im Zweifel den Reitlehrer fragen.</p>
 <p style="margin-top:8px">Lernkarten, Texte und Zeichnungen: eigene Darstellung nach den Dressuraufgaben des OEPS. Logo: Reitschule Steinbach.</p>
 <h3 class="ih">Impressum</h3>
 <p class="small">Medieninhaber, Herausgeber und Verantwortlicher: Steuart JM Harrison, Wien. Privates, nicht kommerzielles Lernangebot ohne Werbung.</p>
@@ -2699,11 +2704,11 @@ const TESTS_WITH=['R1','R2','R3','R4','R5','R6'];let curId='';
 /* Hufschlagfiguren. r = Aufgaben, in denen die Figur geritten wird. */
 const F=[
  {n:'Diagonale wechseln',g:'Durch die ganze Bahn wechseln',r:[1,2,3,4,5,6],d:'Von Wechselpunkt zu Wechselpunkt über X, hier H–X–F. In den Aufgaben meist nur „Wechseln“. Handwechsel.',p:'M110,52 L110,88 L270,312 L270,340'},
- {n:'Große Tour',g:'Zirkel',r:[1,2,3,4,5,6],d:'Kreis über die ganze Bahnbreite (20 m) an einem Ende der Bahn, hier bei A. Berührt den Hufschlag an den Tourenpunkten.',p:'M190,360 A80,80 0 0 1 110,280 A80,80 0 0 1 190,200 A80,80 0 0 1 270,280 A80,80 0 0 1 196,359.8'},
+ {n:'Große Tour',g:'Zirkel',r:[1,2,3,4,5,6],d:'Kreis über die ganze Bahnbreite (20 m), hier bei A. Berührt den Hufschlag an den Tourenpunkten.',p:'M190,360 A80,80 0 0 1 110,280 A80,80 0 0 1 190,200 A80,80 0 0 1 270,280 A80,80 0 0 1 196,359.8'},
  {n:'Halbe große Tour',g:'Halber Zirkel',r:[5],d:'Die Hälfte der großen Tour, hier von A über den Tourenpunkt bis X. Weiter nach Angabe der Aufgabe.',p:'M150,360 L190,360 A80,80 0 0 1 110,280 A80,80 0 0 1 188,200'},
  {n:'Tourenwechsel',g:'Durch den Zirkel wechseln',r:[4,6],d:'Zwei halbe Touren in S-Form durch den Mittelpunkt der großen Tour, danach auf der anderen Hand.',p:'M110,280 A80,80 0 0 1 190,200 A40,40 0 0 1 190,280 A40,40 0 0 0 190,360 A80,80 0 0 0 262,314'},
  {n:'Einfache Schlangenlinie',g:'',r:[4],d:'Ein flacher Bogen an der langen Seite, etwa 5 m in die Bahn, hier H–E–K. Kein Handwechsel.',p:'M110,56 L110,88 C110,140 150,160 150,200 C150,240 110,260 110,312 L110,344'},
- {n:'Schlangentour in 3 Bögen',g:'Schlangenlinie durch die ganze Bahn',r:[5,6],d:'Von C nach A. Jeder Bogen berührt die lange Seite. Beim Durchreiten der Mittellinie Pferd geradestellen, im Galopp mit Fußwechsel.',p:'M190,40 C297,40 297,146.7 190,146.7 C83,146.7 83,253.3 190,253.3 C297,253.3 297,360 190,360 L170,360'},
+ {n:'Schlangentour in 3 Bögen',g:'Schlangenlinie durch die ganze Bahn',r:[5,6],d:'Von C nach A. Jeder Bogen berührt die lange Seite. Beim Durchreiten der Mittellinie Pferd geradestellen.',p:'M190,40 C297,40 297,146.7 190,146.7 C83,146.7 83,253.3 190,253.3 C297,253.3 297,360 190,360 L170,360'},
  {n:'Durch die halbe Diagonale wechseln',g:'Durch die halbe Bahn wechseln',r:[],d:'Vom Wechselpunkt schräg zum gegenüberliegenden Mittelpunkt, hier H–B. Handwechsel.',p:'M110,52 L110,88 L270,200 L270,240'},
  {n:'Aus der Mitte, auf die andere Hand',g:'Durch die Länge der Bahn wechseln',r:[],d:'Bei A auf die Mittellinie abwenden, geradeaus bis C, dort auf die andere Hand.',p:'M140,360 L178,360 Q190,360 190,348 L190,52 Q190,40 202,40 L240,40'},
  {n:'Durch die Breite der Bahn wechseln',g:'Österreichischer Begriff im Lehrbuch prüfen',r:[],d:'Bei E abwenden, geradeaus über X bis B, dort auf die andere Hand.',p:'M110,150 L110,188 Q110,200 122,200 L258,200 Q270,200 270,212 L270,250'},
@@ -2906,18 +2911,18 @@ function tags(f){
  for(let k=1;k<=6;k++){const s=document.createElement('span');s.textContent='R'+k;if(f.r.includes(k))s.className='on';box.appendChild(s);}
 }
 
-/* Kontextbox: nur allgemeine Aussagen, Entwurf, mit Reitlehrer abzugleichen */
+/* Kontextbox: nur allgemeine Aussagen, Entwurf, mit Reitlehrer abzugleichen. 24.12.: je Antwort eine Zeile, damit alles unter das gleich große Viereck passt (nur gekürzt, nichts dazu); „Im Zweifel den Reitlehrer fragen“ steht jetzt einmal unter Hinweise */
 const CTX={
- 'Tour (10 m)':['Das Pferd genau auf einer gebogenen Linie zu führen.','Gleichgewicht, Geschmeidigkeit und gleichmäßigen Takt in der Biegung.','Das Pferd fällt nicht über die äußere Schulter weg und behält den Takt. Die Größe passt zu seinem Ausbildungsstand.'],
- 'Große Tour':['Eine runde, gleichmäßige Kreislinie zu reiten.','Platz und Ruhe zum Ausbalancieren. Der Kreis ist weiter als die Volte.','Gleichmäßige Biegung, gleicher Takt, ein runder Kreis ohne Ecken.'],
- 'Diagonale wechseln':['Die Hand zu wechseln und eine gerade Linie zu reiten.','Klare Hilfen rechtzeitig vor dem Wechselpunkt, damit es gerade bleibt.','Gerade Linie von Punkt zu Punkt, in der Ecke gleiches Tempo und gleicher Takt.'],
- 'Einfache Schlangenlinie':['Einen flachen Bogen zu reiten und wieder auf den Hufschlag zurückzukehren.','Geschmeidigkeit, um sich sanft in die Biegung hinein und wieder hinaus zu bewegen.','Gleichmäßiger, flacher Bogen ohne Ecken. Takt und Tempo bleiben gleich.'],
- 'Schlangentour in 3 Bögen':['Drei gleichmäßige Bögen zu reiten und die Linie vorauszuplanen.','Zeit zum Umstellen: Auf der Mittellinie wird es gerade, dann biegt es sich andersherum.','Gleich große Bögen, gerade auf der Mittellinie, gleicher Takt. Galopp mit Fußwechsel nur, wenn beide dafür ausgebildet sind.']
+ 'Tour (10 m)':['Das Pferd genau auf einer gebogenen Linie zu führen.','Gleichgewicht, Geschmeidigkeit & gleichmäßigen Takt.','Das Pferd fällt nicht über die äußere Schulter weg & behält den Takt. Die Größe passt zum Ausbildungsstand.'],
+ 'Große Tour':['Eine runde, gleichmäßige Kreislinie zu reiten.','Platz & Ruhe zum Ausbalancieren.','Gleichmäßige Biegung, gleicher Takt, Kreis ohne Ecken.'],
+ 'Diagonale wechseln':['Die Hand zu wechseln & eine gerade Linie zu reiten.','Klare Hilfen rechtzeitig vor dem Wechselpunkt.','Gerade Linie, in der Ecke gleiches Tempo & gleicher Takt.'],
+ 'Einfache Schlangenlinie':['Einen flachen Bogen & zurück zum Hufschlag zu reiten.','Geschmeidigkeit: sanft in die Biegung & wieder hinaus.','Flacher Bogen ohne Ecken, Takt & Tempo bleiben gleich.'],
+ 'Schlangentour in 3 Bögen':['Drei gleichmäßige Bögen vorauszuplanen & zu reiten.','Zeit zum Umstellen: erst gerade, dann andersherum.','Gleich große Bögen, gleicher Takt. Galopp mit Fußwechsel nur, wenn beide dafür ausgebildet sind.']
 };
 function ctx(f){const b=g('thCx'),c=CTX[f.n];
  if(!c){b.hidden=true;b.textContent='';return}
  b.hidden=false;
- b.innerHTML='<p><b>Was lernen wir?</b>'+c[0]+'</p><p><b>Was braucht das Pferd?</b>'+c[1]+'</p><p><b>Worauf achten wir?</b>'+c[2]+'</p><p class="cxn">Im Zweifel den Reitlehrer fragen.</p>';}
+ b.innerHTML='<p><b>Was lernen wir?</b>'+c[0]+'</p><p><b>Was braucht das Pferd?</b>'+c[1]+'</p><p><b>Worauf achten wir?</b>'+c[2]+'</p>';}
 
 /* Figuren lernen */
 let i=0;
@@ -3466,7 +3471,7 @@ function lockAll(){
  }
  if(!g('thLearn').hidden||!g('thGame').hidden)lockFig();
 }
-/* 24.12.: Figuren & Figuren-Spiel halten gleich viel Platz frei (der längere von beiden zählt), darum bleibt das Viereck beim Umschalten & nach der Antwort gleich groß */
+/* 24.12.: Figuren & Figuren-Spiel haben denselben Platz wie Lernen & Spiel (--vtxt in 1390). Nur auf sehr schmalen Handys braucht ein Text mehr: dann zählt der längste, damit beim Blättern nichts springt */
 function lockFig(){const L=g('thLearn'),Q=g('thGame'),lh=L.hidden,qh=Q.hidden,w=g('thWhy'),keep=w.innerHTML;let q=0;L.style.minHeight=Q.style.minHeight=w.style.minHeight='';
  L.hidden=false;Q.hidden=true;lockCard(L.querySelector('.card'),k=>{const f=F[k];g('thNm').textContent=f.n;g('thDs').textContent=f.d;g('thDe').textContent=f.g?(f.g.startsWith('Österr')?f.g:'Deutsch (FN): '+f.g):'';ctx(f);},F.length,()=>{if(!lh)showLearn();});const l=L.offsetHeight;
  L.hidden=true;Q.hidden=false;F.forEach(f=>{why('thWhy',f.d);q=Math.max(q,Q.offsetHeight);});w.innerHTML=keep;

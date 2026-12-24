@@ -202,11 +202,11 @@ const TESTS_WITH=['R1','R2','R3','R4','R5','R6'];let curId='';
 /* Hufschlagfiguren. r = Aufgaben, in denen die Figur geritten wird. */
 const F=[
  {n:'Diagonale wechseln',g:'Durch die ganze Bahn wechseln',r:[1,2,3,4,5,6],d:'Von Wechselpunkt zu Wechselpunkt über X, hier H–X–F. In den Aufgaben meist nur „Wechseln“. Handwechsel.',p:'M110,52 L110,88 L270,312 L270,340'},
- {n:'Große Tour',g:'Zirkel',r:[1,2,3,4,5,6],d:'Kreis über die ganze Bahnbreite (20 m) an einem Ende der Bahn, hier bei A. Berührt den Hufschlag an den Tourenpunkten.',p:'M190,360 A80,80 0 0 1 110,280 A80,80 0 0 1 190,200 A80,80 0 0 1 270,280 A80,80 0 0 1 196,359.8'},
+ {n:'Große Tour',g:'Zirkel',r:[1,2,3,4,5,6],d:'Kreis über die ganze Bahnbreite (20 m), hier bei A. Berührt den Hufschlag an den Tourenpunkten.',p:'M190,360 A80,80 0 0 1 110,280 A80,80 0 0 1 190,200 A80,80 0 0 1 270,280 A80,80 0 0 1 196,359.8'},
  {n:'Halbe große Tour',g:'Halber Zirkel',r:[5],d:'Die Hälfte der großen Tour, hier von A über den Tourenpunkt bis X. Weiter nach Angabe der Aufgabe.',p:'M150,360 L190,360 A80,80 0 0 1 110,280 A80,80 0 0 1 188,200'},
  {n:'Tourenwechsel',g:'Durch den Zirkel wechseln',r:[4,6],d:'Zwei halbe Touren in S-Form durch den Mittelpunkt der großen Tour, danach auf der anderen Hand.',p:'M110,280 A80,80 0 0 1 190,200 A40,40 0 0 1 190,280 A40,40 0 0 0 190,360 A80,80 0 0 0 262,314'},
  {n:'Einfache Schlangenlinie',g:'',r:[4],d:'Ein flacher Bogen an der langen Seite, etwa 5 m in die Bahn, hier H–E–K. Kein Handwechsel.',p:'M110,56 L110,88 C110,140 150,160 150,200 C150,240 110,260 110,312 L110,344'},
- {n:'Schlangentour in 3 Bögen',g:'Schlangenlinie durch die ganze Bahn',r:[5,6],d:'Von C nach A. Jeder Bogen berührt die lange Seite. Beim Durchreiten der Mittellinie Pferd geradestellen, im Galopp mit Fußwechsel.',p:'M190,40 C297,40 297,146.7 190,146.7 C83,146.7 83,253.3 190,253.3 C297,253.3 297,360 190,360 L170,360'},
+ {n:'Schlangentour in 3 Bögen',g:'Schlangenlinie durch die ganze Bahn',r:[5,6],d:'Von C nach A. Jeder Bogen berührt die lange Seite. Beim Durchreiten der Mittellinie Pferd geradestellen.',p:'M190,40 C297,40 297,146.7 190,146.7 C83,146.7 83,253.3 190,253.3 C297,253.3 297,360 190,360 L170,360'},
  {n:'Durch die halbe Diagonale wechseln',g:'Durch die halbe Bahn wechseln',r:[],d:'Vom Wechselpunkt schräg zum gegenüberliegenden Mittelpunkt, hier H–B. Handwechsel.',p:'M110,52 L110,88 L270,200 L270,240'},
  {n:'Aus der Mitte, auf die andere Hand',g:'Durch die Länge der Bahn wechseln',r:[],d:'Bei A auf die Mittellinie abwenden, geradeaus bis C, dort auf die andere Hand.',p:'M140,360 L178,360 Q190,360 190,348 L190,52 Q190,40 202,40 L240,40'},
  {n:'Durch die Breite der Bahn wechseln',g:'Österreichischer Begriff im Lehrbuch prüfen',r:[],d:'Bei E abwenden, geradeaus über X bis B, dort auf die andere Hand.',p:'M110,150 L110,188 Q110,200 122,200 L258,200 Q270,200 270,212 L270,250'},
@@ -409,18 +409,18 @@ function tags(f){
  for(let k=1;k<=6;k++){const s=document.createElement('span');s.textContent='R'+k;if(f.r.includes(k))s.className='on';box.appendChild(s);}
 }
 
-/* Kontextbox: nur allgemeine Aussagen, Entwurf, mit Reitlehrer abzugleichen */
+/* Kontextbox: nur allgemeine Aussagen, Entwurf, mit Reitlehrer abzugleichen. 24.12.: je Antwort eine Zeile, damit alles unter das gleich große Viereck passt (nur gekürzt, nichts dazu); „Im Zweifel den Reitlehrer fragen“ steht jetzt einmal unter Hinweise */
 const CTX={
- 'Tour (10 m)':['Das Pferd genau auf einer gebogenen Linie zu führen.','Gleichgewicht, Geschmeidigkeit und gleichmäßigen Takt in der Biegung.','Das Pferd fällt nicht über die äußere Schulter weg und behält den Takt. Die Größe passt zu seinem Ausbildungsstand.'],
- 'Große Tour':['Eine runde, gleichmäßige Kreislinie zu reiten.','Platz und Ruhe zum Ausbalancieren. Der Kreis ist weiter als die Volte.','Gleichmäßige Biegung, gleicher Takt, ein runder Kreis ohne Ecken.'],
- 'Diagonale wechseln':['Die Hand zu wechseln und eine gerade Linie zu reiten.','Klare Hilfen rechtzeitig vor dem Wechselpunkt, damit es gerade bleibt.','Gerade Linie von Punkt zu Punkt, in der Ecke gleiches Tempo und gleicher Takt.'],
- 'Einfache Schlangenlinie':['Einen flachen Bogen zu reiten und wieder auf den Hufschlag zurückzukehren.','Geschmeidigkeit, um sich sanft in die Biegung hinein und wieder hinaus zu bewegen.','Gleichmäßiger, flacher Bogen ohne Ecken. Takt und Tempo bleiben gleich.'],
- 'Schlangentour in 3 Bögen':['Drei gleichmäßige Bögen zu reiten und die Linie vorauszuplanen.','Zeit zum Umstellen: Auf der Mittellinie wird es gerade, dann biegt es sich andersherum.','Gleich große Bögen, gerade auf der Mittellinie, gleicher Takt. Galopp mit Fußwechsel nur, wenn beide dafür ausgebildet sind.']
+ 'Tour (10 m)':['Das Pferd genau auf einer gebogenen Linie zu führen.','Gleichgewicht, Geschmeidigkeit & gleichmäßigen Takt.','Das Pferd fällt nicht über die äußere Schulter weg & behält den Takt. Die Größe passt zum Ausbildungsstand.'],
+ 'Große Tour':['Eine runde, gleichmäßige Kreislinie zu reiten.','Platz & Ruhe zum Ausbalancieren.','Gleichmäßige Biegung, gleicher Takt, Kreis ohne Ecken.'],
+ 'Diagonale wechseln':['Die Hand zu wechseln & eine gerade Linie zu reiten.','Klare Hilfen rechtzeitig vor dem Wechselpunkt.','Gerade Linie, in der Ecke gleiches Tempo & gleicher Takt.'],
+ 'Einfache Schlangenlinie':['Einen flachen Bogen & zurück zum Hufschlag zu reiten.','Geschmeidigkeit: sanft in die Biegung & wieder hinaus.','Flacher Bogen ohne Ecken, Takt & Tempo bleiben gleich.'],
+ 'Schlangentour in 3 Bögen':['Drei gleichmäßige Bögen vorauszuplanen & zu reiten.','Zeit zum Umstellen: erst gerade, dann andersherum.','Gleich große Bögen, gleicher Takt. Galopp mit Fußwechsel nur, wenn beide dafür ausgebildet sind.']
 };
 function ctx(f){const b=g('thCx'),c=CTX[f.n];
  if(!c){b.hidden=true;b.textContent='';return}
  b.hidden=false;
- b.innerHTML='<p><b>Was lernen wir?</b>'+c[0]+'</p><p><b>Was braucht das Pferd?</b>'+c[1]+'</p><p><b>Worauf achten wir?</b>'+c[2]+'</p><p class="cxn">Im Zweifel den Reitlehrer fragen.</p>';}
+ b.innerHTML='<p><b>Was lernen wir?</b>'+c[0]+'</p><p><b>Was braucht das Pferd?</b>'+c[1]+'</p><p><b>Worauf achten wir?</b>'+c[2]+'</p>';}
 
 /* Figuren lernen */
 let i=0;
@@ -969,7 +969,7 @@ function lockAll(){
  }
  if(!g('thLearn').hidden||!g('thGame').hidden)lockFig();
 }
-/* 24.12.: Figuren & Figuren-Spiel halten gleich viel Platz frei (der längere von beiden zählt), darum bleibt das Viereck beim Umschalten & nach der Antwort gleich groß */
+/* 24.12.: Figuren & Figuren-Spiel haben denselben Platz wie Lernen & Spiel (--vtxt in 1390). Nur auf sehr schmalen Handys braucht ein Text mehr: dann zählt der längste, damit beim Blättern nichts springt */
 function lockFig(){const L=g('thLearn'),Q=g('thGame'),lh=L.hidden,qh=Q.hidden,w=g('thWhy'),keep=w.innerHTML;let q=0;L.style.minHeight=Q.style.minHeight=w.style.minHeight='';
  L.hidden=false;Q.hidden=true;lockCard(L.querySelector('.card'),k=>{const f=F[k];g('thNm').textContent=f.n;g('thDs').textContent=f.d;g('thDe').textContent=f.g?(f.g.startsWith('Österr')?f.g:'Deutsch (FN): '+f.g):'';ctx(f);},F.length,()=>{if(!lh)showLearn();});const l=L.offsetHeight;
  L.hidden=true;Q.hidden=false;F.forEach(f=>{why('thWhy',f.d);q=Math.max(q,Q.offsetHeight);});w.innerHTML=keep;
