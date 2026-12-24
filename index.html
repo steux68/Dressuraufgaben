@@ -2251,8 +2251,12 @@ html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7
 html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo .spfeh>div:nth-of-type(odd){background:#f4f4f2}
 html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo .spfeh b,html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo .spfeh span{display:block}
 html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo #thQuest>.sperg>.spe2{white-space:pre-line}
+</style><style id="keine-nullen-css">/* 24.12.2026: leerer Stand zeigt einen Strich */
+html body .score.null .stb{font-size:0!important}
+html body .score.null .stb *{display:none!important}
+html body .score.null .stb::before{content:"–";font-size:14px;color:#6e6e6a}
 </style></head><body>
-<meta name="app-version" content="2026-12-23-pruefung-1"><script src="common.js?v=2026-12-23-pruefung-1"></script><script src="wischen.js?v=2026-12-23-pruefung-1" defer></script><script src="schieber.js?v=2026-12-23-pruefung-1" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
+<meta name="app-version" content="2026-12-24-lasche-1"><script src="common.js?v=2026-12-24-lasche-1"></script><script src="wischen.js?v=2026-12-24-lasche-1" defer></script><script src="schieber.js?v=2026-12-24-lasche-1" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
 
 <div class="app">
 <header class="head">
@@ -4147,7 +4151,7 @@ function lernen(){
  c.appendChild(el('p','viD','20 × 40 m. Du reitest bei A hinein und siehst auf C. Links liegen K, E, H, rechts F, B, M. Die Reihenfolge A K E H C M B F geht im Uhrzeigersinn um die Bahn.'));
  c.appendChild(el('p','viD','Maße: 20 m breit, 40 m lang. Die schwarzen Punkte am Zaun liegen 10 m und 30 m von A entfernt. Das Gitter zeigt 5 × 5 m.'));
  c.appendChild(el('p','viH','Merksprüche für A K E H C M B F'));
- [['Englisch: „All King Edward’s Horses Carry Many Big Fleas“.'],['Vorschlag: „Alle Katzen essen Hering, Chiara mag Brot frisch.“'],['Vorschlag: „Anna kocht Eintopf, Hans chauffiert Mama bei Frost.“']].forEach(a=>c.appendChild(el('p','viD',a[0])));
+ [['Englisch: „All King Edward’s Horses Carry Many Big Fleas“.'],['Deutsch: „Alle Katzen essen Hering, Chiara mag Brot frisch.“'],['Oder: „Anna kocht Eintopf, Hans chauffiert Mama bei Frost.“']].forEach(a=>c.appendChild(el('p','viD',a[0])));
  let mine='';try{mine=localStorage.getItem('viMerk')||''}catch(e){}
  const inp=el('input','viIn');inp.type='text';inp.placeholder='Dein eigener Merkspruch';inp.value=mine;inp.maxLength=120;inp.setAttribute('aria-label','Dein eigener Merkspruch');
  inp.oninput=()=>{try{localStorage.setItem('viMerk',inp.value)}catch(e){}};
@@ -5606,5 +5610,13 @@ if(m){try{history.replaceState(null,"",location.pathname+location.search);}catch
  pruef.onclick=()=>{if(!an)g('thExam').click();};
  new MutationObserver(punkte).observe(alt,{subtree:true,childList:true,characterData:true});
  sitStand(false);
+})();
+</script><script id="keine-nullen-js">/* 24.12.2026: keine Nullen, solange nichts geübt ist (Rahmen § 12). Zählt nur die Anzeige um; Punkte & Speicher bleiben gleich. */
+(function(){
+ document.querySelectorAll(".score").forEach(function(s){
+  var z=s.querySelectorAll("strong,#mx,#thMx");if(!z.length)return;
+  function f(){var leer=[].every.call(z,function(e){return !+e.textContent;});if(s.classList.contains("null")!==leer)s.classList.toggle("null",leer);}
+  new MutationObserver(f).observe(s,{subtree:true,childList:true,characterData:true});f();
+ });
 })();
 </script>

@@ -43,7 +43,7 @@ body='''</style>
 <a class="zurueck" href="index.html">← PASSAGE</a>
 <h1>Reitsprache Deutsch – English</h1>
 <div class="dot"></div>
-<input class="sr" id="q" type="search" placeholder="Suchen: Wort oder English" aria-label="Suchen">
+<input class="sr" id="q" type="search" placeholder="Suchen: Deutsch oder Englisch" aria-label="Suchen">
 <div class="chips" id="chips"></div>
 <div class="cnt" id="cnt"></div>
 <div id="list"></div>

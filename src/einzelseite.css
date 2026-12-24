@@ -10,3 +10,5 @@ html body :is(.tabs button,.sub button,.chips button,.beat div,#g .gl button).on
 html body #q:not(#z0){margin-top:0!important;width:calc(100% - 16px)!important;max-width:none!important;margin-left:8px!important;margin-right:8px!important}
 html body #play:not(#z0) svg,html body #step:not(#z0) svg{width:12px!important;height:12px!important}
 html{overflow-x:clip}
+/* 24.12.2026: Lasche & Menü bündig am Bildschirmrand (die Seiten geben allem 8 px Rand) */
+html body :is(#bmG,#bmS,#bmP):not(#z0):not(#z1):not(#z2){margin:0!important}

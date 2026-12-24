@@ -1,0 +1,4 @@
+/* 24.12.2026: leerer Stand zeigt einen Strich */
+html body .score.null .stb{font-size:0!important}
+html body .score.null .stb *{display:none!important}
+html body .score.null .stb::before{content:"–";font-size:14px;color:#6e6e6a}

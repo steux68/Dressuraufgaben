@@ -1212,5 +1212,15 @@
   "art": "style",
   "tag": "<style id=\"ergebnis-css\">",
   "datei": "1550_ergebnis.css"
+ },
+ {
+  "art": "style",
+  "tag": "<style id=\"keine-nullen-css\">",
+  "datei": "1560_keine-nullen.css"
+ },
+ {
+  "art": "script",
+  "tag": "<script id=\"keine-nullen-js\">",
+  "datei": "1560_keine-nullen.js"
  }
 ]
