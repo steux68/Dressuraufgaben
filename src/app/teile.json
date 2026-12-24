@@ -1227,5 +1227,10 @@
   "art": "script",
   "tag": "<script id=\"keine-nullen-js\">",
   "datei": "1560_keine-nullen.js"
+ },
+ {
+  "art": "style",
+  "tag": "<style id=\"links-flach-css\">",
+  "datei": "1570_links-flach.css"
  }
 ]

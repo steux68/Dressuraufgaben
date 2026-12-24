@@ -28,6 +28,7 @@ Grundregel: **angleichen, nichts dazuerfinden.** Gleiche Aufgabe = gleiches Auss
 - Zwischen zwei Kapiteln: Inhalt → Linie **12 px**, Linie → Titelschrift **28–30 px**, Titel → Text **12 px** (23.12. abends). Die festen Banner behalten ihre 18 px.
 - Unter dem Kopf: **12 px** von der unteren Punktlinie bis zum Inhalt, auf jeder Seite; die Reiter stehen überall gleich hoch.
 - Zwei Spalten: `repeat(2,minmax(0,1fr))`; lange Wörter umbrechen.
+- PASSAGE Link-Kacheln (25.12.2026): flach, 2 Spalten, mind. 72 px; Zeichen 36 px links, Name 14 px & Zusatz 12 px rechts. Ersetzt die Quadrate. Teil `1570_links-flach.css`.
 
 ## 5 · Linien
 | | Aussehen | Bedeutung |
