@@ -1232,5 +1232,10 @@
   "art": "style",
   "tag": "<style id=\"links-flach-css\">",
   "datei": "1570_links-flach.css"
+ },
+ {
+  "art": "style",
+  "tag": "<style id=\"titelleiste-css\">",
+  "datei": "1580_titelleiste.css"
  }
 ]
