@@ -1237,5 +1237,15 @@
   "art": "style",
   "tag": "<style id=\"titelleiste-css\">",
   "datei": "1580_titelleiste.css"
+ },
+ {
+  "art": "style",
+  "tag": "<style id=\"menue-knopf-css\">",
+  "datei": "1590_menue-knopf.css"
+ },
+ {
+  "art": "script",
+  "tag": "<script id=\"menue-knopf-js\">",
+  "datei": "1590_menue-knopf.js"
  }
 ]

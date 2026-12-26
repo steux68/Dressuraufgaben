@@ -5,8 +5,8 @@ root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 L = lambda p: open(os.path.join(root, 'src', p), encoding='utf8').read()
 kopf = '/* GEBAUT mit src/einzelseite_bauen.py – nicht von Hand ändern */\n'
 D = json.dumps(json.loads(L('einzelseite_inhalt.json')), ensure_ascii=False, separators=(',', ':'))
-js = kopf + L('app/1500_seitenmenue.js') + '\n(function(){const D=' + D + ';\n' + L('einzelseite_menue.js') + '})();\n'
-css = kopf + L('app/1500_seitenmenue.css') + '\n' + '\n'.join(z for z in L('app/1510_ein-kopf.css').split('\n') if z.startswith('#bmP')) + '\n' + L('einzelseite.css')
+js = kopf + L('app/1500_seitenmenue.js') + '\n(function(){const D=' + D + ';\n' + L('einzelseite_menue.js') + '})();\n' + L('app/1590_menue-knopf.js')
+css = kopf + L('app/1500_seitenmenue.css') + '\n' + '\n'.join(z for z in L('app/1510_ein-kopf.css').split('\n') if z.startswith('#bmP')) + '\n' + L('einzelseite.css') + '\n' + L('app/1590_menue-knopf.css')
 schlecht = 0
 for n, t in (('einzelseite.js', js), ('einzelseite.css', css)):
     p = os.path.join(root, n)
