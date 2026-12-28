@@ -2,7 +2,7 @@
 /* Layout: full-screen app column — logo + title, mode switch, arena that fills the free height, controls pinned below */
 :root{--bg:#f5f6f2;--surface:#fff;--fg:#22281f;--muted:#5d6656;--line:#c9cec1;--sand:#ebe3d0;--accent:#2f6b4a;
 --schritt:#7d7a70;--trab:#2f6fb5;--leicht:#17876a;--galopp:#c9502a;
---logo:#2b2118;--helpbg:#e3000f;--helpfg:#fff;--helpi:#fff;--helpifg:#e3000f;--orange:#ffbf00;--orangefg:#2a1a00;--ok:#1f9d3a;--bad:#d32f2f;--title:#da251d;--display:"Carlito",Calibri,"Segoe UI",system-ui,sans-serif;--body:"Carlito",Calibri,"Segoe UI",system-ui,sans-serif}
+--logo:#2b2118;--helpbg:#e3000f;--helpfg:#fff;--helpi:#fff;--helpifg:#e3000f;--orange:#ffbf00;--orangefg:#2a1a00;--ok:#1a1a1a;--bad:#d32f2f;--title:#da251d;--display:"Carlito",Calibri,"Segoe UI",system-ui,sans-serif;--body:"Carlito",Calibri,"Segoe UI",system-ui,sans-serif}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171a16;--surface:#20251f;--fg:#e6e9e1;--muted:#a3ab9b;--line:#3d453a;--dot:#3d453a;--sand:#2c2a22;--accent:#7cc39c;--schritt:#a9a69b;--trab:#6aa5e6;--leicht:#4fc4a0;--galopp:#ec8460;--logo:#e9e3d8;--helpbg:#ff1f1f;--helpfg:#fff;--helpi:#fff;--helpifg:#d9000d;--orange:#ffbf00;--orangefg:#2a1a00;--ok:#3ccf5c;--bad:#ff5a52;--title:#ff6a5f;color-scheme:dark}}
 :root[data-theme="dark"]{--bg:#171a16;--surface:#20251f;--fg:#e6e9e1;--muted:#a3ab9b;--line:#3d453a;--dot:#3d453a;--sand:#2c2a22;--accent:#7cc39c;--schritt:#a9a69b;--trab:#6aa5e6;--leicht:#4fc4a0;--galopp:#ec8460;--logo:#e9e3d8;--helpbg:#ff1f1f;--helpfg:#fff;--helpi:#fff;--helpifg:#d9000d;--orange:#ffbf00;--orangefg:#2a1a00;--ok:#3ccf5c;--bad:#ff5a52;--title:#ff6a5f;color-scheme:dark}
 html{height:100%;box-sizing:border-box}

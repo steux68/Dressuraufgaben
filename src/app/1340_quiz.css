@@ -14,7 +14,7 @@ html body #theo:has(#thGame:not([hidden])) #thFe,html body #theo:has(#thVquiz:no
 /* Antworten */
 html body #game#game #opts#opts,html body #theo #thGame .opts,html body #theo #thQuest .opts,html body #theo #thVquiz .opts{display:flex!important;flex-direction:column!important;gap:8px!important;row-gap:8px!important}
 html body #game#game #opts .opt,html body #theo #thGame .opt,html body #theo #thQuest#thQuest .opt,html body #theo #thSee .opt{flex:0 0 auto;background:#fff!important;border:1.5px solid transparent!important;outline:0!important;box-shadow:0 2px 6px rgba(0,0,0,.22),0 0 0 1px rgba(0,0,0,.06)!important;min-height:44px!important;font-weight:400!important;background-image:none!important}
-html body #game#game #opts .opt.ok,html body #theo #thGame .opt.ok,html body #theo #thQuest#thQuest .opt.ok,html body #theo #thSee #thVopts .opt.ok{background:#e8f3ea!important;border:1.5px dotted #1e7d34!important;box-shadow:none!important}
+html body #game#game #opts .opt.ok,html body #theo #thGame .opt.ok,html body #theo #thQuest#thQuest .opt.ok,html body #theo #thSee #thVopts .opt.ok{background:#ebebeb!important;border:1.5px dotted #1a1a1a!important;box-shadow:none!important}
 html body #game#game #opts .opt.bad,html body #theo #thGame .opt.bad,html body #theo #thQuest#thQuest .opt.bad,html body #theo #thSee #thVopts .opt.bad{background:#fff!important;border:1.5px dotted #e30613!important;box-shadow:none!important;color:#e30613!important}
 /* keine große Überschrift, Begründung leise darunter */
 html body #theo #thGame:has(.opt.ok) .fb,html body #theo #thQuest .card:has(.opt.ok) .fb,html body #theo #thVquiz:has(.opt.ok) .fb{position:absolute;width:1px;height:1px;min-height:0;margin:0!important;overflow:hidden;clip-path:inset(50%)}
@@ -34,7 +34,7 @@ html body .qbar .qnext.qnext,html body #game#game .qbar #gn#gn:not([hidden]),htm
 html body .qbar button::after{content:"";position:absolute;inset:-6px 0}
 html body #thBody .bqo,html body #thHi .hiQo{gap:8px!important;row-gap:8px!important}
 html body #thBody#thBody .bqb,html body #thHi#thHi .hiQb{background:#fff!important;border:1.5px solid transparent!important;outline:0!important;box-shadow:0 2px 6px rgba(0,0,0,.22),0 0 0 1px rgba(0,0,0,.06)!important;font-weight:400!important}
-html body #thBody#thBody .bqb.ok,html body #thHi#thHi .hiQb.ok,html body .anaOpts .opt.ok.ok{background:#e8f3ea!important;border:1.5px dotted #1e7d34!important;box-shadow:none!important}
+html body #thBody#thBody .bqb.ok,html body #thHi#thHi .hiQb.ok,html body .anaOpts .opt.ok.ok{background:#ebebeb!important;border:1.5px dotted #1a1a1a!important;box-shadow:none!important}
 html body #thBody#thBody .bqb.bad,html body #thHi#thHi .hiQb.bad,html body .anaOpts .opt.bad.bad{background:#fff!important;border:1.5px dotted #e30613!important;box-shadow:none!important;color:#e30613!important;text-decoration:none!important}
 html body #thBody .bqb.bad::after,html body #thHi .hiQb.bad::after{content:" \2715"}
 html body #thHi .hiQb.ok::after{content:none}
