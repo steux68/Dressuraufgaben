@@ -1,5 +1,5 @@
 # Wortliste Reitsprache. Zeile: Thema | Artikel Wort | English | Hinweis | Quelle | Aufgaben
-# Quelle: F = FEI & FN, U = USDF Glossary 2023, B = britische Prüfungstexte, D = FN-Wörterbuch, C = ClipMyHorse, leer = noch ohne Beleg
+# Quelle: F = FEI & FN, U = USDF Glossary 2023, B = britische Prüfungstexte, D = FN-Wörterbuch, C = ClipMyHorse, P = FN-Lehrbuch auf Englisch (The Principles of Riding), S = Dressage Foundation & USDF, Z = zweisprachige Listen (Zügel & Bügel, PFERD & REITER, Natucate, Preintner), leer = noch ohne Beleg
 Gangarten|der Schritt|walk|Viertakt|F|
 Gangarten|der Trab|trot|Zweitakt|F|
 Gangarten|der Galopp|canter|Dreitakt. Falscher Freund: „gallop“ ist nur der schnelle Renngalopp|F|
@@ -25,7 +25,7 @@ Gangarten|leichttraben|rising trot|USA: posting trot|B|1 2 3 5 6
 Gangarten|aussitzen|sitting trot||B|1 2 3 5 6
 Gangarten|der Tritt|step|im Schritt & im Trab|U|
 Gangarten|der Galoppsprung|canter stride||F|6
-Gangarten|der Fußwechsel|change of diagonal|beim Leichttraben einmal sitzen bleiben||5
+Gangarten|der Fußwechsel|change of diagonal|beim Leichttraben einmal sitzen bleiben|S|5
 Aufgabe|die Dressuraufgabe|dressage test||C|
 Aufgabe|die Lektion|movement|eine Übung in der Aufgabe|F|
 Aufgabe|einreiten|to enter|„Enter in working trot“|B|1 2 3 4 5 6
@@ -39,7 +39,7 @@ Aufgabe|wechseln|to change the rein|durch die ganze Bahn wechseln: across the di
 Aufgabe|aus der Mitte|turn down the centre line|in Deutschland: auf die Mittellinie abwenden|B|1 2 3 4 5 6
 Aufgabe|die Wendung rechts|turn right|quer durch die Bahn|B|1 6
 Aufgabe|die Wendung links|turn left||B|
-Aufgabe|geradeaus|straight ahead|auf dem Hufschlag weiter: go large||1 2 3 4 5 6
+Aufgabe|geradeaus|straight ahead|auf dem Hufschlag weiter: go large|P|1 2 3 4 5 6
 Aufgabe|die Zügel aufnehmen|to retake the reins||B|5 6
 Aufgabe|die Zügel aus der Hand kauen lassen|to let the horse stretch on a long rein|nicht dasselbe wie überstreichen|F|5 6
 Aufgabe|überstreichen|to give and retake the reins|Die Hände gehen kurz vor, dann zurück. Zeigt, ob das Pferd sich selbst trägt|F|6
@@ -47,31 +47,31 @@ Aufgabe|rückwärtstreten|rein-back|auch: rückwärtsrichten|F|5 6
 Aufgabe|am langen Zügel|on a long rein||B|1 2 3 4 5 6
 Aufgabe|die Bahn verlassen|to leave the arena||B|1 2 3 4 5 6
 Aufgabe|der Übergang|transition||F|
-Aufgabe|das Verreiten|error of course|falscher Weg in der Aufgabe||1 2 3 4 5 6
+Aufgabe|das Verreiten|error of course|falscher Weg in der Aufgabe|F|1 2 3 4 5 6
 Aufgabe|der Richter|judge||B|1 2 3 4 5 6
-Aufgabe|die Beurteilung|assessment|||1 2 3 4 5 6
-Aufgabe|die Note|mark|0 bis 10||
+Aufgabe|die Beurteilung|assessment||F|1 2 3 4 5 6
+Aufgabe|die Note|mark|0 bis 10|F|
 Aufgabe|der Bewertungsbogen|score sheet||C|
 Aufgabe|bestanden|passed|||1 2 3 4 5 6
 Bahn|das Viereck|dressage arena|20 × 40 m oder 20 × 60 m|B|1 2 3 4 5 6
 Bahn|die Reitbahn|riding arena|||
 Bahn|der Hufschlag|track|der Weg entlang der Bande|B|
-Bahn|die Bande|arena wall|bei niedriger Begrenzung: boards||
-Bahn|die Ecke|corner|||
+Bahn|die Bande|wall|auch: kicking board; bei niedriger Begrenzung: boards|P|
+Bahn|die Ecke|corner||P|
 Bahn|die lange Seite|long side||B|
 Bahn|die kurze Seite|short side||B|
 Bahn|die Mittellinie|centre line|USA: centerline|B|
 Bahn|die Viertellinie|quarter line||B|
-Bahn|die Diagonale|diagonal|||
+Bahn|die Diagonale|diagonal||P|
 Bahn|der Bahnpunkt|marker|die Buchstaben am Viereck|B|
 Bahn|der Handwechsel|change of rein|Wechsel der Richtung|B|
-Bahn|die Hufschlagfigur|school figure|||1 2 3 4 5 6
+Bahn|die Hufschlagfigur|school figure||Z|1 2 3 4 5 6
 Bahn|die große Tour|20 m circle|österreichisch; in Deutschland: der Zirkel|B|1 2 3 4 5 6
 Bahn|die halbe große Tour|half circle, 20 m||B|5
 Bahn|der Zirkel|20 m circle|in Österreich auch: große Tour|B|
-Bahn|der Tourenwechsel|change of circle|von einem Zirkel auf den anderen||4 6
-Bahn|der Tourenpunkt|circle point|wo der Zirkel den Hufschlag berührt||1 2
-Bahn|die offene Seite|open side of the circle|die Seite ohne Bande||6
+Bahn|der Tourenwechsel|change out of the circle|von einem Zirkel auf den anderen; in Deutschland: aus dem Zirkel wechseln|P|4 6
+Bahn|der Tourenpunkt|circle point|wo der Zirkel den Hufschlag berührt|S|1 2
+Bahn|die offene Seite|open side of the circle|die Seite ohne Bande|Z|6
 Bahn|die Volte|volte|kleiner Kreis; in britischen Aufgaben meist „10 m circle“|F|
 Bahn|die einfache Schlangenlinie|shallow loop|in britischen Aufgaben: „one loop, 5 m from the track“|F|4
 Bahn|die Schlangentour|serpentine|3 Bögen: three loops; auch: Schlangenlinie|F|5 6
@@ -86,10 +86,10 @@ Skala|der Schwung|impulsion|Punkt 4|F|
 Skala|das Geraderichten|straightness|Punkt 5; auch: die Geraderichtung|F|
 Skala|die Versammlung|collection|Punkt 6|F|
 Skala|die Durchlässigkeit|throughness|das Ziel der Ausbildung; bei der FEI auch: submissiveness|F|
-Lektionen|die ganze Parade|full halt|Übergang zum Halten||
+Lektionen|die ganze Parade|halt|Übergang zum Halten; auch: full halt|Z|
 Lektionen|die halbe Parade|half-halt||F|
 Lektionen|das Rückwärtsrichten|rein-back||F|5 6
-Lektionen|die Vorhandwendung|turn on the forehand|||
+Lektionen|die Vorhandwendung|turn on the forehand||Z|
 Lektionen|die Hinterhandwendung|turn on the haunches||F|
 Lektionen|das Schenkelweichen|leg-yielding|britisch auch: leg yield|F|
 Lektionen|das Schulterherein|shoulder-in||F|
@@ -106,10 +106,10 @@ Hilfen|die Hilfen|aids|Falscher Freund: nicht „helps“|F|1 2 3 4 5 6
 Hilfen|die Gewichtshilfe|weight aid||F|1 2 3 4 5 6
 Hilfen|die Schenkelhilfe|leg aid|Reiterschenkel = lower leg|F|1 2 3 4 5 6
 Hilfen|die Zügelhilfe|rein aid||C|1 2 3 4 5 6
-Hilfen|treibend|driving|vorwärts treiben||
-Hilfen|verwahrend|guarding|begrenzend; auch: outside leg behind the girth||
-Hilfen|annehmen|to take the rein|||
-Hilfen|nachgeben|to yield the rein|||
+Hilfen|treibend|driving|vorwärts treiben|Z|
+Hilfen|verwahrend|guarding|begrenzend; auch: regulating|P|
+Hilfen|annehmen|asking rein aid|die Hand schließt sich kurz; danach immer nachgeben|P|
+Hilfen|nachgeben|yielding rein aid|auch: giving|P|
 Hilfen|die Stellung|flexion|seitlich im Genick|U|
 Hilfen|die Biegung|bend|durch den ganzen Körper|U|
 Hilfen|am Zügel|on the bit|das Pferd nimmt die Anlehnung an|F|
@@ -126,11 +126,11 @@ Sitz|das Gleichgewicht|balance|auf dem Aufgabenblatt: Balance|F|1 2 3 4 5 6
 Sitz|die Schenkellage|leg position|||1 2 3 4 5 6
 Sitz|die Handhaltung|hand position|||1 2 3 4 5 6
 Sitz|das Bewegungsgefühl|feel for the movement|||1 2 3 4 5 6
-Sitz|der leichte Sitz|light seat|zum Springen & im Gelände||
-Sitz|das Aufsitzen|mounting|||
-Sitz|das Absitzen|dismounting|||
-Sitz|der Absatz|heel|„heels down“: Absatz tief||
-Pferd|das Pferd|horse|||1 2 3 4 5 6
+Sitz|der leichte Sitz|light seat|zum Springen & im Gelände|Z|
+Sitz|das Aufsitzen|mounting|aufsitzen: to mount|Z|
+Sitz|das Absitzen|dismounting|absitzen: to dismount|Z|
+Sitz|der Absatz|heel|„heels down“: Absatz tief|Z|
+Pferd|das Pferd|horse||Z|1 2 3 4 5 6
 Pferd|die Stute|mare||D|
 Pferd|der Hengst|stallion||D|
 Pferd|der Wallach|gelding|kastrierter Hengst|D|
@@ -157,50 +157,50 @@ Körper|der Kopf|head||C|
 Körper|das Genick|poll|hinter den Ohren|U|
 Körper|die Nüstern|nostrils||C|
 Körper|das Maul|mouth||C|
-Körper|die Ganaschen|jowls|||
+Körper|die Ganaschen|jowls|auch: cheek, lower jaw. In deutschen Listen steht oft „throatlatch“, das ist der Übergang zum Hals|Z|
 Körper|der Hals|neck||C|
-Körper|der Mähnenkamm|crest|||
+Körper|der Mähnenkamm|crest||Z|
 Körper|die Mähne|mane||C|
 Körper|der Widerrist|withers|im Englischen immer Mehrzahl|C|
-Körper|die Schulter|shoulder|||
+Körper|die Schulter|shoulder||Z|
 Körper|die Brust|chest||C|
 Körper|der Rücken|back||C|
-Körper|die Flanke|flank|||
+Körper|die Flanke|flank||Z|
 Körper|die Kruppe|croup||C|
 Körper|der Schweif|tail||C|
-Körper|die Schweifrübe|dock|||
-Körper|das Vorderbein|foreleg|||
+Körper|die Schweifrübe|dock||Z|
+Körper|das Vorderbein|foreleg||Z|
 Körper|das Hinterbein|hind leg||F|
 Körper|das Karpalgelenk|knee|auch: Vorderfußwurzelgelenk|C|
-Körper|das Röhrbein|cannon bone|||
-Körper|die Fessel|pastern|nicht verwechseln: Fesselkopf = fetlock||
-Körper|der Fesselkopf|fetlock|||
+Körper|das Röhrbein|cannon bone||Z|
+Körper|die Fessel|pastern|nicht verwechseln: Fesselkopf = fetlock|Z|
+Körper|der Fesselkopf|fetlock||Z|
 Körper|das Sprunggelenk|hock|Gelenk am Hinterbein|C|
-Körper|das Knie|stifle|Falscher Freund: „knee“ ist beim Pferd vorne||
+Körper|das Knie|stifle|Falscher Freund: „knee“ ist beim Pferd vorne|Z|
 Körper|der Huf|hoof|Mehrzahl: hooves|C|
-Körper|der Strahl|frog|weicher Keil an der Unterseite des Hufs||
-Körper|der Kronrand|coronet|||
-Farben|der Fuchs|chestnut|USA auch: sorrel||
-Farben|der Braune|bay|schwarze Mähne & schwarzer Schweif||
-Farben|der Rappe|black|||
-Farben|der Schimmel|grey|USA: gray. Auch ein weißes Pferd heißt „grey“||
-Farben|der Falbe|dun|||
-Farben|der Schecke|piebald|schwarz-weiß; andere Farben mit Weiß: skewbald. USA: pinto||
-Farben|die Blesse|blaze|weißer Streifen im Gesicht||
-Farben|der Stern|star|weißer Fleck an der Stirn||
-Farben|die Schnippe|snip|weißer Fleck zwischen den Nüstern||
-Farben|der weiße Fuß|white sock|bis unter das Gelenk; höher: stocking||
+Körper|der Strahl|frog|weicher Keil an der Unterseite des Hufs|Z|
+Körper|der Kronrand|coronet||Z|
+Farben|der Fuchs|chestnut|USA auch: sorrel|Z|
+Farben|der Braune|bay|schwarze Mähne & schwarzer Schweif|Z|
+Farben|der Rappe|black||Z|
+Farben|der Schimmel|grey|USA: gray. Auch ein weißes Pferd heißt „grey“|Z|
+Farben|der Falbe|dun||Z|
+Farben|der Schecke|piebald|schwarz-weiß; andere Farben mit Weiß: skewbald. USA: pinto|Z|
+Farben|die Blesse|blaze|weißer Streifen im Gesicht|Z|
+Farben|der Stern|star|weißer Fleck an der Stirn|Z|
+Farben|die Schnippe|snip|weißer Fleck zwischen den Nüstern|Z|
+Farben|der weiße Fuß|white sock|bis unter das Gelenk; höher: stocking|Z|
 Ausrüstung|der Sattel|saddle||C|
 Ausrüstung|der Dressursattel|dressage saddle||C|
 Ausrüstung|der Sattelbaum|saddle tree||C|
 Ausrüstung|das Sattelblatt|saddle flap||C|
-Ausrüstung|die Pausche|knee roll|||
+Ausrüstung|die Pausche|knee roll||Z|
 Ausrüstung|der Vorderzwiesel|pommel||C|
 Ausrüstung|der Hinterzwiesel|cantle||C|
 Ausrüstung|der Sattelgurt|girth|USA auch: cinch (Western)|C|
-Ausrüstung|der Steigbügel|stirrup|||
-Ausrüstung|der Steigbügelriemen|stirrup leather|||
-Ausrüstung|die Schabracke|saddle cloth|in Form des Sattels: numnah||
+Ausrüstung|der Steigbügel|stirrup||Z|
+Ausrüstung|der Steigbügelriemen|stirrup leather||Z|
+Ausrüstung|die Schabracke|saddle cloth|in Form des Sattels: numnah|Z|
 Ausrüstung|der Zaum|bridle||C|
 Ausrüstung|die Trense|snaffle bridle||C|
 Ausrüstung|das Trensengebiss|snaffle bit||B|
@@ -221,22 +221,22 @@ Ausrüstung|der Führstrick|lead rope||C|
 Ausrüstung|die Longe|lunge line|britisch auch: lunge rein|C|
 Ausrüstung|der Kappzaum|cavesson|zum Longieren|C|
 Ausrüstung|die Gamaschen|boots|Schutz für die Beine|C|
-Ausrüstung|die Bandagen|bandages|USA: polo wraps||
-Ausrüstung|die Hufglocken|overreach boots|USA: bell boots||
+Ausrüstung|die Bandagen|bandages|USA: polo wraps|Z|
+Ausrüstung|die Hufglocken|overreach boots|USA: bell boots|Z|
 Ausrüstung|die Pferdedecke|rug|USA: blanket|C|
 Ausrüstung|die Abschwitzdecke|cooler||C|
 Ausrüstung|der Reithelm|riding helmet|britisch auch: riding hat|C|
 Ausrüstung|die Reithose|breeches|mit langem Bein: jodhpurs|C|
-Ausrüstung|die Reitstiefel|riding boots|||
+Ausrüstung|die Reitstiefel|riding boots||Z|
 Ausrüstung|die Reithandschuhe|riding gloves||C|
 Ausrüstung|die Sporen|spurs||C|
 Ausrüstung|die Gerte|whip|kurz: crop; lang: dressage whip|B|
 Ausrüstung|die Sicherheitsweste|body protector||C|
-Stall|der Stall|stable|Gebäude mit Höfen: yard. USA: barn||
+Stall|der Stall|stable|Gebäude mit Höfen: yard. USA: barn|Z|
 Stall|die Box|stable|genauer: loose box; USA: stall|C|
 Stall|die Sattelkammer|tack room||C|
 Stall|die Futterkammer|feed room||C|
-Stall|die Koppel|field|klein & ohne viel Gras: paddock||
+Stall|die Koppel|field|USA: pasture; klein & ohne viel Gras: paddock||
 Stall|der Weidegang|turnout||C|
 Stall|das Heu|hay||C|
 Stall|das Heunetz|haynet||C|
@@ -245,27 +245,27 @@ Stall|die Gerste|barley||C|
 Stall|das Kraftfutter|concentrates||C|
 Stall|der Salzleckstein|salt lick||C|
 Stall|die Tränke|water trough||C|
-Stall|das Stroh|straw|||
+Stall|das Stroh|straw||Z|
 Stall|die Einstreu|bedding||C|
 Stall|ausmisten|to muck out||C|
 Stall|der Mist|manure||C|
 Stall|führen|to lead||C|
 Stall|anbinden|to tie up||C|
 Stall|der Sicherheitsknoten|quick-release knot||C|
-Stall|satteln|to saddle up|Sattel & Zaum zusammen: to tack up||
-Stall|nachgurten|to tighten the girth|||
-Stall|der Reitlehrer|riding instructor|||
-Stall|die Reitstunde|riding lesson|||
-Stall|der Ausritt|hack|USA: trail ride||
+Stall|satteln|to saddle up|Sattel & Zaum zusammen: to tack up|Z|
+Stall|nachgurten|to tighten the girth||Z|
+Stall|der Reitlehrer|riding instructor||Z|
+Stall|die Reitstunde|riding lesson||Z|
+Stall|der Ausritt|hack|USA: trail ride|Z|
 Pflege|das Putzzeug|grooming kit||C|
-Pflege|putzen|to groom|||
+Pflege|putzen|to groom||Z|
 Pflege|der Striegel|curry comb||C|
-Pflege|die Kardätsche|body brush|weich, für Fell & Staub||
-Pflege|die Wurzelbürste|dandy brush|hart, für groben Schmutz||
+Pflege|die Kardätsche|body brush|weich, für Fell & Staub|Z|
+Pflege|die Wurzelbürste|dandy brush|hart, für groben Schmutz|Z|
 Pflege|der Hufkratzer|hoof pick||C|
 Pflege|das Schweißmesser|sweat scraper||C|
-Pflege|der Hufschmied|farrier|||
-Pflege|das Hufeisen|horseshoe|||
+Pflege|der Hufschmied|farrier||Z|
+Pflege|das Hufeisen|horseshoe||Z|
 Pflege|der Tierarzt|vet||C|
 Pflege|die Lahmheit|lameness||C|
 Pflege|die Kolik|colic||C|
