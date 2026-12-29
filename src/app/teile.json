@@ -1252,5 +1252,15 @@
   "art": "style",
   "tag": "<style id=\"lernweg-css\">",
   "datei": "1600_lernweg.css"
+ },
+ {
+  "art": "style",
+  "tag": "<style id=\"ausruestung-sitz-css\">",
+  "datei": "1610_ausruestung-sitz.css"
+ },
+ {
+  "art": "script",
+  "tag": "<script id=\"ausruestung-sitz-js\">",
+  "datei": "1610_ausruestung-sitz.js"
  }
 ]

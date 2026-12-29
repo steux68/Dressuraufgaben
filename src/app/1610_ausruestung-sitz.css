@@ -1,0 +1,20 @@
+/* Ausrüstung & Sitz (29.12.2026): Bild, Erklärung & Liste stehen immer am selben Platz */
+#theo:has(#thEq:not([hidden])),#theo:has(#thSz:not([hidden])){overflow-y:auto;overflow-x:hidden;min-height:0;-webkit-overflow-scrolling:touch}
+html body #theo .azT:not([hidden]){display:block;padding:0 0 12px;background:#fff}
+html body #theo .azT .azBild{position:relative;width:100%;aspect-ratio:1.175;margin:12px 0 0;background:#fff;cursor:default;/* sonst hält der Menü-Knopf das ganze Bild für einen Knopf & weicht auf die Texte aus */touch-action:manipulation}
+html body #theo .azT .azInfo{padding:12px 8px;background:#fff}
+html body #theo .azT .azInfo .nm{margin:0 0 4px;color:#e30613;text-transform:uppercase;font-weight:700;font-size:16px;line-height:18px;letter-spacing:0}
+html body #theo .azT .azInfo dl{margin:0;display:grid;grid-template-columns:56px minmax(0,1fr);gap:4px 8px}
+html body #theo .azT .azInfo dt{margin:0;font-size:12px;line-height:18px;color:#6e6e6a;font-weight:400}
+html body #theo .azT .azInfo dd{margin:0;font-size:14px;line-height:18px;color:#222}
+html body #theo .azT .azListe{display:grid;grid-template-columns:minmax(0,1fr)}
+html body #theo .azT .azListe button{display:flex;align-items:center;min-height:44px;margin:0;padding:0 8px;border:0;border-radius:0;outline-offset:-2px;background:#fff;font-size:14px;color:#222;text-align:left;box-shadow:none}
+html body #theo .azT .azListe button:nth-child(odd){background:#f4f4f2}
+html body #theo .azT .azListe.bits{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+html body #theo .azT .azListe.bits button{flex-direction:column;justify-content:center;gap:4px;min-height:92px;padding:8px 4px;font-size:12px;text-align:center;background:#f4f4f2}
+html body #theo .azT .azListe.bits svg{width:88px;height:52px}
+html body #theo .azT .azListe button[aria-pressed="true"]{position:relative;background:#cdff3e;font-weight:700;box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06)}
+html body #theo .azT .azNote{margin:12px 8px 0}
+html body #theo .azT .azBild svg{display:block;width:100%;height:100%}
+html body #theo .azT .azBild .agd{width:12px;height:12px;margin:0;transform:translate(-50%,-50%)}
+html body #theo .azT .azBild .agd.hier{width:18px;height:18px;background:#cdff3e;border:2px solid #1a1a1a;z-index:1}

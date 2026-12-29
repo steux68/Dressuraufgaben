@@ -976,18 +976,18 @@ function horses(){
 }
 
 let current='thsF';
-const SUBS=['thsF','thsG','thsQ','thsS','thsV','thsK','thsHi','thsA','thsB','thsH','thsZ','thsP'],SUBT=['thsF','thsG','thsQ'],SUBG=['thsB','thsA','thsV','thsK','thsS','thsHi'],SUBH=['thsH','thsZ'];let gen=false,curT='thsF',curG='thsB',curH='thsH';
+const SUBS=['thsF','thsG','thsQ','thsS','thsV','thsK','thsSz','thsHi','thsEq','thsA','thsB','thsH','thsZ','thsP'],SUBT=['thsF','thsG','thsQ'],SUBG=['thsB','thsA','thsV','thsK','thsS','thsSz','thsHi','thsEq'],SUBH=['thsH','thsZ'];let gen=false,curT='thsF',curG='thsB',curH='thsH';
 function group(G){gen=G;const set=G==='h'?SUBH:G?SUBG:SUBT;SUBS.forEach(id=>g(id).hidden=!set.includes(id));}
 function sub(which){
  current=which;if(gen==='h')curH=which;else if(gen)curG=which;else curT=which;
  SUBS.forEach(id=>g(id).setAttribute('aria-pressed',id===which));
  const quest=which==='thsQ'||which==='thsS',wip=which==='thsQ'&&!TESTS_WITH.includes(curId);
  g('thLearn').hidden=which!=='thsF';g('thGame').hidden=which!=='thsG';g('thQuest').hidden=!quest||wip;g('thWip').hidden=!wip;
- g('thSee').hidden=which!=='thsV';g('thHorse').hidden=which!=='thsP';g('thBody').hidden=which!=='thsK';g('thHi').hidden=which!=='thsHi';g('thAna').hidden=which!=='thsA';g('thVi').hidden=which!=='thsB';if(which!=='thsB'&&window.vierClose)vierClose();if(which!=='thsA'&&window.anaClose)anaClose();if(which!=='thsP'&&window.pferdeClose)pferdeClose();g('thHist').hidden=which!=='thsH';g('thQuo').hidden=which!=='thsZ';
- g('thStage').hidden=quest||['thsP','thsH','thsZ','thsA','thsB','thsK','thsHi'].includes(which);
+ g('thSee').hidden=which!=='thsV';g('thHorse').hidden=which!=='thsP';g('thBody').hidden=which!=='thsK';g('thHi').hidden=which!=='thsHi';g('thSz').hidden=which!=='thsSz';g('thEq').hidden=which!=='thsEq';g('thAna').hidden=which!=='thsA';g('thVi').hidden=which!=='thsB';if(which!=='thsB'&&window.vierClose)vierClose();if(which!=='thsA'&&window.anaClose)anaClose();if(which!=='thsP'&&window.pferdeClose)pferdeClose();g('thHist').hidden=which!=='thsH';g('thQuo').hidden=which!=='thsZ';
+ g('thStage').hidden=quest||['thsP','thsH','thsZ','thsA','thsB','thsK','thsHi','thsSz','thsEq'].includes(which);
  g('thArena').style.display=which==='thsV'?'none':'';g('thEye').style.display=which==='thsV'?'':'none';
  if(quest&&!wip){const set=which==='thsS'?S:QL();if(QS!==set){QS=set;fillChap();qbag=[];qs=qm=0;g('thQsc').textContent=0;g('thQmx').textContent=0;}}
- if(which==='thsF')showLearn();else if(which==='thsG')ask();else if(which==='thsV')seeMode(vMode);else if(which==='thsH')hist();else if(which==='thsZ')quotes();else if(which==='thsP')horses();else if(which==='thsK')bodyLang();else if(which==='thsHi')hilfen();else if(which==='thsA')anaOpen();else if(which==='thsB'&&window.vierOpen)vierOpen();else if(!wip)qask();
+ if(which==='thsF')showLearn();else if(which==='thsG')ask();else if(which==='thsV')seeMode(vMode);else if(which==='thsH')hist();else if(which==='thsZ')quotes();else if(which==='thsP')horses();else if(which==='thsK')bodyLang();else if(which==='thsHi')hilfen();else if(which==='thsSz'||which==='thsEq')azThema(which.replace('ths','th'));else if(which==='thsA')anaOpen();else if(which==='thsB'&&window.vierOpen)vierOpen();else if(!wip)qask();
  lockSoon();seeUi();figUi();
 }
 SUBS.forEach(id=>g(id).onclick=()=>sub(id));
