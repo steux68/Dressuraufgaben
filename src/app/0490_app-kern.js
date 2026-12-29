@@ -41,19 +41,22 @@ const P=$('paths'),ns='http://www.w3.org/2000/svg';
 function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
 try{const o=localStorage.getItem('r2best');if(o&&!localStorage.getItem('best_R2'))localStorage.setItem('best_R2',o)}catch(e){}
 function mk(d,g,cur,op){const p=document.createElementNS(ns,'path');p.setAttribute('d',d);p.setAttribute('fill','none');p.style.stroke='var('+G[g].c+')';p.setAttribute('stroke-width',cur?G[g].w:G[g].w-1);if(G[g].d)p.setAttribute('stroke-dasharray',G[g].d);p.setAttribute('stroke-linecap','round');p.setAttribute('opacity',op);if(cur)p.setAttribute('marker-end','url(#arrow)');P.appendChild(p)}
-function dot(cur,at){const e=document.createElementNS(ns,'circle');const xy=Array.isArray(at)?at:[190,200];e.setAttribute('cx',xy[0]);e.setAttribute('cy',xy[1]);e.setAttribute('r',6);e.style.fill=cur?'var(--galopp)':'var(--schritt)';P.appendChild(e)}
+function dot(cur,at,r){const e=document.createElementNS(ns,'circle');const xy=Array.isArray(at)?at:[190,200];e.setAttribute('cx',xy[0]);e.setAttribute('cy',xy[1]);e.setAttribute('r',r||6);e.style.fill=cur?'var(--fg)':'var(--schritt)';P.appendChild(e)}
+/* 29.12.2026 Selbsttest «aus dem Kopf»: Text & Weg der Lektion sind verborgen, nur Buchstabe & Startpunkt stehen da. Zeichnen im Selbsttest: 1030 */
+function startP(s){const m=s[3]&&s[3].match(/^M\s*(-?[\d.]+)[ ,]\s*(-?[\d.]+)/);return m?[+m[1],+m[2]]:s[4]}
 function draw(){P.innerHTML='';if(!S.length)return;const end=all?S.length-1:i;
-for(let k=0;k<=end;k++){const s=S[k],cur=!all&&k===i;if(s[3])mk(s[3],s[2],cur,cur||all?1:0.3);if(s[4]&&(cur||all))dot(cur,s[4])}
+for(let k=0;k<=end;k++){const s=S[k],cur=!all&&k===i;if(cur&&quiz&&!shown){dot(true,startP(s),4.5);continue}if(s[3])mk(s[3],s[2],cur,cur||all?1:0.3);if(s[4]&&(cur||all))dot(cur,s[4])}
 const s=S[i],hide=quiz&&!shown,tx=$('tx');
 $('lt').textContent=s[0];$('ct').textContent=(i+1)+' / '+S.length;
-tx.textContent=hide?'Was kommt hier? Tippen zum Aufdecken':s[1];tx.classList.toggle('long',!hide&&s[1].length>60);tx.style.color=hide?'var(--muted)':'var(--fg)';
-$('gt').textContent=hide?'':(s[5]||(s[4]?'Halten':G[s[2]].n));
+tx.textContent=hide?'Was kommt hier?':s[1];tx.classList.toggle('long',!hide&&s[1].length>60);tx.style.color=hide?'var(--muted)':'var(--fg)';if(hide){tx.setAttribute('role','button');tx.tabIndex=0}else{tx.removeAttribute('role');tx.removeAttribute('tabindex')}
+$('gt').textContent=hide?'Sag es laut oder zeichne den Weg ab dem Punkt. Tippen zeigt die Lösung.':(s[5]||(s[4]?'Halten':G[s[2]].n));
 $('al').textContent=all?'Schritt für Schritt':'Ganze Aufgabe'}
 $('nx').onclick=()=>{all=false;shown=false;i=(i+1)%S.length;draw()};
 $('pv').onclick=()=>{all=false;shown=false;i=(i-1+S.length)%S.length;draw()};
 $('qz').onclick=e=>{quiz=!quiz;shown=false;e.currentTarget.textContent='Selbsttest: '+(quiz?'an':'aus');draw()};
-$('al').onclick=()=>{all=!all;draw()};
-$('tx').onclick=()=>{shown=true;draw()};
+$('al').onclick=()=>{all=!all;if(all&&quiz){quiz=false;$('qz').textContent='Selbsttest: aus'}draw()};
+$('tx').onclick=$('gt').onclick=()=>{if(quiz&&!shown){shown=true;draw()}};
+$('tx').onkeydown=e=>{if((e.key==='Enter'||e.key===' ')&&quiz&&!shown){e.preventDefault();shown=true;draw()}};
 let gk=0,score=0,streak=0,best=0,answered=false;
 function gDraw(reveal){P.innerHTML='';const end=reveal?gk:gk-1;
 for(let k=0;k<=end;k++){const s=S[k],cur=reveal&&k===gk;if(s[3])mk(s[3],s[2],cur,cur?1:0.3);if(s[4]&&cur)dot(true,s[4])}}

@@ -2327,7 +2327,7 @@ html.gseen body .wsw .tg b:not(#z0):not(#z1)::after{animation:none!important;opa
 #bmG.hoch{background:#cdff3e!important;transition:none!important}
 @media (prefers-reduced-motion:reduce){#bmG{transition:none!important}}
 </style></head><body>
-<meta name="app-version" content="2026-12-28-gaps-1"><script src="common.js?v=2026-12-28-gaps-1"></script><script src="wischen.js?v=2026-12-28-gaps-1" defer></script><script src="schieber.js?v=2026-12-28-gaps-1" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
+<meta name="app-version" content="2026-12-29-kopf-1"><script src="common.js?v=2026-12-29-kopf-1"></script><script src="wischen.js?v=2026-12-29-kopf-1" defer></script><script src="schieber.js?v=2026-12-29-kopf-1" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
 
 <div class="app">
 <header class="head">
@@ -2398,7 +2398,7 @@ html.gseen body .wsw .tg b:not(#z0):not(#z1)::after{animation:none!important;opa
 <button id="pv">← Zurück</button>
 <button id="nx" class="primary">Weiter →</button>
 <button id="qz">Selbsttest: aus</button><button id="dz" type="button">Zeichnen: aus</button>
-<button id="cl" type="button">Ansage: aus</button><p id="lhint">Selbsttest: Text verbergen · Zeichnen: Weg zeichnen · Ansage: vorlesen</p><button id="al">Ganze Aufgabe</button>
+<button id="cl" type="button">Ansage: aus</button><p id="lhint">Selbsttest: aus dem Kopf · Zeichnen: Weg zeichnen · Ansage: vorlesen</p><button id="al">Ganze Aufgabe</button>
 </div>
 </section>
 <section class="panel off" id="game" aria-hidden="true">
@@ -2509,7 +2509,7 @@ html.gseen body .wsw .tg b:not(#z0):not(#z1)::after{animation:none!important;opa
 <p><b>Aufgabe wählen:</b> Auf der Startseite die Aufgabe antippen, mit „← Dressuraufgaben“ geht es zurück.</p>
 <p><b>Materialien:</b> Lernkarten R1–R6 zum Ausdrucken (A4, PDF) gibt es auf der Startseite direkt unter jeder Dressuraufgabe.</p>
 <p><b>Lernen:</b> Mit „Weiter“ Lektion für Lektion durchgehen. „Ganze Aufgabe“ zeigt den kompletten Weg.</p>
-<p><b>Selbsttest:</b> Der Text wird verborgen. Erst laut sagen, was kommt, dann auf die Karte tippen.</p>
+<p><b>Selbsttest:</b> Text &amp; Weg sind verborgen. Sag laut, was kommt, oder zeichne den Weg ab dem Punkt. Tippen zeigt die Lösung.</p>
 <p><b>Spiel:</b> „Was kommt als Nächstes?“ – drei Antworten, Punkte und Serie. Die beste Punktzahl bleibt auf deinem Handy gespeichert.</p></div>
 <div id="critBox"><h3 class="ih">Bewertet werden</h3>
 <p id="crit"></p></div>
@@ -2583,19 +2583,22 @@ const P=$('paths'),ns='http://www.w3.org/2000/svg';
 function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
 try{const o=localStorage.getItem('r2best');if(o&&!localStorage.getItem('best_R2'))localStorage.setItem('best_R2',o)}catch(e){}
 function mk(d,g,cur,op){const p=document.createElementNS(ns,'path');p.setAttribute('d',d);p.setAttribute('fill','none');p.style.stroke='var('+G[g].c+')';p.setAttribute('stroke-width',cur?G[g].w:G[g].w-1);if(G[g].d)p.setAttribute('stroke-dasharray',G[g].d);p.setAttribute('stroke-linecap','round');p.setAttribute('opacity',op);if(cur)p.setAttribute('marker-end','url(#arrow)');P.appendChild(p)}
-function dot(cur,at){const e=document.createElementNS(ns,'circle');const xy=Array.isArray(at)?at:[190,200];e.setAttribute('cx',xy[0]);e.setAttribute('cy',xy[1]);e.setAttribute('r',6);e.style.fill=cur?'var(--galopp)':'var(--schritt)';P.appendChild(e)}
+function dot(cur,at,r){const e=document.createElementNS(ns,'circle');const xy=Array.isArray(at)?at:[190,200];e.setAttribute('cx',xy[0]);e.setAttribute('cy',xy[1]);e.setAttribute('r',r||6);e.style.fill=cur?'var(--fg)':'var(--schritt)';P.appendChild(e)}
+/* 29.12.2026 Selbsttest «aus dem Kopf»: Text & Weg der Lektion sind verborgen, nur Buchstabe & Startpunkt stehen da. Zeichnen im Selbsttest: 1030 */
+function startP(s){const m=s[3]&&s[3].match(/^M\s*(-?[\d.]+)[ ,]\s*(-?[\d.]+)/);return m?[+m[1],+m[2]]:s[4]}
 function draw(){P.innerHTML='';if(!S.length)return;const end=all?S.length-1:i;
-for(let k=0;k<=end;k++){const s=S[k],cur=!all&&k===i;if(s[3])mk(s[3],s[2],cur,cur||all?1:0.3);if(s[4]&&(cur||all))dot(cur,s[4])}
+for(let k=0;k<=end;k++){const s=S[k],cur=!all&&k===i;if(cur&&quiz&&!shown){dot(true,startP(s),4.5);continue}if(s[3])mk(s[3],s[2],cur,cur||all?1:0.3);if(s[4]&&(cur||all))dot(cur,s[4])}
 const s=S[i],hide=quiz&&!shown,tx=$('tx');
 $('lt').textContent=s[0];$('ct').textContent=(i+1)+' / '+S.length;
-tx.textContent=hide?'Was kommt hier? Tippen zum Aufdecken':s[1];tx.classList.toggle('long',!hide&&s[1].length>60);tx.style.color=hide?'var(--muted)':'var(--fg)';
-$('gt').textContent=hide?'':(s[5]||(s[4]?'Halten':G[s[2]].n));
+tx.textContent=hide?'Was kommt hier?':s[1];tx.classList.toggle('long',!hide&&s[1].length>60);tx.style.color=hide?'var(--muted)':'var(--fg)';if(hide){tx.setAttribute('role','button');tx.tabIndex=0}else{tx.removeAttribute('role');tx.removeAttribute('tabindex')}
+$('gt').textContent=hide?'Sag es laut oder zeichne den Weg ab dem Punkt. Tippen zeigt die Lösung.':(s[5]||(s[4]?'Halten':G[s[2]].n));
 $('al').textContent=all?'Schritt für Schritt':'Ganze Aufgabe'}
 $('nx').onclick=()=>{all=false;shown=false;i=(i+1)%S.length;draw()};
 $('pv').onclick=()=>{all=false;shown=false;i=(i-1+S.length)%S.length;draw()};
 $('qz').onclick=e=>{quiz=!quiz;shown=false;e.currentTarget.textContent='Selbsttest: '+(quiz?'an':'aus');draw()};
-$('al').onclick=()=>{all=!all;draw()};
-$('tx').onclick=()=>{shown=true;draw()};
+$('al').onclick=()=>{all=!all;if(all&&quiz){quiz=false;$('qz').textContent='Selbsttest: aus'}draw()};
+$('tx').onclick=$('gt').onclick=()=>{if(quiz&&!shown){shown=true;draw()}};
+$('tx').onkeydown=e=>{if((e.key==='Enter'||e.key===' ')&&quiz&&!shown){e.preventDefault();shown=true;draw()}};
 let gk=0,score=0,streak=0,best=0,answered=false;
 function gDraw(reveal){P.innerHTML='';const end=reveal?gk:gk-1;
 for(let k=0;k<=end;k++){const s=S[k],cur=reveal&&k===gk;if(s[3])mk(s[3],s[2],cur,cur?1:0.3);if(s[4]&&cur)dot(true,s[4])}}
@@ -4989,31 +4992,39 @@ document.getElementById('nx').addEventListener('click',function(){clearTimeout(t
   return{m:m,short:u.L<L*.5,rev:rev};}
  function setGt(t){const g=document.getElementById('gt');if(g)g.textContent=t;}
  function tally(){return tot?' · '+okn+' von '+tot+' richtig':'';}
- draw=function(){_draw();if(!dz)return;if(dzS!==S){dzS=S;dzFor=null;tot=0;okn=0;}
+ /* 29.12.2026: im Selbsttest darf man denselben Weg aus dem Kopf zeichnen; danach stehen Text & Weg da */
+ const LN=document.getElementById('learn'),da=()=>!LN.classList.contains('off'),kopf=()=>quiz&&!shown&&!all&&da();let kI=-1;
+ function flaeche(){const an=dz&&da()||kopf();svg.style.touchAction=an?'none':'';svg.style.cursor=an?'crosshair':'';svg.classList.toggle('noswipe',an);}
+ new MutationObserver(flaeche).observe(LN,{attributes:true,attributeFilter:['class']});/* im Spiel & in der Theorie nicht zeichnen */
+ draw=function(){_draw();flaeche();if(!dz){if(kopf()||kI!==i||!quiz||all){pts=[];lineSet();}kI=i;if(dzS!==S){dzS=S;tot=0;okn=0;}return;}if(dzS!==S){dzS=S;dzFor=null;tot=0;okn=0;}
   const s=S[i],cur=P.querySelector('path[marker-end]');
   if(dzFor!==i){if(cur)cur.remove();pts=[];lineSet();const st=s[3]&&startOf(s[3]);
-   if(st){const e=document.createElementNS(NSV,'circle');e.setAttribute('cx',st[0]);e.setAttribute('cy',st[1]);e.setAttribute('r',6);e.style.fill='var(--galopp)';P.appendChild(e);}
+   if(st){const e=document.createElementNS(NSV,'circle');e.setAttribute('cx',st[0]);e.setAttribute('cy',st[1]);e.setAttribute('r',4.5);e.style.fill='var(--fg)';P.appendChild(e);}
    setGt(s[3]?'Zeichne den Weg mit dem Finger, beginne beim Punkt.'+tally():'Halten – hier gibt es nichts zu zeichnen. Weiter →');}
  };
- function mode(on){dz=on;btn.textContent='Zeichnen: '+(on?'an':'aus');svg.style.touchAction=on?'none':'';svg.style.cursor=on?'crosshair':'';
+ function mode(on){dz=on;btn.textContent='Zeichnen: '+(on?'an':'aus');
   if(on){quiz=false;all=false;shown=false;const q=document.getElementById('qz');if(q)q.textContent='Selbsttest: aus';tot=0;okn=0;}
   dzFor=null;pts=[];lineSet();draw();}
  btn.onclick=()=>mode(!dz);
- const qz=document.getElementById('qz');if(qz)qz.addEventListener('click',()=>{if(dz&&quiz)mode(false);});
+ const qz=document.getElementById('qz');if(qz)qz.addEventListener('click',()=>{if(quiz){tot=0;okn=0;}if(dz&&quiz)mode(false);});
  const al=document.getElementById('al');if(al)al.addEventListener('click',()=>{if(dz)mode(false);});
  function xy(e){const p=svg.createSVGPoint();p.x=e.clientX;p.y=e.clientY;const q=p.matrixTransform(svg.getScreenCTM().inverse());return[q.x,q.y];}
- svg.addEventListener('pointerdown',e=>{if(!dz||!S[i]||!S[i][3])return;e.preventDefault();if(dzFor===i){dzFor=null;draw();}drawing=true;pts=[xy(e)];lineSet();try{svg.setPointerCapture(e.pointerId);}catch(_){}});
+ svg.addEventListener('pointerdown',e=>{if(!S[i]||!(kopf()||dz&&da()&&S[i][3]))return;e.preventDefault();if(dz&&dzFor===i){dzFor=null;draw();}drawing=true;pts=[xy(e)];lineSet();try{svg.setPointerCapture(e.pointerId);}catch(_){}});
+ /* der Browser soll aus dem Zeichnen kein Wischen machen, sonst schluckt er den nächsten Tipp */
+ svg.addEventListener('touchstart',e=>{if(e.touches.length===1&&svg.style.touchAction==='none')e.preventDefault();},{passive:false});
  svg.addEventListener('pointermove',e=>{if(!drawing)return;const p=xy(e),l=pts[pts.length-1];if(dist(p,l)>1.5){pts.push(p);lineSet();}});
- function end(){if(!drawing)return;drawing=false;const s=S[i];
+ function end(){if(!drawing)return;drawing=false;const s=S[i],K=!dz&&kopf();
+  if(K&&pts.length<3){shown=true;draw();return;}/* nur getippt: Lösung zeigen */
+  if(K&&!s[3]){shown=true;_draw();flaeche();setGt('Hier wird gehalten, ohne Weg.');return;}
   if(pts.length<3){pts=[];lineSet();return;}
   const r=judge(s[3]);if(!r){return;}
-  dzFor=i;tot++;let t;
+  if(!K)dzFor=i;tot++;let t;
   if(r.short){t='Zu kurz – der richtige Weg ist länger.';}
   else if(r.rev){t='Die Richtung stimmt nicht – der Weg läuft andersherum.';}
   else if(r.m<=12){okn++;t='Gut getroffen.';}
   else if(r.m<=22){t='Fast – schau, wo der Weg genau läuft.';}
   else{t='Nicht ganz – so läuft der Weg.';}
-  _draw();setGt(t+tally());}
+  if(K)shown=true;_draw();flaeche();setGt(K?document.getElementById('gt').textContent+' · '+t.replace(/\.$/,'')+tally():t+tally());}
  svg.addEventListener('pointerup',end);svg.addEventListener('pointercancel',end);
 })();
 </script>

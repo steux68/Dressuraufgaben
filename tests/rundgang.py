@@ -52,6 +52,15 @@ try:
   for i in ids:
    pg.evaluate("typeof openWissen==='function'&&openWissen()");pg.wait_for_timeout(150)
    pg.evaluate(f"document.getElementById('{i}').click()");pg.wait_for_timeout(350);chk('wissen/'+i)
+  # Selbsttest «aus dem Kopf» (29.12.2026): vor dem Aufdecken weder Text noch Weg, danach beides; Zeichnen deckt auf
+  WEG="[document.querySelectorAll('#paths path[marker-end]').length,document.getElementById('tx').textContent!==S[i][1]]"
+  for n in range(1,7):
+   pg.goto(f'http://localhost:8765/index.html#r{n}');pg.reload();pg.wait_for_timeout(700);pg.click('#qz')
+   for k in range(pg.evaluate('S.length')):
+    if pg.evaluate(WEG)!=[0,True]: errs.append(('Selbsttest verrät die Lösung',f'r{n} Lektion {k+1}'))
+    pg.click('#tx')
+    if pg.evaluate(WEG)!=[1 if pg.evaluate('!!S[i][3]') else 0,False]: errs.append(('Selbsttest deckt nicht auf',f'r{n} Lektion {k+1}'))
+    pg.evaluate("document.getElementById('nx').click()")
   # Seitenmenü: öffnen, aufklappen, von einer Aufgabe zur anderen springen, Zurück schließt nur das Menü
   pg.goto('http://localhost:8765/index.html#r1');pg.wait_for_timeout(300);pg.reload()
   pg.wait_for_function("window.bmAuf&&!document.getElementById('bmG').classList.contains('weg')",timeout=8000)
