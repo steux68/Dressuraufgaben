@@ -575,6 +575,7 @@ const VW={b:'Du bist vorne im Bereich beider Augen. Hier sieht dich das Pferd am
 function spKasten(n,ok,von){return '<div class="siko spko"><span class="sialle">'+n+' Fragen</span><span class="sipkt">Punkte <strong>'+(von?ok+' / '+von:'–')+'</strong></span></div>';}
 /* Ergebnis nach einer Runde, in allen Spielen gleich (wie DOCH!) */
 function spErgebnis(ok,n,attr){return '<div class="sperg"><p class="spe1">'+ok+' von '+n+' richtig</p><p class="spe2">'+(ok/n>=.85?'Sehr gut!':ok/n>=.6?'Gut. Noch eine Runde?':'Schau dir Lernen noch einmal an.')+'</p><button type="button" class="spneu" '+attr+'><span>Noch eine Runde</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12H22M17 7l5 5-5 5"/></svg></button></div>';}
+window.spKasten=spKasten;window.spErgebnis=spErgebnis; /* auch für 1610 (Ausrüstung & Sitz) */
 function vKasten(){const q=g('thVquiz'),a=q.querySelector(':scope>.spko');if(a)a.remove();q.insertAdjacentHTML('afterbegin',spKasten(VR,vs,vm));}
 const VR=10;let vq=[],vn=0,vs=0,vm=0,vk='',vdone=false;
 function rnd(a,b){return a+Math.random()*(b-a);}

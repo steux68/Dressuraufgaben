@@ -44,7 +44,7 @@ const HAND='<path d="M1066 284C1080 280 1098 284 1106 294C1112 306 1110 322 1102
 const KOPF='<path d="M886 20L884 54C900 66 920 64 932 54L936 26Z" fill="'+W+'" stroke="'+K+'" stroke-width="4"/><path d="M872 -66C864 -30 868 6 886 24C902 38 934 40 950 32C960 26 960 14 958 8L964 2L960 -6L966 -12L960 -18L974 -26L960 -48L960 -70Z" fill="'+W+'" stroke="'+K+'" stroke-width="4" stroke-linejoin="round"/><path d="M892 -34C886 -46 902 -54 908 -42C912 -32 904 -18 896 -20" fill="none" stroke="'+K+'" stroke-width="3.4" stroke-linecap="round"/><path d="M906 -64C912 -30 918 0 934 34" fill="none" stroke="'+K+'" stroke-width="4"/><path d="M858 -56C850 -112 888 -138 924 -134C960 -130 976 -100 974 -68L1006 -58C1002 -50 988 -50 974 -54L880 -58C872 -52 864 -52 858 -56Z" fill="'+K+'" stroke="'+W+'" stroke-width="2"/>';
 const ZUEGEL=riem('M1100 312L1604 450',6);
 function tr0(){return riem('M1456 236C1478 262 1494 306 1532 352L1598 438',7)+riem('M1464 252C1490 262 1525 260 1556 252',7)+riem('M1622 368C1608 378 1580 400 1562 412C1553 424 1546 438 1541 452',8)+ring(1606,452,14,5);}
-const lin=(a,b,c,d)=>'<path d="M'+a+' '+b+'L'+c+' '+d+'" stroke="'+W+'" stroke-width="9"/><path d="M'+a+' '+b+'L'+c+' '+d+'" stroke="#e30613" stroke-width="4" stroke-dasharray="14 10"/>';
+const lin=(a,b,c,d)=>'<g class="azL"><path d="M'+a+' '+b+'L'+c+' '+d+'" stroke="'+W+'" stroke-width="9"/><path d="M'+a+' '+b+'L'+c+' '+d+'" stroke="#e30613" stroke-width="4" stroke-dasharray="14 10"/></g>';
 function reiter(x){const s='<g transform="translate(0 0)">'+sattelK()+'</g>';
  return pferd(.42)+s+tr0()+(x==='bein'?'<g opacity=".3" transform="rotate(17 1050 520)">'+STIEFEL+'</g>':'')+BEIN+STIEFEL+BUEGEL+(x==='hand'?ZUEGEL:'')+RUMPF+KOPF+(x==='hand'?'':ZUEGEL)+HAND+ARM
  +(x==='ruecken'?lin(900,-150,900,760):'')+(x==='hand'?lin(934,262,1606,452):'');}
@@ -117,12 +117,44 @@ const NOTE={thEq:'Regeln: Österreichische Turnierordnung (ÖTO) 2026, § 102. E
  thSz:'Der Sitz & die Hilfengebung stehen bei R1 bis R6 auf dem Richterblatt. Reiter: eigene Zeichnung. Pferd: Goubaux & Barrier, 1892, gemeinfrei.'};
 const S={thEq:{t:0,i:[0,0,0]},thSz:{t:0,i:[0,0,0]}};
 const $=id=>document.getElementById(id);
+/* ---- Spiel (29.12.2026): vierter Reiter, 10 Fragen. Ausrüstung: Namen; Sitz: eigene Fragen. [Reiter, Punkt, Frage, richtig, falsch, falsch] ---- */
+const SF=[
+ [0,0,'Du schaust auf den Hals des Pferdes. Was passiert?','Dein Gewicht kippt nach vorn.','Dein Bein wird länger.','Deine Hand wird ruhiger.'],
+ [0,1,'Du ziehst die Schultern hoch. Wo kommt die Spannung an?','Im Pferdemaul','An den Hinterbeinen','Nirgends, das Pferd merkt es nicht.'],
+ [0,2,'Wie ist der untere Rücken richtig?','Gerade & beweglich','Hohl & fest','Rund & schlaff'],
+ [0,3,'Du sitzt schief. Was tut das Pferd?','Es tritt dorthin, wo dein Gewicht sitzt.','Es läuft gerader.','Es merkt nichts davon.'],
+ [0,4,'Welche Punkte liegen auf einer Linie?','Ohr, Schulter, Hüfte & Absatz','Kinn, Knie & Fußspitze','Ohr, Hand & Knie','So sitzt du im Gleichgewicht.'],
+ [0,4,'Dein Fuß steht weit vorn. Wie heißt der Fehler?','Stuhlsitz','Spaltsitz','Leichter Sitz'],
+ [2,3,'Was sagt der verwahrende Schenkel?','„Bleib mit der Hinterhand hier.“','„Geh schneller.“','„Geh rückwärts.“'],
+ [1,1,'Woher kommt eine feine Zügelhilfe?','Aus dem Handgelenk','Aus dem ganzen Arm','Aus der Schulter'],
+ [1,2,'Wie trägst du die Faust?','Aufrecht, der Daumen liegt oben','Flach, der Handrücken liegt oben','Am Sattel abgestützt'],
+ [1,3,'Was bildet eine gerade Linie?','Ellbogen, Hand & Pferdemaul','Schulter, Hand & Knie','Hand, Mähne & Pferdeohren'],
+ [2,1,'Wie liegt das Knie richtig?','Tief & flach, ohne Druck','Fest an den Sattel geklemmt','Hoch & weit vorn'],
+ [2,2,'Was sagt der Schenkel am Gurt?','„Geh vorwärts.“','„Bleib stehen.“','„Geh rückwärts.“']];
+const mix=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+function runde(id){let l;
+ if(id==='thSz')l=mix(SF).slice(0,10).map(f=>({t:f[0],i:f[1],q:f[2],a:f[3],o:mix(f.slice(3,6)),w:f[6]}));
+ else l=mix([3,3,4].flatMap((n,t)=>{const L=TH.thEq.t[t].l,N=L.map(y=>y.n);return mix(N.map((_,i)=>i)).slice(0,n).map(i=>({t,i,q:t===1?'Wie heißt dieses Gebiss?':'Wie heißt dieser Teil?',a:N[i],o:mix([N[i]].concat(mix(N.filter((_,k)=>k!==i)).slice(0,2)))}));}));
+ S[id].g={l,n:0,ok:0,von:0,w:-1};}
+const pfeil=(k,d)=>'<button type="button" class="sx-a sx-'+k+'"'+(k==='r'?' data-w="1" aria-label="Weiter"':' aria-label="Zurück"')+(d?' disabled':'')+'><svg viewBox="-12 -12 24 24" aria-hidden="true"><path'+(k==='l'?' transform="rotate(180)"':'')+' d="M5.4 0L-4.6 -4.9L-2.2 0L-4.6 4.9Z"/></svg></button>';
+const reiterLeiste=(id)=>'<div class="anaSeg blseg">'+TH[id].t.map((y,j)=>'<button type="button" data-t="'+j+'" aria-pressed="'+(j===S[id].t)+'">'+y.k+'</button>').join('')+'<button type="button" data-t="3" aria-pressed="'+(S[id].t===3)+'">Spiel</button></div>';
+const ortIn=(p,vb)=>'left:'+((p[0]-vb[0])/vb[2]*100).toFixed(2)+'%;top:'+((p[1]-vb[1])/vb[3]*100).toFixed(2)+'%';
+function spiel(id){
+ const R=$(id),G=S[id].g,n=G.l.length;let h=reiterLeiste(id)+spKasten(n,G.ok,G.von);
+ if(G.n>=n){R.innerHTML=h+spErgebnis(G.ok,n,'data-neu="1"');return;}
+ const f=G.l[G.n],t=TH[id].t[f.t],x=t.l[f.i],vb=t.v.split(' ').map(Number),da=G.w>=0,gut=da&&f.o[G.w]===f.a;
+ const warum=f.w||x.r[id==='thSz'&&!/^Du|^Dein|sagt/.test(f.q)?2:0][1];
+ h+='<div class="azBild azFest'+(da?'':' frage')+'"><svg viewBox="'+t.v+'" role="img" aria-label="'+(t.bits?'Gebiss von vorn':t.alt)+'">'+(t.bits?GB[x.b]():t.b())+'</svg>'+(t.bits||(f.w&&!da)?'':'<span class="agd hier" style="'+ortIn(x.p,vb)+'"></span>')+'</div>'
+  +'<div class="sx-q azF" aria-live="polite">'+(da?'<p class="azW"><strong>'+(gut?'Richtig.':'Leider falsch.')+'</strong> '+warum+'</p>':'<p>'+f.q+'</p>')+pfeil('l',true)+pfeil('r',!da)+'<span class="sx-n" data-n="'+(G.n+1)+' / '+n+'"></span></div>'
+  +'<div class="azA sx-opts">'+f.o.map((o,j)=>{const ok=da&&o===f.a,bad=da&&j===G.w&&!ok;return '<button type="button" data-o="'+j+'"'+(ok?' class="ok"':bad?' class="bad"':'')+(da?' disabled':'')+'><span>'+o+'</span>'+(ok?'<b aria-label="richtig">✓</b>':bad?'<b aria-label="falsch">✕</b>':'')+'</button>';}).join('')+'</div>';
+ R.innerHTML=h;}
 const info=x=>'<p class="nm">'+x.n+'</p><dl>'+x.r.map(z=>'<dt>'+z[0]+'</dt><dd>'+z[1]+'</dd>').join('')+'</dl>';
 function mal(id){
+ if(S[id].t===3){if(!S[id].g)runde(id);spiel(id);return;}
  const R=$(id),s=S[id],T=TH[id].t,t=T[s.t],i=s.i[s.t],x=t.l[i],vb=t.v.split(' ').map(Number);
  const ort=y=>'left:'+((y.p[0]-vb[0])/vb[2]*100).toFixed(2)+'%;top:'+((y.p[1]-vb[1])/vb[3]*100).toFixed(2)+'%';
  const pkt=t.bits?'':t.l.map((y,j)=>'<span class="agd'+(j===i?' hier':'')+'" style="'+ort(y)+'"></span>').join('');
- R.innerHTML='<div class="anaSeg blseg">'+T.map((y,j)=>'<button type="button" data-t="'+j+'" aria-pressed="'+(j===s.t)+'">'+y.k+'</button>').join('')+'</div>'
+ R.innerHTML=reiterLeiste(id)
   +'<div class="azBild"><svg viewBox="'+t.v+'" role="img" aria-label="'+(t.bits?x.n:t.alt)+'">'+(t.bits?GB[x.b]():t.b())+'</svg>'+pkt+'</div>'
   +'<div class="azInfo" aria-live="polite">'+info(x)+'</div>'
   +'<div class="azListe'+(t.bits?' bits':'')+'">'+t.l.map((y,j)=>'<button type="button" data-i="'+j+'" aria-pressed="'+(j===i)+'">'+(t.bits?'<svg viewBox="16 70 398 232" aria-hidden="true">'+GB[y.b]()+'</svg>':'')+'<span>'+y.n+'</span></button>').join('')+'</div>'
@@ -131,7 +163,8 @@ function mal(id){
 }
 
 window.azThema=function(id){const R=$(id);if(!R.dataset.on){R.dataset.on='1';R.addEventListener('click',e=>{const s=S[id],b=e.target.closest('button'),t=TH[id].t[s.t];
-  if(b){if(b.dataset.t)s.t=+b.dataset.t;else if(b.dataset.i)s.i[s.t]=+b.dataset.i;}
+  if(s.t===3&&!(b&&b.dataset.t)){const G=s.g;if(!b||b.disabled)return;if(b.dataset.neu)runde(id);else if(b.dataset.w){G.n++;G.w=-1;}else if(b.dataset.o&&G.w<0){G.w=+b.dataset.o;G.von++;const f=G.l[G.n];if(f.o[G.w]===f.a)G.ok++;}else return;mal(id);return;}
+  if(b){if(b.dataset.t){s.t=+b.dataset.t;if(s.t===3&&s.g&&s.g.n>=s.g.l.length)s.g=null;}else if(b.dataset.i)s.i[s.t]=+b.dataset.i;}
   else{const v=e.target.closest('.azBild');if(!v||t.bits)return;const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(v.firstChild.getScreenCTM().inverse());let d=1e9,k=0;t.l.forEach((y,j)=>{const h=Math.hypot(y.p[0]-p.x,y.p[1]-p.y);if(h<d){d=h;k=j;}});s.i[s.t]=k;}
   mal(id);});}mal(id);};
 })();
