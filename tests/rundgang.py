@@ -61,6 +61,9 @@ try:
     pg.click('#tx')
     if pg.evaluate(WEG)!=[1 if pg.evaluate('!!S[i][3]') else 0,False]: errs.append(('Selbsttest deckt nicht auf',f'r{n} Lektion {k+1} {pg.evaluate(WEG)} {pg.evaluate("[ct.textContent,shown,ende,quiz]")}'))
     pg.evaluate("document.getElementById('nx').click()")
+  # Bildquellen in Wunder (29.12.2026): höchstens die 6 bekannten offenen Bilder, sonst fehlt ein Nachweis
+  offen=pg.evaluate("GAL.filter(x=>/noch zu (klären|prüfen)/.test(x.l)).map(x=>x.f)")
+  if len(offen)>6: errs.append(('Bildquelle offen',str(offen)[:200]))
   # Lernweg (29.12.2026): Text passt auf jeder Karte, Schlusskarte, Stelle gemerkt, Fehler üben, plausible Antworten, Viereck bleibt gleich
   for n in range(1,7):
    pg.goto(f'http://localhost:8765/index.html#r{n}');pg.reload();pg.wait_for_timeout(700);pg.evaluate("openTest(T.id)");pg.wait_for_timeout(200);V0=pg.evaluate(VE)

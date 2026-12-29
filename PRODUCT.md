@@ -57,7 +57,7 @@ PASSAGE zeigt jede Lektion als Weg im Viereck & verbindet die sechs österreichi
 **Noch offen (nicht als entschieden behandeln)**
 - Offizielle Freigabe: Rechtliches & die Zustimmung des OEPS stehen aus. Die Blätter R3–R6 stammen von 2011/2012 & sind vom OEPS noch zu bestätigen.
 - Fachliche Prüfung der Pferdewissen-Texte durch Reitlehrer, Hufschmied oder Tierarzt.
-- Englische Fassung: geplant. Der Schalter DE | EN ist da, der Inhalt noch nicht.
+- Englische Fassung: geplant. Der Schalter DE | EN ist ausgeblendet, bis der Inhalt da ist.
 - Ob die App später verkauft wird. Heute ist sie gratis & ohne Werbung; das ist der Stand, kein Versprechen für immer.
 - Markenprüfung „PASSAGE“ & eigene Domain.
 
