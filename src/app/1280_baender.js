@@ -17,4 +17,5 @@ const K={'dressuraufgaben':'a','pferdewissen':'w','geschichte':'g','zitate':'z',
   const u=sp.querySelector('.u');if(u){h.style.setProperty('--dy',(hr.top-u.getBoundingClientRect().top).toFixed(2)+'px');}});}
  fit=fit1;let ro=null;const watch=()=>{if(!window.ResizeObserver)return;if(!ro)ro=new ResizeObserver(()=>fit());document.querySelectorAll('.secH').forEach(h=>{if(!h._ro){h._ro=1;ro.observe(h);}});};
  const fit0=fit;fit=function(){fit0();watch();};
- window.addEventListener('resize',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{capR=0;fit()});setTimeout(fit,300);setTimeout(fit,1500);setTimeout(fit,3500);})();
+ window.addEventListener('resize',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{capR=0;fit()});/* 29.12.: Start direkt in einer Aufgabe (#r1): Titelschrift gleich laden, sonst wird mit der Ersatzschrift gemessen & der Titel ist zu breit */
+ if(document.fonts&&document.fonts.load)document.fonts.load('600 35px DdBand').then(()=>{capR=0;fit()},()=>{});setTimeout(fit,300);setTimeout(fit,1500);setTimeout(fit,3500);})();

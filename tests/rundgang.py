@@ -55,12 +55,28 @@ try:
   # Selbsttest «aus dem Kopf» (29.12.2026): vor dem Aufdecken weder Text noch Weg, danach beides; Zeichnen deckt auf
   WEG="[document.querySelectorAll('#paths path[marker-end]').length,document.getElementById('tx').textContent!==S[i][1]]"
   for n in range(1,7):
-   pg.goto(f'http://localhost:8765/index.html#r{n}');pg.reload();pg.wait_for_timeout(700);pg.click('#qz')
+   pg.goto(f'http://localhost:8765/index.html#r{n}');pg.reload();pg.wait_for_timeout(700);pg.evaluate('openTest(T.id)');pg.wait_for_timeout(200);pg.click('#qz')
    for k in range(pg.evaluate('S.length')):
     if pg.evaluate(WEG)!=[0,True]: errs.append(('Selbsttest verrät die Lösung',f'r{n} Lektion {k+1}'))
     pg.click('#tx')
-    if pg.evaluate(WEG)!=[1 if pg.evaluate('!!S[i][3]') else 0,False]: errs.append(('Selbsttest deckt nicht auf',f'r{n} Lektion {k+1}'))
+    if pg.evaluate(WEG)!=[1 if pg.evaluate('!!S[i][3]') else 0,False]: errs.append(('Selbsttest deckt nicht auf',f'r{n} Lektion {k+1} {pg.evaluate(WEG)} {pg.evaluate("[ct.textContent,shown,ende,quiz]")}'))
     pg.evaluate("document.getElementById('nx').click()")
+  # Lernweg (29.12.2026): Text passt auf jeder Karte, Schlusskarte, Stelle gemerkt, Fehler üben, plausible Antworten, Viereck bleibt gleich
+  for n in range(1,7):
+   pg.goto(f'http://localhost:8765/index.html#r{n}');pg.reload();pg.wait_for_timeout(700);pg.evaluate("openTest(T.id)");pg.wait_for_timeout(200);V0=pg.evaluate(VE)
+   eng=pg.evaluate("(()=>{const r=[],c=document.querySelector('#learn .card');for(let k=0;k<S.length;k++){if(c.scrollHeight>c.clientHeight+1)r.push(k+1);nx.click()}return r})()")
+   if eng: errs.append(('Text passt nicht in die Karte',f'r{n} {eng}'))
+   if not pg.evaluate("ende&&!wg.hidden"): errs.append(('Schlusskarte fehlt',f'r{n}'))
+   pg.wait_for_timeout(100)
+   if pg.evaluate(VE)!=V0: errs.append(('Viereck springt auf der Schlusskarte',f'r{n}'))
+   pg.evaluate("nx.click();nx.click();nx.click()");pg.reload();pg.wait_for_timeout(700)
+   if pg.evaluate('i')!=2: errs.append(('Stelle nicht gemerkt',f"r{n} {pg.evaluate('i')}"))
+   if pg.evaluate("S.some((s,k)=>{for(let z=0;z<20;z++){const f=falsche(k);if(f.length!==2||f.some(x=>x[1]===s[1])||f[0][1]===f[1][1])return true}return false})"): errs.append(('Falsche Antworten doppelt oder richtig',f'r{n}'))
+   pg.click('#mGame');pg.evaluate("S.forEach((s,k)=>{[...document.querySelectorAll('#opts .opt')].find(o=>(k===1||k===4)?!o.dataset.right:o.dataset.right).click();gn.click()})");pg.wait_for_timeout(600)
+   if pg.evaluate("[miss.length,document.querySelectorAll('#opts .fl .opt').length]")!=[2,2]: errs.append(('Fehlerliste stimmt nicht',f'r{n}'))
+   if pg.evaluate(VE)!=V0: errs.append(('Viereck springt beim Ergebnis',f'r{n} {V0} {pg.evaluate(VE)}'))
+   pg.evaluate("fu.click()")
+   if pg.evaluate("[rd.length,gk]")!=[2,1]: errs.append(('Fehler üben startet nicht',f'r{n}'))
   # Seitenmenü: öffnen, aufklappen, von einer Aufgabe zur anderen springen, Zurück schließt nur das Menü
   pg.goto('http://localhost:8765/index.html#r1');pg.wait_for_timeout(300);pg.reload()
   pg.wait_for_function("window.bmAuf&&!document.getElementById('bmG').classList.contains('weg')",timeout=8000)

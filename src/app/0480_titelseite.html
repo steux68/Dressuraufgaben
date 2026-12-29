@@ -46,16 +46,18 @@
 <div class="top"><span class="badge" id="lt">A</span><span class="count" id="ct">1 / 19</span></div>
 <p id="tx"></p>
 <p id="gt"></p>
+<button type="button" id="wg" hidden></button>
+<p id="dn"></p>
 </div>
 <div class="btns">
 <button id="pv">← Zurück</button>
 <button id="nx" class="primary">Weiter →</button>
 <button id="qz">Selbsttest: aus</button><button id="dz" type="button">Zeichnen: aus</button>
-<button id="cl" type="button">Ansage: aus</button><p id="lhint">Selbsttest: aus dem Kopf · Zeichnen: Weg zeichnen · Ansage: vorlesen</p><button id="al">Ganze Aufgabe</button>
+<button id="cl" type="button">Ansage: aus</button><p id="lhint">Erst ansehen, dann Selbsttest, dann Spiel · Ansage liest vor</p><button id="al">Ganze Aufgabe</button>
 </div>
 </section>
 <section class="panel off" id="game" aria-hidden="true">
-<div class="score stand"><span class="stl">Stand</span><span class="stb">Punkte <strong id="sc">0</strong> / <span id="mx">0</span> · Serie <strong id="sr">0</strong> · Beste <strong id="bs">0</strong></span><button id="gr" class="mini">Neu</button></div>
+<div class="score stand"><span class="stl">Stand</span><span class="stb">Punkte <strong id="sc">0</strong> / <span id="mx">0</span> · Serie <strong id="sr">0</strong><span id="bsw" hidden> · Beste <strong id="bs">0</strong></span></span><button id="gr" class="mini">Neu</button></div>
 <div class="qrow"><p id="gq" aria-live="polite">Was kommt als Nächstes?</p></div>
 <div class="opts" id="opts"></div>
 <div class="qbar"><span class="qnum" id="gqc"></span><button id="gn" class="primary">Weiter</button></div>
@@ -161,9 +163,9 @@
 <div><h3 class="ih">So lernst du</h3>
 <p><b>Aufgabe wählen:</b> Auf der Startseite die Aufgabe antippen, mit „← Dressuraufgaben“ geht es zurück.</p>
 <p><b>Materialien:</b> Lernkarten R1–R6 zum Ausdrucken (A4, PDF) gibt es auf der Startseite direkt unter jeder Dressuraufgabe.</p>
-<p><b>Lernen:</b> Mit „Weiter“ Lektion für Lektion durchgehen. „Ganze Aufgabe“ zeigt den kompletten Weg.</p>
+<p><b>Lernen:</b> Mit „Weiter“ Lektion für Lektion durchgehen. „Ganze Aufgabe“ reitet den kompletten Weg ab. „Weiterlernen“ auf der Startseite öffnet die Lektion, bei der du warst.</p>
 <p><b>Selbsttest:</b> Text &amp; Weg sind verborgen. Sag laut, was kommt, oder zeichne den Weg ab dem Punkt. Tippen zeigt die Lösung.</p>
-<p><b>Spiel:</b> „Was kommt als Nächstes?“ – drei Antworten, Punkte und Serie. Die beste Punktzahl bleibt auf deinem Handy gespeichert.</p></div>
+<p><b>Spiel:</b> „Was kommt als Nächstes?“ – drei Antworten, Punkte und Serie. Am Ende siehst du deine Fehler &amp; kannst nur sie üben. Die beste Punktzahl bleibt auf deinem Handy gespeichert.</p></div>
 <div id="critBox"><h3 class="ih">Bewertet werden</h3>
 <p id="crit"></p></div>
 <div class="small">

@@ -1,0 +1,22 @@
+/* 29.12.2026 Lernweg (Kritik F3–F15): Schlusskarte, «danach», Figur-Notiz, Ergebnis im Spiel. Nur Werte aus dem Rahmen */
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #learn .card #dn{order:3;margin:0!important;font-size:14px;line-height:18px;color:#6e6e6a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #learn .card #dn:empty{display:none!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #learn .figl{position:relative;display:inline;min-height:0;height:auto;margin:0;padding:0;border:0;background:none;box-shadow:none;font:inherit;font-size:12px;color:#6e6e6a;white-space:nowrap}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #learn .figl::after{content:"";position:absolute;inset:-14px -8px}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #learn.ende .card :is(.badge,#dn){display:none!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) :is(#learn .card #wg,#game #opts #fu){position:relative;flex:none;box-sizing:border-box;width:100%;height:48px!important;min-height:48px!important;margin:0;padding:0 12px!important;border:0!important;border-radius:0!important;text-align:left;font:700 16px/48px Carlito,Lato,sans-serif;color:#1a1a1a;background:#ebebeb var(--pfeilvor) right 12px center/24px no-repeat!important;box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06)!important;cursor:pointer}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #learn .card #wg{order:3}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #learn .card #wg[hidden]{display:none!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #game #opts .fl{flex:none;height:121px;margin:0 0 8px;overflow-y:auto;overscroll-behavior:contain}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #game #bsw[hidden]{display:none!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #game#game.fertig #opts::before{content:none!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #game#game #opts .fl>.opt{width:100%!important;box-sizing:border-box!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #learn .btns #al[aria-pressed="true"]::after{content:none!important}
+/* Zähler im Spiel: 4 px Luft über der Punktlinie */
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #game .qrow .sx-n{transform:translateY(-4px)}
+/* DE | EN kommt wieder, wenn es Englisch gibt; bis dahin läuft die obere Kopflinie durch */
+html body #ddlang:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){display:none!important}
+html body:not(.bv) .titlebar:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13){background-size:100% 1px,100% 1px!important}
+/* Menü-Knopf: auf den Aufgaben-Seiten die blasse Stufe (.voll), damit das Viereck führt; schmale Handys: die Legende beginnt neben ihm */
+body:has(#stage:not([hidden])) #bmG:not(.hoch){opacity:.5}
+@media (max-width:375px){html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):has(#bmG:not(.rechts)) .app>#lg{justify-content:flex-end!important}}

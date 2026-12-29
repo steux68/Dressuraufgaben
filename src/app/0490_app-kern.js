@@ -36,7 +36,7 @@ const TESTS=[
 {id:'R6',short:'Lizenz RD1',name:'Lizenzprüfung RD1',ds:'Dressuraufgabe für die Lizenzprüfung RD1 · ca. 4 Min.',steps:R6S,src:'Dressuraufgabe R6 (Lizenzprüfung RD1) des Österreichischen Pferdesportverbands (OEPS), Aufgabenblatt Stand 01.01.2011.',crit:CRIT_R}
 ];
 const $=id=>document.getElementById(id);
-let T=null,S=[],i=0,quiz=false,all=false,shown=false,game=false;
+let T=null,S=[],i=0,quiz=false,shown=false,game=false;
 const P=$('paths'),ns='http://www.w3.org/2000/svg';
 function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
 try{const o=localStorage.getItem('r2best');if(o&&!localStorage.getItem('best_R2'))localStorage.setItem('best_R2',o)}catch(e){}
@@ -44,56 +44,87 @@ function mk(d,g,cur,op){const p=document.createElementNS(ns,'path');p.setAttribu
 function dot(cur,at,r){const e=document.createElementNS(ns,'circle');const xy=Array.isArray(at)?at:[190,200];e.setAttribute('cx',xy[0]);e.setAttribute('cy',xy[1]);e.setAttribute('r',r||6);e.style.fill=cur?'var(--fg)':'var(--schritt)';P.appendChild(e)}
 /* 29.12.2026 Selbsttest «aus dem Kopf»: Text & Weg der Lektion sind verborgen, nur Buchstabe & Startpunkt stehen da. Zeichnen im Selbsttest: 1030 */
 function startP(s){const m=s[3]&&s[3].match(/^M\s*(-?[\d.]+)[ ,]\s*(-?[\d.]+)/);return m?[+m[1],+m[2]]:s[4]}
-function draw(){P.innerHTML='';if(!S.length)return;const end=all?S.length-1:i;
-for(let k=0;k<=end;k++){const s=S[k],cur=!all&&k===i;if(cur&&quiz&&!shown){dot(true,startP(s),4.5);continue}if(s[3])mk(s[3],s[2],cur,cur||all?1:0.3);if(s[4]&&(cur||all))dot(cur,s[4])}
-const s=S[i],hide=quiz&&!shown,tx=$('tx');
-$('lt').textContent=s[0];$('ct').textContent=(i+1)+' / '+S.length;
-tx.textContent=hide?'Was kommt hier?':s[1];tx.classList.toggle('long',!hide&&s[1].length>60);tx.style.color=hide?'var(--muted)':'var(--fg)';if(hide){tx.setAttribute('role','button');tx.tabIndex=0}else{tx.removeAttribute('role');tx.removeAttribute('tabindex')}
-$('gt').textContent=hide?'Sag es laut oder zeichne den Weg ab dem Punkt. Tippen zeigt die Lösung.':(s[5]||(s[4]?'Halten':G[s[2]].n));
-$('al').textContent=all?'Schritt für Schritt':'Ganze Aufgabe'}
-$('nx').onclick=()=>{all=false;shown=false;i=(i+1)%S.length;draw()};
-$('pv').onclick=()=>{all=false;shown=false;i=(i-1+S.length)%S.length;draw()};
-$('qz').onclick=e=>{quiz=!quiz;shown=false;e.currentTarget.textContent='Selbsttest: '+(quiz?'an':'aus');draw()};
-$('al').onclick=()=>{all=!all;if(all&&quiz){quiz=false;$('qz').textContent='Selbsttest: aus'}draw()};
-$('tx').onclick=$('gt').onclick=()=>{if(quiz&&!shown){shown=true;draw()}};
-$('tx').onkeydown=e=>{if((e.key==='Enter'||e.key===' ')&&quiz&&!shown){e.preventDefault();shown=true;draw()}};
-let gk=0,score=0,streak=0,best=0,answered=false;
+/* Lernweg (29.12.2026): ende = Karte nach der letzten Lektion; die Stelle wird je Aufgabe nur auf dem Gerät gemerkt (pos_R1 …) */
+let ende=false;
+const merke=()=>ls('pos_'+T.id,ende?0:i),gangT=s=>s[5]||(s[4]?'Halten':G[s[2]].n);
+/* Begriff → Figur in der Theorie */
+function figurZu(s){const t=s[1];
+return /Halbe große Tour/.test(t)?'Halbe große Tour':/Tourenwechsel/.test(t)?'Tourenwechsel':/Schlangentour/.test(t)?'Schlangentour in 3 Bögen':/Schlangenlinie/.test(t)?'Einfache Schlangenlinie':/Große Tour/.test(t)||/Tourenpunkt/.test(s[0])?'Große Tour':/^Wechseln/.test(t)?(/[EB]$/.test(s[0])?'Durch die halbe Diagonale wechseln':'Diagonale wechseln'):''}
+function draw(){P.innerHTML='';if(!S.length)return;const s=S[i],hide=quiz&&!shown&&!ende,tx=$('tx'),gt=$('gt'),n=S.length;
+for(let k=0;k<=i;k++){const s=S[k],cur=!ende&&k===i;if(cur&&hide){dot(true,startP(s),4.5);continue}if(s[3])mk(s[3],s[2],cur,cur?1:0.3);if(s[4]&&cur)dot(cur,s[4])}
+$('learn').classList.toggle('ende',ende);$('wg').hidden=!ende;$('lt').textContent=s[0];$('ct').textContent=(i+1)+' / '+n;
+tx.textContent=ende?'Geschafft: alle '+n+' Lektionen.':hide?'Was kommt hier?':s[1];tx.classList.toggle('long',!ende&&!hide&&s[1].length>60);tx.style.color=hide?'var(--muted)':'var(--fg)';if(hide){tx.setAttribute('role','button');tx.tabIndex=0}else{tx.removeAttribute('role');tx.removeAttribute('tabindex')}
+gt.textContent=ende?(quiz?'Jetzt im Spiel: Was kommt als Nächstes?':'Jetzt aus dem Kopf: Text & Weg sind verborgen.'):hide?'Sag es laut oder zeichne den Weg ab dem Punkt. Tippen zeigt die Lösung.':gangT(s);
+if(ende)$('wg').textContent=quiz?'Spielen':'Selbsttest';
+const f=!ende&&!hide&&figurZu(s);if(f){const b=document.createElement('button');b.type='button';b.className='figl';b.textContent='[Figur ansehen]';b.setAttribute('aria-label','Figur ansehen: '+f);b.onclick=e=>{e.stopPropagation();THEO.figur(f)};gt.append(' ',b)}
+$('dn').textContent=!ende&&!hide&&i<n-1?'danach: '+S[i+1][0]+' · '+S[i+1][1]:''}
+function geh(d){halt();shown=false;if(d>0){if(ende){ende=false;i=0}else if(i===S.length-1)ende=true;else i++}else if(ende)ende=false;else i=(i-1+S.length)%S.length;merke();draw()}
+$('nx').onclick=()=>geh(1);
+$('pv').onclick=()=>geh(-1);
+function vonVorn(){if(ende){ende=false;i=0}}
+$('qz').onclick=e=>{halt();vonVorn();quiz=!quiz;shown=false;$('qz').textContent='Selbsttest: '+(quiz?'an':'aus');draw()};
+$('wg').onclick=()=>$(quiz?'mGame':'qz').click();
+$('tx').onclick=$('gt').onclick=()=>{if(quiz&&!shown&&!ende){shown=true;draw()}};
+$('tx').onkeydown=e=>{if((e.key==='Enter'||e.key===' ')&&quiz&&!shown&&!ende){e.preventDefault();shown=true;draw()}};
+/* Ganze Aufgabe: Lektion für Lektion abspielen, ein dunkler Punkt reitet den Weg ab (statt aller Linien übereinander) */
+let laeuft=false,uhrA=0,bild=0;
+const ruhig=matchMedia('(prefers-reduced-motion: reduce)');
+function halt(){if(!laeuft)return;laeuft=false;clearTimeout(uhrA);cancelAnimationFrame(bild);const r=document.getElementById('reiter');if(r)r.remove();$('al').textContent='Ganze Aufgabe';$('al').setAttribute('aria-pressed','false')}
+function spielAb(){if(!laeuft)return;cancelAnimationFrame(bild);draw();const s=S[i],w=P.querySelector('path[marker-end]'),L=w?w.getTotalLength():0,D=Math.max(1400,L/300*1000);
+if(L&&!ruhig.matches){const c=document.createElementNS(ns,'circle');c.id='reiter';c.setAttribute('r',4.5);c.style.fill='var(--fg)';const t0=performance.now();
+const z=t=>{if(!laeuft)return;const p=w.getPointAtLength(L*Math.min(1,Math.max(0,(t-t0)/D)));c.setAttribute('cx',p.x);c.setAttribute('cy',p.y);if(!c.isConnected)P.appendChild(c);if(t-t0<D)bild=requestAnimationFrame(z)};bild=requestAnimationFrame(z)}
+const weiter=()=>{if(!laeuft)return;if(window.speechSynthesis&&speechSynthesis.speaking){uhrA=setTimeout(weiter,300);return}if(i<S.length-1){i++;spielAb()}else{halt();ende=true;draw()}};uhrA=setTimeout(weiter,D+500)}
+$('al').onclick=()=>{if(laeuft){halt();draw();return}quiz=false;shown=false;ende=false;$('qz').textContent='Selbsttest: aus';i=0;laeuft=true;$('al').textContent='Anhalten';$('al').setAttribute('aria-pressed','true');setTimeout(spielAb,0)};
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&laeuft){halt();draw()}});
+let gk=0,gp=0,rd=[],miss=[],wdh=false,score=0,streak=0,best=0,answered=false;
 function gDraw(reveal){P.innerHTML='';const end=reveal?gk:gk-1;
 for(let k=0;k<=end;k++){const s=S[k],cur=reveal&&k===gk;if(s[3])mk(s[3],s[2],cur,cur?1:0.3);if(s[4]&&cur)dot(true,s[4])}}
 function shuffle(a){for(let n=a.length-1;n>0;n--){const r=Math.floor(Math.random()*(n+1));[a[n],a[r]]=[a[r],a[n]]}return a}
-function ask(){answered=false;$('gq').style.color='var(--fg)';$('gn').hidden=true;
-$('gq').innerHTML='<span class="gt"></span><span class="srq"></span>';$('gqc').textContent=(gk+1)+' / '+S.length;$('gq').firstChild.textContent=gk===0?'Wie beginnt die Aufgabe?':'Was kommt als Nächstes?';
-gDraw(false);const right=S[gk];
-const seen=new Set([right[0]+'|'+right[1]]);const pool=shuffle(S.map((s,k)=>k)).filter(k=>{const key=S[k][0]+'|'+S[k][1];if(S[k][1]===right[1]||seen.has(key))return false;seen.add(key);return true});
-const picks=shuffle([gk,pool[0],pool[1]]);const box=$('opts');box.innerHTML='';
-picks.forEach(k=>{const b=document.createElement('button');b.className='opt';b.innerHTML='<b></b><span></span>';
-b.firstChild.textContent=S[k][0];b.lastChild.textContent=S[k][1];if(S[k][1].length>75)b.classList.add('xlong');else if(S[k][1].length>48)b.classList.add('long');
-b.onclick=()=>pick(b,k===gk);b.dataset.right=k===gk?'1':'';box.appendChild(b)});
-$('sc').textContent=score;$('mx').textContent=gk;$('sr').textContent=streak;$('bs').textContent=best}
+/* 29.12.2026: falsche Antworten, die wirklich kommen könnten: die nächsten Lektionen, derselbe Buchstabe, manchmal die andere Hand. Was gerade vorbei ist, nur zur Not */
+const HAND={linke:'rechte',rechte:'linke',Linke:'Rechte',Rechte:'Linke',links:'rechts',rechts:'links',Links:'Rechts',Rechts:'Links'};
+function falsche(k){const R=S[k],n=S.length,seen=new Set([R[1]]);
+const wert=j=>{const s=S[j],d=j-k;let w=d>0?(d<=5?6-d:1):(d===-1?-4:-1);if(s[0]===R[0])w+=3;if(s[1].split(/[ ,]/)[0]===R[1].split(/[ ,]/)[0])w+=2;if(j===0||(j===n-1&&d>3))w-=6;return w+Math.random()*3};
+const L=S.map((s,j)=>j).filter(j=>j!==k).map(j=>[wert(j),j]).sort((a,b)=>b[0]-a[0]).map(x=>[S[x[1]][0],S[x[1]][1]]).filter(x=>!seen.has(x[1])&&seen.add(x[1]));
+const h=R[1].replace(/linke|rechte|links|rechts/gi,m=>HAND[m]||m);if(h!==R[1]&&Math.random()<.5)return [[R[0],h],L.find(x=>x[1]!==h)];
+return L.slice(0,2)}
+function stand(){$('sc').textContent=score;$('sr').textContent=streak;$('bs').textContent=best;$('bsw').hidden=!best}
+function ask(){answered=false;$('gq').style.color='var(--fg)';$('gn').hidden=true;$('game').classList.remove('fertig');
+$('gq').innerHTML='<span class="gt"></span><span class="srq"></span>';$('gqc').textContent=(gp+1)+' / '+rd.length;$('gq').firstChild.textContent=gk===0?'Wie beginnt die Aufgabe?':'Was kommt als Nächstes?';
+gDraw(false);const picks=shuffle([[S[gk][0],S[gk][1],1],...falsche(gk)]);const box=$('opts');box.innerHTML='';
+picks.forEach(([a,t,r])=>{const b=document.createElement('button');b.className='opt';b.innerHTML='<b></b><span></span>';
+b.firstChild.textContent=a;b.lastChild.textContent=t;if(t.length>75)b.classList.add('xlong');else if(t.length>48)b.classList.add('long');
+b.onclick=()=>pick(b,!!r);b.dataset.right=r?'1':'';box.appendChild(b)});
+$('mx').textContent=gp;stand()}
 function pick(b,ok){if(answered)return;answered=true;
 document.querySelectorAll('.opt').forEach(o=>{if(o.dataset.right)o.classList.add('ok')});
-if(ok){score++;streak++}else{streak=0;b.classList.add('bad')}
+if(ok){score++;streak++}else{streak=0;miss.push(gk);b.classList.add('bad')}
 /* 11.12.: nur ✓ & ✕ sichtbar; Ansage für Screenreader */
 $('gq').querySelector('.srq').textContent=ok?' Richtig.':' Falsch, richtig ist die Antwort mit Haken.';
-gDraw(true);$('sc').textContent=score;$('mx').textContent=gk+1;$('sr').textContent=streak;
-if(gk===S.length-1){if(score>best){best=score;ls('best_'+T.id,best)}
-$('bs').textContent=best;$('gq').style.color='var(--fg)';$('gq').textContent='Fertig! '+score+' von '+S.length+' richtig'+(score===S.length?' – perfekt geritten!':'');$('gn').hidden=true}
-else $('gn').hidden=false}
-function restart(){gk=0;score=0;streak=0;ask()}
-$('gn').onclick=()=>{gk++;ask()};$('gr').onclick=restart;
-function mode(g){game=g;$('game').classList.toggle('off',!g);$('learn').classList.toggle('off',g);$('game').setAttribute('aria-hidden',!g);$('learn').setAttribute('aria-hidden',g);$('mGame').setAttribute('aria-pressed',g);$('mLearn').setAttribute('aria-pressed',!g);if(g)restart();else draw()}
+gDraw(true);$('mx').textContent=gp+1;
+if(gp===rd.length-1&&!wdh&&score>best){best=score;ls('best_'+T.id,best)}
+stand();$('gn').hidden=false}
+/* Ergebnis: welche Lektionen waren falsch? Antippen zeigt sie in Lernen, der Knopf fragt nur sie noch einmal */
+function ergebnis(){P.innerHTML='';S.forEach(s=>{if(s[3])mk(s[3],s[2],false,0.3)});$('gn').hidden=true;$('game').classList.add('fertig');
+const m=miss.slice(),n=m.length;$('gq').textContent=n?score+' von '+rd.length+' richtig':wdh?'Jetzt sitzen auch diese.':'Alles richtig – perfekt geritten!';
+const box=$('opts');box.innerHTML='<div class="fl"></div><button type="button" id="fu"></button>';
+m.forEach(k=>{const b=document.createElement('button');b.type='button';b.className='opt';b.innerHTML='<b></b><span></span>';b.firstChild.textContent=S[k][0];b.lastChild.textContent=S[k][1];b.setAttribute('aria-label',S[k][0]+' '+S[k][1]+', in Lernen ansehen');b.onclick=()=>{quiz=false;$('qz').textContent='Selbsttest: aus';ende=false;shown=false;i=k;merke();mode(false)};box.firstChild.appendChild(b)});
+$('fu').textContent=n?(n===1?'1 Fehler üben':n+' Fehler üben'):'Ganze Aufgabe spielen';$('fu').onclick=()=>n?fragen(m,true):restart()}
+function fragen(L,w){rd=L;wdh=w;gp=0;gk=rd[0];miss=[];score=0;streak=0;ask()}
+function restart(){fragen(S.map((s,k)=>k),false)}
+$('gn').onclick=()=>{if(gp===rd.length-1){ergebnis();return}gp++;gk=rd[gp];ask()};$('gr').onclick=restart;
+function mode(g){halt();game=g;$('game').classList.toggle('off',!g);$('learn').classList.toggle('off',g);$('game').setAttribute('aria-hidden',!g);$('learn').setAttribute('aria-hidden',g);$('mGame').setAttribute('aria-pressed',g);$('mLearn').setAttribute('aria-pressed',!g);if(g)restart();else draw()}
 $('mGame').onclick=()=>{if(window.THEO_READY)THEO.off();mode(true)};$('mLearn').onclick=()=>{if(window.THEO_READY)THEO.off();mode(false)};
 const TESTVIEW=['seg','lg','stage','panels'];
 let view='home';
-function show(v){view=v;{const ie=document.getElementById('intro');if(ie)ie.hidden=v!=='intro';}for(const id of ['gal','xyz']){const e=document.getElementById(id);if(e)e.hidden=v!==id;}setTimeout(()=>window.navMark&&navMark());$('info').hidden=true;$('infoBtn').setAttribute('aria-expanded',false);
+function show(v){halt();view=v;{const ie=document.getElementById('intro');if(ie)ie.hidden=v!=='intro';}for(const id of ['gal','xyz']){const e=document.getElementById(id);if(e)e.hidden=v!==id;}setTimeout(()=>window.navMark&&navMark());$('info').hidden=true;$('infoBtn').setAttribute('aria-expanded',false);
 $('home').hidden=v!=='home';$('mat').hidden=v!=='mat';$('toprow').hidden=true;$('lockup').hidden=false;if(v!=='home')$('tip').hidden=true;else if(!ls('r2tip'))$('tip').hidden=false;TESTVIEW.forEach(id=>$(id).hidden=v!=='test');$('backBtn').hidden=v==='home'||v==='intro';
 $('title').classList.toggle('home',v!=='test');$('title').textContent=v==='test'?(T.id+' · '+(T.short||T.name)):(v==='mat'?'Materialien':v==='wissen'?'Pferdewissen':v==='gesch'?'Geschichte':v==='intro'?'':v==='gal'?'Galerie':v==='xyz'?'Links':'Dressuraufgaben (R1–R6)');
 $('src').textContent=v==='test'&&T.src?T.src:'Dressuraufgaben des Österreichischen Pferdesportverbands (OEPS).';
 /*stand-hinweis*/{const y=v==='test'&&T.src&&(T.src.match(/Stand \d\d\.\d\d\.(\d{4})/)||[])[1];if(y&&+y<=2012)$('src').textContent+=' Das Blatt ist älter: bitte die aktuelle Fassung auf oeps.at prüfen.';}
 $('critBox').hidden=!(v==='test'&&T.crit);if(v==='test'&&T.crit)$('crit').textContent=T.crit;if(window.THEO_READY){THEO.off();THEO.avail(v==='test'?T.id:'')}}
-function openTest(id){const t=TESTS.find(x=>x.id===id);if(!t)return;
+function openTest(id,weiter){const t=TESTS.find(x=>x.id===id);if(!t)return;
 if(!t.steps){$('note').hidden=false;$('note').textContent=t.id+' folgt – das Aufgabenblatt wird gerade eingearbeitet.';return}
-T=t;S=t.steps;i=0;all=false;shown=false;quiz=false;$('qz').textContent='Selbsttest: aus';
+T=t;S=t.steps;i=weiter?Math.min(+ls('pos_'+t.id)||0,S.length-1):0;ende=false;shown=false;quiz=false;$('qz').textContent='Selbsttest: aus';
 best=+ls('best_'+t.id)||0;show('test');mode(false);
 try{history.replaceState(null,'','#'+t.id.toLowerCase())}catch(e){}}
 function home(){show('home');$('note').hidden=true;renderTiles();try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}
@@ -103,7 +134,7 @@ const bs=+ls('best_'+t.id)||0;
 b.innerHTML='<span class="code"></span><span><div class="nm"></div><div class="ds"></div></span><span class="st"></span>';
 b.querySelector('.code').textContent=t.id;b.querySelector('.nm').textContent=t.name;
 b.querySelector('.ds').textContent=ready?(t.ds+' · '+t.steps.length+' Lektionen'+(bs?' · Beste: '+bs:'')):t.ds;
-const st=b.querySelector('.st');st.textContent=ready?'Üben':'folgt';st.classList.add(ready?'ready':'soon');
+const st=b.querySelector('.st');st.textContent=ready?'Lernen':'folgt';st.classList.add(ready?'ready':'soon');
 b.onclick=()=>openTest(t.id);box.appendChild(b);
 const m=MATS.find(x=>x.code===t.id);if(m){b.classList.add('hasl');const r=document.createElement('button');r.className='tile lkrow';
 r.innerHTML='<span class="code">A4</span><span><div class="nm"></div><div class="ds"></div></span><span class="st ready">PDF</span>';
@@ -142,7 +173,7 @@ $('tipx').onclick=()=>{$('tip').hidden=true;ls('r2tip','1')};
  let nav=false;
  const mark=()=>{try{history.replaceState({app:1},'',location.href)}catch(e){}};
  const push=h=>{try{history.pushState({app:1},'',location.pathname+location.search+h)}catch(e){}};
- openTest=function(id){const was=view==='test';if(!nav&&!was)push('#'+id.toLowerCase());_open(id);mark()};
+ openTest=function(id,weiter){const was=view==='test';if(!nav&&!was)push('#'+id.toLowerCase());_open(id,weiter);mark()};
  openMat=function(){if(!nav&&view!=='mat')push('#material');_mat();mark()};
  home=function(){if(!nav&&view!=='home'&&NAVD()>0){history.back();return}_home();try{history.replaceState({app:1},'',location.pathname+location.search)}catch(e){}};
  info=function(open){if(!nav){if(open&&$('info').hidden){push('#info');mark()}
@@ -192,7 +223,7 @@ $('backBtn').onclick=()=>{const b=$('backBtn');
 })();
 window.START_H=(location.hash||'').toLowerCase();
 const h=(location.hash||'').slice(1).toUpperCase();
-if(h&&TESTS.some(t=>t.id===h&&t.steps)){try{history.replaceState({app:0},'',location.pathname+location.search)}catch(e){}openTest(h)}else home();
+if(h&&TESTS.some(t=>t.id===h&&t.steps)){try{history.replaceState({app:0},'',location.pathname+location.search)}catch(e){}openTest(h,true)}else home();
 /* ---- Theorie (Demo, R1 bis R6) ---- */
 var THEO=(function(){
 const g=id=>document.getElementById(id);
@@ -210,7 +241,7 @@ const F=[
  {n:'Tourenwechsel',g:'Durch den Zirkel wechseln',r:[4,6],d:'Zwei halbe Touren in S-Form durch den Mittelpunkt der großen Tour, danach auf der anderen Hand.',p:'M110,280 A80,80 0 0 1 190,200 A40,40 0 0 1 190,280 A40,40 0 0 0 190,360 A80,80 0 0 0 262,314'},
  {n:'Einfache Schlangenlinie',g:'',r:[4],d:'Ein flacher Bogen an der langen Seite, etwa 5 m in die Bahn, hier H–E–K. Kein Handwechsel.',p:'M110,56 L110,88 C110,140 150,160 150,200 C150,240 110,260 110,312 L110,344'},
  {n:'Schlangentour in 3 Bögen',g:'Schlangenlinie durch die ganze Bahn',r:[5,6],d:'Von C nach A. Jeder Bogen berührt die lange Seite. Beim Durchreiten der Mittellinie Pferd geradestellen.',p:'M190,40 C297,40 297,146.7 190,146.7 C83,146.7 83,253.3 190,253.3 C297,253.3 297,360 190,360 L170,360'},
- {n:'Durch die halbe Diagonale wechseln',g:'Durch die halbe Bahn wechseln',r:[],d:'Vom Wechselpunkt schräg zum gegenüberliegenden Mittelpunkt, hier H–B. Handwechsel.',p:'M110,52 L110,88 L270,200 L270,240'},
+ {n:'Durch die halbe Diagonale wechseln',g:'Durch die halbe Bahn wechseln',r:[3,4,5,6],d:'Vom Wechselpunkt schräg zum gegenüberliegenden Mittelpunkt, hier H–B. Handwechsel.',p:'M110,52 L110,88 L270,200 L270,240'},
  {n:'Aus der Mitte, auf die andere Hand',g:'Durch die Länge der Bahn wechseln',r:[],d:'Bei A auf die Mittellinie abwenden, geradeaus bis C, dort auf die andere Hand.',p:'M140,360 L178,360 Q190,360 190,348 L190,52 Q190,40 202,40 L240,40'},
  {n:'Durch die Breite der Bahn wechseln',g:'Österreichischer Begriff im Lehrbuch prüfen',r:[],d:'Bei E abwenden, geradeaus über X bis B, dort auf die andere Hand.',p:'M110,150 L110,188 Q110,200 122,200 L258,200 Q270,200 270,212 L270,250'},
  {n:'Tour (10 m)',g:'Volte',r:[],d:'Kleiner Kreis mit 6 bis 10 m Durchmesser, die kleine Tour hat 6 m. Hier 10 m bei E.',p:'M110,170 L110,200 A40,40 0 0 0 190,200 A40,40 0 0 0 110,200 L110,240'},
@@ -1011,6 +1042,7 @@ return {
   g('mTheo').setAttribute('aria-pressed',true);g('mLearn').setAttribute('aria-pressed',false);g('mGame').setAttribute('aria-pressed',false);
   group(false);sub(curT);},
  general(){group(true);isOn=true;g('theo').dataset.k='w';MAIN.forEach(id=>g(id).hidden=true);g('theo').hidden=false;const bs=document.querySelector('#theo .band>span');if(bs){bs.textContent='';bs.style.display='none';}sub(curG);},
+ figur(n){const k=F.findIndex(f=>f.n===n);if(k<0)return;i=k;curT='thsF';this.on();},
  history(){group('h');isOn=true;delete g('theo').dataset.k;MAIN.forEach(id=>g(id).hidden=true);g('theo').hidden=false;const bs=document.querySelector('#theo .band>span');if(bs){bs.textContent='';bs.style.display='none';}sub(curH);},
  cover(open){if(isOn)g('theo').hidden=open;},
  off(){if(!isOn&&g('theo').hidden)return;isOn=false;g('theo').hidden=true;g('mTheo').setAttribute('aria-pressed',false);

@@ -16,16 +16,16 @@
   const s=$(id);if(!s||s.querySelector(':scope>.secH'))return;const h=document.createElement('h2');h.className='secH';h.textContent=t;s.prepend(h);});
  /* Weiterlernen: zuletzt geöffnete Aufgabe */
  const get=k=>{try{return localStorage.getItem(k)}catch(e){return null}},set=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
- /* 20.12.: zwei halbe Knöpfe wie „Weiter geht’s“ & „Nochmal“ in DOCH!: links lernen, rechts spielen; vor der ersten Aufgabe „Anfangen“ mit R1 */
+ /* 20.12.: zwei halbe Knöpfe wie „Weiter geht’s“ & „Nochmal“ in DOCH!: links lernen, rechts spielen; vor der ersten Aufgabe „Lernen“ mit R1. 29.12.: links steht die Lektion, bei der man war */
  function weiter(){const pa=$('p-a');if(!pa)return;let w=pa.querySelector('.weiter');const id=get('pa_last');
   const L=typeof TESTS!=='undefined'?TESTS:window.TESTS;if(!L)return;const alt=id&&L.find(x=>String(x.id).toUpperCase()===id),t=alt||L[0];
   if(!w){w=document.createElement('div');w.className='weiter';
    w.innerHTML=['wl','ws'].map(k=>'<button type="button" class="'+k+'"><small></small><b></b><span class="go" aria-hidden="true"></span></button>').join('');
    const h=pa.querySelector(':scope>.secH');if(h)h.after(w);else pa.prepend(w);
-   w.querySelector('.wl').onclick=()=>openTest(w.dataset.id);
+   w.querySelector('.wl').onclick=()=>openTest(w.dataset.id,true);
    w.querySelector('.ws').onclick=()=>{openTest(w.dataset.id);$('mGame').click();};}
-  w.dataset.id=t.id;w.querySelector('.wl small').textContent=alt?'Weiterlernen':'Anfangen';w.querySelector('.ws small').textContent='Spielen';
-  w.querySelectorAll('b').forEach(b=>{b.textContent=t.id+' · '+(t.short||t.name||'');});}
+  w.dataset.id=t.id;w.querySelector('.wl small').textContent=alt?'Weiterlernen':'Lernen';w.querySelector('.ws small').textContent='Spielen';
+  const pos=+get('pos_'+t.id)||0;w.querySelectorAll('b').forEach((b,k)=>{b.textContent=t.id+' · '+(!k&&alt&&pos?'Lektion '+(pos+1):t.short||t.name||'');});}
  if(typeof openTest==='function'){const _o=openTest;openTest=function(id){set('pa_last',String(id).toUpperCase());return _o.apply(this,arguments);};}
  /* Leiste */
  const nav=document.createElement('nav');nav.className='tabA';nav.setAttribute('aria-label','Bereiche');

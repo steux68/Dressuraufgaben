@@ -1247,5 +1247,10 @@
   "art": "script",
   "tag": "<script id=\"menue-knopf-js\">",
   "datei": "1590_menue-knopf.js"
+ },
+ {
+  "art": "style",
+  "tag": "<style id=\"lernweg-css\">",
+  "datei": "1600_lernweg.css"
  }
 ]
