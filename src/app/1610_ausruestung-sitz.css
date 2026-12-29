@@ -18,3 +18,15 @@ html body #theo .azT .azNote{margin:12px 8px 0}
 html body #theo .azT .azBild svg{display:block;width:100%;height:100%}
 html body #theo .azT .azBild .agd{width:12px;height:12px;margin:0;transform:translate(-50%,-50%)}
 html body #theo .azT .azBild .agd.hier{width:18px;height:18px;background:#cdff3e;border:2px solid #1a1a1a;z-index:1}
+/* Spiel: Bild fest, darunter Frage bzw. Warum am selben Platz, dann drei Antworten als Punktlinien-Zeilen */
+html body #theo .azT .azBild.frage .azL{display:none}
+html body #theo .azT .azBild.azFest{cursor:default}
+html body #theo .azT .azF p{margin:0;font-size:16px;line-height:22px;font-weight:700;color:#222}
+html body #theo .azT .azF p.azW{font-size:14px;line-height:18px;font-weight:400}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo .azT .azF.sx-q{display:flex!important;align-items:center;justify-content:center;height:92px!important;min-height:92px!important;max-height:92px!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo .azT .azF.sx-q>.sx-a{top:24px!important}
+html body #theo .azT .azA button{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;min-height:44px;margin:0;padding:4px 12px;border:0;border-radius:0;background:#fff;box-shadow:none;font-size:16px;line-height:18px;color:#222;text-align:left;opacity:1}
+html body #theo .azT .azA button.ok{background:#ebebeb;font-weight:700}
+html body #theo .azT .azA button.bad{color:#e30613}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo .azT .azA button:not(.bad){border-bottom:1.5px dotted #b8b8b8!important}
+html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo .azT .azA button.bad{border:1px dashed #e30613!important}
