@@ -16,7 +16,8 @@
 
 ## Unterseiten
 `gangarten.html`, `skala.html`, `rassen.html`, `reitsprache.html` und `theorie.html` werden noch direkt bearbeitet.
-`rassen.html` & `reitsprache.html` haben eigene Bauskripte (`rassen_build.py`, `reitsprache_build.py`).
+`rassen.html` hat ein eigenes Bauskript (`rassen_build.py`).
+`reitsprache.html`: Die Wörter stehen in `src/reitsprache.txt`. Nach einer Änderung `python3 src/reitsprache_liste.py`, dann `python3 src/zahlen.py`.
 
 ## Weitere Werkzeuge in src/
 | Datei | Wofür |
