@@ -29,45 +29,45 @@ const PS=[
 ['hr','Hinteres Röhrbein','Hind cannon bone',1208,868,'Wie vorne ein einziger langer Knochen unter dem Sprunggelenk.','As in front, one long bone below the hock.']
 ];
 const PE=[
-['au','Auge','Eye',128,189,'Seitlich am Kopf: Das Pferd sieht fast rundum, direkt vor der Nase und hinter dem Schweif aber nicht.','On the side of the head: the horse sees almost all around, but not right in front of its nose or behind its tail.'],
-['oh','Ohr','Ear',166,85,'Die Ohren zeigen, worauf das Pferd achtet. Nach hinten gelegt: Warnung oder Ärger.','The ears show what the horse is paying attention to. Laid back: warning or annoyance.'],
-['st','Stirn','Forehead',151,140,'Zwischen Ohren und Augen. Hier sitzt der Stirnriemen der Trense.','Between the ears and the eyes. The browband of the bridle sits here.'],
-['ge','Genick','Poll',211,118,'Das Gelenk zwischen Kopf und Hals. Beim Reiten soll es der höchste Punkt sein und nachgeben.','The joint between head and neck. When riding it should be the highest point and yield.'],
-['nr','Nasenrücken','Bridge of the nose',109,251,'Der Verlauf von der Stirn zu den Nüstern. Hier liegt der Nasenriemen.','The line from the forehead to the nostrils. The noseband lies here.'],
-['nu','Nüstern','Nostrils',62,310,'Das Pferd atmet nur durch die Nase. Weite, weiche Nüstern zeigen Ruhe.','The horse breathes only through its nose. Wide, soft nostrils show calm.'],
-['ma','Maul','Muzzle',88,341,'Lippen und Kinn. Sehr fein und empfindlich, das Pferd tastet damit.','Lips and chin. Very fine and sensitive: the horse feels with them.'],
-['ba','Backe','Cheek',189,254,'Hier liegt das Backenstück der Trense. Darunter die Ganasche.','The cheekpiece of the bridle lies here. Below it is the jowl.'],
-['ka','Kehlgang','Throatlatch',227,279,'Die Stelle zwischen Unterkiefer und Hals. Der Kehlriemen darf nicht zu eng sitzen.','The area between the lower jaw and the neck. The throatlatch must not be too tight.'],
-['mk','Mähne (Kamm)','Crest',390,163,'Der obere Halsrand. Bei gut aufgerichtetem Hals ist der Kamm leicht gewölbt.','The top edge of the neck. With a well-carried neck the crest is slightly arched.'],
-['ha','Hals','Neck',310,248,'Eine tragende Brücke vom Kopf zum Rumpf. Ein lockerer Hals gehört zur Losgelassenheit.','A load-bearing bridge from head to body. A supple neck is part of “Losgelassenheit” (suppleness).'],
-['wi','Widerrist','Withers',580,268,'Höchster Punkt des Rückens vor dem Sattel. Hier misst man das Stockmaß.','The highest point of the back in front of the saddle. The horse\'s height is measured here.'],
-['rü','Rücken','Back',760,319,'Der Teil unter dem Sattel. Er soll schwingen und das Reitergewicht tragen.','The part under the saddle. It should swing and carry the rider\'s weight.'],
-['le','Lende','Loin',930,296,'Die Verbindung von Rücken und Hinterhand. Eine kurze, kräftige Lende ist wichtig für die Schubkraft.','The link between back and hindquarters. A short, strong loin matters for pushing power.'],
-['kr','Kruppe','Croup',1090,310,'Der höchste Teil der Hinterhand bis zum Schweifansatz. Kräftige Muskeln erzeugen den Schub.','The top of the hindquarters down to the dock. Strong muscles create the thrust.'],
-['sa','Schweifansatz','Dock',1166,346,'Hier beginnt der Schweif. Ein schwingender Schweif zeigt einen losgelassenen Rücken.','Where the tail begins. A swinging tail shows a relaxed back.'],
-['sh','Schweif','Tail',1302,563,'Der Schweif hilft gegen Fliegen und zeigt die Stimmung des Pferdes.','The tail helps against flies and shows the horse\'s mood.'],
-['sl','Schulter','Shoulder',473,390,'Eine freie, weit ausgreifende Schulter bringt Raumgriff in den Gängen.','A free, far-reaching shoulder gives ground cover in the gaits.'],
-['bu','Buggelenk','Point of shoulder',402,476,'Das Gelenk von Schulter und Oberarm, vorne an der Brust.','The joint of shoulder and upper arm, at the front of the chest.'],
-['br','Brust','Chest',402,530,'Vorne zwischen den Vorderbeinen. Sie soll breit genug sein, aber nicht zu schwer.','At the front between the forelegs. It should be wide enough but not too heavy.'],
-['ell','Ellbogen','Elbow',535,580,'Direkt vor dem Gurt. Der Gurt darf den Ellbogen nicht drücken.','Just in front of the girth. The girth must not press on the elbow.'],
-['rp','Rippen (Rumpf)','Barrel',698,469,'Der Brustkorb: Platz für Herz und Lunge. Hier liegt der Sattelgurt.','The rib cage: room for heart and lungs. The girth lies here.'],
-['bc','Bauch','Belly',769,599,'Die Unterseite des Rumpfes. Ein gut aufgezogener Bauch gibt dem Pferd Leichtigkeit.','The underside of the body. A well-tucked belly makes the horse look light.'],
-['fl','Flanke','Flank',947,592,'Die weiche Stelle vor dem Hinterbein. Hier sieht man die Atmung.','The soft area in front of the hind leg. You can see the breathing here.'],
-['hü','Hüfte (Hüfthöcker)','Point of hip',1015,335,'Der Knochenhöcker seitlich an der Hinterhand, auch „Hüfthöcker“ genannt.','The bony point on the side of the hindquarters, also called the point of hip.'],
-['os','Oberschenkel','Thigh',1065,469,'Der große Muskel der Hinterhand: die Kraftquelle für Schub und Tragen.','The big muscle of the hindquarters: the source of power for pushing and carrying.'],
-['kn','Knie (hinten)','Stifle',1006,622,'Entspricht dem Knie des Menschen, vorne am Hinterbein.','Like the human knee, at the front of the hind leg.'],
-['sp','Sprunggelenk','Hock',1100,722,'Das große Gelenk der Hinterhand. Beim Beugen der Hanken federt es mit.','The big joint of the hind leg. It flexes and springs when the haunches bend.'],
-['hr','Röhrbein (hinten)','Hind cannon',1166,882,'Wie vorne der lange Knochen unter dem Sprunggelenk, mit den Sehnen dahinter.','Like in front, the long bone below the hock, with the tendons behind it.'],
-['hh','Hinterhuf','Hind hoof',1124,1025,'Der Huf trägt das Gewicht. Hufpflege und Hufschmied sind wichtig.','The hoof carries the weight. Hoof care and the farrier are important.'],
-['va','Vorarm','Forearm',467,692,'Der Teil zwischen Ellbogen und Vorderknie, mit kräftigen Muskeln.','The part between elbow and knee, with strong muscles.'],
-['vn','Vorderknie','Knee',456,811,'Das „Handgelenk“ des Pferdes, ein Paket mehrerer kleiner Knochen.','The horse\'s “wrist”, a package of several small bones.'],
-['rv','Röhrbein (vorne)','Cannon',456,893,'Unterhalb des Knies. Hier verlaufen die Beugesehnen – bei Pferden oft Problemzone.','Below the knee. The flexor tendons run here – often a problem area in horses.'],
-['fe','Fesselgelenk','Fetlock',444,958,'Das Gelenk über der Fessel. Es federt jeden Tritt ab.','The joint above the pastern. It absorbs every step.'],
-['hv','Vorderhuf','Front hoof',408,1030,'Rund und fest. Der Huf wächst ständig nach und muss regelmäßig gepflegt werden.','Round and firm. The hoof keeps growing and needs regular care.']
+['au','Auge','Eye',349,122,'Seitlich am Kopf: Das Pferd sieht fast rundum, direkt vor der Nase und hinter dem Schweif aber nicht.','On the side of the head: the horse sees almost all around, but not right in front of its nose or behind its tail.'],
+['oh','Ohr','Ear',434,50,'Die Ohren zeigen, worauf das Pferd achtet. Nach hinten gelegt: Warnung oder Ärger.','The ears show what the horse is paying attention to. Laid back: warning or annoyance.'],
+['st','Stirn','Forehead',303,112,'Zwischen Ohren und Augen. Hier sitzt der Stirnriemen der Trense.','Between the ears and the eyes. The browband of the bridle sits here.'],
+['ge','Genick','Poll',468,82,'Das Gelenk zwischen Kopf und Hals. Beim Reiten soll es der höchste Punkt sein und nachgeben.','The joint between head and neck. When riding it should be the highest point and yield.'],
+['nr','Nasenrücken','Bridge of the nose',240,158,'Der Verlauf von der Stirn zu den Nüstern. Hier liegt der Nasenriemen.','The line from the forehead to the nostrils. The noseband lies here.'],
+['nu','Nüstern','Nostrils',200,214,'Das Pferd atmet nur durch die Nase. Weite, weiche Nüstern zeigen Ruhe.','The horse breathes only through its nose. Wide, soft nostrils show calm.'],
+['ma','Maul','Muzzle',214,262,'Lippen und Kinn. Sehr fein und empfindlich, das Pferd tastet damit.','Lips and chin. Very fine and sensitive: the horse feels with them.'],
+['ba','Backe','Cheek',365,190,'Hier liegt das Backenstück der Trense. Darunter die Ganasche.','The cheekpiece of the bridle lies here. Below it is the jowl.'],
+['ka','Kehlgang','Throatlatch',382,232,'Die Stelle zwischen Unterkiefer und Hals. Der Kehlriemen darf nicht zu eng sitzen.','The area between the lower jaw and the neck. The throatlatch must not be too tight.'],
+['mk','Mähne (Kamm)','Crest',548,126,'Der obere Halsrand. Bei gut aufgerichtetem Hals ist der Kamm leicht gewölbt.','The top edge of the neck. With a well-carried neck the crest is slightly arched.'],
+['ha','Hals','Neck',445,205,'Eine tragende Brücke vom Kopf zum Rumpf. Ein lockerer Hals gehört zur Losgelassenheit.','A load-bearing bridge from head to body. A supple neck is part of “Losgelassenheit” (suppleness).'],
+['wi','Widerrist','Withers',700,316,'Höchster Punkt des Rückens vor dem Sattel. Hier misst man das Stockmaß.','The highest point of the back in front of the saddle. The horse\'s height is measured here.'],
+['rü','Rücken','Back',790,362,'Der Teil unter dem Sattel. Er soll schwingen und das Reitergewicht tragen.','The part under the saddle. It should swing and carry the rider\'s weight.'],
+['le','Lende','Loin',905,345,'Die Verbindung von Rücken und Hinterhand. Eine kurze, kräftige Lende ist wichtig für die Schubkraft.','The link between back and hindquarters. A short, strong loin matters for pushing power.'],
+['kr','Kruppe','Croup',1040,345,'Der höchste Teil der Hinterhand bis zum Schweifansatz. Kräftige Muskeln erzeugen den Schub.','The top of the hindquarters down to the dock. Strong muscles create the thrust.'],
+['sa','Schweifansatz','Dock',1150,366,'Hier beginnt der Schweif. Ein schwingender Schweif zeigt einen losgelassenen Rücken.','Where the tail begins. A swinging tail shows a relaxed back.'],
+['sh','Schweif','Tail',1207,555,'Der Schweif hilft gegen Fliegen und zeigt die Stimmung des Pferdes.','The tail helps against flies and shows the horse\'s mood.'],
+['sl','Schulter','Shoulder',600,435,'Eine freie, weit ausgreifende Schulter bringt Raumgriff in den Gängen.','A free, far-reaching shoulder gives ground cover in the gaits.'],
+['bu','Buggelenk','Point of shoulder',530,540,'Das Gelenk von Schulter und Oberarm, vorne an der Brust.','The joint of shoulder and upper arm, at the front of the chest.'],
+['br','Brust','Chest',428,520,'Vorne zwischen den Vorderbeinen. Sie soll breit genug sein, aber nicht zu schwer.','At the front between the forelegs. It should be wide enough but not too heavy.'],
+['ell','Ellbogen','Elbow',628,622,'Direkt vor dem Gurt. Der Gurt darf den Ellbogen nicht drücken.','Just in front of the girth. The girth must not press on the elbow.'],
+['rp','Rippen (Rumpf)','Barrel',790,495,'Der Brustkorb: Platz für Herz und Lunge. Hier liegt der Sattelgurt.','The rib cage: room for heart and lungs. The girth lies here.'],
+['bc','Bauch','Belly',760,667,'Die Unterseite des Rumpfes. Ein gut aufgezogener Bauch gibt dem Pferd Leichtigkeit.','The underside of the body. A well-tucked belly makes the horse look light.'],
+['fl','Flanke','Flank',925,500,'Die weiche Stelle vor dem Hinterbein. Hier sieht man die Atmung.','The soft area in front of the hind leg. You can see the breathing here.'],
+['hü','Hüfte (Hüfthöcker)','Point of hip',965,400,'Der Knochenhöcker seitlich an der Hinterhand, auch „Hüfthöcker“ genannt.','The bony point on the side of the hindquarters, also called the point of hip.'],
+['os','Oberschenkel','Thigh',1070,565,'Der große Muskel der Hinterhand: die Kraftquelle für Schub und Tragen.','The big muscle of the hindquarters: the source of power for pushing and carrying.'],
+['kn','Knie (hinten)','Stifle',985,618,'Entspricht dem Knie des Menschen, vorne am Hinterbein.','Like the human knee, at the front of the hind leg.'],
+['sp','Sprunggelenk','Hock',1120,830,'Das große Gelenk der Hinterhand. Beim Beugen der Hanken federt es mit.','The big joint of the hind leg. It flexes and springs when the haunches bend.'],
+['hr','Röhrbein (hinten)','Hind cannon',1125,914,'Wie vorne der lange Knochen unter dem Sprunggelenk, mit den Sehnen dahinter.','Like in front, the long bone below the hock, with the tendons behind it.'],
+['hh','Hinterhuf','Hind hoof',1115,1074,'Der Huf trägt das Gewicht. Hufpflege und Hufschmied sind wichtig.','The hoof carries the weight. Hoof care and the farrier are important.'],
+['va','Vorarm','Forearm',568,724,'Der Teil zwischen Ellbogen und Vorderknie, mit kräftigen Muskeln.','The part between elbow and knee, with strong muscles.'],
+['vn','Vorderknie','Knee',570,832,'Das „Handgelenk“ des Pferdes, ein Paket mehrerer kleiner Knochen.','The horse\'s “wrist”, a package of several small bones.'],
+['rv','Röhrbein (vorne)','Cannon',572,904,'Unterhalb des Knies. Hier verlaufen die Beugesehnen – bei Pferden oft Problemzone.','Below the knee. The flexor tendons run here – often a problem area in horses.'],
+['fe','Fesselgelenk','Fetlock',575,980,'Das Gelenk über der Fessel. Es federt jeden Tritt ab.','The joint above the pastern. It absorbs every step.'],
+['hv','Vorderhuf','Front hoof',545,1054,'Rund und fest. Der Huf wächst ständig nach und muss regelmäßig gepflegt werden.','Round and firm. The hoof keeps growing and needs regular care.']
 ];
 /* Rückenlinie (x, y im 1420×1108-Bild) für die Klammern */
-const TOP=[[480,212],[500,225],[520,235],[540,245],[560,249],[600,256],[640,269],[680,288],[720,299],[760,303],[800,301],[840,296],[880,288],[920,280],[960,275],[1000,273],[1040,277],[1080,288],[1120,299],[1160,306],[1180,311]];
-const ZONES=[['Widerrist',520,640],['Rücken',640,880],['Lende',880,1020],['Kruppe',1020,1170]];
+const TOP=[[600,180],[630,231],[660,284],[690,303],[720,323],[750,339],[780,341],[810,340],[840,332],[870,325],[900,311],[930,304],[960,303],[990,306],[1020,311],[1050,320],[1080,327],[1110,340],[1140,356]];
+const ZONES=[['Widerrist',655,742,748,246],['Rücken',742,868,808,306],['Lende',868,990,934,236],['Kruppe',990,1138,1074,288]];
 /* Kopf von vorn (Bild 1080×1648) und Auge (Bild 1300×1200): [id, de, en, x, y, Hinweis de, Hinweis en] */
 const PK=[
 ['oh','Ohr','Ear',400,140,'Die Ohren drehen sich einzeln und zeigen, worauf das Pferd achtet. Nach hinten gelegt heißt: Vorsicht!','The ears turn independently and show what the horse is attending to. Ears pinned back mean: careful!'],
@@ -210,7 +210,7 @@ const SETS=[
   alt:'Längsschnitt durch das Pferdeauge mit Lidern und Augenmuskeln',altE:'Section through the horse eye with eyelids and eye muscles',cap:'Das Pferdeauge im Längsschnitt (Ballou, Fig. 26). Die Buchstaben der alten Tafel (a–z) sind hier in Punkte mit deutschen Namen übersetzt.',capE:'The horse eye in section (Ballou, Fig. 26). The old plate\'s lettered legend (a–z) is turned into points with names.'},
  {k:'sk',g:'Das Skelett trägt das ganze Pferd: Wirbelsäule, Rippenkorb, Schulter, Becken und vier lange Beine. Wer die Knochen kennt, versteht, warum ein Pferd sich so bewegt, wie es sich bewegt.',gE:'The skeleton carries the whole horse: spine, rib cage, shoulder, pelvis and four long legs. Knowing the bones explains how a horse moves.',src:'Moll & Gayot, La connaissance générale du cheval, 1861, Fig. 1 (Wikimedia Commons; gemeinfrei), bearbeitet',srcE:'Moll & Gayot, La connaissance générale du cheval, 1861, Fig. 1 (Wikimedia Commons; public domain), edited',de:'Skelett',en:'Skeleton',img:'img/skelett.jpg',W:1420,H:1108,P:PS,pos:'center 40%',
   alt:'Skelett des Pferdes, Seitenansicht',altE:'Horse skeleton, side view',cap:'Skelett des Pferdes, Seitenansicht.',capE:'Horse skeleton, side view.'},
- {k:'ex',g:'Die Außenansicht zeigt die Körperteile, die im Reitunterricht und in der Richtersprache benannt werden: Widerrist, Rücken, Lende, Kruppe und die Gliedmaßen.',gE:'The outside view shows the body parts named in lessons and by judges: withers, back, loin, croup and the limbs.',src:'noch zu klären',srcE:'to be confirmed',de:'Äußeres',en:'Exterior',img:'img/exterieur.jpg',W:1420,H:1108,P:PE,pos:'center 45%',br:true,
+ {k:'ex',g:'Die Außenansicht zeigt die Körperteile, die im Reitunterricht und in der Richtersprache benannt werden: Widerrist, Rücken, Lende, Kruppe und die Gliedmaßen.',gE:'The outside view shows the body parts named in lessons and by judges: withers, back, loin, croup and the limbs.',src:'Moll & Gayot, La connaissance générale du cheval, 1861, Fig. 7 (Wikimedia Commons; gemeinfrei), bearbeitet',srcE:'Moll & Gayot, La connaissance générale du cheval, 1861, Fig. 7 (Wikimedia Commons; public domain), edited',de:'Äußeres',en:'Exterior',img:'img/exterieur.jpg',W:1420,H:1108,P:PE,pos:'center 45%',br:true,
   alt:'Pferd von außen, Seitenansicht',altE:'Horse exterior, side view',cap:'Das Pferd von außen mit seinen Körperteilen.',capE:'The horse from the outside with its parts.'},
  {k:'hz',g:'Die Knochen des Hinterbeins als klare Zeichnung, von hinten und von der Seite. Die Buchstaben im Bild gehören zur Legende des Buches, in den Punkten stehen sie in Klammern.',gE:'The bones of the hind leg as a clear drawing, from behind and from the side. The letters in the picture belong to the book legend; in the points they are given in brackets.',src:'Meysey-Thompson, The Horse, its origin and development combined with stable practice, S. 155, Plate III (Biodiversity Heritage Library; gemeinfrei)',srcE:'Meysey-Thompson, The Horse, its origin and development combined with stable practice, p. 155, Plate III (Biodiversity Heritage Library; public domain)',de:'Hinterbein (Zeichnung)',en:'Hind leg (drawing)',img:'img/hinterbein_plate3.jpg',W:1200,H:1334,P:PZ,pos:'center 50%',
   alt:'Knochen des Hinterbeins, Zeichnung, von hinten und von der Seite',altE:'Bones of the hind leg, drawing, from behind and from the side',cap:'Die Knochen des Hinterbeins, Plate III aus Meysey-Thompson. Namen nach der Buchlegende, übersetzt. Punkte nur an der Seitenansicht (rechts).',capE:'The bones of the hind leg, Plate III from Meysey-Thompson. Names after the book legend, translated. Points only on the side view (right).'},
@@ -310,7 +310,7 @@ function buildBr(){const sv=$('aBr'),L=$('aBl');let d='',h='';
  ZONES.forEach(z=>{const o=22,pts=[];for(let x=z[1];x<=z[2];x+=10)pts.push([x,topY(x)-o]);pts.push([z[2],topY(z[2])-o]);
   const a=pts[0],b=pts[pts.length-1];
   d+='<path d="M'+a[0]+','+(a[1]+16)+' L'+a[0]+','+a[1]+' '+pts.map(q=>'L'+q[0]+','+q[1]).join(' ')+' L'+b[0]+','+(b[1]+16)+'" />';
-  const mx=(z[1]+z[2])/2;h+='<span class="abl" style="left:'+(mx/1420*100)+'%;top:'+((topY(mx)-o)/1108*100)+'%">'+z[0]+'</span>';});
+  const mx=z[3]||(z[1]+z[2])/2,my=z[4]||topY(mx)-o;h+='<span class="abl" style="left:'+(mx/1420*100)+'%;top:'+(my/1108*100)+'%">'+z[0]+'</span>';});
  sv.innerHTML=d;L.innerHTML=h;sv.toggleAttribute('hidden',false);L.hidden=false;}
 function showSet(){const s=SET();P=s.P;W=s.W;H=s.H;sel=-1;Q=[];
  const f=$('aFig');f.style.setProperty('--ar',W+'/'+H);f.style.setProperty('--arn',(W/H).toFixed(4));
