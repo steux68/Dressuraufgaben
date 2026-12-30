@@ -547,7 +547,7 @@ function el(tag,at,par){const e=document.createElementNS(NS,tag);for(const k in 
  const z=g('thEz');
  ZONES.forEach(Z=>{const p=el('path',{d:sector(Z.a0,Z.a1,Z.r),class:'z z'+Z.k},z);p.dataset.k=Z.k;
   p.onclick=()=>{if(vMode==='q')return;const n=V.findIndex(v=>v.z===Z.k);if(n>=0){vi=n;seeShow();}};});
- /* Pferd von oben, eigene Zeichnung */
+ /* Pferd von oben: Hermann Dittrich, Tafel 6, Fig. 10 (gemeinfrei), freigestellt */
  const h=g('thEh');
  el('image',{href:'img/sehen_oben.png',x:134.46,y:129.75,width:49.95,height:161.10,preserveAspectRatio:'none'},h);
  const l=g('thEl');
@@ -565,7 +565,7 @@ function seeFront(on){
 function seeShow(){
  const v=V[vi];seeFront(v.z==='f');seeMark(v.z==='f'?'':v.z);g('thEy').textContent='';
  g('thVnm').textContent=v.n;g('thVds').textContent=v.d;g('thVct').textContent=(vi+1)+' / '+V.length;
- g('thVpv').disabled=vi===0;g('thVnx').textContent=vi===V.length-1?'Von vorn ↺':'Weiter →';
+ g('thVb').hidden=g('thVbt').hidden=v.z==='f';g('thVpv').disabled=vi===0;g('thVnx').textContent=vi===V.length-1?'Von vorn ↺':'Weiter →';
 }
 g('thVpv').onclick=()=>{if(vi>0){vi--;seeShow();}};
 g('thVnx').onclick=()=>{vi=(vi+1)%V.length;seeShow();};

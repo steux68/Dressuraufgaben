@@ -29,3 +29,6 @@
 | `mk_icon.py`, `icon_doch.py`, `mk_tafeln.py`, `muy_anim.py`, `rasse_cut.py`, `pferd_oben_cut.py` | Bilder & Icons vorbereiten |
 
 Die alten Patch-Skripte (über 200, bis 29.11.2026) sind gelöscht. Sie stecken in der Git-Geschichte, falls man nachsehen will, wie etwas entstanden ist.
+
+## Dittrichs Pferd (30.12.2026)
+Ein Pferd in gleicher Zeichnung von der Seite, von hinten, von oben & der Kopf von vorn: `img/pferd_seite_*`, `pferd_hinten_*`, `pferd_oben_*`, `pferd_kopf_*` (Haut, Muskeln, Skelett). Quelle: Ellenberger, Baum & Dittrich, Bd. 1, 3. Aufl., https://archive.org/details/lo10386503_to0325_880_0000000 (Public Domain Mark). Die drei Seitenansichten liegen deckungsgleich. In `0690_ana-js.js` gehören Bilder mit gleichem `v` zusammen (Ebenen); `hid:true` heißt: keine eigene Kachel. Punkte nach den Buchstaben im Buch gesetzt.
