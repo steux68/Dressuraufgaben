@@ -5903,18 +5903,7 @@ function trense(){return pferd(.62)
  +schnalle(1505,322,52)+schnalle(1447,372,94)+schnalle(1588,425,52);}
 
 /* ---- Sattel ---- */
-function sattel(){return pferd(.5)
- +fl('M762 424C840 440 930 440 1064 384C1070 470 1072 600 1044 716C1000 742 850 742 806 716C776 620 760 520 762 424Z',W,3)
- +st('M772 434C850 452 940 450 1054 398M812 706C850 728 1000 728 1036 706',1.5,'#8a8a86')
- +fl('M968 690L1000 686L1022 787L990 783Z',K,2)
- +fl('M800 398C850 428 960 426 1022 384L1030 408C980 446 850 452 806 430Z',G,3)
- +fl('M872 424C868 500 872 590 896 676C916 706 980 708 1004 684C1024 612 1036 500 1012 396C970 420 920 428 872 424Z',K,2)
- +st('M884 436C882 510 888 590 908 668C926 690 974 692 992 674C1010 606 1020 500 1002 412',1.6,'#8a8a86')
- +st('M994 446C1008 510 1004 570 984 622',9,'#3a3c37')+st('M1001 446C1015 510 1011 572 990 626',1.6,'#b8b8b8')
- +fl('M796 356C784 366 784 386 798 400C850 428 960 424 1026 386C1034 372 1026 352 1012 350C1000 372 966 396 912 398C862 398 826 380 812 360C808 354 802 352 796 356Z',K,2)
- +st('M806 368C830 392 870 408 914 408C964 407 1000 392 1018 366',1.6,'#8a8a86')
- +riem('M960 428C954 520 940 620 932 716',10)
- +'<path d="M932 716C916 730 910 752 908 774L956 774C954 752 948 730 932 716Z" fill="'+W+'" stroke="'+W+'" stroke-width="12" stroke-linejoin="round"/><path d="M932 716C916 730 910 752 908 774L956 774C954 752 948 730 932 716Z" fill="'+W+'" stroke="'+K+'" stroke-width="5" stroke-linejoin="round"/><path d="M904 776H960" stroke="'+K+'" stroke-width="9" stroke-linecap="round"/>';}
+function sattel(){return pferd(.5)+'<image href="img/stich_sattel.webp" x="730.4" y="369.6" width="360.8" height="422.4"/>';}
 
 /* ---- Reiter ---- */
 const BEIN='<path d="M868 362C850 384 848 404 866 416C920 440 976 492 1022 552C1046 566 1084 546 1090 512C1088 480 1050 430 984 346Z" fill="'+W+'" stroke="'+K+'" stroke-width="4" stroke-linejoin="round"/>';
@@ -5941,12 +5930,11 @@ const spiegel=f=>f+'<g transform="translate(430 0) scale(-1 1)">'+f+'</g>';
 const stange='<path d="M92 176C150 160 280 160 338 176C344 182 344 190 338 196C280 184 150 184 92 196C86 190 86 182 92 176Z" fill="'+G+'" stroke="'+K+'" stroke-width="4"/>';
 const GB={
  w:()=>spiegel('<circle cx="84" cy="185" r="52" fill="none" stroke="'+K+'" stroke-width="9"/><circle cx="84" cy="185" r="52" fill="none" stroke="'+W+'" stroke-width="3"/>')+arm(1)+arm(-1)+spiegel('<circle cx="108" cy="185" r="0"/><rect x="118" y="172" width="22" height="26" rx="8" fill="'+G+'" stroke="'+K+'" stroke-width="4"/>')+gelenk,
- o:()=>spiegel('<path d="M106 150C96 128 78 124 62 132C36 146 28 166 28 185C28 204 36 224 62 238C78 246 96 242 106 220" fill="none" stroke="'+K+'" stroke-width="10" stroke-linecap="round"/><path d="M104 146C118 156 122 170 122 185C122 200 118 214 104 224C96 212 96 158 104 146Z" fill="'+G+'" stroke="'+K+'" stroke-width="4"/>')+arm(1)+arm(-1)+gelenk,
+ o:()=>'<image href="img/stich_olivenkopf.webp" x="10" y="80" width="410" height="206.5"/>',
  d:()=>spiegel('<path d="M106 132V238" stroke="'+K+'" stroke-width="13" stroke-linecap="round"/><path d="M106 136C46 126 30 160 30 185C30 210 46 244 106 234" fill="none" stroke="'+K+'" stroke-width="9"/>')+arm(1)+arm(-1)+gelenk,
  k:()=>spiegel('<circle cx="70" cy="185" r="38" fill="none" stroke="'+K+'" stroke-width="9"/><path d="M106 92C101 120 101 250 106 278C109 288 117 288 119 278C115 250 115 120 119 92C117 82 109 82 106 92Z" fill="'+G+'" stroke="'+K+'" stroke-width="4"/>')+arm(1)+arm(-1)+gelenk,
  u:()=>spiegel('<circle cx="80" cy="185" r="50" fill="none" stroke="'+K+'" stroke-width="9"/><circle cx="80" cy="185" r="50" fill="none" stroke="'+W+'" stroke-width="3"/>')+'<path d="M100 168C150 154 280 154 330 168C342 176 342 194 330 202C280 190 150 190 100 202C88 194 88 176 100 168Z" fill="#3a3c37" stroke="'+K+'" stroke-width="4"/>'+st('M112 176C160 164 270 164 318 176',2,'#b8b8b8'),
- c:()=>spiegel('<circle cx="52" cy="118" r="24" fill="none" stroke="'+K+'" stroke-width="6"/>'+fl('M70 114C120 104 170 108 208 114C213 116 213 122 208 124C170 122 120 124 70 124C66 121 66 117 70 114Z',W,3))+'<circle cx="215" cy="119" r="7" fill="'+W+'" stroke="'+K+'" stroke-width="4"/>'+'<path d="M96 104C140 236 290 236 334 104" fill="none" stroke="#6e6e6a" stroke-width="8" stroke-dasharray="3 8" stroke-linecap="round"/>'+'<path d="M92 142C140 134 176 136 188 132C194 104 236 104 242 132C254 136 290 134 338 142C344 148 344 156 338 162C290 156 250 158 236 152C228 132 202 132 194 152C180 158 140 156 92 162C86 156 86 148 92 142Z" fill="'+G+'" stroke="'+K+'" stroke-width="4"/>'
-   +spiegel('<circle cx="92" cy="86" r="14" fill="'+W+'" stroke="'+K+'" stroke-width="7"/><path d="M92 102C88 130 90 160 88 190C82 214 82 232 88 256" fill="none" stroke="'+K+'" stroke-width="13" stroke-linecap="round"/><circle cx="88" cy="280" r="20" fill="none" stroke="'+K+'" stroke-width="7"/>')};
+ c:()=>'<image href="img/stich_kandare.webp" x="33" y="65" width="364" height="235.7"/>'};
 const OK='In Dressurprüfungen der Klassen A & L erlaubt.';
 
 const V={kopf:'1290 170 430 366',sattel:'640 322 600 511',ganz:'600 -156 1122 955',hand:'862 -10 858 730',bein:'690 316 600 511'};
@@ -5969,14 +5957,14 @@ thEq:{t:[
   {n:'Ungebrochen',b:'u',r:[['Form','Eine biegsame Stange aus Kunststoff, Gummi oder Leder.'],['Wirkung','Kein Gelenk, liegt sehr ruhig auf der Zunge.'],['Regel',OK]]},
   {n:'Kandare',b:'c',r:[['Form','Stange mit Hebeln & Kinnkette, darüber eine dünne Unterlegtrense.'],['Wirkung','Der Hebel verstärkt jede Bewegung der Hand. Nur für erfahrene Reiter.'],['Regel','In A & L nicht erlaubt, ab Klasse LM nach Wahl.']]}]},
  {k:'Sattel',v:V.sattel,b:sattel,alt:'Dressursattel auf dem Pferderücken',l:[
-  {n:'Vorderzwiesel',p:[1014,366],r:[['Was','Der vordere Bogen über dem Widerrist.'],['Prüfen','Zwischen Sattel & Widerrist bleibt Luft, auch mit Reiter.']]},
-  {n:'Sitzfläche',p:[912,404],r:[['Was','Hier sitzt der Reiter. Der tiefste Punkt liegt in der Mitte.'],['Prüfen','Der Sattel kippt nicht nach vorn oder hinten.']]},
-  {n:'Hinterzwiesel',p:[800,372],r:[['Was','Der hintere, höhere Rand der Sitzfläche.'],['Prüfen','Hinter dem Gesäß bleibt etwa eine Handbreit Platz.']]},
-  {n:'Sattelblatt',p:[930,560],r:[['Was','Liegt zwischen Bein & Pferd. Am Dressursattel ist es lang & gerade.'],['Prüfen','Es darf die Schulter des Pferdes nicht einengen.']]},
-  {n:'Pausche',p:[1000,520],r:[['Was','Das Polster vor dem Knie.'],['Prüfen','Es stützt das Knie, klemmt es aber nicht fest.']]},
-  {n:'Steigbügel',p:[932,748],r:[['Was','Er trägt den Fußballen, der Absatz federt tief.'],['Prüfen','Beide Riemen gleich lang. Beim Führen sind die Bügel hochgezogen.']]},
-  {n:'Sattelgurt',p:[1003,748],r:[['Was','Er hält den Sattel, etwa eine Handbreit hinter dem Ellbogen.'],['Prüfen','Langsam gurten. Vor dem Aufsitzen & nach dem Anreiten nachgurten.']]},
-  {n:'Schabracke',p:[808,640],r:[['Was','Die Decke unter dem Sattel nimmt den Schweiß auf.'],['Prüfen','Sauber, ohne Falten & am Widerrist hochgezogen.']]}]}]},
+  {n:'Vorderzwiesel',p:[999,381],r:[['Was','Der vordere Bogen über dem Widerrist.'],['Prüfen','Zwischen Sattel & Widerrist bleibt Luft, auch mit Reiter.']]},
+  {n:'Sitzfläche',p:[880,419],r:[['Was','Hier sitzt der Reiter. Der tiefste Punkt liegt in der Mitte.'],['Prüfen','Der Sattel kippt nicht nach vorn oder hinten.']]},
+  {n:'Hinterzwiesel',p:[785,385],r:[['Was','Der hintere, höhere Rand der Sitzfläche.'],['Prüfen','Hinter dem Gesäß bleibt etwa eine Handbreit Platz.']]},
+  {n:'Sattelblatt',p:[905,568],r:[['Was','Liegt zwischen Bein & Pferd. Am Dressursattel ist es lang & gerade.'],['Prüfen','Es darf die Schulter des Pferdes nicht einengen.']]},
+  {n:'Pausche',p:[1024,515],r:[['Was','Das Polster vor dem Knie.'],['Prüfen','Es stützt das Knie, klemmt es aber nicht fest.']]},
+  {n:'Steigbügel',p:[965,778],r:[['Was','Er trägt den Fußballen, der Absatz federt tief.'],['Prüfen','Beide Riemen gleich lang. Beim Führen sind die Bügel hochgezogen.']]},
+  {n:'Sattelgurt',p:[1023,748],r:[['Was','Er hält den Sattel, etwa eine Handbreit hinter dem Ellbogen.'],['Prüfen','Langsam gurten. Vor dem Aufsitzen & nach dem Anreiten nachgurten.']]},
+  {n:'Schabracke',p:[792,634],r:[['Was','Die Decke unter dem Sattel nimmt den Schweiß auf.'],['Prüfen','Sauber, ohne Falten & am Widerrist hochgezogen.']]}]}]},
 thSz:{t:[
  {k:'Rücken',v:V.ganz,b:()=>reiter('ruecken'),alt:'Reiter von der Seite: Ohr, Schulter, Hüfte & Absatz auf einer Linie',l:[
   {n:'Kopf',p:[900,-34],r:[['So','Aufrecht, der Blick geht über die Pferdeohren voraus.'],['Fehler','Auf den Hals des Pferdes schauen.'],['Das Pferd spürt','Schaust du hinunter, kippt dein Gewicht nach vorn.']]},
@@ -5995,7 +5983,7 @@ thSz:{t:[
   {n:'Schenkel am Gurt',p:[968,640],r:[['So','Die Wade liegt am Gurt & treibt mit kurzem Druck.'],['Fehler','Bei jedem Schritt klopfen.'],['Das Pferd spürt','„Geh vorwärts.“ Klopfst du immer, hört es nicht mehr hin.']]},
   {n:'Schenkel dahinter',p:[886,628],r:[['So','Etwa eine Handbreit hinter dem Gurt: der verwahrende Schenkel.'],['Fehler','Zu weit zurück & den Absatz hochziehen.'],['Das Pferd spürt','„Bleib mit der Hinterhand hier.“']]},
   {n:'Absatz',p:[902,724],r:[['So','Er federt tief, der Fußballen ruht im Bügel.'],['Fehler','Hochgezogener Absatz.'],['Das Pferd spürt','Federt er, bleibt dein ganzes Bein ruhig.']]}]}]}};
-const NOTE={thEq:'Regeln: Österreichische Turnierordnung (ÖTO) 2026, § 102. Es gilt immer die aktuelle Fassung auf oeps.at. Ausrüstung: eigene Zeichnung. Pferd: Goubaux & Barrier, 1892, gemeinfrei.',
+const NOTE={thEq:'Regeln: Österreichische Turnierordnung (ÖTO) 2026, § 102. Es gilt immer die aktuelle Fassung auf oeps.at. Ausrüstung: eigene Zeichnung; Sattel nach einem Foto von ThatPeskyCommoner (Wikimedia Commons, CC BY 3.0). Pferd: Goubaux & Barrier, 1892, gemeinfrei.',
  thSz:'Der Sitz & die Hilfengebung stehen bei R1 bis R6 auf dem Richterblatt. Reiter: eigene Zeichnung. Pferd: Goubaux & Barrier, 1892, gemeinfrei.'};
 const S={thEq:{t:0,i:[0,0,0]},thSz:{t:0,i:[0,0,0]}};
 const $=id=>document.getElementById(id);
