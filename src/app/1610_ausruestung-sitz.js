@@ -10,15 +10,7 @@ const ring=(x,y,r,w)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="none" strok
 const schnalle=(x,y,a)=>'<rect x="-6" y="-5" width="12" height="10" transform="translate('+x+' '+y+') rotate('+a+')" fill="'+W+'" stroke="'+K+'" stroke-width="2"/>';
 
 /* ---- Trense am Kopf ---- */
-function trense(){return pferd(.62)
- +riem('M1604 452C1545 472 1440 474 1290 462',8)
- +riem('M1458 236C1450 285 1452 335 1446 385C1445 402 1448 412 1452 420',6)
- +riem('M1458 236C1476 262 1500 312 1552 398L1560 412',5)
- +riem('M1622 368C1608 378 1580 400 1562 412C1553 424 1546 438 1541 452',10)
- +riem('M1456 236C1478 262 1494 306 1532 352L1598 438',9)
- +riem('M1464 252C1490 262 1525 260 1556 252',9)
- +ring(1606,452,16,5)+'<path d="M1610 452L1630 457" stroke="'+K+'" stroke-width="8" stroke-linecap="round"/>'
- +schnalle(1505,322,52)+schnalle(1447,372,94)+schnalle(1588,425,52);}
+function trense(){return pferd(.62)+'<image href="img/stich_trense.webp" x="1290" y="170" width="430" height="366"/>';}
 
 /* ---- Sattel ---- */
 function sattel(){return pferd(.5)+'<image href="img/stich_sattel.webp" x="730.4" y="369.6" width="360.8" height="422.4"/>';}
@@ -42,17 +34,8 @@ function sattelK(){return fl('M762 424C840 440 930 440 1064 384C1070 470 1072 60
  +fl('M796 356C784 366 784 386 798 400C850 428 960 424 1026 386C1034 372 1026 352 1012 350C1000 372 966 396 912 398C862 398 826 380 812 360C808 354 802 352 796 356Z','#6e6e6a',2);}
 
 /* ---- Gebisse, von vorn ---- */
-const arm=s=>{const p='M100 176C130 164 176 170 206 178C214 181 214 189 206 192C176 200 130 206 100 194C94 190 94 180 100 176Z';return '<g transform="'+(s<0?'translate(430 0) scale(-1 1)':'')+'">'+fl(p,G,4)+st('M112 190C140 197 176 193 200 187',2,'#8a8a86')+'</g>';};
-const gelenk='<circle cx="209" cy="185" r="9" fill="none" stroke="'+K+'" stroke-width="5"/><circle cx="222" cy="185" r="9" fill="none" stroke="'+K+'" stroke-width="5"/>';
-const spiegel=f=>f+'<g transform="translate(430 0) scale(-1 1)">'+f+'</g>';
-const stange='<path d="M92 176C150 160 280 160 338 176C344 182 344 190 338 196C280 184 150 184 92 196C86 190 86 182 92 176Z" fill="'+G+'" stroke="'+K+'" stroke-width="4"/>';
-const GB={
- w:()=>spiegel('<circle cx="84" cy="185" r="52" fill="none" stroke="'+K+'" stroke-width="9"/><circle cx="84" cy="185" r="52" fill="none" stroke="'+W+'" stroke-width="3"/>')+arm(1)+arm(-1)+spiegel('<circle cx="108" cy="185" r="0"/><rect x="118" y="172" width="22" height="26" rx="8" fill="'+G+'" stroke="'+K+'" stroke-width="4"/>')+gelenk,
- o:()=>'<image href="img/stich_olivenkopf.webp" x="10" y="80" width="410" height="206.5"/>',
- d:()=>spiegel('<path d="M106 132V238" stroke="'+K+'" stroke-width="13" stroke-linecap="round"/><path d="M106 136C46 126 30 160 30 185C30 210 46 244 106 234" fill="none" stroke="'+K+'" stroke-width="9"/>')+arm(1)+arm(-1)+gelenk,
- k:()=>spiegel('<circle cx="70" cy="185" r="38" fill="none" stroke="'+K+'" stroke-width="9"/><path d="M106 92C101 120 101 250 106 278C109 288 117 288 119 278C115 250 115 120 119 92C117 82 109 82 106 92Z" fill="'+G+'" stroke="'+K+'" stroke-width="4"/>')+arm(1)+arm(-1)+gelenk,
- u:()=>spiegel('<circle cx="80" cy="185" r="50" fill="none" stroke="'+K+'" stroke-width="9"/><circle cx="80" cy="185" r="50" fill="none" stroke="'+W+'" stroke-width="3"/>')+'<path d="M100 168C150 154 280 154 330 168C342 176 342 194 330 202C280 190 150 190 100 202C88 194 88 176 100 168Z" fill="#3a3c37" stroke="'+K+'" stroke-width="4"/>'+st('M112 176C160 164 270 164 318 176',2,'#b8b8b8'),
- c:()=>'<image href="img/stich_kandare.webp" x="33" y="65" width="364" height="235.7"/>'};
+const gb=(n,x,y,w,h)=>()=>'<image href="img/stich_'+n+'.webp" x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'"/>';
+const GB={w:gb('wassertrense',10,80,410,206.5),o:gb('olivenkopf',10,80,410,206.5),d:gb('dtrense',10,80,410,206.5),k:gb('knebeltrense',10,80,410,206.5),u:gb('ungebrochen',10,80,410,206.5),c:gb('kandare',38,64,354,236.9)};
 const OK='In Dressurprüfungen der Klassen A & L erlaubt.';
 
 const V={kopf:'1290 170 430 366',sattel:'640 322 600 511',ganz:'600 -156 1122 955',hand:'862 -10 858 730',bein:'690 316 600 511'};
