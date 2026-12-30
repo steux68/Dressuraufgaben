@@ -35,7 +35,7 @@ h1{font-size:12px;letter-spacing:.08em;color:var(--red);font-weight:700;text-tra
 .rnd{position:absolute;top:50%;margin-top:-15px;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.6);border:1px solid #d6d6d2;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
 .rnd::before{content:"";position:absolute;inset:-10px}
 .rnd svg{width:12px;height:12px}
-.rnd.l{left:0}.rnd.r{right:0}
+.rnd.l{left:0}.rnd.r{right:0}.rnd.r::before{right:-8px}
 .rows{margin-top:4px}
 .row{display:grid;grid-template-columns:96px 1fr;gap:8px;padding:8px 0;font-size:14px;line-height:1.35}
 .row b{color:var(--red);font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding-top:2px}
@@ -44,7 +44,7 @@ h1{font-size:12px;letter-spacing:.08em;color:var(--red);font-weight:700;text-tra
 <style>.zurueck{display:inline-block;margin:10px 0 0 14px;font:700 13px Carlito,sans-serif;letter-spacing:.06em;color:#1a1a1a;text-decoration:none}</style>
 <a class="zurueck" href="index.html#pferdewissen" onclick="location.replace(this.href);return false">← Pferdewissen</a>
 
-<h1>Skala der Ausbildung</h1>
+<main style="display:contents"><h1>Skala der Ausbildung</h1>
 <div class="dot"></div>
 <div class="goal">ZIEL: <b>DURCHLÄSSIGKEIT</b></div>
 <figure class="fig" id="fig"><div class="im"><img id="figi" alt="" decoding="async"><div id="figa" role="img" hidden></div></div><figcaption id="figc"></figcaption></figure>
@@ -62,7 +62,7 @@ h1{font-size:12px;letter-spacing:.08em;color:var(--red);font-weight:700;text-tra
 </div>
 <div class="dot"></div>
 <div class="rows" id="rows"></div>
-<p class="note">Die sechs Punkte bauen aufeinander auf, greifen aber ineinander: Keiner ist je „fertig“. Ziel aller Arbeit ist die Durchlässigkeit – das Pferd nimmt die Hilfen willig und ohne Spannung an.<br><br>PASSAGE · Skala · eigene Formulierung</p>
+<p class="note">Die sechs Punkte bauen aufeinander auf, greifen aber ineinander: Keiner ist je „fertig“. Ziel aller Arbeit ist die Durchlässigkeit – das Pferd nimmt die Hilfen willig und ohne Spannung an.<br><br>PASSAGE · Skala · eigene Formulierung</p></main>
 
 <script>
 const S=[
@@ -121,7 +121,7 @@ show(0);
 <style id="innen-randlos">/* 17.12.2026 Randlos, schlichter Kopfbalken (weiß, roter Titel, leichter Schatten) & Zurück-Knopf wie in der App: weißes Quadrat 32 × 32 mit Schatten, gezeichneter Pfeil */
 html{--pfeil:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231a1a1a' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 12H4M11 5l-7 7 7 7'/%3E%3C/svg%3E")}
 html body{padding-left:8px!important;padding-right:8px!important}
-html body>*:not(h1):not(.tabs):not(.card):not(.dot):not(script):not(style):not(.rule):not(.tk):not(i){margin-left:8px!important;margin-right:8px!important}
+html :is(body,main)>*:not(h1):not(.tabs):not(.card):not(.dot):not(script):not(style):not(.rule):not(.tk):not(i){margin-left:8px!important;margin-right:8px!important}
 html body h1:first-of-type{background:#fff!important;border-left:0!important;color:#e30613!important;height:40px!important;padding-left:54px!important;box-shadow:none!important;border-bottom:1px dotted #b8b8b8!important;margin-bottom:8px!important}
 html body h1:first-of-type a.zurueck{left:0!important;top:4px!important;width:32px!important;height:32px!important;background:#fff!important;box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06)!important;position:absolute!important}
 html body h1:first-of-type a.zurueck::before{content:''!important;width:24px!important;height:24px!important;background:var(--pfeil) center/contain no-repeat!important;font-size:0!important}

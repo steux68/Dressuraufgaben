@@ -1,0 +1,15 @@
+/* Feinschliff (30.12.2026): nur angleichen, nichts Neues */
+/* 1 Themenseiten: weißer Grund wie überall sonst (vorher grau, nur Sitz & Ausrüstung waren weiß) */
+html body #theo[data-k="w"]{background:#fff}
+/* 2 Text beginnt überall bei x 16 */
+html body #theo :is(#thVi .viT,#thVi .viD,#thVi .viH,#thVi .viScore,.tline):not(#z0):not(#z1){margin-left:0!important;margin-right:0!important;padding-left:0!important;padding-right:0!important}
+html body #theo :is(.viCard,.viBar,#thSee .card,#thBody .card,.hiCard,.hiPanel):not(#z0):not(#z1):not(#z2){padding-left:0!important;padding-right:0!important}
+/* Sitz & Ausrüstung: Bild & Liste bis zur Rahmenlinie (siehe 1430), Text darin bei 16 (die Liste rückt ihren Text selbst um 8 ein) */
+html body.chv:not(.bv) .app>#theo:has(#thEq:not([hidden]),#thSz:not([hidden])):not(#z0):not(#z1):not(#z2):not(#z3):not(#z4){margin-left:0!important;margin-right:0!important;padding-left:8px!important;padding-right:8px!important}
+html body #theo .azT .tline:not(#z0):not(#z1):not(#z2){padding-left:8px!important;padding-right:8px!important}
+/* 3 (die 8 px nach außen stehen in 1430) Bildraster bis zur Rahmenlinie, ohne dass links die Namen abgeschnitten werden */
+html body.chv:not(.bv) #theo :is(#thAna,#thHorse):not([hidden]):not(#z0):not(#z1):not(#z2){padding-left:8px!important;padding-right:8px!important}
+/* 4 Merkspruch-Feld wie das Suchfeld; 16 px, sonst vergrößert das iPhone die Seite beim Tippen */
+html body #thVi .viIn{border:1px solid #b8b8b8;background:#f4f4f2;font-size:16px}
+/* 5 schmale Handys: das Logo macht dem Schalter Platz (360 px & breiter unverändert) */
+@media (max-width:359px){html body.bv #brand .bmark.bmark:not(#z0):not(#z1){width:calc(100vw - 171px)!important}}

@@ -986,7 +986,7 @@
  {
   "datei": "1270_baender.css",
   "art": "style",
-  "tag": "<style id=\"baender-css\">"
+  "tag": "<style id=\"baender-2-css\">"
  },
  {
   "datei": "1280_baender.js",
@@ -1262,5 +1262,15 @@
   "art": "script",
   "tag": "<script id=\"ausruestung-sitz-js\">",
   "datei": "1610_ausruestung-sitz.js"
+ },
+ {
+  "art": "style",
+  "tag": "<style id=\"feinschliff-css\">",
+  "datei": "1620_feinschliff.css"
+ },
+ {
+  "art": "script",
+  "tag": "<script id=\"feinschliff-js\">",
+  "datei": "1620_feinschliff.js"
  }
 ]
