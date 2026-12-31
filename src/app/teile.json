@@ -1282,5 +1282,15 @@
   "art": "script",
   "tag": "<script id=\"karten-js\">",
   "datei": "1700_karten.js"
+ },
+ {
+  "art": "style",
+  "tag": "<style id=\"titel-linie-css\">",
+  "datei": "1710_titel-linie.css"
+ },
+ {
+  "art": "script",
+  "tag": "<script id=\"titel-linie-js\">",
+  "datei": "1710_titel-linie.js"
  }
 ]

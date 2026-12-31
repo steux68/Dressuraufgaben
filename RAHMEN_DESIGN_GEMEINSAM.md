@@ -14,7 +14,7 @@ Grundregel: **angleichen, nichts dazuerfinden.** Gleiche Aufgabe = gleiches Auss
 
 ## 2 · Fest, nicht anfassen: Banner
 - „Was PASSAGE bietet“ & „Mein Ziel“ (DOCH!) sind immer genau gleich groß: Punktlinie bis Punktlinie **97,5 px** (1,5 + 18 + 60 + 18). Symbol 44 × 46 px bei 16 px, Text bei 72 px, Titel 22 px, Pfeilspitze im weißen 26-px-Kreis.
-- Allgemeine Abstandsregeln gelten hier nicht. Eine Datei je App: PASSAGE `1480_banner-fest.css`, DOCH! `2510_banner-fest.css`. `tests/banner_check.py` misst nach. Ändern nur auf Steuarts ausdrücklichen Wunsch, dann in beiden Apps. Die dasein-App hat kein Banner.
+- Allgemeine Abstandsregeln gelten hier nicht. Eine Datei je App: PASSAGE `1480_banner-fest.css`, DOCH! `2510_banner-fest.css`. `tests/banner_check.py` misst nach. Ändern nur auf Steuarts ausdrücklichen Wunsch, dann in beiden Apps. Die dasein-App hat kein Banner. **PASSAGE (31.12.2026, Steuart):** Das Banner liegt auf einer eigenen kleinen Karte (96 px = 18 + 60 + 18), ohne Punktlinie darunter; alle Maße bleiben (Teil `1710_titel-linie.css`).
 
 ## 3 · Schrift
 - **Carlito** (Regular, Bold) & **Lato Light** als `CarlitoLeicht` (`size-adjust:89%`). Größen: **35 / 22 / 16 / 14 / 12 / 11 px**.
@@ -65,6 +65,7 @@ Grundregel: **angleichen, nichts dazuerfinden.** Gleiche Aufgabe = gleiches Auss
 - **Bewegung:** beim Vorbeiscrollen & nach dem Tipp auf den Reiter sinkt das Grau einmal 5 px & kommt zurück (420 ms). Bei „weniger Bewegung“ steht alles still.
 - **Zwischen den Kapiteln:** nur eine Punktlinie, volle Breite. Kein Schatten, kein Streifen. **Am Seitenende keine Linie.**
 - **Karten (31.12.2026, Steuart; zuerst nur PASSAGE, DOCH! & dasein-App folgen erst nach seinem Ja):** Auf der Startseite ist jedes Kapitel & die Titelseite eine weiße Karte auf #ebebeb: Ecken 8 px, Abstand 12 px, Schatten `0 1px 3px rgba(0,0,0,.14)`, keine Punktlinie dazwischen. Die Kante der Karte liegt genau auf der senkrechten Rahmenlinie; Linien & Ticks bleiben & laufen durch die Lücken weiter. Inhalt so breit wie vorher. Rund ist nur die Kapitelkarte; Knöpfe, Bilder & Pop-ups bleiben eckig. Wunder, Themen & Aufgaben bleiben weiß. Teile `1700_karten`.
+- **Punktlinie unter dem Kapiteltitel (31.12.2026, Steuart; nur PASSAGE):** eingerückt bis zum ersten Buchstaben (16 px), rechts genauso. Weiß über & unter der Schrift gleich, rund 18 px (dafür 16 px Innenabstand unten am Titel, gewollte Ausnahme), nach der Linie 12 px bis zum Inhalt oder zur roten Zwischenzeile. Teil `1710_titel-linie.css`.
 - Unter dem ersten Titel zwei halbe Knöpfe, 56 px, Fuge 2 px: DOCH! „Weiter geht’s“ & „Nochmal“, PASSAGE „Weiterlernen“ & „Spielen“.
 
 ## 9 · Untere Leiste
@@ -73,12 +74,12 @@ Grundregel: **angleichen, nichts dazuerfinden.** Gleiche Aufgabe = gleiches Auss
 - Beim Öffnen ist nichts markiert. Die rote Scroll-Anzeige gibt es nur noch in der Theorie.
 
 ## 10 · Seitenmenü „Übersicht“ (alle drei Apps)
-- **Menü-Knopf (seit 26.12., ab 27.12. auf allen Seiten):** runder Knopf, 44 px, Neon zu 55 % durchsichtig mit Schatten & Pfeil; ersetzt die Lasche. Titelseite: fester Platz, ohne Beschriftung. Sonst bewegt er sich erst, wenn das Scrollen steht, möglichst oben, & bleibt, wenn sein Platz frei ist; nicht auf Knöpfen & Text. DOCH! (30.12.): ist kein Platz frei, rückt er halb in den Rand (15 px sichtbar, Pfeil sichtbar), nicht mehr blasser. Antippen oder nach innen wischen = auf. Lange drücken (0,45 s) = verschieben, Platz wird gemerkt. Nicht unter Pop-ups; rechts nicht auf der Titelseite. DOCH! (29.12.): nie auf den Reitern Lernen · Spiel · Theorie oder der „Zuerst“-Zeile.
+- **Menü-Knopf (seit 26.12., ab 27.12. auf allen Seiten):** runder Knopf, 44 px, Neon zu 55 % durchsichtig mit Schatten & Pfeil; ersetzt die Lasche. Titelseite: fester Platz, ohne Beschriftung. Sonst bewegt er sich erst, wenn das Scrollen steht, möglichst oben, & bleibt, wenn sein Platz frei ist; nicht auf Knöpfen & Text. DOCH! (30.12.): ist kein Platz frei, rückt er halb in den Rand (15 px sichtbar, Pfeil sichtbar), nicht mehr blasser. Antippen oder nach innen wischen = auf. Lange drücken (0,45 s) = verschieben, Platz wird gemerkt. Nicht unter Pop-ups; rechts nicht auf der Titelseite. DOCH! (29.12.): nie auf den Reitern Lernen · Spiel · Theorie oder der „Zuerst“-Zeile. **PASSAGE (31.12., Steuart):** nicht auf der Startseite, dort führen die untere Leiste & „Was PASSAGE bietet“; auf den inneren Seiten bleibt er.
 - **Menü DOCH! (seit 24.12.), ein kleines Nachschlagewerk:** Suchfeld & drei Reiter Inhalt · A–Z · Fragen. Fett = Name, grau = was darin steckt; jeder Name im Inhalt ist antippbar. Überall dieselbe Zeile: Name, darunter Beispielwörter, rechts ein Zeichen. Der erste Tipp klappt auf, nur eines offen, nur das Offene ist eine Karte. Verweise bleiben im Menü, Knöpfe & lange Pfeile führen auf die Seite. Farbe nur für Fall, Zeit & Artikel, kein Fortschritt. Eigenes Haus (Shadow DOM): Die Stile der App gelten dort nicht.
 - **Suche DOCH! (28.12.):** Zwei Wörter (mir oder mich) → die Frage aus „Dies oder das?“ zuerst & offen, die Reihenfolge ist egal. Tippfehler nur, wenn sonst nichts da ist: „Meintest du …?“, verglichen wird der Klang. Englische Fachwörter & Endungen (-en) führen zum Eintrag, angezeigt wird nur Deutsch. Ein neues Thema braucht in `2561` seine Wörter, Paare & `REG_PRE`.
 - **Zuletzt gesucht (DOCH!, 29.12.):** Leeres Suchfeld antippen = die letzten 5 Suchen als Zeilen, „Mehr …“ zeigt alle (höchstens 50), „Löschen“ leert. Gemerkt erst bei Suchtaste oder Tipp auf ein Ergebnis, nur auf dem Gerät.
 - **Alphabet in A–Z (24.12.):** Buchstaben 22 px leicht (unter 720 px Bildschirmhöhe 16 px), Leiste 36 px breit bis unter die Reiter. Neonkreis 30 px (24 px) mit L4-Schatten um den Buchstaben, den man gerade liest (Leselinie: ein Drittel der Liste); er wandert beim Scrollen mit. Antippen oder mit dem Daumen fahren springt hin.
-- **Menü PASSAGE & dasein-App:** Kopf wie Abschnitt 7, darunter das Logo („zur Titelseite“), dann die fünf Kapitel mit Punktlinien dazwischen. Keine Farben, kein Grau, kein Fortschritt. Kapitel 58 px, Zeilen 44 px, Textachse 54 px. Der erste Tipp klappt auf, immer nur ein Kapitel offen.
+- **Menü PASSAGE & dasein-App:** Kopf wie Abschnitt 7, darunter das Logo („zur Titelseite“), dann die fünf Kapitel mit Punktlinien dazwischen. Keine Farben, kein Grau, kein Fortschritt. Kapitel 58 px, Zeilen 44 px, Textachse 54 px. Der erste Tipp klappt auf, immer nur ein Kapitel offen. **PASSAGE (31.12., Steuart):** Unter jedem zugeklappten Kapitel steht grau (14 px), was darin steckt; das Kapitel ist dann mindestens 58 px hoch.
 - Teile: DOCH! `2560` / `2561` (Daten) & `2610` / `2611`; dieselben Beispielwörter auf der Grammatik-Seite `2612` / `2613`, PASSAGE `1119` / `1500`, dasein-App `0665` / `1010` (gleicher Motor, nur `…-inhalt.js` verschieden).
 
 ## 11 · Knöpfe, Reiter, Pfeile
@@ -132,7 +133,7 @@ Grundregel: **angleichen, nichts dazuerfinden.** Gleiche Aufgabe = gleiches Auss
 
 ## 15 · Nur in einer App
 - **DOCH!:** Grundgerüst = genau vier (Zeiten, Fälle, Bausteine, Artikel). Niveau-Schildchen & Nummernkreise in Kapitelfarbe. Zitate (Staunen): Titel im Rahmenkasten, nur eine Punktlinie. Verben für Sehen in `VZ` (`0650`).
-- **PASSAGE:** „Was PASSAGE bietet“ öffnet den Baum: gepunkteter Stamm, graue Pins 23 px, graue Felder 32 px, Karte zum Feld mit „Öffnen →“ (`1410` / `1411`).
+- **PASSAGE:** „Was PASSAGE bietet“ öffnet das Seitenmenü „Übersicht“, alle Kapitel zugeklappt (31.12.2026, vorher der Baum). Eine Übersicht, zwei Türen (`1710_titel-linie.js`).
 - **dasein-App:** kein Banner, keine halben Knöpfe. Titelseite: Karte direkt unter dem Kopf, 18 px bis „Über uns“ (`0920`).
 - **Desktop-Website:** eigenes Figma-Layout; alte Linien, blasse Kapitelbänder & alter Schalter. Nur auf Wunsch angleichen.
 
