@@ -1272,5 +1272,15 @@
   "art": "script",
   "tag": "<script id=\"feinschliff-js\">",
   "datei": "1620_feinschliff.js"
+ },
+ {
+  "art": "style",
+  "tag": "<style id=\"karten-css\">",
+  "datei": "1700_karten.css"
+ },
+ {
+  "art": "script",
+  "tag": "<script id=\"karten-js\">",
+  "datei": "1700_karten.js"
  }
 ]
