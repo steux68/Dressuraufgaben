@@ -407,7 +407,7 @@ const S=[
 /* Sehen: Infokarten. z = Zone, die hervorgehoben wird */
 const V=[
  {n:'Fast Rundumblick',z:'',d:'Die Augen sitzen seitlich am Kopf. So sieht das Pferd fast rundherum, etwa 350°. Das hilft dem Fluchttier, Gefahren früh zu bemerken.'},
- {n:'Der Kopf von vorn',z:'f',d:'Hier schaust du dem Pferd ins Gesicht. Die Augen sitzen weit außen am Kopf. Darum sieht jedes Auge zur Seite, und nur ein schmaler Streifen vor der Nase wird von beiden Augen gesehen. Hinter dem Kopf ist der tote Winkel.'},
+ {n:'Der Kopf von vorn',z:'f',d:'Hier schaust du dem Pferd ins Gesicht, gezeichnet ohne Haut. Die Augen sitzen weit außen am Kopf. Darum sieht jedes Auge zur Seite, und nur ein schmaler Streifen vor der Nase wird von beiden Augen gesehen. Hinter dem Kopf ist der tote Winkel.'},
  {n:'Mit beiden Augen',z:'b',d:'Nach vorne überschneiden sich beide Augen auf etwa 60°. Nur hier schätzt das Pferd Entfernungen gut ein. Will es etwas genau ansehen, hebt oder senkt es den Kopf.'},
  {n:'Mit einem Auge',z:'m',d:'Zur Seite sieht jedes Auge für sich. Bewegungen bemerkt das Pferd hier sehr schnell, Entfernungen schätzt es schlechter ein. Darum erschrickt es leicht vor plötzlichen Bewegungen am Rand.'},
  {n:'Toter Winkel hinten',z:'h',d:'Direkt hinter sich sieht das Pferd nichts, der eigene Körper ist im Weg. Wer sich von hinten nähert, kann es erschrecken. Darum ansprechen und von vorne seitlich kommen.'},
@@ -565,7 +565,7 @@ function seeFront(on){
 function seeShow(){
  const v=V[vi];seeFront(v.z==='f');seeMark(v.z==='f'?'':v.z);g('thEy').textContent='';
  g('thVnm').textContent=v.n;g('thVds').textContent=v.d;g('thVct').textContent=(vi+1)+' / '+V.length;
- g('thVb').hidden=g('thVbt').hidden=v.z==='f';g('thVpv').disabled=vi===0;g('thVnx').textContent=vi===V.length-1?'Von vorn ↺':'Weiter →';
+ g('thVb').textContent='H. Dittrich, Anatomie für Künstler, Tafel '+(v.z==='f'?10:6)+' (gemeinfrei)';g('thVpv').disabled=vi===0;g('thVnx').textContent=vi===V.length-1?'Von vorn ↺':'Weiter →';
 }
 g('thVpv').onclick=()=>{if(vi>0){vi--;seeShow();}};
 g('thVnx').onclick=()=>{vi=(vi+1)%V.length;seeShow();};
