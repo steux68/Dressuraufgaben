@@ -1949,13 +1949,7 @@ html body #hscroll>section.hsec.hsec{margin:4px -10px 18px!important;padding:12p
    Die Titelseite reicht 24px unter die Leiste; 36px Innenabstand unten = die letzte Zeile endet 12px darüber,
    auf Höhe des oberen unteren Seitenstrichs. Das Viereck wird entsprechend kleiner. */
 html body #hscroll>#p-title{padding-bottom:36px!important}
-</style><style id="hier-anfangen-css">/* 1410 «Hier anfangen · Was PASSAGE bietet» (15.12.2026), gleich gebaut wie in DOCH! (2410).
-   Eingang oben im Kapitel Dressuraufgaben: weißer Kasten mit weichem Schatten (L4), Baum-Symbol grau,
-   Kicker 12 px gesperrt, Titel 22 px fett, Zeile 16 px kursiv, rechts die Pfeilspitze im weißen Kreis. */
-/* Eingang (Banner „Was PASSAGE bietet“): alles in 1480_banner-fest.css */
-#pzPop .pzbaum svg{width:100%;height:100%}
-
-/* Seite «Hier anfangen»: ganze Fläche, Kopf 32 px sichtbar (Tippfläche 44) wie die Themen-Seiten, ← links */
+</style><style id="hier-anfangen-css">/* 1410 Seite zum Banner (#pzPop): ganze Fläche, Kopf 32 px. Inhalt: 1730_mein-ziel.css. Der Wissensbaum ist seit 01.01.2027 weg */
 #pzPop{position:fixed;inset:0;z-index:100001;background:#fff;display:flex;flex-direction:column}
 #pzPop[hidden]{display:none}
 #pzPop .pzph{flex:none;display:flex;align-items:center;gap:12px;height:32px;margin:calc(env(safe-area-inset-top,0px) + 12px) 18px 0;background:#e9e9e6;
@@ -1963,49 +1957,6 @@ html body #hscroll>#p-title{padding-bottom:36px!important}
 #pzPop .pzph button{position:relative;width:32px;height:32px;flex:none;border:0;background:#fff;box-shadow:inset 0 0 0 1px #1a1a1a;font:inherit;font-size:22px;font-weight:700;line-height:1;color:#1a1a1a;cursor:pointer;padding:0;border-radius:0}
 #pzPop .pzph button::after{content:"";position:absolute;inset:-6px}
 #pzPop .pzpb{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:12px 18px 0}
-#pzPop .pzi{font-size:14px;color:#3a3c37;margin:0 0 4px}
-
-/* Baum: Stamm & Äste gepunktet (1 an, 2 aus), Pins 23 px grau, gelber Punkt am Ast,
-   Kapitel = weißer Kasten mit L4-Schatten & Titelband in blasser Kapitelfarbe,
-   Felder = schlichte graue Felder 32 px ohne Farbstrich, aktiv = Neon + weicher Schatten (L4). */
-#pzPop .pztr{position:relative;padding:12px 0 calc(11 * 24px)}
-#pzPop .pzroot{position:relative;display:flex;align-items:center;gap:12px;min-height:52px;margin:0 0 12px;padding-left:calc(2 * 18px + 8px)}
-#pzPop .pzbaum{position:absolute;left:-9px;bottom:0;width:41px;height:46px;color:#6e6e6a;display:flex}
-#pzPop .pzroot b{font-size:22px;font-weight:700;color:#e30613;letter-spacing:.06em}
-#pzPop .pzroot span{display:flex;flex-direction:column;gap:4px}
-#pzPop .pzroot i{font-size:16px;font-style:italic;color:#3a3c37}
-#pzPop .pzroot small{font-size:12px;color:#6e6e6a}
-#pzPop .pzast{list-style:none;margin:0;padding:0;position:relative}
-#pzPop .pzast::before{content:"";position:absolute;left:11px;top:-12px;bottom:var(--tb,56px);width:1px;background:repeating-linear-gradient(to bottom,#1a1a1a 0 1px,transparent 1px 3px)}
-#pzPop .pzast>li{position:relative;display:flex;align-items:flex-start;gap:12px;margin:0;padding:0 0 18px}
-#pzPop .pzpin{position:relative;z-index:1;flex:none;width:23px;height:23px;margin-top:12px;background:#b8b8b8;box-shadow:inset 0 0 0 1px #000;font-size:12px;font-weight:400;display:flex;align-items:center;justify-content:center}
-#pzPop .pzpin::after{content:"";position:absolute;left:23px;top:11px;width:12px;height:1px;background:repeating-linear-gradient(to right,#1a1a1a 0 1px,transparent 1px 3px)}
-#pzPop .pzbox{position:relative;flex:1;min-width:0;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06)}
-#pzPop .pzbox::before{content:"";position:absolute;z-index:2;left:-4px;top:19px;width:9px;height:9px;border-radius:50%;background:var(--gelb,#cdff3e);box-shadow:inset 0 0 0 1px #1a1a1a}
-#pzPop .pzkn{display:flex;align-items:center;gap:12px;width:100%;min-height:48px;margin:0;padding:8px 12px;border:0;border-radius:0;background:var(--p);font:inherit;color:#1a1a1a;text-align:left;cursor:pointer}
-#pzPop .pzkt b{display:block;font-size:16px;font-weight:700}
-#pzPop .pzkt small{display:block;font-size:12px;color:#3a3c37;margin-top:4px}
-#pzPop .pzbl{display:flex;flex-wrap:wrap;gap:4px;padding:12px}
-#pzPop .pzbt{position:relative;height:32px;padding:0 12px;border:0;border-radius:0;background:#ebebeb;font:inherit;font-size:14px;color:#1a1a1a;cursor:pointer}
-#pzPop .pzbt::after{content:"";position:absolute;left:0;right:0;top:-6px;bottom:-6px}
-#pzPop .pzbt.on{background:#cdff3e;box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06)}
-#pzPop li.on>.pzpin{background:#cdff3e;box-shadow:inset 0 0 0 1px #000,0 2px 6px rgba(0,0,0,.28)}
-#pzPop .pzic{flex:none;width:22px;height:22px;display:flex}
-#pzPop .pzic svg{width:22px;height:22px;fill:none;stroke:#1a1a1a;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-#pzPop .pzic svg .f{fill:#1a1a1a;stroke:none}
-
-/* Karte zum Feld: 32-px-Kopf in Kapitelfarbe, eckiges × links, kein Unschärfe-Schatten, Aktionsknopf 48 px */
-#pzPop .pzkarte{position:fixed;left:18px;right:18px;bottom:calc(env(safe-area-inset-bottom,0px) + 18px);z-index:5;background:#fff;border:1px solid #b8b8b8}
-#pzPop .pzkarte[hidden]{display:none}
-#pzPop .pzkh{display:flex;align-items:center;height:32px;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
-#pzPop .pzkh button{position:relative;width:32px;height:32px;flex:none;margin-right:12px;border:0;border-radius:0;background:#fff;box-shadow:inset 0 0 0 1px #1a1a1a;font:inherit;font-size:22px;font-weight:700;line-height:1;color:#1a1a1a;cursor:pointer;padding:0}
-#pzPop .pzkh button::after{content:"";position:absolute;inset:-6px}
-#pzPop .pzkb{padding:12px 18px 18px}
-#pzPop .pzks{font-size:16px;line-height:1.35;margin:0 0 4px}
-#pzPop .pzkm{font-size:12px;color:#6e6e6a;margin:0 0 12px}
-#pzPop .pzauf{width:100%;height:48px;border:0;border-radius:0;background:#ebebeb;font:inherit;font-size:16px;font-weight:700;color:#1a1a1a;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06);outline:0}
-#pzPop .pzauf:focus-visible{outline:2px solid #1a1a1a;outline-offset:2px}
-#pzPop .pzauf:focus:not(:focus-visible){outline:0}
 </style><style id="zitate-kurz-css">/* 1412 «Mehr …»-Zeile, eine für alle (15.12.2026): 1:1 wie „Mehr Redewendungen“ in DOCH!.
    Gilt für „Mehr Zitate“ (5 Zitate, dann Mehr) und die ältere .zmore der Zitate-Filter.
    30-px-Kreis Neon mit rotem Rand & rotem Pfeil nach unten (offen: nach oben), pulsierende Neon-Ringe,
@@ -2408,7 +2359,7 @@ html body.kheim #hscroll>section#p-a.hsec:not(#z0):not(#z1):not(#z2):not(#z3):no
 </style><style id="titel-linie-css">/* 31.12.2026 (Steuart): Punktlinie unter jedem Kapiteltitel, eingerückt bis zum ersten Buchstaben (16 px), rechts genauso; darunter so viel Weiß bis zur Linie wie darüber bis zur Karte (18 px) */
 html body #hscroll>section.hsec>h2.secH:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15):not(#z16):not(#z17):not(#z18){padding-bottom:16px!important;height:auto!important;position:relative!important}
 html body #hscroll>section.hsec>h2.secH:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15):not(#z16):not(#z17):not(#z18)::after{content:""!important;display:block!important;position:absolute!important;left:16px!important;right:16px!important;bottom:0!important;top:auto!important;width:auto!important;height:1.5px!important;background:repeating-linear-gradient(to right,#8a8a86 0 1.5px,transparent 1.5px 4.5px)!important}
-/* „Was PASSAGE bietet“ hat eine eigene kleine Karte: erste Karte 96 px (18 + 60 + 18), 12 px Lücke, dann das Kapitel */
+/* Das Banner hat eine eigene kleine Karte: erste Karte 96 px (18 + 60 + 18), 12 px Lücke, dann das Kapitel */
 html body.kheim #hscroll>section#p-a.hsec:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15):not(#z16):not(#z17):not(#z18){background:none!important;box-shadow:none!important;overflow:visible!important;isolation:isolate}
 html body.kheim #hscroll>section#p-a.hsec:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15):not(#z16):not(#z17):not(#z18)::before,html body.kheim #hscroll>section#p-a.hsec:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15):not(#z16):not(#z17):not(#z18)::after{content:""!important;display:block!important;position:absolute!important;left:0!important;right:0!important;width:auto!important;z-index:-1!important;border-radius:8px!important;background:#fff!important;box-shadow:0 1px 3px rgba(0,0,0,.14)!important}
 html body.kheim #hscroll>section#p-a.hsec:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15):not(#z16):not(#z17):not(#z18)::before{top:0!important;bottom:auto!important;height:96px!important}
@@ -2430,8 +2381,43 @@ html body #p-w>.tile.wrow.wmitte:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):no
 /* Übersicht: die vier Gruppen mit ihren Themen */
 #bmP .bmv .bmg i{display:block;font-style:normal}
 #bmP .bmv .bmg i b{display:inline;font-size:14px;font-weight:700;color:#3a3c37}
+</style><style id="mein-ziel-css">/* 01.01.2027 (Steuart): „Mein Ziel“ statt „Was PASSAGE bietet“: Aufgabe wählen, Schritt für Schritt hindurch. Die Seite benutzt das Pop-up #pzPop (Kopf wie jedes Pop-up) */
+html body #pzPop .pzpb:not(#z0):not(#z1):not(#z2):not(#z3){padding:12px 8px 0}
+#pzPop .mz1,#pzPop .mz3{display:flex;align-items:center;gap:12px;padding:0 8px;background:#f4f4f2;height:60px}
+#pzPop .mz2{display:flex;align-items:center;gap:12px;padding:0 8px;height:44px;margin:8px 0 4px}
+#pzPop .mz3{flex:none;height:64px;margin:0 8px;margin-bottom:calc(env(safe-area-inset-bottom,0px) + 8px)}
+#pzPop .mzn{flex:none;width:30px;height:30px;border-radius:50%;background:#6e6e6a;color:#fff;font-size:12px;font-weight:700;line-height:30px;text-align:center}
+#pzPop .leer .mzn{background:#b8b8b8}#pzPop .leer h2{color:#6e6e6a}
+#pzPop h2{margin:0;font-size:16px;font-weight:700;line-height:20px;color:#1a1a1a}
+#pzPop .mzg{font-size:14px;line-height:18px;color:#6e6e6a}
+#pzPop .mzR{flex:1;display:flex;justify-content:flex-end;gap:2px;min-width:0}
+#pzPop .mzR button{flex:1 1 0;max-width:36px;height:44px;padding:0;border:0;border-radius:0;background:#fff;font:700 14px/44px Carlito,Lato,sans-serif;color:#1a1a1a;cursor:pointer}
+#pzPop .mzR button[aria-pressed=true]{background:#cdff3e;box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06);position:relative;z-index:1}
+html body #pzPop #mzW:not(#z0):not(#z1):not(#z2):not(#z3){display:flex;margin:0 8px 12px!important}
+#mzW button{flex:1 1 0;min-width:0;font:400 14px/24px Carlito,Lato,sans-serif;color:#1a1a1a;cursor:pointer}#mzW button[aria-pressed=true]{font-weight:700}
+#pzPop ol{list-style:none;margin:0;padding:0}
+#pzPop ol li{position:relative;display:flex;align-items:center;height:56px;background:#f4f4f2}#pzPop ol li:nth-child(even){background:#fff}
+#pzPop h3{margin:0;padding:18px 8px 12px;font-size:14px;font-weight:700;line-height:18px;letter-spacing:.06em;text-transform:uppercase;color:#e30613}#pzPop #mzW+h3{padding-top:4px}
+/* gepunkteter Weg von Kreis zu Kreis */
+#pzPop ol li:not(:last-child)::after{content:"";position:absolute;z-index:1;left:22px;top:43px;height:26px;width:1.5px;background:repeating-linear-gradient(to bottom,#8a8a86 0 1.5px,transparent 1.5px 4.5px)}
+#pzPop .mzk{flex:none;width:46px;height:56px;padding:0;border:0;background:none;cursor:pointer;display:flex;align-items:center;justify-content:center}
+#pzPop .mzk span{width:30px;height:30px;box-sizing:border-box;border-radius:50%;border:1px solid #8a8a86;background:#fff;font:700 14px/28px Carlito,Lato,sans-serif;text-align:center;color:#1a1a1a}
+#pzPop li.ok .mzk span{background:#ebebeb}
+#pzPop li.jetzt .mzk span{background:#cdff3e;border-color:transparent;box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06)}
+#pzPop .mzs{flex:1;min-width:0;height:56px;padding:0 8px 0 4px;border:0;background:none;text-align:left;font:400 14px/18px Carlito,Lato,sans-serif;color:#6e6e6a;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:8px}
+#pzPop .mzs b{display:block;font-size:16px;line-height:20px;color:#1a1a1a}
+#pzPop .mzs svg{flex:none;width:26px;height:26px;border-radius:50%;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.14),0 1px 3px rgba(0,0,0,.08)}
+#pzPop .mzh{margin:0;padding:12px 8px 18px;font-size:12px;line-height:16px;color:#6e6e6a}
+#pzPop .mz3 div{flex:1;min-width:0}
+#pzPop .mzgo{flex:none;width:120px;height:48px;padding:0;border:0;border-radius:0;background:#cdff3e;box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06);font:700 16px/48px Carlito,Lato,sans-serif;color:#1a1a1a;cursor:pointer}
+#pzPop .mzgo:disabled{background:#ebebeb;color:#8a8a86;box-shadow:none;cursor:default}
+#pzPop button:focus-visible{outline:2px solid #1a1a1a;outline-offset:-2px}
+/* Kopf wie jedes Pop-up (RAHMEN 7) */
+html body #pzPop .pzph:not(#z0):not(#z1):not(#z2):not(#z3){margin:calc(env(safe-area-inset-top,0px) + 12px) 8px 0;background:repeating-linear-gradient(to right,#8a8a86 0 1px,transparent 1px 3px) 0 0/100% .75px no-repeat,repeating-linear-gradient(to right,#8a8a86 0 1px,transparent 1px 3px) 0 31px/100% .75px no-repeat;color:#e30613;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+html body #pzPop .pzph button:not(#z0):not(#z1):not(#z2):not(#z3){box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06);letter-spacing:0}
+#pzPop ol.wahl li::after{display:none}
 </style></head><body>
-<meta name="app-version" content="2027-01-01-knopf-1"><script src="common.js?v=2027-01-01-knopf-1"></script><script src="wischen.js?v=2027-01-01-knopf-1" defer></script><script src="schieber.js?v=2027-01-01-knopf-1" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
+<meta name="app-version" content="2027-01-01-mein-ziel-1"><script src="common.js?v=2027-01-01-mein-ziel-1"></script><script src="wischen.js?v=2027-01-01-mein-ziel-1" defer></script><script src="schieber.js?v=2027-01-01-mein-ziel-1" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
 
 <div class="app">
 <header class="head">
@@ -5664,109 +5650,27 @@ addEventListener('resize',run);document.addEventListener('load',run,true);docume
   var nl=e.classList.contains("pin")?v+" – "+l.split(" – ").pop():v+" – "+l;e.setAttribute("aria-label",nl);e.setAttribute("data-lcn",nl)})}
  [300,1200,3000].forEach(function(ms){setTimeout(run,ms)});addEventListener("click",function(){setTimeout(run,150)},true);addEventListener("keyup",function(){setTimeout(run,150)},true);
 })();
-</script><script id="hier-anfangen-js">/* 1411 «Hier anfangen · Was PASSAGE bietet» (15.12.2026), gleich gebaut wie in DOCH! (2411).
-   1  Eingang oben im Kapitel Dressuraufgaben (vor „Jede Aufgabe …“).
-   2  Öffnet eine Seite «Hier anfangen» mit dem Wissensbaum: 5 Kapitel als Äste, die Felder führen an die echte Stelle
-      (dafür werden nur die vorhandenen Knöpfe der Startseite gedrückt; nichts doppelt).
-   Symbol: geflügelter Pferdekopf (Vecteezy, Nachweis unter Bildnachweise). */
+</script><script id="hier-anfangen-js">/* 1411 Banner „Mein Ziel“ über „Dressuraufgaben“ & die leere Seite dazu (#pzPop). Inhalt & Text: 1730_mein-ziel.js, Maße: 1480_banner-fest.css.
+   Bis 01.01.2027 stand hier „Was PASSAGE bietet“ mit dem Wissensbaum (alter Stand: Branch vor-mein-ziel). */
 (function(){
 "use strict";
 const $=id=>document.getElementById(id);
 /* Symbol: geflügelter Pferdekopf, nach „Winged Horse Logo Vectors by Vecteezy“ (Vecteezy Free License mit Namensnennung,
    Nachweis unter Bildnachweise). Aus der EPS nachgezeichnet, eine Farbe über CSS (#6e6e6a). */
 const BAUM="<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1700 1508\" aria-hidden=\"true\"> <g transform=\"translate(0.000000,1508.000000) scale(0.100000,-0.100000)\" fill=\"currentColor\" stroke=\"none\"> <path d=\"M7085 15074 c-522 -24 -1258 -153 -1805 -319 -1245 -376 -2460 -1169 -3384 -2210 -866 -975 -1493 -2233 -1754 -3520 -246 -1209 -174 -2573 197 -3735 366 -1148 987 -2181 1820 -3024 1215 -1231 2688 -1982 4316 -2200 617 -83 1377 -85 1955 -5 938 129 1857 443 2665 911 1959 1135 3338 3084 3709 5243 17 96 31 152 40 157 124 70 469 373 685 602 503 536 885 1338 1056 2216 14 74 28 145 31 158 2 12 0 22 -4 22 -11 0 -28 -41 -77 -180 -244 -693 -749 -1359 -1359 -1793 -246 -175 -583 -359 -896 -490 -524 -219 -1065 -358 -2075 -532 -1035 -179 -1357 -255 -1860 -442 -322 -119 -880 -391 -954 -464 -14 -14 -84 -65 -156 -114 -109 -74 -284 -203 -345 -253 -19 -15 -5 -10 135 48 124 52 442 160 470 160 12 0 82 16 156 35 456 118 852 161 1769 190 1245 40 1862 181 2546 581 l49 29 -49 -70 c-449 -639 -1104 -1050 -2071 -1300 -382 -98 -519 -121 -1160 -195 -1030 -119 -1408 -196 -1960 -400 -621 -229 -1090 -545 -1479 -996 -596 -691 -828 -1587 -678 -2621 10 -68 15 -119 12 -115 -4 4 -30 59 -58 122 -475 1075 -414 2466 167 3822 676 1577 1841 2872 3396 3775 648 375 1264 652 2383 1067 948 352 1378 536 1818 776 209 114 471 275 504 310 14 15 79 65 145 113 770 552 1344 1295 1721 2230 60 150 56 151 -29 6 -486 -827 -1172 -1452 -2067 -1882 -219 -105 -288 -136 -323 -141 l-32 -5 -120 242 c-1131 2281 -3284 3838 -5720 4137 -377 47 -963 70 -1330 54z m-2105 -1825 c92 -79 202 -170 385 -320 330 -270 491 -467 594 -726 66 -166 100 -381 88 -560 -3 -46 -2 -83 3 -83 15 0 68 152 91 261 18 90 20 125 16 257 l-6 152 30 0 c16 0 107 -12 202 -26 553 -82 1113 -259 1553 -489 675 -354 1218 -814 1854 -1570 74 -88 209 -235 300 -326 383 -384 640 -526 1134 -624 27 -6 20 -10 -70 -49 -788 -339 -1651 -855 -2314 -1385 -1281 -1024 -2256 -2424 -2702 -3881 -247 -810 -330 -1569 -248 -2292 27 -240 92 -609 120 -684 l11 -28 -21 19 c-27 24 -159 211 -231 325 -311 498 -512 1068 -559 1591 -12 139 -12 561 0 674 53 474 224 987 526 1580 423 832 499 998 600 1315 174 548 148 1063 -70 1382 -23 35 -24 39 -8 47 27 15 197 190 257 266 192 240 325 546 371 854 8 52 16 96 18 98 8 8 77 -109 138 -232 225 -449 328 -956 315 -1545 -7 -280 -2 -280 53 -9 92 450 94 899 4 1314 -104 485 -383 1026 -740 1435 -146 168 -286 303 -298 289 -2 -2 19 -56 46 -119 191 -440 245 -869 158 -1245 -122 -524 -484 -941 -950 -1093 -431 -141 -850 -96 -1372 146 -49 22 -88 36 -88 30 0 -17 125 -148 215 -224 119 -100 370 -244 424 -244 30 0 -7 -29 -206 -161 -832 -551 -953 -649 -1028 -826 -45 -108 -60 -165 -80 -302 -19 -133 -57 -214 -134 -292 -130 -129 -321 -201 -536 -202 -95 0 -265 19 -265 29 0 2 29 41 64 86 35 46 121 179 191 297 159 265 211 341 319 460 115 127 115 139 0 68 -179 -111 -294 -217 -407 -376 -201 -283 -332 -427 -422 -461 -150 -56 -393 35 -593 224 -70 65 -92 123 -112 291 -15 124 -30 172 -120 385 -148 351 -148 356 25 585 90 119 445 676 1183 1860 382 611 381 610 421 976 28 253 37 275 165 409 188 197 950 975 1056 1078 135 132 309 265 441 338 57 32 106 59 108 61 3 2 -8 38 -23 81 -112 307 -172 796 -151 1214 l7 147 97 -93 c53 -51 130 -122 171 -157z m-819 -525 c42 -32 134 -98 206 -146 l130 -87 35 -140 36 -141 -43 -24 c-68 -40 -194 -137 -300 -230 -54 -47 -101 -86 -104 -86 -9 0 -101 126 -144 197 -150 248 -237 596 -237 946 l0 119 173 -175 c94 -96 206 -201 248 -233z m3900 80 c287 -43 616 -133 1045 -285 881 -312 1474 -332 1827 -63 l48 37 -32 -54 c-182 -309 -452 -488 -740 -489 -94 0 -200 18 -479 80 -301 67 -325 71 -533 76 -216 7 -342 -4 -492 -39 l-90 -21 70 -8 c172 -20 371 -51 380 -58 6 -5 35 -13 65 -19 258 -48 556 -133 1012 -287 665 -225 881 -281 1218 -313 431 -42 784 15 1168 190 100 46 97 36 -25 -81 -230 -222 -493 -388 -743 -469 -77 -25 -304 -51 -491 -55 -190 -5 -199 -4 -439 35 -135 22 -307 46 -384 54 -154 17 -385 20 -370 6 5 -5 88 -30 184 -56 186 -50 563 -180 584 -201 7 -7 70 -42 140 -79 70 -36 254 -141 409 -232 451 -265 566 -321 785 -382 294 -83 560 -77 869 19 81 25 78 25 54 -5 -52 -68 -268 -228 -432 -322 -682 -392 -1453 -373 -2084 50 -222 149 -335 257 -630 602 -465 542 -684 756 -1100 1076 -751 577 -1499 886 -2494 1029 -73 10 -135 21 -137 23 -15 14 340 119 586 173 446 99 892 123 1251 68z\"/> <path d=\"M4905 12880 c23 -451 88 -684 252 -905 78 -105 270 -272 289 -252 3 3 8 59 11 124 12 257 -54 462 -237 738 -65 98 -216 294 -289 375 l-32 35 6 -115z\"/> <path d=\"M4925 10379 c-72 -22 -155 -30 -395 -39 -357 -13 -475 -45 -609 -166 -89 -81 -112 -131 -162 -351 l-20 -91 -286 -409 c-157 -224 -383 -550 -501 -723 -459 -672 -452 -658 -120 -253 204 248 680 815 970 1154 l116 137 144 -2 c206 -1 285 25 403 135 88 83 202 272 174 289 -14 9 -184 35 -333 51 -91 10 -106 14 -92 24 24 18 125 41 236 55 299 36 380 62 490 159 45 40 41 47 -15 30z\"/> <path d=\"M1892 7249 c24 -47 32 -80 36 -135 5 -87 -4 -115 -82 -245 -79 -130 -83 -172 -25 -246 140 -176 367 -64 397 196 26 221 -119 433 -332 487 l-25 6 31 -63z\"/> <path d=\"M16890 12658 c0 -534 -107 -1130 -281 -1562 -230 -571 -516 -1009 -927 -1423 -702 -706 -1600 -1202 -3132 -1730 -1192 -410 -1809 -673 -2415 -1028 -863 -505 -1573 -1165 -2088 -1940 -85 -129 -85 -130 14 -15 737 860 1646 1502 2763 1949 572 229 908 331 1860 566 686 169 1194 319 1589 471 557 214 920 397 1136 571 46 37 98 76 115 85 106 55 645 658 814 910 509 759 733 1731 642 2788 -21 246 -66 579 -81 595 -5 5 -9 -86 -9 -237z\"/> </g> </svg>";
-const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const txt=e=>e?e.textContent.replace(/\s+/g," ").trim():"";
-const ZIEL=[];
-
-/* Äste aus dem, was auf der Startseite steht (Zahlen stimmen so immer) */
-function AESTE(){
- const A=[...document.querySelectorAll("#home .tile[data-ak]")];
- const W=[...document.querySelectorAll("#p-w .tile.wrow")];
- const G=[...document.querySelectorAll("#theo2 .tlcd")];
- const Z=[...document.querySelectorAll("#theo3 .zq")];
- const wahl=(L,woerter)=>woerter.map(w=>L.find(e=>txt(e).includes(w))).filter(Boolean);
- const gb=wahl(G,["Xenophon","Steigbügel","Spanische Hofreitschule","Lipica","La Guérinière","olympisch","Eohippus","Przewalski"]);
- return [
- {k:"a",n:"01",t:"Dressuraufgaben",m:A.length+" Aufgaben · lernen oder als Spiel üben",go:{tab:"a"},b:A.map(e=>{const c=txt(e.querySelector(".code")),nm=txt(e.querySelector(".nm"));
-   return [c+" "+nm,nm+": "+txt(e.querySelector(".ds"))+". Lektion für Lektion lernen, dann als Spiel üben.","Aufgabe "+c,{tab:"a",sel:"#home .tile[data-ak]",txt:c,klick:1}];})},
- {k:"w",n:"02",t:"Pferdewissen",m:W.length+" Themen · interaktiv",go:{tab:"w"},b:W.map(e=>{const nm=txt(e.querySelector(".nm"));
-   return [nm,txt(e.querySelector(".ds")),"Pferdewissen",{tab:"w",sel:"#p-w .tile.wrow",txt:nm,klick:1}];})},
- {k:"g",n:"03",t:"Geschichte",m:G.length+" Stationen · vom Urpferd bis heute",go:{tab:"g"},b:[
-   ["Zeitleiste","Die Geschichte von Pferd und Reitkunst, Bild für Bild.","Zeitleiste",{tab:"g"}],
-   ...gb.map(e=>{const d=txt(e.querySelector("b,strong,.tt"))||txt(e);const k=d.split(":")[0].trim();
-     return [k.length>26?k.slice(0,24)+"…":k,txt(e),"Zeitleiste",{tab:"g",sel:"#theo2 .tlcd",txt:d,klick:1}];})]},
- {k:"z",n:"04",t:"Zitate",m:Z.length+" Stimmen über Pferd & Reiten",go:{tab:"z"},b:Z.map(e=>{const nm=txt(e.querySelector("b,strong,.nm"))||txt(e).split(" ").slice(0,2).join(" ");
-   return [nm,"Was "+nm+" über Pferde gesagt hat – mit Quelle.","Zitat",{tab:"z",sel:"#theo3 .zq",txt:nm}];}).filter((x,i,L)=>!/^Unbekannt/.test(x[0])&&L.findIndex(y=>y[0]===x[0])===i).slice(0,8)},
- {k:"m",n:"05",t:"Material & Links",m:"Zum Ausdrucken & Weiterlesen",go:{tab:"m"},b:[
-   ["Aushang mit QR-Code","A4 für die Stalltafel: so kommen alle zur App.","Material",{tab:"m",sel:"#mat .tile",txt:"QR"}],
-   ["OEPS-Aufgabenblätter","Die offiziellen Aufgabenblätter, immer aktuell.","Link",{tab:"m",sel:"#mat .tile",txt:"OEPS"}],
-   ["Links","Reitschule, FN, FEI, Hofreitschule, Lipica & mehr.","Links",{tab:"m",sel:"#p-m .lk"}],
-   ["Was heißt PASSAGE?","Der Name, die Linie von A nach X – und „Pax“.","Erklärung",{tab:"m",sel:"#pwhatG",klick:1}]]}];
-}
-function symbol(k){const b=[...document.querySelectorAll('nav.tabA button[data-k="'+k+'"] svg')][0];if(!b)return "";const s=b.cloneNode(true);s.removeAttribute("class");s.setAttribute("aria-hidden","true");return s.outerHTML;}
-function baum(){ZIEL.length=0;const AE=AESTE();
- let h='<p class="pzi">Alles, was PASSAGE bietet. <b>Tippe ein Feld</b>: du siehst kurz, was es ist.</p><div class="pztr"><div class="pzroot"><span class="pzbaum">'+BAUM+'</span><b>PASSAGE</b><span><i>Wissen von A bis X</i><small>'+AE.length+' Kapitel</small></span></div><ol class="pzast">';
- AE.forEach(a=>{const ai=ZIEL.push(Object.assign({t:a.t,s:a.m,m:"Kapitel",p:"var(--pzp-"+a.k+")"},a.go))-1;
-  h+='<li style="--c:var(--pzb-'+a.k+');--p:var(--pzp-'+a.k+')"><b class="pzpin" aria-hidden="true">'+a.n+'</b><div class="pzbox"><button type="button" class="pzkn" data-i="'+ai+'"><span class="pzic">'+symbol(a.k)+'</span><span class="pzkt"><b>'+esc(a.t)+'</b><small>'+esc(a.m)+'</small></span></button><div class="pzbl">';
-  a.b.forEach(x=>{const i=ZIEL.push(Object.assign({t:x[0],s:x[1],m:x[2],p:"var(--pzp-"+a.k+")"},x[3]))-1;h+='<button type="button" class="pzbt" data-i="'+i+'">'+esc(x[0])+'</button>';});
-  h+='</div></div></li>';});
- return h+'</ol></div>';}
-function stamm(pop){const ol=pop.querySelector(".pzast");if(!ol||!ol.getClientRects().length)return;const L=ol.querySelectorAll(":scope>li");const last=L[L.length-1];if(!last)return;
- const pin=last.querySelector(".pzpin");const O=ol.getBoundingClientRect(),P=pin.getBoundingClientRect();
- ol.style.setProperty("--tb",Math.max(0,Math.round(O.bottom-(P.top+P.height/2)))+"px");}
-function karte(pop,kn){const i=+kn.dataset.i,z=ZIEL[i],K=pop.querySelector(".pzkarte");
- pop.querySelectorAll(".pzbt.on,.pzkn.on,li.on").forEach(x=>x.classList.remove("on"));kn.classList.add("on");if(kn.classList.contains("pzkn"))kn.closest("li").classList.add("on");
- K.dataset.i=i;K.querySelector(".pzkh").style.background=z.p;K.querySelector(".pzkh span").textContent=z.t;K.setAttribute("aria-label",z.t);
- K.querySelector(".pzks").textContent=z.s;K.querySelector(".pzkm").textContent=z.m;K.hidden=false;K.dataset.y=pop.querySelector(".pzpb").scrollTop;}
-function kartezu(pop){const K=pop.querySelector(".pzkarte");if(K)K.hidden=true;pop.querySelectorAll(".pzbt.on,.pzkn.on,li.on").forEach(x=>x.classList.remove("on"));}
-/* Hingehen: Kapitel über die untere Leiste, dann das Feld drücken oder hinscrollen */
-function geh(z){if(!z)return;
- const t=[...document.querySelectorAll('nav.tabA button[data-k="'+z.tab+'"]')].find(b=>b.getClientRects().length)||document.querySelector('nav.tabA button[data-k="'+z.tab+'"]');
- if(t)t.click();
- if(!z.sel)return;
- setTimeout(()=>{const e=[...document.querySelectorAll(z.sel)].find(x=>!z.txt||txt(x).toUpperCase().includes(z.txt.toUpperCase()));if(!e)return;
-  if(!e.getClientRects().length){const m=document.querySelector("#theo3 .pzmehr");if(m&&m.getAttribute("aria-expanded")!=="true")m.click();}
-  if(z.klick){e.click();return;}
-  e.scrollIntoView({block:"center",behavior:"smooth"});},700);}
-
-function seite(){
- const pop=document.createElement("div");pop.id="pzPop";pop.hidden=true;pop.setAttribute("role","dialog");pop.setAttribute("aria-modal","true");pop.setAttribute("aria-label","Hier anfangen");
- pop.innerHTML='<div class="pzph"><button type="button" id="pzX" aria-label="Zurück">←</button><span>Hier anfangen</span></div><div class="pzpb"></div>'+
- '<div class="pzkarte" hidden role="dialog"><div class="pzkh"><button type="button" aria-label="Schließen">×</button><span></span></div><div class="pzkb"><p class="pzks"></p><p class="pzkm"></p><button type="button" class="pzauf">Öffnen →</button></div></div>';
- document.body.appendChild(pop);
- const zu=()=>{pop.hidden=true;kartezu(pop);};
- $("pzX").onclick=zu;
- pop.addEventListener("click",e=>{const kn=e.target.closest(".pzkn,.pzbt");if(kn)karte(pop,kn);});
- const K=pop.querySelector(".pzkarte");K.querySelector(".pzkh button").onclick=()=>kartezu(pop);
- pop.querySelector(".pzpb").addEventListener("scroll",e=>{if(!K.hidden&&Math.abs(e.target.scrollTop-(+K.dataset.y||0))>12)kartezu(pop);},{passive:true});
- addEventListener("resize",()=>{if(!pop.hidden)stamm(pop);});
- K.querySelector(".pzauf").onclick=()=>{const i=K.dataset.i;zu();geh(ZIEL[i]);};
- addEventListener("keydown",e=>{if(e.key==="Escape"&&!pop.hidden)zu();});
- return pop;
-}
-/* Farben nicht neu festlegen, sondern übernehmen: Bandfarben der Kapiteltitel (--b), blass gemischt für das Titelband; Gelb vom X */
-function farben(pop){
- ["a","w","g","z","m"].forEach(k=>{const h=document.querySelector('h2.secH[data-k="'+k+'"]');const v=(h&&getComputedStyle(h).getPropertyValue("--b").trim())||"#b8b8b8";
-  pop.style.setProperty("--pzb-"+k,v);pop.style.setProperty("--pzp-"+k,"color-mix(in srgb,"+v+" 45%,#fff)");});
- const x=[...document.querySelectorAll("#intro circle, #intro [class*=x]")].map(e=>getComputedStyle(e).fill||getComputedStyle(e).backgroundColor).find(c=>/rgb\(2[45]\d, 2[01]\d, 0\)/.test(c));
- if(x)pop.style.setProperty("--gelb",x);
-}
-function eingang(pop){
- const H=$("home");if(!H||$("pzC"))return;
+function los(){
+ if(!$("home")||!$("p-w")||!document.querySelector("nav.tabA")){setTimeout(los,200);return;}
+ const pop=document.createElement("div");pop.id="pzPop";pop.hidden=true;pop.setAttribute("role","dialog");pop.setAttribute("aria-modal","true");pop.setAttribute("aria-label","Mein Ziel");document.body.appendChild(pop);
+ addEventListener("keydown",e=>{if(e.key==="Escape"&&!pop.hidden){const x=$("pzX");if(x)x.click();}});
+ if($("pzC"))return;
  const w=document.createElement("div");w.id="pzC";
- w.innerHTML='<button type="button" class="pzgo" aria-label="Hier anfangen: Was PASSAGE bietet – Wissen von A bis X"><span class="pzbaum">'+BAUM+'</span><span class="pzt"><small>Hier anfangen</small><b>Was PASSAGE bietet</b><i>Wissen von A bis X</i></span>'+
+ w.innerHTML='<button type="button" class="pzgo" aria-label="Hier anfangen Mein Ziel Dein Weg zur Prüfung"><span class="pzbaum">'+BAUM+'</span><span class="pzt"><small>Hier anfangen</small><b>Mein Ziel</b><i>Dein Weg zur Prüfung</i></span>'+
   '<span class="pzpf" aria-hidden="true"><svg viewBox="-12 -12 24 24"><path d="M5.4 0L-4.6 -4.9L-2.2 0L-4.6 4.9Z"></path></svg></span></button>';
  /* 15.12.: Banner über dem Kapiteltitel „Dressuraufgaben“ (Titel gehört zum Kapitel, der Banner ist „schau hier zuerst“) */
  const PA=$("p-a"),T=PA&&PA.querySelector(":scope>.secH");
- if(T)T.before(w);else H.prepend(w);
+ if(T)T.before(w);else $("home").prepend(w);
  /* Weiterlernen (1180, schmale Neon-Zeile) gehört zum Kapitel: gleich unter dem Titel */
  const wl=document.querySelector("#p-a .weiter");if(wl&&T)T.after(wl);
- w.querySelector("button").onclick=()=>{farben(pop);const B=pop.querySelector(".pzpb");B.innerHTML=baum();kartezu(pop);pop.hidden=false;B.scrollTop=0;requestAnimationFrame(()=>stamm(pop));};
-}
-function los(){
- if(!$("home")||!$("p-w")||!document.querySelector("nav.tabA")){setTimeout(los,200);return;}
- eingang(seite());
 }
 if(document.readyState==="loading")addEventListener("DOMContentLoaded",()=>setTimeout(los,300));else setTimeout(los,300);
 })();
@@ -6187,12 +6091,10 @@ window.azThema=function(id){const R=$(id);if(!R.dataset.on){R.dataset.on='1';R.a
 (function(){const m=()=>document.body.classList.toggle("kheim",view==="home");
  const _s=window.show;window.show=function(){_s.apply(this,arguments);m();};m();dispatchEvent(new Event("resize"));
 })();
-</script><script id="titel-linie-js">/* 31.12.2026: „Was PASSAGE bietet“ öffnet die Übersicht (eine Übersicht, zwei Türen); im Menü steht unter jedem Kapitel, was darin steckt */
+</script><script id="titel-linie-js">/* 31.12.2026: Im Menü steht unter jedem Kapitel, was darin steckt */
 (function los(n){
- const P=document.getElementById("bmP"),G=document.getElementById("bmG"),b=document.querySelector("#pzC .pzgo");
- if(!P||!G||!b){if((n||0)<100)setTimeout(()=>los((n||0)+1),150);return;}
- /* von der Karte aus: alle Kapitel zugeklappt, damit man das Ganze sieht */
- b.onclick=()=>{G.click();const o=P.querySelector('.bmv[aria-expanded=true]');if(o)o.click();};
+ const P=document.getElementById("bmP"),G=document.getElementById("bmG");
+ if(!P||!G){if((n||0)<100)setTimeout(()=>los((n||0)+1),150);return;}
  P.querySelectorAll("li[data-k]").forEach(li=>{const v=li.querySelector(".bmv");if(v.querySelector(".bmg"))return;
   const L=[...li.querySelectorAll(".bmt")].map(x=>x.textContent.trim()).filter(t=>t!=="Kapitel ansehen");
   const s=document.createElement("span");s.className="bmg";s.textContent=li.dataset.k==="a"?"R1 – R6 · Reiterpass, Reiternadel, Dressurnadel, Lizenz":L.join(" · ").replace(/ und /g," & ");
@@ -6222,4 +6124,75 @@ window.azThema=function(id){const R=$(id);if(!R.dataset.on){R.dataset.on='1';R.a
  S.addEventListener("touchstart",e=>{x=e.touches[0].clientX;y=e.touches[0].clientY;},{passive:true});
  S.addEventListener("touchend",e=>{const c=e.changedTouches[0],a=c.clientX-x,b=c.clientY-y;if(Math.abs(a)>60&&Math.abs(a)>1.5*Math.abs(b)){const i=k+(a<0?1:-1);if(G[i])w(i);}},{passive:true});
 })();
+</script><script id="mein-ziel-js">/* 01.01.2027 (Steuart): „Mein Ziel“. Aufgabe R1–R6 wählen, dann ein Weg mit Schritten: Kurz · Prüfung · Alles. „Weiter“ führt zum nächsten offenen Schritt,
+   Zurück aus einem Schritt führt wieder hierher. Gemerkt wird nur auf dem Gerät: pa_ziel = {t:"R1", w:"p", ok:{…}}.
+   ✓ bei Themen = geöffnet (der Kreis ändert es von Hand); Ansehen & Selbsttest = bis zur letzten Lektion; Spiel = alles richtig. */
+(function los(n){
+ const $=id=>document.getElementById(id),pop=$("pzPop"),KN=document.querySelector("#pzC .pzgo"),NAV=document.querySelector("nav.tabA"),G=window.PW_GRUPPEN;
+ if(!pop||!KN||!NAV||!G||typeof TESTS==="undefined"||!window.THEO_READY){if((n||0)<100)setTimeout(()=>los((n||0)+1),150);return;}
+ const E=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])),TE=TESTS.filter(t=>t.steps);
+ const les=()=>{try{const z=JSON.parse(localStorage.getItem("pa_ziel"))||{};return {t:TE.some(t=>t.id===z.t)?z.t:null,w:"kpa".includes(z.w||"-")?z.w:"p",ok:z.ok||{}};}catch(e){return {t:null,w:"p",ok:{}};}};
+ const Z=les(),sichern=()=>{try{localStorage.setItem("pa_ziel",JSON.stringify(Z));}catch(e){}};
+ const test=()=>TE.find(t=>t.id===Z.t),kachel=t=>[...document.querySelectorAll("#p-w .tile.wrow")].find(e=>e.querySelector(".nm").textContent===t);
+ let von=false;
+ /* ---------- Schritte: [Schlüssel, Name, Zeile darunter, hingehen] ---------- */
+ const SUB={"Anatomie":"Haut, Muskeln & Skelett","Gangarten":"Schritt, Trab & Galopp","Rassen und Begriffe":"Acht Rassen, Farben & Abzeichen","Sehen":"Wie das Pferd sieht","Körpersprache":"Ohren, Augen, Maul & Schweif","Situationen":"Was tust du, wenn …?","Sitz des Reiters":"Rücken, Hand & Bein","Hilfen":"Zügel, Sitz & Schenkel","Skala der Ausbildung":"Die sechs Punkte","Das Viereck":"Buchstaben & Maße","Ausrüstung":"Trense, Gebisse & Sattel","Reitsprache":"Deutsch & English"};
+ const th=t=>["w:"+t,t.replace(" und "," & "),SUB[t],()=>{const k=kachel(t);if(!/^(Gangarten|Rassen|Skala|Reitsprache)/.test(t))return k.click();try{sessionStorage.setItem("pa_zielvon","1");}catch(e){}k.click();}];
+ const auf=f=>()=>{openTest(Z.t);if(f)setTimeout(f,0);};
+ const A=()=>{const t=test(),n=t.steps.length,b=+ls("best_"+t.id)||0;return {
+  fig:["fig","Figuren","Tour, Wechseln & Wendung",auf(()=>{$("mTheo").click();$("thsF").click();})],
+  an:[t.id+":an","Aufgabe ansehen",n+" Lektionen im Viereck",auf()],
+  se:[t.id+":se","Selbsttest","Weißt du, was kommt?",auf(()=>{if(!quiz)$("qz").click();})],
+  sp:[t.id+":sp","Spiel",b?"Bestes: "+b+" von "+n+" richtig":"Die richtige Lektion finden",auf(()=>$("mGame").click())],
+  fr:["fr","Fragen","Eigene Übungsfragen, nicht amtlich",auf(()=>{$("mTheo").click();$("thsQ").click();})]};};
+ const tab=k=>()=>{von=false;NAV.querySelector('[data-k="'+k+'"]').click();};
+ function weg(){const a=A();
+  if(Z.w==="k")return [["",[a.an,a.se,a.sp]]];
+  if(Z.w==="p")return [["",[th("Das Viereck"),a.fig,th("Sitz des Reiters"),th("Hilfen"),a.an,a.se,a.sp,a.fr]]];
+  return [...G.map(([n,L])=>[n,L.map(th)]),["Aufgabe "+Z.t,[a.fig,a.an,a.se,a.sp,a.fr]],["Dazu",[["g","Geschichte","Reitkunst, Dressur & das Pferd",tab("g")],["z","Zitate","Alte Meister, Dichter & Denker",tab("z")]]]];}
+ const voll=k=>{const m=/^(R\d):sp$/.exec(k),t=m&&TE.find(x=>x.id===m[1]);return !!t&&(+ls("best_"+t.id)||0)>=t.steps.length;};
+ const fertig=k=>k in Z.ok?!!Z.ok[k]:voll(k);
+ const reihe=()=>weg().flatMap(g=>g[1]),naechster=()=>reihe().find(s=>!fertig(s[0]));
+ const geh=s=>{if(!/:(an|se|sp)$/.test(s[0])){Z.ok[s[0]]=1;sichern();}zu(()=>{von=true;s[3]();banner();});};
+ /* ---------- Seite ---------- */
+ pop.setAttribute("aria-label","Mein Ziel");
+ pop.innerHTML='<div class="pzph"><button type="button" id="pzX" aria-label="Zurück">←</button><span>Mein Ziel</span></div><div class="pzpb"></div><div class="mz3"></div>';
+ const B=pop.querySelector(".pzpb"),F=pop.querySelector(".mz3"),sync=()=>{if(window.AppBack)AppBack.sync();};
+ const PF='<svg viewBox="-12 -12 24 24" aria-hidden="true"><path d="M5.4 0L-4.6 -4.9L-2.2 0L-4.6 4.9Z" fill="#1a1a1a"/></svg>';
+ /* Schließen nimmt einen Schritt aus dem Browser-Verlauf zurück, das dauert einen Moment; erst danach weitergehen, sonst hebt das eine das andere auf */
+ function zu(f){if(pop.hidden)return;let da=false;const w=()=>{if(da)return;da=true;removeEventListener("popstate",p);f();},p=()=>setTimeout(w,0);
+  if(f){addEventListener("popstate",p);setTimeout(w,250);}pop.hidden=true;sync();}
+ function oeffne(){male();pop.hidden=false;B.scrollTop=0;const j=Z.w==="a"&&B.querySelector(".jetzt");if(j&&j.offsetTop>B.clientHeight*.6)B.scrollTop=j.offsetTop-B.clientHeight/2;setTimeout(sync,60);}
+ function male(){
+  const t=test();let h='<div class="mz1"><span class="mzn" aria-hidden="true">01</span><h2>Aufgabe</h2><div class="mzR" role="group" aria-label="Aufgabe wählen">'+
+   TE.map(x=>'<button type="button" data-t="'+x.id+'" aria-pressed="'+(x.id===Z.t)+'" aria-label="'+x.id+' '+E(x.name)+'">'+x.id+'</button>').join("")+'</div></div>';
+  if(!t){h+='<div class="mz2 leer"><span class="mzn" aria-hidden="true">02</span><h2>Weg</h2><span class="mzg">Welche Aufgabe willst du reiten?</span></div><ol class="wahl">'+
+    TE.map(x=>'<li><button type="button" class="mzs" data-t="'+x.id+'" style="padding-left:8px"><span><b>'+x.id+' · '+E(x.name)+'</b>'+x.steps.length+' Lektionen</span>'+PF+'</button></li>').join("")+'</ol>';
+   F.className="mz3 leer";F.innerHTML='<span class="mzn" aria-hidden="true">03</span><div><h2>Los</h2></div><button type="button" class="mzgo" disabled>Weiter →</button>';
+  }else{const R=reihe(),J=naechster(),d=R.filter(s=>fertig(s[0])).length;let i=0;
+   h+='<div class="mz2"><span class="mzn" aria-hidden="true">02</span><h2>Weg</h2><span class="mzg">'+E(t.name)+' · '+d+' von '+R.length+'</span></div><div id="mzW" role="group" aria-label="Wie viel?">'+
+    [["k","Kurz"],["p","Prüfung"],["a","Alles"]].map(([k,n])=>'<button type="button" data-w="'+k+'" aria-pressed="'+(k===Z.w)+'">'+n+'</button>').join("")+'</div>';
+   weg().forEach(([n,L])=>{h+=(n?'<h3>'+E(n)+'</h3>':'')+'<ol>'+L.map(s=>{const o=fertig(s[0]);i++;
+    return '<li class="'+(o?"ok":"")+(s===L.find(x=>J&&x[0]===J[0])?" jetzt":"")+'"><button type="button" class="mzk" data-k="'+E(s[0])+'" aria-pressed="'+o+'" aria-label="'+E(s[1])+' erledigt"><span aria-hidden="true">'+(o?"✓":i)+'</span></button><button type="button" class="mzs" data-i="'+(i-1)+'"><span><b>'+E(s[1])+'</b>'+E(s[2])+'</span></button></li>';}).join("")+'</ol>';});
+   h+='<p class="mzh">Kreis antippen = erledigt. Der Stand bleibt auf diesem Gerät.</p>';
+   F.className="mz3";F.innerHTML='<span class="mzn" aria-hidden="true">03</span><div><h2>'+(J?"Los":"Geschafft")+'</h2><span class="mzg">'+E(J?(d?"weiter: ":"zuerst: ")+J[1]:"Alles auf diesem Weg erledigt")+'</span></div><button type="button" class="mzgo">'+(J?(d?"Weiter":"Start"):"Spielen")+' →</button>';
+   F.querySelector(".mzgo").onclick=()=>geh(J||A().sp);}
+  B.innerHTML=h;banner();}
+ B.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const d=b.dataset,y=B.scrollTop;
+  if(d.i)return geh(reihe()[+d.i]);
+  if(d.t)Z.t=d.t;else if(d.w)Z.w=d.w;else if(d.k){Z.ok[d.k]=fertig(d.k)?0:1;}else return;
+  sichern();male();B.scrollTop=d.k?y:0;
+  const f=d.k?B.querySelector('[data-k="'+d.k+'"]'):d.w?B.querySelector('[data-w="'+d.w+'"]'):B.querySelector('.mzR [data-t="'+d.t+'"]');if(f)f.focus({preventScroll:true});});
+ $("pzX").onclick=()=>zu();
+ /* ---------- Banner: gleiche Größe, der Text sagt, wo man steht ---------- */
+ function banner(){const t=test(),J=t&&naechster(),q=s=>KN.querySelector(".pzt "+s),a=t?t.id+" · "+t.name.split(" · ")[0]:"Hier anfangen",c=t?(J?"Weiter: "+J[1]:"Geschafft!"):"Dein Weg zur Prüfung";
+  q("small").textContent=a;q("b").textContent="Mein Ziel";q("i").textContent=c;KN.setAttribute("aria-label",a+" Mein Ziel "+c);}
+ KN.onclick=oeffne;banner();
+ /* ---------- Fortschritt & Rückkehr ---------- */
+ const _d=window.draw;window.draw=function(){_d.apply(this,arguments);if(view==="test"&&ende&&!game&&T){const k=T.id+(quiz?":se":":an");if(!Z.ok[k]){Z.ok[k]=1;sichern();banner();}}};
+ const _s=window.show;window.show=function(v){_s.apply(this,arguments);if(v!=="home")return;banner();if(von){von=false;oeffne();}};
+ $("bmP").addEventListener("click",e=>{if(e.target.closest(".bmt,.bmw"))von=false;},true);
+ let m=null;try{m=sessionStorage.getItem("pa_zielvon");sessionStorage.removeItem("pa_zielvon");}catch(e){}
+ if(m&&(window.START_H||"")==="#pferdewissen")oeffne();
+})(0);
 </script>

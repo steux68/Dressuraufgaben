@@ -13,7 +13,7 @@ Grundregel: **angleichen, nichts dazuerfinden.** Gleiche Aufgabe = gleiches Auss
 - **Nicht mehr vorschlagen (Steuart):** Kontrast, kleine Schrift & kleine Tippflächen als Prüfpunkt (05.12.); Spalten oder Namen der Website ändern (12.12.); runde Kartenknöpfe (+ − Haus) ändern; Farben für TeKaMoLo.
 
 ## 2 · Fest, nicht anfassen: Banner
-- „Was PASSAGE bietet“ & „Mein Ziel“ (DOCH!) sind immer genau gleich groß: Punktlinie bis Punktlinie **97,5 px** (1,5 + 18 + 60 + 18). Symbol 44 × 46 px bei 16 px, Text bei 72 px, Titel 22 px, Pfeilspitze im weißen 26-px-Kreis.
+- „Mein Ziel“ ist in PASSAGE (bis 31.12.2026 „Was PASSAGE bietet“) & DOCH! immer genau gleich groß: Punktlinie bis Punktlinie **97,5 px** (1,5 + 18 + 60 + 18). Symbol 44 × 46 px bei 16 px, Text bei 72 px, Titel 22 px, Pfeilspitze im weißen 26-px-Kreis.
 - Allgemeine Abstandsregeln gelten hier nicht. Eine Datei je App: PASSAGE `1480_banner-fest.css`, DOCH! `2510_banner-fest.css`. `tests/banner_check.py` misst nach. Ändern nur auf Steuarts ausdrücklichen Wunsch, dann in beiden Apps. Die dasein-App hat kein Banner. **PASSAGE (31.12.2026, Steuart):** Das Banner liegt auf einer eigenen kleinen Karte (96 px = 18 + 60 + 18), ohne Punktlinie darunter; alle Maße bleiben (Teil `1710_titel-linie.css`).
 
 ## 3 · Schrift
@@ -107,7 +107,7 @@ Grundregel: **angleichen, nichts dazuerfinden.** Gleiche Aufgabe = gleiches Auss
 - **Fokus-Bild (DOCH!, 29.12.):** Der Satz steht, die Partikel springt vor das angetippte Wort. Darunter eine Reihe Quadrate (56 px): #ebebeb & ✓ = gilt, #f4f4f2 = gilt nicht, weiß mit Punktlinie = erwartet, Punktlinie unten = gemeintes Wort. Der Sinn steht darunter an festem Platz. Teile `0662_fokus`, `2680_fokus`.
 - **Typische Fehler (DOCH!, 29.12.):** Ein Satz, korrigiert wie mit dem Rotstift: Falsches rot & durchgestrichen, Richtiges im Kasten (Fall in seiner Farbe), Grund unterstrichen, Bogen 1 px mit Pfeilspitze vom Grund zum Richtigen, sein Name ist die Regel. Darunter Name fett & kurzer Zusatz grau, Niveau rechts, sechs je Thema, in der Theorie nach den Ausnahmen (Artikel & Präpositionen: nach dem Überblick). Teile `0681_fehler`, `2690_fehler`.
 - Farbdaten DOCH!: `2371_farbdaten.js`. Unklare Sätze bekommen keinen Eintrag.
-- Mein Ziel: Schritte als Streifen auf einer Seite, mit Kreis 01 / 02 / 03; der spätere Schritt bleibt grau.
+- Mein Ziel (DOCH!): Schritte als Streifen auf einer Seite, mit Kreis 01 / 02 / 03; der spätere Schritt bleibt grau.
 - **Beispiele in „Lernen“ (DOCH!, 29.12.):** eine Liste, Zeilen abwechselnd #f4f4f2 / weiß, keine grauen Kästchen, die wie Knöpfe aussehen. Teil `2691_liste-lernen`.
 - **Alle Karten (DOCH!, 29.12.):** Der Kasten „Thema“ in Lernen (auf Karten ohne Kasten „Karte 1 / 20“) trägt einen Winkel ⌄ & öffnet die Liste aller Karten: 44-px-Zeilen abwechselnd, Nummer, Name fett, Beispiel grau, aktuelle Karte L4. Antippen springt & schließt, Zurück schließt zuerst die Liste. Teile `2692_kartenliste`.
 - **Theorie klappt auf (DOCH!, 30.12.):** Zeile antippen öffnet sie in der Liste, kein Pop-up. Rechts Winkel ⌄ / ⌃, nur eine Zeile offen, nur sie ist eine Karte (weicher Schatten); ihr Titel bleibt beim Scrollen oben. Antippen oder Zurück schließt, Wischen = nächste / vorige Zeile. Menü-Knopf solange ausgeblendet. Stile für den Inhalt gelten für `#pb`, nie nur für `#pop`. Teile `2695_aufklappen`.
@@ -134,7 +134,7 @@ Grundregel: **angleichen, nichts dazuerfinden.** Gleiche Aufgabe = gleiches Auss
 
 ## 15 · Nur in einer App
 - **DOCH!:** Grundgerüst = genau vier (Zeiten, Fälle, Bausteine, Artikel). Niveau-Schildchen & Nummernkreise in Kapitelfarbe. Zitate (Staunen): Titel im Rahmenkasten, nur eine Punktlinie. Verben für Sehen in `VZ` (`0650`).
-- **PASSAGE:** „Was PASSAGE bietet“ öffnet das Seitenmenü „Übersicht“, alle Kapitel zugeklappt (31.12.2026, vorher der Baum). Eine Übersicht, zwei Türen (`1710_titel-linie.js`).
+- **PASSAGE, Mein Ziel (01.01.2027, Steuart):** Das Banner führt hindurch, das Seitenmenü ist zum Nachschlagen. Eine Seite: 01 Aufgabe (R1–R6) · 02 Weg (Kurz 3, Prüfung 8, Alles 19 Schritte) · 03 Los mit „Weiter“ zum nächsten offenen Schritt. Zeile 56 px, Kreis 30 px auf gepunktetem Weg: offen weiß mit Zahl, jetzt L4, erledigt #ebebeb & ✓. ✓ bei Themen = geöffnet, Ansehen & Selbsttest = letzte Lektion, Spiel = alles richtig; der Kreis ändert es von Hand. Zurück aus einem Schritt führt auf die Seite zurück. Stand nur auf dem Gerät (`pa_ziel`). Die Fragen heißen „Eigene Übungsfragen, nicht amtlich“, solange der OEPS nicht zugestimmt hat. Teile `1410` / `1411` (Banner), `1730_mein-ziel`.
 - **dasein-App:** kein Banner, keine halben Knöpfe. Titelseite: Karte direkt unter dem Kopf, 18 px bis „Über uns“ (`0920`).
 - **Desktop-Website:** eigenes Figma-Layout; alte Linien, blasse Kapitelbänder & alter Schalter. Nur auf Wunsch angleichen.
 

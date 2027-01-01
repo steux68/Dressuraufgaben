@@ -1302,5 +1302,15 @@
   "art": "script",
   "tag": "<script id=\"wissen-reiter-js\">",
   "datei": "1720_wissen-reiter.js"
+ },
+ {
+  "art": "style",
+  "tag": "<style id=\"mein-ziel-css\">",
+  "datei": "1730_mein-ziel.css"
+ },
+ {
+  "art": "script",
+  "tag": "<script id=\"mein-ziel-js\">",
+  "datei": "1730_mein-ziel.js"
  }
 ]

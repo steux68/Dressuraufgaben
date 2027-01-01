@@ -1,0 +1,35 @@
+/* 01.01.2027 (Steuart): „Mein Ziel“ statt „Was PASSAGE bietet“: Aufgabe wählen, Schritt für Schritt hindurch. Die Seite benutzt das Pop-up #pzPop (Kopf wie jedes Pop-up) */
+html body #pzPop .pzpb:not(#z0):not(#z1):not(#z2):not(#z3){padding:12px 8px 0}
+#pzPop .mz1,#pzPop .mz3{display:flex;align-items:center;gap:12px;padding:0 8px;background:#f4f4f2;height:60px}
+#pzPop .mz2{display:flex;align-items:center;gap:12px;padding:0 8px;height:44px;margin:8px 0 4px}
+#pzPop .mz3{flex:none;height:64px;margin:0 8px;margin-bottom:calc(env(safe-area-inset-bottom,0px) + 8px)}
+#pzPop .mzn{flex:none;width:30px;height:30px;border-radius:50%;background:#6e6e6a;color:#fff;font-size:12px;font-weight:700;line-height:30px;text-align:center}
+#pzPop .leer .mzn{background:#b8b8b8}#pzPop .leer h2{color:#6e6e6a}
+#pzPop h2{margin:0;font-size:16px;font-weight:700;line-height:20px;color:#1a1a1a}
+#pzPop .mzg{font-size:14px;line-height:18px;color:#6e6e6a}
+#pzPop .mzR{flex:1;display:flex;justify-content:flex-end;gap:2px;min-width:0}
+#pzPop .mzR button{flex:1 1 0;max-width:36px;height:44px;padding:0;border:0;border-radius:0;background:#fff;font:700 14px/44px Carlito,Lato,sans-serif;color:#1a1a1a;cursor:pointer}
+#pzPop .mzR button[aria-pressed=true]{background:#cdff3e;box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06);position:relative;z-index:1}
+html body #pzPop #mzW:not(#z0):not(#z1):not(#z2):not(#z3){display:flex;margin:0 8px 12px!important}
+#mzW button{flex:1 1 0;min-width:0;font:400 14px/24px Carlito,Lato,sans-serif;color:#1a1a1a;cursor:pointer}#mzW button[aria-pressed=true]{font-weight:700}
+#pzPop ol{list-style:none;margin:0;padding:0}
+#pzPop ol li{position:relative;display:flex;align-items:center;height:56px;background:#f4f4f2}#pzPop ol li:nth-child(even){background:#fff}
+#pzPop h3{margin:0;padding:18px 8px 12px;font-size:14px;font-weight:700;line-height:18px;letter-spacing:.06em;text-transform:uppercase;color:#e30613}#pzPop #mzW+h3{padding-top:4px}
+/* gepunkteter Weg von Kreis zu Kreis */
+#pzPop ol li:not(:last-child)::after{content:"";position:absolute;z-index:1;left:22px;top:43px;height:26px;width:1.5px;background:repeating-linear-gradient(to bottom,#8a8a86 0 1.5px,transparent 1.5px 4.5px)}
+#pzPop .mzk{flex:none;width:46px;height:56px;padding:0;border:0;background:none;cursor:pointer;display:flex;align-items:center;justify-content:center}
+#pzPop .mzk span{width:30px;height:30px;box-sizing:border-box;border-radius:50%;border:1px solid #8a8a86;background:#fff;font:700 14px/28px Carlito,Lato,sans-serif;text-align:center;color:#1a1a1a}
+#pzPop li.ok .mzk span{background:#ebebeb}
+#pzPop li.jetzt .mzk span{background:#cdff3e;border-color:transparent;box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06)}
+#pzPop .mzs{flex:1;min-width:0;height:56px;padding:0 8px 0 4px;border:0;background:none;text-align:left;font:400 14px/18px Carlito,Lato,sans-serif;color:#6e6e6a;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:8px}
+#pzPop .mzs b{display:block;font-size:16px;line-height:20px;color:#1a1a1a}
+#pzPop .mzs svg{flex:none;width:26px;height:26px;border-radius:50%;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.14),0 1px 3px rgba(0,0,0,.08)}
+#pzPop .mzh{margin:0;padding:12px 8px 18px;font-size:12px;line-height:16px;color:#6e6e6a}
+#pzPop .mz3 div{flex:1;min-width:0}
+#pzPop .mzgo{flex:none;width:120px;height:48px;padding:0;border:0;border-radius:0;background:#cdff3e;box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06);font:700 16px/48px Carlito,Lato,sans-serif;color:#1a1a1a;cursor:pointer}
+#pzPop .mzgo:disabled{background:#ebebeb;color:#8a8a86;box-shadow:none;cursor:default}
+#pzPop button:focus-visible{outline:2px solid #1a1a1a;outline-offset:-2px}
+/* Kopf wie jedes Pop-up (RAHMEN 7) */
+html body #pzPop .pzph:not(#z0):not(#z1):not(#z2):not(#z3){margin:calc(env(safe-area-inset-top,0px) + 12px) 8px 0;background:repeating-linear-gradient(to right,#b8b8b8 0 1px,transparent 1px 3px) 0 0/100% 1px no-repeat,repeating-linear-gradient(to right,#b8b8b8 0 1px,transparent 1px 3px) 0 31px/100% 1px no-repeat;color:#e30613;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+html body #pzPop .pzph button:not(#z0):not(#z1):not(#z2):not(#z3){box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06);letter-spacing:0}
+#pzPop ol.wahl li::after{display:none}

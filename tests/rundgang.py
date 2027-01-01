@@ -105,6 +105,13 @@ try:
   pg.click('#bmG');pg.wait_for_timeout(400);pg.evaluate("document.querySelectorAll('#bmP .bmt')[2].click()");pg.wait_for_timeout(3000)
   menue(pg.evaluate("location.hash")=='#r2','Sprung von der Einzelseite zu R2 geht nicht')
   menue(subprocess.call([sys.executable,os.path.join(root,'src','einzelseite_bauen.py'),'--pruefen'])==0,'einzelseite.js/.css nicht neu gebaut')
+  # Mein Ziel (01.01.2027): Aufgabe wählen, drei Wege, Schritt öffnen, zurück auf die Seite, Stand gemerkt
+  pg.goto('http://localhost:8765/index.html');pg.evaluate("localStorage.removeItem('pa_ziel')");pg.reload();pg.wait_for_function("document.querySelector('#pzPop .mz3')&&document.querySelector('#pwR')",timeout=15000)
+  pg.evaluate("document.querySelector('nav.tabA [data-k=a]').click()");pg.wait_for_timeout(900);pg.click('.pzgo');pg.wait_for_timeout(400);pg.click('#pzPop .mzs[data-t=R1]');chk('mein-ziel')
+  n={w:(pg.click(f'#mzW [data-w={w}]'),pg.evaluate("document.querySelectorAll('#pzPop .mzk').length"))[1] for w in 'kap'};menue(n=={'k':3,'a':19,'p':8},f'Mein Ziel: Schritte {n}')
+  pg.click('#pzPop .mzgo');pg.wait_for_timeout(1200);menue(pg.evaluate("view==='wissen'&&pzPop.hidden"),'Mein Ziel: Weiter öffnet das Viereck nicht')
+  pg.evaluate("document.getElementById('backBtn').click()");pg.wait_for_timeout(1200);menue(pg.evaluate("!pzPop.hidden&&document.querySelectorAll('#pzPop li.ok').length===1"),'Mein Ziel: Zurück führt nicht auf die Seite oder ohne Haken')
+  pg.go_back();pg.wait_for_timeout(700);menue(pg.evaluate("pzPop.hidden&&view==='home'"),'Mein Ziel: Zurück-Taste schließt nicht')
   b.close()
 finally: srv.terminate()
 print('views checked:',seen,'| ths buttons:',ids)
