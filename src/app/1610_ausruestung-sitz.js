@@ -1,14 +1,13 @@
 /* Ausrüstung & Sitz (29.12.2026): zwei Themen, ein Motor. Bild mit Punkten oben, Erklärung an festem Platz, darunter die Liste.
-   Pferd: Goubaux & Barrier 1892, Fig. 11 (gemeinfrei). Ausrüstung eigene Zeichnung in Bildkoordinaten der Tafel. Reiter: img/sitz_*.webp, gebaut mit src/stich_reiter.py. */
+   Pferd: Hermann Dittrich, Tafel 1 (gemeinfrei). Ausrüstung: img/*_pferd.webp, gebaut mit src/stich_pferd.py. Reiter: img/sitz_*.webp, gebaut mit src/stich_reiter.py. */
 (function(){
 const K='#1a1a1a',W='#fff',G='#ebebeb';
-const pferd=o=>'<image href="img/pferd_goubaux.webp" x="560" y="160" width="1160" height="750" opacity="'+o+'"/>';
 
 /* ---- Trense am Kopf ---- */
-function trense(){return pferd(.62)+'<image href="img/stich_trense.webp" x="1290" y="170" width="430" height="366"/>';}
+function trense(){return '<image href="img/trense_pferd.webp" x="1002" y="4" width="420" height="357"/>';}
 
 /* ---- Sattel ---- */
-function sattel(){return pferd(.5)+'<image href="img/stich_sattel.webp" x="730.4" y="369.6" width="360.8" height="422.4"/>';}
+function sattel(){return '<image href="img/sattel_pferd.webp" x="322" y="268" width="660" height="562"/>';}
 
 /* ---- Reiter (01.01.2027) ---- Stich nach einem Foto, auf Dittrichs Pferd; Koordinaten wie in src/stich_reiter.py */
 const lin=(a,b,c,d)=>'<g class="azL"><path d="M'+a+' '+b+'L'+c+' '+d+'" stroke="'+W+'" stroke-width="9"/><path d="M'+a+' '+b+'L'+c+' '+d+'" stroke="#e30613" stroke-width="4" stroke-dasharray="14 10"/></g>';
@@ -20,18 +19,18 @@ const gb=(n,x,y,w,h)=>()=>'<image href="img/stich_'+n+'.webp" x="'+x+'" y="'+y+'
 const GB={w:gb('wassertrense',10,80,410,206.5),o:gb('olivenkopf',10,80,410,206.5),d:gb('dtrense',10,80,410,206.5),k:gb('knebeltrense',10,80,410,206.5),u:gb('ungebrochen',10,80,410,206.5),c:gb('kandare',38,64,354,236.9)};
 const OK='In Dressurprüfungen der Klassen A & L erlaubt.';
 
-const V={kopf:'1290 170 430 366',sattel:'640 322 600 511',ganz:'215 -190 1210 1030',hand:'447 -188 975 830',bein:'455 285 545 464'};
+const V={kopf:'1002 4 420 357',sattel:'322 268 660 562',ganz:'215 -190 1210 1030',hand:'447 -188 975 830',bein:'455 285 545 464'};
 /* n = Name, p = Punkt im Bild, r = Zeilen [Etikett, Text] */
 const TH={
 thEq:{t:[
  {k:'Trense',v:V.kopf,b:trense,alt:'Pferdekopf mit angelegter Trense',l:[
-  {n:'Genickstück',p:[1459,242],r:[['Wo','Hinter den Ohren, es trägt die ganze Trense.'],['Prüfen','Es liegt glatt & drückt nicht an den Ohren.']]},
-  {n:'Stirnriemen',p:[1514,260],r:[['Wo','Unter den Ohren quer über die Stirn.'],['Prüfen','Er hält das Genickstück vorn & darf es nicht an die Ohren ziehen.']]},
-  {n:'Backenstück',p:[1532,352],r:[['Wo','Vom Genick zum Gebissring, auf beiden Seiten.'],['Prüfen','Links & rechts gleich lang. Hier stellt man die Höhe des Gebisses ein.']]},
-  {n:'Kehlriemen',p:[1449,340],r:[['Wo','Locker um die Kehle, damit die Trense nicht abrutscht.'],['Prüfen','Eine aufgestellte Faust passt dazwischen.']]},
-  {n:'Nasenriemen',p:[1597,384],r:[['Wo','Rund um die Nase, hier ein englisches Reithalfter.'],['Prüfen','Zwei Finger passen auf dem Nasenrücken darunter. Das Pferd muss kauen können.']]},
-  {n:'Gebissring',p:[1606,452],r:[['Wo','Am Maulwinkel. Hier treffen sich Backenstück, Gebiss & Zügel.'],['Prüfen','Das Gebiss liegt ruhig am Maulwinkel, es zieht ihn nicht hoch & klemmt nicht.']]},
-  {n:'Zügel',p:[1400,471],r:[['Wo','Vom Gebissring zur Hand des Reiters.'],['Prüfen','Nicht verdreht, beide Seiten gleich lang.']]}]},
+  {n:'Genickstück',p:[1189,89],r:[['Wo','Hinter den Ohren, es trägt die ganze Trense.'],['Prüfen','Es liegt glatt & drückt nicht an den Ohren.']]},
+  {n:'Stirnriemen',p:[1240,114],r:[['Wo','Unter den Ohren quer über die Stirn.'],['Prüfen','Er hält das Genickstück vorn & darf es nicht an die Ohren ziehen.']]},
+  {n:'Backenstück',p:[1248,216],r:[['Wo','Vom Genick zum Gebissring, auf beiden Seiten.'],['Prüfen','Links & rechts gleich lang. Hier stellt man die Höhe des Gebisses ein.']]},
+  {n:'Kehlriemen',p:[1177,238],r:[['Wo','Locker um die Kehle, damit die Trense nicht abrutscht.'],['Prüfen','Eine aufgestellte Faust passt dazwischen.']]},
+  {n:'Nasenriemen',p:[1326,229],r:[['Wo','Rund um die Nase, hier ein englisches Reithalfter.'],['Prüfen','Zwei Finger passen auf dem Nasenrücken darunter. Das Pferd muss kauen können.']]},
+  {n:'Gebissring',p:[1308,301],r:[['Wo','Am Maulwinkel. Hier treffen sich Backenstück, Gebiss & Zügel.'],['Prüfen','Das Gebiss liegt ruhig am Maulwinkel, es zieht ihn nicht hoch & klemmt nicht.']]},
+  {n:'Zügel',p:[1120,326],r:[['Wo','Vom Gebissring zur Hand des Reiters.'],['Prüfen','Nicht verdreht, beide Seiten gleich lang.']]}]},
  {k:'Gebisse',bits:1,v:'0 0 430 366',l:[
   {n:'Wassertrense',b:'w',r:[['Form','Runde Ringe, die frei durch das Mundstück laufen.'],['Wirkung','Beweglich & weich. Das Pferd kann gut darauf kauen.'],['Regel',OK]]},
   {n:'Olivenkopftrense',b:'o',r:[['Form','Feste Ringe mit einem glatten, runden Übergang.'],['Wirkung','Liegt ruhig im Maul & klemmt den Maulwinkel nicht ein.'],['Regel',OK]]},
@@ -40,14 +39,14 @@ thEq:{t:[
   {n:'Ungebrochen',b:'u',r:[['Form','Eine biegsame Stange aus Kunststoff, Gummi oder Leder.'],['Wirkung','Kein Gelenk, liegt sehr ruhig auf der Zunge.'],['Regel',OK]]},
   {n:'Kandare',b:'c',r:[['Form','Stange mit Hebeln & Kinnkette, darüber eine dünne Unterlegtrense.'],['Wirkung','Der Hebel verstärkt jede Bewegung der Hand. Nur für erfahrene Reiter.'],['Regel','In A & L nicht erlaubt, ab Klasse LM nach Wahl.']]}]},
  {k:'Sattel',v:V.sattel,b:sattel,alt:'Dressursattel auf dem Pferderücken',l:[
-  {n:'Vorderzwiesel',p:[999,381],r:[['Was','Der vordere Bogen über dem Widerrist.'],['Prüfen','Zwischen Sattel & Widerrist bleibt Luft, auch mit Reiter.']]},
-  {n:'Sitzfläche',p:[880,419],r:[['Was','Hier sitzt der Reiter. Der tiefste Punkt liegt in der Mitte.'],['Prüfen','Der Sattel kippt nicht nach vorn oder hinten.']]},
-  {n:'Hinterzwiesel',p:[785,385],r:[['Was','Der hintere, höhere Rand der Sitzfläche.'],['Prüfen','Hinter dem Gesäß bleibt etwa eine Handbreit Platz.']]},
-  {n:'Sattelblatt',p:[905,568],r:[['Was','Liegt zwischen Bein & Pferd. Am Dressursattel ist es lang & gerade.'],['Prüfen','Es darf die Schulter des Pferdes nicht einengen.']]},
-  {n:'Pausche',p:[1024,515],r:[['Was','Das Polster vor dem Knie.'],['Prüfen','Es stützt das Knie, klemmt es aber nicht fest.']]},
-  {n:'Steigbügel',p:[965,778],r:[['Was','Er trägt den Fußballen, der Absatz federt tief.'],['Prüfen','Beide Riemen gleich lang. Beim Führen sind die Bügel hochgezogen.']]},
-  {n:'Sattelgurt',p:[1023,748],r:[['Was','Er hält den Sattel, etwa eine Handbreit hinter dem Ellbogen.'],['Prüfen','Langsam gurten. Vor dem Aufsitzen & nach dem Anreiten nachgurten.']]},
-  {n:'Schabracke',p:[792,634],r:[['Was','Die Decke unter dem Sattel nimmt den Schweiß auf.'],['Prüfen','Sauber, ohne Falten & am Widerrist hochgezogen.']]}]}]},
+  {n:'Vorderzwiesel',p:[720,316],r:[['Was','Der vordere Bogen über dem Widerrist.'],['Prüfen','Zwischen Sattel & Widerrist bleibt Luft, auch mit Reiter.']]},
+  {n:'Sitzfläche',p:[592,357],r:[['Was','Hier sitzt der Reiter. Der tiefste Punkt liegt in der Mitte.'],['Prüfen','Der Sattel kippt nicht nach vorn oder hinten.']]},
+  {n:'Hinterzwiesel',p:[490,320],r:[['Was','Der hintere, höhere Rand der Sitzfläche.'],['Prüfen','Hinter dem Gesäß bleibt etwa eine Handbreit Platz.']]},
+  {n:'Sattelblatt',p:[655,545],r:[['Was','Liegt zwischen Bein & Pferd. Am Dressursattel ist es lang & gerade.'],['Prüfen','Es darf die Schulter des Pferdes nicht einengen.']]},
+  {n:'Pausche',p:[746,460],r:[['Was','Das Polster vor dem Knie.'],['Prüfen','Es stützt das Knie, klemmt es aber nicht fest.']]},
+  {n:'Steigbügel',p:[683,696],r:[['Was','Er trägt den Fußballen, der Absatz federt tief.'],['Prüfen','Beide Riemen gleich lang. Beim Führen sind die Bügel hochgezogen.']]},
+  {n:'Sattelgurt',p:[743,690],r:[['Was','Er hält den Sattel, etwa eine Handbreit hinter dem Ellbogen.'],['Prüfen','Langsam gurten. Vor dem Aufsitzen & nach dem Anreiten nachgurten.']]},
+  {n:'Schabracke',p:[498,587],r:[['Was','Die Decke unter dem Sattel nimmt den Schweiß auf.'],['Prüfen','Sauber, ohne Falten & am Widerrist hochgezogen.']]}]}]},
 thSz:{t:[
  {k:'Rücken',v:V.ganz,b:()=>reiter('ruecken'),alt:'Reiter von der Seite: Ohr, Schulter, Hüfte & Absatz auf einer Linie',l:[
   {n:'Kopf',p:[619,-68],r:[['So','Aufrecht, der Blick geht über die Pferdeohren voraus.'],['Fehler','Auf den Hals des Pferdes schauen.'],['Das Pferd spürt','Schaust du hinunter, kippt dein Gewicht nach vorn.']]},
@@ -66,7 +65,7 @@ thSz:{t:[
   {n:'Schenkel am Gurt',p:[652,560],r:[['So','Die Wade liegt am Gurt & treibt mit kurzem Druck.'],['Fehler','Bei jedem Schritt klopfen.'],['Das Pferd spürt','„Geh vorwärts.“ Klopfst du immer, hört es nicht mehr hin.']]},
   {n:'Schenkel dahinter',p:[602,590],r:[['So','Etwa eine Handbreit hinter dem Gurt: der verwahrende Schenkel.'],['Fehler','Zu weit zurück & den Absatz hochziehen.'],['Das Pferd spürt','„Bleib mit der Hinterhand hier.“']]},
   {n:'Absatz',p:[632,690],r:[['So','Er federt tief, der Fußballen ruht im Bügel.'],['Fehler','Hochgezogener Absatz.'],['Das Pferd spürt','Federt er, bleibt dein ganzes Bein ruhig.']]}]}]}};
-const NOTE={thEq:'Regeln: Österreichische Turnierordnung (ÖTO) 2026, § 102. Es gilt immer die aktuelle Fassung auf oeps.at. Ausrüstung: eigene Zeichnung; Sattel nach einem Foto von ThatPeskyCommoner (Wikimedia Commons, CC BY 3.0). Pferd: Goubaux & Barrier, 1892, gemeinfrei.',
+const NOTE={thEq:'Regeln: Österreichische Turnierordnung (ÖTO) 2026, § 102. Es gilt immer die aktuelle Fassung auf oeps.at. Ausrüstung: eigene Zeichnung; Sattel nach einem Foto von ThatPeskyCommoner (Wikimedia Commons, CC BY 3.0). Pferd: Hermann Dittrich, gemeinfrei.',
  thSz:'Der Sitz & die Hilfengebung stehen bei R1 bis R6 auf dem Richterblatt. Reiter: eigene Zeichnung nach einem <a href="https://commons.wikimedia.org/wiki/File:Julie_de_Deken_2_WDM_Vidauban_2014_GPF_(13060170784)_(2).jpg" target="_blank" rel="noopener">Foto von WDM – World Dressage Masters</a> (<a href="https://creativecommons.org/licenses/by/2.0/deed.de" target="_blank" rel="noopener">CC BY 2.0</a>), Haltung & Kleidung geändert. Sattel nach einem Foto von ThatPeskyCommoner (Wikimedia Commons, CC BY 3.0). Pferd: Hermann Dittrich, gemeinfrei.'};
 const S={thEq:{t:0,i:[0,0,0]},thSz:{t:0,i:[0,0,0]}};
 const $=id=>document.getElementById(id);

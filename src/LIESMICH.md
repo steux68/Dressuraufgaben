@@ -35,3 +35,6 @@ Ein Pferd in gleicher Zeichnung von der Seite, von hinten, von oben & der Kopf v
 
 ## Reiter in „Sitz des Reiters“ (01.01.2027)
 `img/sitz_reiter.webp` (Rücken & Hand) & `img/sitz_bein.webp` (Bein, mit blassem verwahrendem Schenkel) baut `src/stich_reiter.py` mit den Werkzeugen aus `src/stich.py`. Vorlage: Foto von WDM – World Dressage Masters, CC BY 2.0, Ausschnitt in `img/quellen/reiter_wdm_ausschnitt.jpg`; Haltung & Kleidung geändert, Gesicht neutral. Pferd: Dittrich, Tafel 1. Die Punkte in `1610_ausruestung-sitz.js` gehören zu den Koordinaten des Skripts. Alter Stand: Branch `vor-reiter-foto`.
+
+## Trense & Sattel auf Dittrichs Pferd (01.01.2027)
+`img/trense_pferd.webp` & `img/sattel_pferd.webp` baut `src/stich_pferd.py` (nutzt `src/stich.py` & das Pferd aus `src/stich_reiter.py`). Die Punkte in `1610_ausruestung-sitz.js` gehören zu den Koordinaten des Skripts. Alter Stand mit dem Pferd von Goubaux: Branch `vor-pferd-dittrich`.

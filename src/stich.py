@@ -192,7 +192,7 @@ def trense(f,b=1290):
     u=np.radians(a);n=np.array([-np.sin(u),np.cos(u)])*5.6;B.roehre(T([(x-n[0],y-n[1]),(x+n[0],y+n[1])]),1.5*q,flach=.3,glatt=False,ow=1.2)
   return B.bild(f,b)
 
-def sattel(f,b=1290,voll=False,rechts=False):
+def sattel(f,b=1290,voll=False,rechts=False,bug=0):   # bug = Bügel um so viel kürzer
   ox,oy,w,h=(290,0,820,960) if voll else (300,-20,740,930)
   T=(lambda P:[(w-(x-ox),y-oy) for x,y in P]) if rechts else (lambda P:[(x-ox,y-oy) for x,y in P])
   B=Blatt(w,h,k=3,ab=4.3);k=B.k;X=(w-B.X/k if rechts else B.X/k)+ox;Y=B.Y/k+oy;ga=lambda x,y,a,b,w=0:np.exp(-(((X-x)*np.cos(w)+(Y-y)*np.sin(w))/a)**2-((-(X-x)*np.sin(w)+(Y-y)*np.cos(w))/b)**2)
@@ -240,8 +240,9 @@ def sattel(f,b=1290,voll=False,rechts=False):
   for x,y in((467,69),(448,138)):
     B.strich(T([(x-.5,y),(x+.5,y)]),17,glatt=False);B.strich(T([(x-.5,y),(x+.5,y)]),12,weiss=True,glatt=False)
   if voll:   # Steigbügelriemen & Bügel
+    T0=T;T=lambda P:T0([(x,y-bug if y>=765 else y) for x,y in P])
     B.riemen(T([(575,146),(576,480),(577,806)]),31,ton=.40,sch=1.6)
-    for q in range(560,760,33):B.strich(T([(576.4,q),(576.6,q+.5)]),7,glatt=False);B.strich(T([(576,q-1),(576.2,q-1)]),3,weiss=True,glatt=False)
+    for q in range(560,760-bug,33):B.strich(T([(576.4,q),(576.6,q+.5)]),7,glatt=False);B.strich(T([(576,q-1),(576.2,q-1)]),3,weiss=True,glatt=False)
     B.roehre(T([(577,806),(560,822),(528,856),(510,900),(506,930)]),[13,12,9,9,10]);B.roehre(T([(577,806),(594,822),(626,856),(644,900),(648,930)]),[13,12,9,9,10])
     B.roehre(T([(504,932),(577,936),(650,932)]),13)
     m=B.maske(T([(522,916),(632,916),(638,930),(516,930)]),True);B.flaeche(m,.55,(X)*k,rund=5,ow=2)
