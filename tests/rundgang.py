@@ -105,6 +105,16 @@ try:
   pg.click('#bmG');pg.wait_for_timeout(400);pg.evaluate("document.querySelectorAll('#bmP .bmt')[2].click()");pg.wait_for_timeout(3000)
   menue(pg.evaluate("location.hash")=='#r2','Sprung von der Einzelseite zu R2 geht nicht')
   menue(subprocess.call([sys.executable,os.path.join(root,'src','einzelseite_bauen.py'),'--pruefen'])==0,'einzelseite.js/.css nicht neu gebaut')
+  # Übersicht mit drei Reitern (01.01.2027): A–Z, Karte mit Sprung zur Figur, Fragen haben alle ein Ziel, Suche; Startseite & Einzelseite
+  menue(subprocess.call([sys.executable,os.path.join(root,'src','menue_worte.py'),'--pruefen'])==0,'Wörter im Menü nicht neu gebaut')
+  for f in ['index','gangarten']:
+   pg.goto(f'http://localhost:8765/{f}.html');pg.wait_for_function("document.querySelectorAll('#bmT button').length===3",timeout=15000);pg.evaluate("bmG.click()");pg.wait_for_timeout(500)
+   z=pg.evaluate("""()=>{const T=[...document.querySelectorAll('#bmT button')],n=q=>document.querySelectorAll('#bmP '+q).length;T[1].click();const a=n('.bmz'),b=n('.bmh')===document.querySelectorAll('#bmL i').length;T[2].click();
+    let ohne=0;document.querySelectorAll('#bmP .bmz').forEach(x=>{x.click();if(!document.querySelector('#bmP .bme.auf .bmn'))ohne++;});const q=n('.bmz'),I=document.getElementById('bmI');I.value='canter';I.dispatchEvent(new Event('input'));const s=n('.bmz');I.value='';I.dispatchEvent(new Event('input'));T[1].click();return [a>280,b,q>=17,ohne,s>5]}""")
+   menue(z==[True,True,True,0,True],f'Übersicht {f}: {z}')
+   pg.evaluate("[...document.querySelectorAll('#bmP .bmz')].find(x=>x.textContent.startsWith('Tourenwechsel')).click()");pg.click('#bmP .bme.auf .bmn')
+   try:pg.wait_for_function("typeof view!=='undefined'&&view==='test'&&document.getElementById('theo').innerText.toUpperCase().includes('TOURENWECHSEL')",timeout=9000)
+   except Exception:menue(False,f'Übersicht {f}: Sprung zur Figur geht nicht')
   # Mein Ziel (01.01.2027): Aufgabe wählen, drei Wege, Schritt öffnen, zurück auf die Seite, Stand gemerkt
   pg.goto('http://localhost:8765/index.html');pg.evaluate("localStorage.removeItem('pa_ziel')");pg.reload();pg.wait_for_function("document.querySelector('#pzPop .mz3')&&document.querySelector('#pwR')",timeout=15000)
   pg.evaluate("document.querySelector('nav.tabA [data-k=a]').click()");pg.wait_for_timeout(900);pg.click('.pzgo');pg.wait_for_timeout(400);pg.click('#pzPop .mzs[data-t=R1]');chk('mein-ziel')

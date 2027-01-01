@@ -1312,5 +1312,20 @@
   "art": "script",
   "tag": "<script id=\"mein-ziel-js\">",
   "datei": "1730_mein-ziel.js"
+ },
+ {
+  "art": "style",
+  "tag": "<style id=\"menue-drei-css\">",
+  "datei": "1741_menue-drei.css"
+ },
+ {
+  "art": "script",
+  "tag": "<script id=\"menue-worte-js\">",
+  "datei": "1740_menue-worte.js"
+ },
+ {
+  "art": "script",
+  "tag": "<script id=\"menue-drei-js\">",
+  "datei": "1742_menue-drei.js"
  }
 ]

@@ -87,3 +87,39 @@ html body :is(#bmG,#bmS,#bmP):not(#z0):not(#z1):not(#z2){margin:0!important}
 #bmG.voll{opacity:.5}
 #bmG.hoch{background:#cdff3e!important;transition:none!important}
 @media (prefers-reduced-motion:reduce){#bmG{transition:none!important}}
+
+/* 01.01.2027 (Steuart): Übersicht mit drei Reitern wie in DOCH!: Inhalt · A–Z · Fragen, darüber die Suche. Nur das Offene ist eine Karte */
+#bmP .bmo{flex:none;padding:0 8px}
+#bmP .bms{display:flex;align-items:center;gap:8px;height:48px;padding:0 8px;background:repeating-linear-gradient(to right,#b8b8b8 0 1px,transparent 1px 3px) 0 0/100% 1px no-repeat}
+#bmP .bms svg{flex:none;width:22px;height:22px;fill:none;stroke:#1a1a1a;stroke-width:1.6;stroke-linecap:round}
+#bmP .bms input{flex:1;min-width:0;height:44px;padding:0;border:0;outline:0;background:none;font:300 16px Carlito,Lato,sans-serif;color:#1a1a1a;-webkit-appearance:none;appearance:none}
+#bmP .bms input::placeholder{color:#6e6e6a;opacity:1}#bmP .bms input::-webkit-search-cancel-button{display:none}
+#bmP .bms:focus-within{box-shadow:inset 0 -2px 0 #1a1a1a}
+#bmP .bms button{flex:none;width:44px;height:44px;margin-right:-8px;background:none;font-size:22px;text-align:center}
+html body #bmP #bmT:not(#z0):not(#z1):not(#z2):not(#z3){display:flex;margin:0 0 12px!important}
+#bmT button{flex:1 1 0;min-width:0;font:400 14px/24px Carlito,Lato,sans-serif;text-align:center!important}#bmT button[aria-pressed=true]{font-weight:700}
+#bmP.such #bmT{opacity:.4}
+#bmP .bmb{position:relative}
+#bmP .bmb.az{padding-right:44px;scrollbar-width:none}#bmP .bmb.az::-webkit-scrollbar{display:none}
+#bmP .bmh{margin:0;padding:12px 8px 4px;font-size:14px;font-weight:700;line-height:18px;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}#bmP .bmh:first-child{padding-top:0}
+#bmP .bme{position:relative}
+#bmP .bmz{display:flex;align-items:center;gap:8px;width:100%;min-height:48px;padding:4px 8px;background:none;font-size:16px;line-height:18px}
+#bmP .bmz>span{flex:1;min-width:0}#bmP .bmz b{display:block;font-weight:700;overflow-wrap:anywhere}#bmP .bmz small{display:block;font-size:14px;color:#6e6e6a}
+#bmP .bmz>small{flex:none;font-size:12px;text-align:right}
+#bmP .bmz .bmw2{display:none}
+#bmP .bme.auf{margin:4px 0 12px;box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06);background:#fff}
+#bmP .bme.auf .bmw2{display:block}#bmP .bme.auf .bmz>small{display:none}
+#bmP .bmd{padding:4px 8px 12px;font-size:16px;line-height:1.35;color:#1a1a1a}
+#bmP .bmd p{margin:0 0 8px}#bmP .bmd p:last-child{margin:0}#bmP .bmd .g{font-size:14px;color:#6e6e6a}
+#bmP .bmd .f{float:right;width:72px;height:136px;margin:0 0 8px 12px}
+#bmP .bmd .f rect{fill:#ebebeb;stroke:#8a8a86;stroke-width:2}#bmP .bmd .f path{fill:none;stroke:#0b5fa5;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}#bmP .bmd .f text{font:700 22px Carlito,Lato,sans-serif;fill:#1a1a1a;text-anchor:middle}#bmP .bmd .f circle{fill:#0b5fa5}
+#bmP .bmd::after{content:"";display:block;clear:both}
+#bmP .bmn{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:44px;padding:4px 8px;font-size:16px;font-weight:700;background:repeating-linear-gradient(to right,#b8b8b8 0 1px,transparent 1px 3px) 0 0/100% 1px no-repeat}
+#bmP .bmn svg{flex:none;width:24px;height:24px;fill:none;stroke:#1a1a1a;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+/* Alphabet rechts: antippen oder mit dem Daumen fahren; Neonkreis = der Buchstabe, den man gerade liest */
+#bmL{position:absolute;right:8px;bottom:calc(env(safe-area-inset-bottom,0px) + 8px);width:36px;z-index:4;display:flex;flex-direction:column;touch-action:none!important;cursor:pointer;-webkit-user-select:none;user-select:none}
+#bmL[hidden]{display:none}
+#bmL i{flex:1 1 0;min-height:0;display:flex;align-items:center;justify-content:center;font:300 22px/1 Carlito,Lato,sans-serif;font-style:normal;color:#3a3c37;pointer-events:none}
+#bmL i.on span{display:block;width:30px;height:30px;border-radius:50%;background:#cdff3e;box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06);font-weight:700;line-height:30px;text-align:center;flex:none;position:relative;z-index:1}
+@media (max-height:719px){#bmL i{font-size:16px}#bmL i.on span{width:24px;height:24px;line-height:24px}}
+html body #bmP #bmI:not(#z0):not(#z1){outline:0!important;box-shadow:none!important}
