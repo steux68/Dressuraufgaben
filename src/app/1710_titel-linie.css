@@ -7,8 +7,6 @@ html body.kheim #hscroll>section#p-a.hsec:not(#z0):not(#z1):not(#z2):not(#z3):no
 html body.kheim #hscroll>section#p-a.hsec:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15):not(#z16):not(#z17):not(#z18)::before{top:0!important;bottom:auto!important;height:96px!important}
 html body.kheim #hscroll>section#p-a.hsec:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15):not(#z16):not(#z17):not(#z18)::after{top:108px!important;bottom:0!important;height:auto!important}
 html body.kheim #hscroll>section#p-a.hsec>h2.secH:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15):not(#z16):not(#z17):not(#z18){margin-top:24px!important}
-/* Auf der Startseite führen die Leiste unten & die Karte „Was PASSAGE bietet“; der runde Pfeil ist nur auf den inneren Seiten da */
-html body.kheim #bmG:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13):not(#z14):not(#z15):not(#z16):not(#z17):not(#z18){display:none!important}
 /* Übersicht: unter jedem Kapitel steht grau, was darin steckt */
 html body #bmP .bmv:not(#z0):not(#z1){height:auto;min-height:58px;padding-top:12px;padding-bottom:12px}
 #bmP .bmv .bmtx{flex:1;min-width:0;text-align:left}
