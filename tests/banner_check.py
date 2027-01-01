@@ -16,14 +16,14 @@ for f in sorted(glob.glob(ROOT + '/src/app/*.css')):
     if f.endswith('banner-fest.css'):
         continue
     css = re.sub(r'/\*.*?\*/', '', open(f, encoding='utf8').read(), flags=re.S)
-    for sel in re.findall(r'([^{}]*)\{', css):
+    for sel in (x.rsplit('}', 1)[-1] for x in css.split('{')[:-1]):  # ohne Regex: bei eingebauten Schriften dauerte das Minuten
         for teil in sel.split(','):
             if '#' + ID in teil and 'focus-visible' not in teil:
                 fehler.append('%s gestaltet das Banner (%s): gehört in banner-fest.css' % (os.path.basename(f), teil.strip()[:60]))
 
 JS = """([id,k,doch])=>{const c=document.getElementById(id);if(!c)return null;const r=e=>e.getBoundingClientRect(),q=x=>c.querySelector('.'+x);
 const n=c.nextElementSibling,L=x=>r(c).left;let oben,unten;
-if(doch){oben=r(c).top+parseFloat(getComputedStyle(c).borderTopWidth)+parseFloat(getComputedStyle(c,'::before').top);unten=r(n).top+parseFloat(getComputedStyle(n).borderTopWidth)+parseFloat(getComputedStyle(n,'::before').top);}
+if(doch){const a=getComputedStyle(c,'::after'),t=r(c).top+parseFloat(a.top);oben=t-1.5;unten=t+parseFloat(a.height);}/* seit 01.01.2027 die sichtbare Karte (96 px + 1,5), vorher zwei unsichtbare Linien an derselben Stelle */
 else{oben=r(document.getElementById('p-title')).bottom-1.5;unten=r(c).top+parseFloat(getComputedStyle(c,'::after').top);}
 return {'Linie bis Linie':unten-oben,'Inhalt hoch':r(q(k[0])).height,'Symbol links':r(q(k[1])).left,'Symbol breit':r(q(k[1])).width,'Symbol hoch':r(q(k[1])).height,
 'Text links':r(q(k[2])).left,'Pfeilkreis':r(q(k[3])).width,'Titelschrift':parseFloat(getComputedStyle(c.querySelector('b')).fontSize)}}"""
@@ -50,8 +50,8 @@ with sync_playwright() as p:
             g.wait_for_timeout(4000)
             ist = g.evaluate(JS, [ID, K, DOCH])
             for name, soll in SOLL.items():
-                if abs(ist[name] - soll) > 0.75:
-                    fehler.append('%d px breit%s: %s ist %.1f statt %s' % (breit, ', mit Ziel' if ziel else '', name, ist[name], soll))
+                if ist[name] is None or not abs(ist[name] - soll) <= 0.75:
+                    fehler.append('%d px breit%s: %s ist %.1f statt %s' % (breit, ', mit Ziel' if ziel else '', name, ist[name] if ist[name] is not None else float('nan'), soll))
             c.close()
     b.close()
 if fehler:
