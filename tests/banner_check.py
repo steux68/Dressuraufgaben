@@ -23,7 +23,7 @@ for f in sorted(glob.glob(ROOT + '/src/app/*.css')):
 
 JS = """([id,k,doch])=>{const c=document.getElementById(id);if(!c)return null;const r=e=>e.getBoundingClientRect(),q=x=>c.querySelector('.'+x);
 const n=c.nextElementSibling,L=x=>r(c).left;let oben,unten;
-if(doch){oben=r(c).top+parseFloat(getComputedStyle(c).borderTopWidth)+parseFloat(getComputedStyle(c,'::before').top);unten=r(n).top+parseFloat(getComputedStyle(n,'::before').top);}
+if(doch){oben=r(c).top+parseFloat(getComputedStyle(c).borderTopWidth)+parseFloat(getComputedStyle(c,'::before').top);unten=r(n).top+parseFloat(getComputedStyle(n).borderTopWidth)+parseFloat(getComputedStyle(n,'::before').top);}
 else{oben=r(document.getElementById('p-title')).bottom-1.5;unten=r(c).top+parseFloat(getComputedStyle(c,'::after').top);}
 return {'Linie bis Linie':unten-oben,'Inhalt hoch':r(q(k[0])).height,'Symbol links':r(q(k[1])).left,'Symbol breit':r(q(k[1])).width,'Symbol hoch':r(q(k[1])).height,
 'Text links':r(q(k[2])).left,'Pfeilkreis':r(q(k[3])).width,'Titelschrift':parseFloat(getComputedStyle(c.querySelector('b')).fontSize)}}"""
