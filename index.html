@@ -2416,6 +2416,8 @@ html body #pzPop #mzW:not(#z0):not(#z1):not(#z2):not(#z3){display:flex;margin:0 
 html body #pzPop .pzph:not(#z0):not(#z1):not(#z2):not(#z3){margin:calc(env(safe-area-inset-top,0px) + 12px) 8px 0;background:repeating-linear-gradient(to right,#8a8a86 0 1px,transparent 1px 3px) 0 0/100% .75px no-repeat,repeating-linear-gradient(to right,#8a8a86 0 1px,transparent 1px 3px) 0 31px/100% .75px no-repeat;color:#e30613;font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
 html body #pzPop .pzph button:not(#z0):not(#z1):not(#z2):not(#z3){box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06);letter-spacing:0}
 #pzPop ol.wahl li::after{display:none}
+/* Hinweis unter den Theoriefragen */
+#thQuest .sinote{margin:12px 8px 0;font-size:12px;line-height:16px;color:#6e6e6a}
 </style><style id="menue-drei-css">/* 01.01.2027 (Steuart): Übersicht mit drei Reitern wie in DOCH!: Inhalt · A–Z · Fragen, darüber die Suche. Nur das Offene ist eine Karte */
 #bmP .bmo{flex:none;padding:0 8px}
 #bmP .bms{display:flex;align-items:center;gap:8px;height:48px;padding:0 8px;background:repeating-linear-gradient(to right,#8a8a86 0 1px,transparent 1px 3px) 0 0/100% .75px no-repeat}
@@ -2452,7 +2454,7 @@ html body #bmP #bmT:not(#z0):not(#z1):not(#z2):not(#z3){display:flex;margin:0 0 
 @media (max-height:719px){#bmL i{font-size:16px}#bmL i.on span{width:24px;height:24px;line-height:24px}}
 html body #bmP #bmI:not(#z0):not(#z1){outline:0!important;box-shadow:none!important}
 </style></head><body>
-<meta name="app-version" content="2027-01-01-menue-1"><script src="common.js?v=2027-01-01-menue-1"></script><script src="wischen.js?v=2027-01-01-menue-1" defer></script><script src="schieber.js?v=2027-01-01-menue-1" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
+<meta name="app-version" content="2027-01-01-nicht-amtlich-1"><script src="common.js?v=2027-01-01-nicht-amtlich-1"></script><script src="wischen.js?v=2027-01-01-nicht-amtlich-1" defer></script><script src="schieber.js?v=2027-01-01-nicht-amtlich-1" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
 
 <div class="app">
 <header class="head">
@@ -2586,10 +2588,10 @@ html body #bmP #bmI:not(#z0):not(#z1){outline:0!important;box-shadow:none!import
 <p class="fb" id="thFb" aria-live="polite"></p>
 <p class="why" id="thWhy"></p>
 </div>
-<div class="tp" id="thWip" hidden><div class="card wip"><p class="wipt">In Arbeit · Work in progress</p><p class="ds">Die Theoriefragen für diese Prüfung werden gerade erstellt.</p><p class="ds">Theory questions for this test are being prepared.</p><p class="ds wipn">Hufschlagfiguren und Figuren-Spiel gibt es schon für alle Aufgaben.</p></div></div>
+<div class="tp" id="thWip" hidden><div class="card wip"><p class="wipt">In Arbeit · Work in progress</p><p class="ds">Die Theoriefragen für diese Aufgabe werden gerade erstellt.</p><p class="ds">Theory questions for this test are being prepared.</p><p class="ds wipn">Hufschlagfiguren und Figuren-Spiel gibt es schon für alle Aufgaben.</p></div></div>
 <div class="tp" id="thQuest" hidden>
 <div class="score"><select id="thChap" aria-label="Kapitel"></select><span>Frage <strong id="thQnum">1</strong> / <span id="thQtot">1</span> · Punkte <strong id="thQsc">0</strong> / <span id="thQmx">0</span></span></div>
-<button type="button" class="mini" id="thExam" style="align-self:flex-start;margin:4px 0">Prüfung: 20 Fragen</button><details class="schreck" id="schreck"><summary>Wenn das Pferd erschrickt</summary><dl class="schdl"><dt>Warum es erschrickt</dt><dd>Das Pferd ist ein Fluchttier. Plötzliche Geräusche, flatternde Dinge oder schnelle Bewegungen lösen den Fluchtreflex aus, noch bevor es nachdenkt.</dd><dt>Warnzeichen</dt><dd>Kopf hoch, Hals gespannt, die Ohren zeigen auf das Geräusch, das Weiße im Auge ist zu sehen, die Nüstern sind weit, die Atmung ist schnell, der Schweif ist eingeklemmt.</dd><dt>Tote Winkel</dt><dd>Direkt hinter dem Pferd und direkt vor seiner Nase sieht es nichts. Von dort nie schnell oder ohne Ansprache kommen.</dd><dt>Ruhig bleiben</dt><dd>Pferde spüren deine Anspannung. Leise und gleichmäßig sprechen, ruhig atmen, keine hektischen Bewegungen.</dd><dt>Wo du stehst</dt><dd>Neben der Schulter, nie direkt hinter dem Pferd und nie zwischen Pferd und Wand oder Zaun. Den Strick nie um die Hand wickeln.</dd><dt>Platz zum Ausweichen</dt><dd>Nicht festhalten und nicht in die Enge treiben. Ein eingeengtes Pferd drängt oder tritt. Gib ihm Raum, bis es sich beruhigt, und hol Hilfe.</dd><dt>Im Sattel</dt><dd>Ruhig sitzen bleiben, Zügel aufnehmen, durchparieren. Nicht festklammern und nicht an den Zügeln reißen.</dd></dl><p class="schnote">Nach allgemeinen Verhaltensratgebern, in eigenen Worten.</p></details>
+<button type="button" class="mini" id="thExam" style="align-self:flex-start;margin:4px 0">20 Fragen</button><details class="schreck" id="schreck"><summary>Wenn das Pferd erschrickt</summary><dl class="schdl"><dt>Warum es erschrickt</dt><dd>Das Pferd ist ein Fluchttier. Plötzliche Geräusche, flatternde Dinge oder schnelle Bewegungen lösen den Fluchtreflex aus, noch bevor es nachdenkt.</dd><dt>Warnzeichen</dt><dd>Kopf hoch, Hals gespannt, die Ohren zeigen auf das Geräusch, das Weiße im Auge ist zu sehen, die Nüstern sind weit, die Atmung ist schnell, der Schweif ist eingeklemmt.</dd><dt>Tote Winkel</dt><dd>Direkt hinter dem Pferd und direkt vor seiner Nase sieht es nichts. Von dort nie schnell oder ohne Ansprache kommen.</dd><dt>Ruhig bleiben</dt><dd>Pferde spüren deine Anspannung. Leise und gleichmäßig sprechen, ruhig atmen, keine hektischen Bewegungen.</dd><dt>Wo du stehst</dt><dd>Neben der Schulter, nie direkt hinter dem Pferd und nie zwischen Pferd und Wand oder Zaun. Den Strick nie um die Hand wickeln.</dd><dt>Platz zum Ausweichen</dt><dd>Nicht festhalten und nicht in die Enge treiben. Ein eingeengtes Pferd drängt oder tritt. Gib ihm Raum, bis es sich beruhigt, und hol Hilfe.</dd><dt>Im Sattel</dt><dd>Ruhig sitzen bleiben, Zügel aufnehmen, durchparieren. Nicht festklammern und nicht an den Zügeln reißen.</dd></dl><p class="schnote">Nach allgemeinen Verhaltensratgebern, in eigenen Worten.</p></details>
 <div class="card">
 <div class="top"><span class="badge" id="thQch"></span></div>
 <p class="q" id="thQq"></p>
@@ -2648,6 +2650,7 @@ html body #bmP #bmI:not(#z0):not(#z1){outline:0!important;box-shadow:none!import
 <h3 class="ih">Hinweise</h3>
 <p><b>Quelle:</b> <span id="src">Dressuraufgaben des Österreichischen Pferdesportverbands (OEPS).</span> Diese App ist nicht vom OEPS, sondern eine private, unabhängige Lernhilfe.</p>
 <p>Inoffizielle Lernhilfe, ohne Gewähr. Bitte vor der Prüfung die aktuelle Aufgabe auf <a href="https://www.oeps.at/dressur-aufgaben" target="_blank" rel="noopener">oeps.at (Dressur → Aufgaben)</a> prüfen – Änderungen sind möglich. Verbindlich ist immer die OEPS-Fassung. Im Zweifel den Reitlehrer fragen.</p>
+<p><b>Was ist vom OEPS, was nicht?</b> Die Dressuraufgaben R1–R6 stammen vom OEPS und werden bei Prüfungen geritten. Alle Fragen zur Theorie sind eigene Übungsfragen: Sie sind nicht vom OEPS und nicht amtlich. In der Prüfung können andere Fragen kommen. Die Theorieprüfung richtet sich nach dem FENA-Lehrbuch Pferdesport. PASSAGE hilft beim Lernen, ersetzt aber weder das Lehrbuch noch den Unterricht und verspricht kein Prüfungsergebnis.</p>
 <p style="margin-top:8px">Lernkarten, Texte und Zeichnungen: eigene Darstellung nach den Dressuraufgaben des OEPS. Logo: Reitschule Steinbach.</p>
 <h3 class="ih">Impressum</h3>
 <p class="small">Medieninhaber, Herausgeber und Verantwortlicher: Steuart JM Harrison, Wien. Privates, nicht kommerzielles Lernangebot ohne Werbung.</p>
@@ -2997,7 +3000,6 @@ const Q=[
  {l:4,c:'Reitlehre',q:'Was ändert sich vom Arbeitstrab zum Mitteltrab?',a:'Die Tritte werden länger, der Takt bleibt gleich',w:['Die Tritte werden schneller und kürzer','Das Pferd fällt in den Galopp'],x:'Mehr Raumgriff, nicht mehr Eile. Der Rahmen des Pferdes darf dabei etwas weiter werden.'},
  {l:4,c:'Reitlehre',q:'Was ist Kontergalopp?',a:'Bewusster Galopp auf der äußeren Hand, zum Beispiel Linksgalopp auf der rechten Hand',w:['Galopp mit ständigem Fußwechsel','Galopp gegen die Richtung der anderen Reiter'],x:'Das Pferd bleibt zum führenden Bein gestellt. Kontergalopp schult Gleichgewicht und Geraderichtung.'},
  {l:4,c:'Reitlehre',q:'Wie geht ein einfacher Galoppwechsel?',a:'Aus dem Galopp in den Schritt, einige Schritte, dann im anderen Galopp an',w:['Wechsel in der Luft ohne Schritt','Galopp, Halten, Rückwärtsrichten'],x:'Die Übergänge sollen direkt sein, ohne Trabtritte. Er ist die Vorstufe zum fliegenden Wechsel.'},
- {l:4,c:'Turnier',q:'Wie bewerten Richter die Lektionen einer Dressuraufgabe?',a:'Mit Noten von 0 bis 10',w:['Mit Schulnoten von 1 bis 5','Nur mit „bestanden“ oder „nicht bestanden“'],x:'10 ist ausgezeichnet, 5 genügend, 0 nicht ausgeführt. Manche Lektionen zählen doppelt.'},
  {l:5,c:'Reitlehre',q:'Auf wie vielen Hufschlaglinien geht das Pferd im Schulterherein?',a:'Auf drei',w:['Auf zwei','Auf vier'],x:'Die Vorhand ist so weit hereingeführt, dass inneres Hinterbein und äußeres Vorderbein auf einer Linie gehen. Das Pferd ist etwa 30 Grad abgestellt und gleichmäßig gebogen.'},
  {l:5,c:'Reitlehre',q:'Wozu dient das Schulterherein?',a:'Es fördert Biegung, Geraderichtung & Versammlung',w:['Es macht das Pferd schneller','Es ist nur eine Schaulektion'],x:'Das innere Hinterbein tritt unter den Schwerpunkt und muss mehr tragen. Beschrieben hat die Lektion schon Guérinière im Jahr 1733.'},
  {l:5,c:'Ausbildung',q:'Was kennzeichnet Versammlung?',a:'Die Hinterhand trägt mehr Last, die Vorhand wird leichter',w:['Das Pferd wird schneller','Der Hals wird ganz tief eingestellt'],x:'Die Hanken beugen sich stärker, das Pferd wird kürzer und erhabener. Daraus entsteht die relative Aufrichtung.'},
@@ -3175,15 +3177,16 @@ function mnote(q,ok){const M=mget(),k=mkey(q),m=M[k],d=mtoday();if(!ok){M[k]={w:
 function dueIdx(){const M=mget();return QS.map((_,k)=>k).filter(k=>M[mkey(QS[k])]&&mdue(M[mkey(QS[k])]));}
 function refreshDue(){const s=g('thChap'),n=dueIdx().length,cur=s.value;let o=[...s.options].find(x=>x.value.indexOf(HW)===0);if(n>0){if(!o){o=document.createElement('option');s.insertBefore(o,s.options[1]||null);}o.textContent=HW+' ('+n+')';o.value=HW+' ('+n+')';if(cur.indexOf(HW)===0)s.value=o.value;}else if(o){const was=cur===o.value;o.remove();if(was)s.value='Alle Kapitel';}}
 function pool(){const c=g('thChap').value;if(c.indexOf(HW)===0)return dueIdx();return QS.map((_,k)=>k).filter(k=>c==='Alle Kapitel'||QS[k].c===c);}
-let ex=null;const EXN=20,EXP=.7;
+let ex=null;const EXN=20;
 function examShow(){if(ex.n>=ex.i.length){examEnd();return;}const q=QS[ex.i[ex.n]];qcur=q;qdone=true;
- g('thQnum').textContent=ex.n+1;g('thQtot').textContent=ex.i.length;g('thQsc').textContent='–';g('thQmx').textContent='–';g('thQch').textContent='Prüfung';g('thQq').textContent=q.q;g('thQfb').textContent='';g('thQwhy').textContent='';g('thQn').disabled=true;
+ g('thQnum').textContent=ex.n+1;g('thQtot').textContent=ex.i.length;g('thQsc').textContent='–';g('thQmx').textContent='–';g('thQch').textContent='20 Fragen';g('thQq').textContent=q.q;g('thQfb').textContent='';g('thQwhy').textContent='';g('thQn').disabled=true;
  const box=g('thQopts');box.textContent='';mix([q.a,...q.w]).forEach(t=>{const b=document.createElement('button');b.className='opt';b.textContent=t;b.onclick=()=>{mnote(q,t===q.a);ex.ans.push({q:q,t:t});ex.n++;examShow();};box.appendChild(b);});}
-function examEnd(){const ok=ex.ans.filter(a=>a.t===a.q.a).length,n=ex.ans.length,pass=ok/n>=EXP,bad=ex.ans.filter(a=>a.t!==a.q.a),Q0=g('thQuest');
- /* Ergebnis der Prüfung: gleiche Seite wie in den anderen Spielen, darunter die Fehler als Liste */
+function examEnd(){const ok=ex.ans.filter(a=>a.t===a.q.a).length,n=ex.ans.length,bad=ex.ans.filter(a=>a.t!==a.q.a),Q0=g('thQuest');
+ /* Ergebnis der 20 Fragen: gleiche Seite wie in den anderen Spielen, darunter die Fehler als Liste */
  g('thQopts').textContent='';g('thQfb').textContent='';g('thQsc').textContent=ok;g('thQmx').textContent=n;g('thQn').disabled=false;ex=null;examWeg();
  Q0.classList.add('fertig');Q0.insertAdjacentHTML('beforeend',spErgebnis(ok,n,'id="exNeu"'));const e=Q0.querySelector('.sperg');
- e.querySelector('.spe2').textContent=(pass?'Bestanden.':'Noch nicht bestanden.')+'\nRichtschnur: ab '+Math.round(EXP*100)+' % (nicht amtlich).';e.querySelector('.spneu span').textContent='Noch eine Prüfung';
+ /* 01.01.2027 (Steuart): kein „bestanden“ mehr. Die App prüft nicht & verspricht nichts, es sind eigene Übungsfragen */
+ e.querySelector('.spneu span').textContent='Noch 20 Fragen';
  if(bad.length){const l=document.createElement('div');l.className='spfeh';const h=document.createElement('p');h.className='spfh';h.textContent='Deine Fehler';l.append(h);
   bad.forEach(a=>{const d=document.createElement('div'),q=document.createElement('b'),r=document.createElement('span');q.textContent=a.q.q;r.textContent='✓ '+a.q.a;d.append(q,r);l.append(d);});e.append(l);}
  g('exNeu').onclick=()=>g('thExam').click();Q0.scrollTop=0;setTimeout(refreshDue,0);}
@@ -5699,7 +5702,7 @@ function los(){
  addEventListener("keydown",e=>{if(e.key==="Escape"&&!pop.hidden){const x=$("pzX");if(x)x.click();}});
  if($("pzC"))return;
  const w=document.createElement("div");w.id="pzC";
- w.innerHTML='<button type="button" class="pzgo" aria-label="Hier anfangen Mein Ziel Dein Weg zur Prüfung"><span class="pzbaum">'+BAUM+'</span><span class="pzt"><small>Hier anfangen</small><b>Mein Ziel</b><i>Dein Weg zur Prüfung</i></span>'+
+ w.innerHTML='<button type="button" class="pzgo" aria-label="Hier anfangen Mein Ziel Dein Weg durch die Aufgabe"><span class="pzbaum">'+BAUM+'</span><span class="pzt"><small>Hier anfangen</small><b>Mein Ziel</b><i>Dein Weg durch die Aufgabe</i></span>'+
   '<span class="pzpf" aria-hidden="true"><svg viewBox="-12 -12 24 24"><path d="M5.4 0L-4.6 -4.9L-2.2 0L-4.6 4.9Z"></path></svg></span></button>';
  /* 15.12.: Banner über dem Kapiteltitel „Dressuraufgaben“ (Titel gehört zum Kapitel, der Banner ist „schau hier zuerst“) */
  const PA=$("p-a"),T=PA&&PA.querySelector(":scope>.secH");
@@ -5898,17 +5901,19 @@ const m=/^#m-([a-z])-(\d+)$/.exec(window.START_H||"");
 if(m){try{history.replaceState(null,"",location.pathname+location.search);}catch(e){}
  const b=document.querySelectorAll('#bmP li[data-k="'+m[1]+'"] .bmt')[+m[2]];let n=0;if(b)(function w(){document.querySelector("#theo3 .pzmehr")||n++>25?setTimeout(()=>b.click(),100):setTimeout(w,120);})();}
 })();
-</script><script id="situationen-js">/* Situationen (23.12.2026): Schieber Spiel / Prüfung & gepunkteter Kasten (Kapitel, Punkte) stehen oben wie auf den anderen Übungsseiten.
+</script><script id="situationen-js">/* Situationen (23.12.2026): Schieber Spiel / 20 Fragen & gepunkteter Kasten (Kapitel, Punkte) stehen oben wie auf den anderen Übungsseiten.
    Die alten Knöpfe bleiben als Motor erhalten, nur ihr Platz ist neu. */
 (function(){
  const g=id=>document.getElementById(id),box=g('thQuest'),wahl=g('thChap'),alt=box.querySelector(':scope>.score');if(!box||!wahl||!alt)return;
  const seg=document.createElement('div');seg.className='anaSeg siseg';
  const spiel=document.createElement('button'),pruef=document.createElement('button');
- spiel.type=pruef.type='button';spiel.textContent='Spiel';pruef.textContent='Prüfung';seg.append(spiel,pruef);
+ spiel.type=pruef.type='button';spiel.textContent='Spiel';pruef.textContent='20 Fragen';seg.append(spiel,pruef);
  const kopf=document.createElement('div');kopf.className='siko';
  const alle=document.createElement('span');alle.className='sialle';alle.textContent='Alle Kapitel';alle.hidden=true;
  const pkt=document.createElement('span');pkt.className='sipkt';pkt.append('Punkte ');const zahl=document.createElement('strong');pkt.append(zahl);
  kopf.append(wahl,alle,pkt);box.prepend(seg,kopf);alt.hidden=true;g('thExam').hidden=true;
+ /* 01.01.2027 (Steuart): steht immer da, damit niemand diese Fragen für die des OEPS hält */
+ const note=document.createElement('p');note.className='sinote';note.textContent='Eigene Übungsfragen, nicht vom OEPS. In der Prüfung können andere Fragen kommen.';box.append(note);
  let an=false;
  /* keine Nullen, solange nichts geübt ist */
  const punkte=()=>{const m=g('thQmx').textContent,t=!+m?'–':g('thQsc').textContent+' / '+m;if(zahl.textContent!==t)zahl.textContent=t;};
@@ -6159,7 +6164,7 @@ window.azThema=function(id){const R=$(id);if(!R.dataset.on){R.dataset.on='1';R.a
  S.addEventListener("touchstart",e=>{x=e.touches[0].clientX;y=e.touches[0].clientY;},{passive:true});
  S.addEventListener("touchend",e=>{const c=e.changedTouches[0],a=c.clientX-x,b=c.clientY-y;if(Math.abs(a)>60&&Math.abs(a)>1.5*Math.abs(b)){const i=k+(a<0?1:-1);if(G[i])w(i);}},{passive:true});
 })();
-</script><script id="mein-ziel-js">/* 01.01.2027 (Steuart): „Mein Ziel“. Aufgabe R1–R6 wählen, dann ein Weg mit Schritten: Kurz · Prüfung · Alles. „Weiter“ führt zum nächsten offenen Schritt,
+</script><script id="mein-ziel-js">/* 01.01.2027 (Steuart): „Mein Ziel“. Aufgabe R1–R6 wählen, dann ein Weg mit Schritten: Kurz · Gründlich · Alles. „Weiter“ führt zum nächsten offenen Schritt,
    Zurück aus einem Schritt führt wieder hierher. Gemerkt wird nur auf dem Gerät: pa_ziel = {t:"R1", w:"p", ok:{…}}.
    ✓ bei Themen = geöffnet (der Kreis ändert es von Hand); Ansehen & Selbsttest = bis zur letzten Lektion; Spiel = alles richtig. */
 (function los(n){
@@ -6179,7 +6184,7 @@ window.azThema=function(id){const R=$(id);if(!R.dataset.on){R.dataset.on='1';R.a
   an:[t.id+":an","Aufgabe ansehen",n+" Lektionen im Viereck",auf()],
   se:[t.id+":se","Selbsttest","Weißt du, was kommt?",auf(()=>{if(!quiz)$("qz").click();})],
   sp:[t.id+":sp","Spiel",b?"Bestes: "+b+" von "+n+" richtig":"Die richtige Lektion finden",auf(()=>$("mGame").click())],
-  fr:["fr","Fragen","Eigene Übungsfragen, nicht amtlich",auf(()=>{$("mTheo").click();$("thsQ").click();})]};};
+  fr:["fr","Fragen","Eigene Übungsfragen, nicht vom OEPS",auf(()=>{$("mTheo").click();$("thsQ").click();})]};};
  const tab=k=>()=>{von=false;NAV.querySelector('[data-k="'+k+'"]').click();};
  function weg(){const a=A();
   if(Z.w==="k")return [["",[a.an,a.se,a.sp]]];
@@ -6206,7 +6211,7 @@ window.azThema=function(id){const R=$(id);if(!R.dataset.on){R.dataset.on='1';R.a
    F.className="mz3 leer";F.innerHTML='<span class="mzn" aria-hidden="true">03</span><div><h2>Los</h2></div><button type="button" class="mzgo" disabled>Weiter →</button>';
   }else{const R=reihe(),J=naechster(),d=R.filter(s=>fertig(s[0])).length;let i=0;
    h+='<div class="mz2"><span class="mzn" aria-hidden="true">02</span><h2>Weg</h2><span class="mzg">'+E(t.name)+' · '+d+' von '+R.length+'</span></div><div id="mzW" role="group" aria-label="Wie viel?">'+
-    [["k","Kurz"],["p","Prüfung"],["a","Alles"]].map(([k,n])=>'<button type="button" data-w="'+k+'" aria-pressed="'+(k===Z.w)+'">'+n+'</button>').join("")+'</div>';
+    [["k","Kurz"],["p","Gründlich"],["a","Alles"]].map(([k,n])=>'<button type="button" data-w="'+k+'" aria-pressed="'+(k===Z.w)+'">'+n+'</button>').join("")+'</div>';
    weg().forEach(([n,L])=>{h+=(n?'<h3>'+E(n)+'</h3>':'')+'<ol>'+L.map(s=>{const o=fertig(s[0]);i++;
     return '<li class="'+(o?"ok":"")+(s===L.find(x=>J&&x[0]===J[0])?" jetzt":"")+'"><button type="button" class="mzk" data-k="'+E(s[0])+'" aria-pressed="'+o+'" aria-label="'+E(s[1])+' erledigt"><span aria-hidden="true">'+(o?"✓":i)+'</span></button><button type="button" class="mzs" data-i="'+(i-1)+'"><span><b>'+E(s[1])+'</b>'+E(s[2])+'</span></button></li>';}).join("")+'</ol>';});
    h+='<p class="mzh">Kreis antippen = erledigt. Der Stand bleibt auf diesem Gerät.</p>';
@@ -6220,7 +6225,7 @@ window.azThema=function(id){const R=$(id);if(!R.dataset.on){R.dataset.on='1';R.a
   const f=d.k?B.querySelector('[data-k="'+d.k+'"]'):d.w?B.querySelector('[data-w="'+d.w+'"]'):B.querySelector('.mzR [data-t="'+d.t+'"]');if(f)f.focus({preventScroll:true});});
  $("pzX").onclick=()=>zu();
  /* ---------- Banner: gleiche Größe, der Text sagt, wo man steht ---------- */
- function banner(){const t=test(),J=t&&naechster(),q=s=>KN.querySelector(".pzt "+s),a=t?t.id+" · "+t.name.split(" · ")[0]:"Hier anfangen",c=t?(J?"Weiter: "+J[1]:"Geschafft!"):"Dein Weg zur Prüfung";
+ function banner(){const t=test(),J=t&&naechster(),q=s=>KN.querySelector(".pzt "+s),a=t?t.id+" · "+t.name.split(" · ")[0]:"Hier anfangen",c=t?(J?"Weiter: "+J[1]:"Geschafft!"):"Dein Weg durch die Aufgabe";
   q("small").textContent=a;q("b").textContent="Mein Ziel";q("i").textContent=c;KN.setAttribute("aria-label",a+" Mein Ziel "+c);}
  KN.onclick=oeffne;banner();
  /* ---------- Fortschritt & Rückkehr ---------- */

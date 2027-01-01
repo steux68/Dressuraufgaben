@@ -115,6 +115,12 @@ try:
    pg.evaluate("[...document.querySelectorAll('#bmP .bmz')].find(x=>x.textContent.startsWith('Tourenwechsel')).click()");pg.click('#bmP .bme.auf .bmn')
    try:pg.wait_for_function("typeof view!=='undefined'&&view==='test'&&document.getElementById('theo').innerText.toUpperCase().includes('TOURENWECHSEL')",timeout=9000)
    except Exception:menue(False,f'Übersicht {f}: Sprung zur Figur geht nicht')
+  # Kein Prüfungsversprechen (01.01.2027): Hinweis unter den Fragen & in der Info, Ergebnis ohne „bestanden“
+  pg.goto('http://localhost:8765/index.html');pg.wait_for_function("window.THEO_READY&&document.querySelector('.sinote')",timeout=15000);pg.evaluate("openTest('R4');document.getElementById('mTheo').click();document.getElementById('thsQ').click()");pg.wait_for_timeout(500)
+  menue(pg.evaluate("(e=>e.getClientRects().length>0&&/nicht vom OEPS/.test(e.textContent))(document.querySelector('.sinote'))"),'Hinweis unter den Fragen fehlt')
+  pg.evaluate("document.querySelectorAll('.siseg button')[1].click();for(let i=0;i<20;i++)document.querySelector('#thQopts .opt').click()");pg.wait_for_timeout(300)
+  menue(pg.evaluate("(t=>/von 20 richtig/.test(t)&&!/estanden/.test(t))(document.querySelector('#thQuest .sperg').textContent)"),'20 Fragen: Ergebnis sagt bestanden oder fehlt')
+  menue(pg.evaluate("/Alle Fragen zur Theorie sind eigene Übungsfragen/.test(document.getElementById('info').textContent)"),'Hinweis in der Info fehlt')
   # Mein Ziel (01.01.2027): Aufgabe wählen, drei Wege, Schritt öffnen, zurück auf die Seite, Stand gemerkt
   pg.goto('http://localhost:8765/index.html');pg.evaluate("localStorage.removeItem('pa_ziel')");pg.reload();pg.wait_for_function("document.querySelector('#pzPop .mz3')&&document.querySelector('#pwR')",timeout=15000)
   pg.evaluate("document.querySelector('nav.tabA [data-k=a]').click()");pg.wait_for_timeout(900);pg.click('.pzgo');pg.wait_for_timeout(400);pg.click('#pzPop .mzs[data-t=R1]');chk('mein-ziel')

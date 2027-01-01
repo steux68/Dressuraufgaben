@@ -18,6 +18,8 @@ Heute eine installierbare Web-App (GitHub Pages, Hochformat). Eine Store-App ist
 
 Bei Zielkonflikten gewinnt der Reitschüler vor der Prüfung.
 
+**Kein Prüfungsversprechen (Steuart, 01.01.2027):** PASSAGE hilft beim Lernen, sie ist keine Prüfungsvorbereitung mit Garantie. Die Aufgaben R1–R6 stammen vom OEPS. Die Theoriefragen sind eigene, nicht amtlich; in der Prüfung können andere kommen. Ziel für später: die Zustimmung des OEPS & am besten die offiziellen Fragen. Offizielle Fragen leicht umschreiben kommt nicht infrage.
+
 ## Product Purpose
 
 **Die eine Hauptaufgabe:** die eigene Dressuraufgabe auswendig können. Lektionen & Bahnfiguren von R1–R6 sitzen sicher im Kopf, bevor man bei A einreitet.

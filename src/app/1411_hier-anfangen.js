@@ -12,7 +12,7 @@ function los(){
  addEventListener("keydown",e=>{if(e.key==="Escape"&&!pop.hidden){const x=$("pzX");if(x)x.click();}});
  if($("pzC"))return;
  const w=document.createElement("div");w.id="pzC";
- w.innerHTML='<button type="button" class="pzgo" aria-label="Hier anfangen Mein Ziel Dein Weg zur Prüfung"><span class="pzbaum">'+BAUM+'</span><span class="pzt"><small>Hier anfangen</small><b>Mein Ziel</b><i>Dein Weg zur Prüfung</i></span>'+
+ w.innerHTML='<button type="button" class="pzgo" aria-label="Hier anfangen Mein Ziel Dein Weg durch die Aufgabe"><span class="pzbaum">'+BAUM+'</span><span class="pzt"><small>Hier anfangen</small><b>Mein Ziel</b><i>Dein Weg durch die Aufgabe</i></span>'+
   '<span class="pzpf" aria-hidden="true"><svg viewBox="-12 -12 24 24"><path d="M5.4 0L-4.6 -4.9L-2.2 0L-4.6 4.9Z"></path></svg></span></button>';
  /* 15.12.: Banner über dem Kapiteltitel „Dressuraufgaben“ (Titel gehört zum Kapitel, der Banner ist „schau hier zuerst“) */
  const PA=$("p-a"),T=PA&&PA.querySelector(":scope>.secH");

@@ -1,4 +1,4 @@
-/* 01.01.2027 (Steuart): „Mein Ziel“. Aufgabe R1–R6 wählen, dann ein Weg mit Schritten: Kurz · Prüfung · Alles. „Weiter“ führt zum nächsten offenen Schritt,
+/* 01.01.2027 (Steuart): „Mein Ziel“. Aufgabe R1–R6 wählen, dann ein Weg mit Schritten: Kurz · Gründlich · Alles. „Weiter“ führt zum nächsten offenen Schritt,
    Zurück aus einem Schritt führt wieder hierher. Gemerkt wird nur auf dem Gerät: pa_ziel = {t:"R1", w:"p", ok:{…}}.
    ✓ bei Themen = geöffnet (der Kreis ändert es von Hand); Ansehen & Selbsttest = bis zur letzten Lektion; Spiel = alles richtig. */
 (function los(n){
@@ -18,7 +18,7 @@
   an:[t.id+":an","Aufgabe ansehen",n+" Lektionen im Viereck",auf()],
   se:[t.id+":se","Selbsttest","Weißt du, was kommt?",auf(()=>{if(!quiz)$("qz").click();})],
   sp:[t.id+":sp","Spiel",b?"Bestes: "+b+" von "+n+" richtig":"Die richtige Lektion finden",auf(()=>$("mGame").click())],
-  fr:["fr","Fragen","Eigene Übungsfragen, nicht amtlich",auf(()=>{$("mTheo").click();$("thsQ").click();})]};};
+  fr:["fr","Fragen","Eigene Übungsfragen, nicht vom OEPS",auf(()=>{$("mTheo").click();$("thsQ").click();})]};};
  const tab=k=>()=>{von=false;NAV.querySelector('[data-k="'+k+'"]').click();};
  function weg(){const a=A();
   if(Z.w==="k")return [["",[a.an,a.se,a.sp]]];
@@ -45,7 +45,7 @@
    F.className="mz3 leer";F.innerHTML='<span class="mzn" aria-hidden="true">03</span><div><h2>Los</h2></div><button type="button" class="mzgo" disabled>Weiter →</button>';
   }else{const R=reihe(),J=naechster(),d=R.filter(s=>fertig(s[0])).length;let i=0;
    h+='<div class="mz2"><span class="mzn" aria-hidden="true">02</span><h2>Weg</h2><span class="mzg">'+E(t.name)+' · '+d+' von '+R.length+'</span></div><div id="mzW" role="group" aria-label="Wie viel?">'+
-    [["k","Kurz"],["p","Prüfung"],["a","Alles"]].map(([k,n])=>'<button type="button" data-w="'+k+'" aria-pressed="'+(k===Z.w)+'">'+n+'</button>').join("")+'</div>';
+    [["k","Kurz"],["p","Gründlich"],["a","Alles"]].map(([k,n])=>'<button type="button" data-w="'+k+'" aria-pressed="'+(k===Z.w)+'">'+n+'</button>').join("")+'</div>';
    weg().forEach(([n,L])=>{h+=(n?'<h3>'+E(n)+'</h3>':'')+'<ol>'+L.map(s=>{const o=fertig(s[0]);i++;
     return '<li class="'+(o?"ok":"")+(s===L.find(x=>J&&x[0]===J[0])?" jetzt":"")+'"><button type="button" class="mzk" data-k="'+E(s[0])+'" aria-pressed="'+o+'" aria-label="'+E(s[1])+' erledigt"><span aria-hidden="true">'+(o?"✓":i)+'</span></button><button type="button" class="mzs" data-i="'+(i-1)+'"><span><b>'+E(s[1])+'</b>'+E(s[2])+'</span></button></li>';}).join("")+'</ol>';});
    h+='<p class="mzh">Kreis antippen = erledigt. Der Stand bleibt auf diesem Gerät.</p>';
@@ -59,7 +59,7 @@
   const f=d.k?B.querySelector('[data-k="'+d.k+'"]'):d.w?B.querySelector('[data-w="'+d.w+'"]'):B.querySelector('.mzR [data-t="'+d.t+'"]');if(f)f.focus({preventScroll:true});});
  $("pzX").onclick=()=>zu();
  /* ---------- Banner: gleiche Größe, der Text sagt, wo man steht ---------- */
- function banner(){const t=test(),J=t&&naechster(),q=s=>KN.querySelector(".pzt "+s),a=t?t.id+" · "+t.name.split(" · ")[0]:"Hier anfangen",c=t?(J?"Weiter: "+J[1]:"Geschafft!"):"Dein Weg zur Prüfung";
+ function banner(){const t=test(),J=t&&naechster(),q=s=>KN.querySelector(".pzt "+s),a=t?t.id+" · "+t.name.split(" · ")[0]:"Hier anfangen",c=t?(J?"Weiter: "+J[1]:"Geschafft!"):"Dein Weg durch die Aufgabe";
   q("small").textContent=a;q("b").textContent="Mein Ziel";q("i").textContent=c;KN.setAttribute("aria-label",a+" Mein Ziel "+c);}
  KN.onclick=oeffne;banner();
  /* ---------- Fortschritt & Rückkehr ---------- */

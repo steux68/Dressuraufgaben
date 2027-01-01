@@ -324,7 +324,6 @@ const Q=[
  {l:4,c:'Reitlehre',q:'Was ändert sich vom Arbeitstrab zum Mitteltrab?',a:'Die Tritte werden länger, der Takt bleibt gleich',w:['Die Tritte werden schneller und kürzer','Das Pferd fällt in den Galopp'],x:'Mehr Raumgriff, nicht mehr Eile. Der Rahmen des Pferdes darf dabei etwas weiter werden.'},
  {l:4,c:'Reitlehre',q:'Was ist Kontergalopp?',a:'Bewusster Galopp auf der äußeren Hand, zum Beispiel Linksgalopp auf der rechten Hand',w:['Galopp mit ständigem Fußwechsel','Galopp gegen die Richtung der anderen Reiter'],x:'Das Pferd bleibt zum führenden Bein gestellt. Kontergalopp schult Gleichgewicht und Geraderichtung.'},
  {l:4,c:'Reitlehre',q:'Wie geht ein einfacher Galoppwechsel?',a:'Aus dem Galopp in den Schritt, einige Schritte, dann im anderen Galopp an',w:['Wechsel in der Luft ohne Schritt','Galopp, Halten, Rückwärtsrichten'],x:'Die Übergänge sollen direkt sein, ohne Trabtritte. Er ist die Vorstufe zum fliegenden Wechsel.'},
- {l:4,c:'Turnier',q:'Wie bewerten Richter die Lektionen einer Dressuraufgabe?',a:'Mit Noten von 0 bis 10',w:['Mit Schulnoten von 1 bis 5','Nur mit „bestanden“ oder „nicht bestanden“'],x:'10 ist ausgezeichnet, 5 genügend, 0 nicht ausgeführt. Manche Lektionen zählen doppelt.'},
  {l:5,c:'Reitlehre',q:'Auf wie vielen Hufschlaglinien geht das Pferd im Schulterherein?',a:'Auf drei',w:['Auf zwei','Auf vier'],x:'Die Vorhand ist so weit hereingeführt, dass inneres Hinterbein und äußeres Vorderbein auf einer Linie gehen. Das Pferd ist etwa 30 Grad abgestellt und gleichmäßig gebogen.'},
  {l:5,c:'Reitlehre',q:'Wozu dient das Schulterherein?',a:'Es fördert Biegung, Geraderichtung & Versammlung',w:['Es macht das Pferd schneller','Es ist nur eine Schaulektion'],x:'Das innere Hinterbein tritt unter den Schwerpunkt und muss mehr tragen. Beschrieben hat die Lektion schon Guérinière im Jahr 1733.'},
  {l:5,c:'Ausbildung',q:'Was kennzeichnet Versammlung?',a:'Die Hinterhand trägt mehr Last, die Vorhand wird leichter',w:['Das Pferd wird schneller','Der Hals wird ganz tief eingestellt'],x:'Die Hanken beugen sich stärker, das Pferd wird kürzer und erhabener. Daraus entsteht die relative Aufrichtung.'},
@@ -502,15 +501,16 @@ function mnote(q,ok){const M=mget(),k=mkey(q),m=M[k],d=mtoday();if(!ok){M[k]={w:
 function dueIdx(){const M=mget();return QS.map((_,k)=>k).filter(k=>M[mkey(QS[k])]&&mdue(M[mkey(QS[k])]));}
 function refreshDue(){const s=g('thChap'),n=dueIdx().length,cur=s.value;let o=[...s.options].find(x=>x.value.indexOf(HW)===0);if(n>0){if(!o){o=document.createElement('option');s.insertBefore(o,s.options[1]||null);}o.textContent=HW+' ('+n+')';o.value=HW+' ('+n+')';if(cur.indexOf(HW)===0)s.value=o.value;}else if(o){const was=cur===o.value;o.remove();if(was)s.value='Alle Kapitel';}}
 function pool(){const c=g('thChap').value;if(c.indexOf(HW)===0)return dueIdx();return QS.map((_,k)=>k).filter(k=>c==='Alle Kapitel'||QS[k].c===c);}
-let ex=null;const EXN=20,EXP=.7;
+let ex=null;const EXN=20;
 function examShow(){if(ex.n>=ex.i.length){examEnd();return;}const q=QS[ex.i[ex.n]];qcur=q;qdone=true;
- g('thQnum').textContent=ex.n+1;g('thQtot').textContent=ex.i.length;g('thQsc').textContent='–';g('thQmx').textContent='–';g('thQch').textContent='Prüfung';g('thQq').textContent=q.q;g('thQfb').textContent='';g('thQwhy').textContent='';g('thQn').disabled=true;
+ g('thQnum').textContent=ex.n+1;g('thQtot').textContent=ex.i.length;g('thQsc').textContent='–';g('thQmx').textContent='–';g('thQch').textContent='20 Fragen';g('thQq').textContent=q.q;g('thQfb').textContent='';g('thQwhy').textContent='';g('thQn').disabled=true;
  const box=g('thQopts');box.textContent='';mix([q.a,...q.w]).forEach(t=>{const b=document.createElement('button');b.className='opt';b.textContent=t;b.onclick=()=>{mnote(q,t===q.a);ex.ans.push({q:q,t:t});ex.n++;examShow();};box.appendChild(b);});}
-function examEnd(){const ok=ex.ans.filter(a=>a.t===a.q.a).length,n=ex.ans.length,pass=ok/n>=EXP,bad=ex.ans.filter(a=>a.t!==a.q.a),Q0=g('thQuest');
- /* Ergebnis der Prüfung: gleiche Seite wie in den anderen Spielen, darunter die Fehler als Liste */
+function examEnd(){const ok=ex.ans.filter(a=>a.t===a.q.a).length,n=ex.ans.length,bad=ex.ans.filter(a=>a.t!==a.q.a),Q0=g('thQuest');
+ /* Ergebnis der 20 Fragen: gleiche Seite wie in den anderen Spielen, darunter die Fehler als Liste */
  g('thQopts').textContent='';g('thQfb').textContent='';g('thQsc').textContent=ok;g('thQmx').textContent=n;g('thQn').disabled=false;ex=null;examWeg();
  Q0.classList.add('fertig');Q0.insertAdjacentHTML('beforeend',spErgebnis(ok,n,'id="exNeu"'));const e=Q0.querySelector('.sperg');
- e.querySelector('.spe2').textContent=(pass?'Bestanden.':'Noch nicht bestanden.')+'\nRichtschnur: ab '+Math.round(EXP*100)+' % (nicht amtlich).';e.querySelector('.spneu span').textContent='Noch eine Prüfung';
+ /* 01.01.2027 (Steuart): kein „bestanden“ mehr. Die App prüft nicht & verspricht nichts, es sind eigene Übungsfragen */
+ e.querySelector('.spneu span').textContent='Noch 20 Fragen';
  if(bad.length){const l=document.createElement('div');l.className='spfeh';const h=document.createElement('p');h.className='spfh';h.textContent='Deine Fehler';l.append(h);
   bad.forEach(a=>{const d=document.createElement('div'),q=document.createElement('b'),r=document.createElement('span');q.textContent=a.q.q;r.textContent='✓ '+a.q.a;d.append(q,r);l.append(d);});e.append(l);}
  g('exNeu').onclick=()=>g('thExam').click();Q0.scrollTop=0;setTimeout(refreshDue,0);}
