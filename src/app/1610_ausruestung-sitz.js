@@ -1,13 +1,8 @@
 /* Ausrüstung & Sitz (29.12.2026): zwei Themen, ein Motor. Bild mit Punkten oben, Erklärung an festem Platz, darunter die Liste.
-   Pferd: Goubaux & Barrier 1892, Fig. 11 (gemeinfrei). Ausrüstung & Reiter eigene Zeichnung in Bildkoordinaten der Tafel. */
+   Pferd: Goubaux & Barrier 1892, Fig. 11 (gemeinfrei). Ausrüstung eigene Zeichnung in Bildkoordinaten der Tafel. Reiter: img/sitz_*.webp, gebaut mit src/stich_reiter.py. */
 (function(){
 const K='#1a1a1a',W='#fff',G='#ebebeb';
-const st=(d,w,c)=>'<path d="'+d+'" fill="none" stroke="'+(c||K)+'" stroke-width="'+w+'" stroke-linecap="round" stroke-linejoin="round"/>';
-const riem=(d,w)=>st(d,w+4,W)+st(d,w);
-const fl=(d,f,w)=>'<path d="'+d+'" fill="'+(f||W)+'" stroke="'+K+'" stroke-width="'+(w||3)+'" stroke-linejoin="round"/>';
 const pferd=o=>'<image href="img/pferd_goubaux.webp" x="560" y="160" width="1160" height="750" opacity="'+o+'"/>';
-const ring=(x,y,r,w)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="none" stroke="'+W+'" stroke-width="'+(w+4)+'"/><circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="none" stroke="'+K+'" stroke-width="'+w+'"/>';
-const schnalle=(x,y,a)=>'<rect x="-6" y="-5" width="12" height="10" transform="translate('+x+' '+y+') rotate('+a+')" fill="'+W+'" stroke="'+K+'" stroke-width="2"/>';
 
 /* ---- Trense am Kopf ---- */
 function trense(){return pferd(.62)+'<image href="img/stich_trense.webp" x="1290" y="170" width="430" height="366"/>';}
@@ -15,30 +10,17 @@ function trense(){return pferd(.62)+'<image href="img/stich_trense.webp" x="1290
 /* ---- Sattel ---- */
 function sattel(){return pferd(.5)+'<image href="img/stich_sattel.webp" x="730.4" y="369.6" width="360.8" height="422.4"/>';}
 
-/* ---- Reiter ---- */
-const BEIN='<path d="M868 362C850 384 848 404 866 416C920 440 976 492 1022 552C1046 566 1084 546 1090 512C1088 480 1050 430 984 346Z" fill="'+W+'" stroke="'+K+'" stroke-width="4" stroke-linejoin="round"/>';
-const STIEFEL='<path d="M1024 520C1046 512 1076 508 1090 510C1090 560 1050 610 1006 654C988 672 972 684 964 694C984 700 1012 702 1024 710C1028 720 1020 726 1008 726C970 728 930 740 900 742C888 740 886 726 892 710C896 690 904 676 914 658C944 604 990 556 1024 520Z" fill="'+K+'" stroke="'+W+'" stroke-width="3" stroke-linejoin="round"/>';
-const BUEGEL='<path d="M972 640C956 676 952 700 954 734M972 640C988 676 996 700 996 726" fill="none" stroke="'+W+'" stroke-width="9"/><path d="M972 644C956 676 952 700 954 734M972 644C988 676 996 700 996 726" fill="none" stroke="'+K+'" stroke-width="4"/><path d="M950 738L1000 729" stroke="'+K+'" stroke-width="8" stroke-linecap="round"/>';
-const RUMPF='<path d="M884 44C868 58 852 78 850 108C848 160 862 206 862 252C860 296 846 332 838 372C842 392 862 398 884 396C930 396 972 384 1000 362C996 326 972 300 968 262C970 218 984 176 976 130C972 92 948 62 926 48Z" fill="'+K+'" stroke="'+W+'" stroke-width="3" stroke-linejoin="round"/>';
-const ARM='<path d="M880 96C862 110 862 140 872 172C882 210 894 246 914 274C924 286 940 286 954 282L1066 314L1072 288L964 246C950 214 942 160 930 116C922 92 898 84 880 96Z" fill="'+K+'" stroke="'+W+'" stroke-width="3.5" stroke-linejoin="round"/>';
-const HAND='<path d="M1066 284C1080 280 1098 284 1106 294C1112 306 1110 322 1102 330C1088 336 1070 330 1062 318Z" fill="'+W+'" stroke="'+K+'" stroke-width="4" stroke-linejoin="round"/><path d="M1080 296L1106 302M1078 308L1108 313M1078 320L1102 325" stroke="'+K+'" stroke-width="2.4"/><path d="M1068 284C1078 274 1094 276 1100 287" fill="'+W+'" stroke="'+K+'" stroke-width="4" stroke-linecap="round"/>';
-const KOPF='<path d="M886 20L884 54C900 66 920 64 932 54L936 26Z" fill="'+W+'" stroke="'+K+'" stroke-width="4"/><path d="M872 -66C864 -30 868 6 886 24C902 38 934 40 950 32C960 26 960 14 958 8L964 2L960 -6L966 -12L960 -18L974 -26L960 -48L960 -70Z" fill="'+W+'" stroke="'+K+'" stroke-width="4" stroke-linejoin="round"/><path d="M892 -34C886 -46 902 -54 908 -42C912 -32 904 -18 896 -20" fill="none" stroke="'+K+'" stroke-width="3.4" stroke-linecap="round"/><path d="M906 -64C912 -30 918 0 934 34" fill="none" stroke="'+K+'" stroke-width="4"/><path d="M858 -56C850 -112 888 -138 924 -134C960 -130 976 -100 974 -68L1006 -58C1002 -50 988 -50 974 -54L880 -58C872 -52 864 -52 858 -56Z" fill="'+K+'" stroke="'+W+'" stroke-width="2"/>';
-const ZUEGEL=riem('M1100 312L1604 450',6);
-function tr0(){return riem('M1456 236C1478 262 1494 306 1532 352L1598 438',7)+riem('M1464 252C1490 262 1525 260 1556 252',7)+riem('M1622 368C1608 378 1580 400 1562 412C1553 424 1546 438 1541 452',8)+ring(1606,452,14,5);}
+/* ---- Reiter (01.01.2027) ---- Stich nach einem Foto, auf Dittrichs Pferd; Koordinaten wie in src/stich_reiter.py */
 const lin=(a,b,c,d)=>'<g class="azL"><path d="M'+a+' '+b+'L'+c+' '+d+'" stroke="'+W+'" stroke-width="9"/><path d="M'+a+' '+b+'L'+c+' '+d+'" stroke="#e30613" stroke-width="4" stroke-dasharray="14 10"/></g>';
-function reiter(x){const s='<g transform="translate(0 0)">'+sattelK()+'</g>';
- return pferd(.42)+s+tr0()+(x==='bein'?'<g opacity=".3" transform="rotate(17 1050 520)">'+STIEFEL+'</g>':'')+BEIN+STIEFEL+BUEGEL+(x==='hand'?ZUEGEL:'')+RUMPF+KOPF+(x==='hand'?'':ZUEGEL)+HAND+ARM
- +(x==='ruecken'?lin(900,-150,900,760):'')+(x==='hand'?lin(934,262,1606,452):'');}
-function sattelK(){return fl('M762 424C840 440 930 440 1064 384C1070 470 1072 600 1044 716C1000 742 850 742 806 716C776 620 760 520 762 424Z',W,3)+fl('M1000 690L1032 686L1040 789L1008 785Z',K,2)
- +fl('M872 424C868 500 872 590 896 676C916 706 980 708 1004 684C1024 612 1036 500 1012 396C970 420 920 428 872 424Z','#6e6e6a',2)
- +fl('M796 356C784 366 784 386 798 400C850 428 960 424 1026 386C1034 372 1026 352 1012 350C1000 372 966 396 912 398C862 398 826 380 812 360C808 354 802 352 796 356Z','#6e6e6a',2);}
+function reiter(x){return (x==='bein'?'<image href="img/sitz_bein.webp" x="455" y="285" width="545" height="464"/>':'<image href="img/sitz_reiter.webp" x="215" y="-190" width="1210" height="1030"/>')
+ +(x==='ruecken'?lin(619,-186,619,716):'')+(x==='hand'?lin(616,193,1312,303):'');}
 
 /* ---- Gebisse, von vorn ---- */
 const gb=(n,x,y,w,h)=>()=>'<image href="img/stich_'+n+'.webp" x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'"/>';
 const GB={w:gb('wassertrense',10,80,410,206.5),o:gb('olivenkopf',10,80,410,206.5),d:gb('dtrense',10,80,410,206.5),k:gb('knebeltrense',10,80,410,206.5),u:gb('ungebrochen',10,80,410,206.5),c:gb('kandare',38,64,354,236.9)};
 const OK='In Dressurprüfungen der Klassen A & L erlaubt.';
 
-const V={kopf:'1290 170 430 366',sattel:'640 322 600 511',ganz:'600 -156 1122 955',hand:'862 -10 858 730',bein:'690 316 600 511'};
+const V={kopf:'1290 170 430 366',sattel:'640 322 600 511',ganz:'215 -190 1210 1030',hand:'447 -188 975 830',bein:'455 285 545 464'};
 /* n = Name, p = Punkt im Bild, r = Zeilen [Etikett, Text] */
 const TH={
 thEq:{t:[
@@ -68,24 +50,24 @@ thEq:{t:[
   {n:'Schabracke',p:[792,634],r:[['Was','Die Decke unter dem Sattel nimmt den Schweiß auf.'],['Prüfen','Sauber, ohne Falten & am Widerrist hochgezogen.']]}]}]},
 thSz:{t:[
  {k:'Rücken',v:V.ganz,b:()=>reiter('ruecken'),alt:'Reiter von der Seite: Ohr, Schulter, Hüfte & Absatz auf einer Linie',l:[
-  {n:'Kopf',p:[900,-34],r:[['So','Aufrecht, der Blick geht über die Pferdeohren voraus.'],['Fehler','Auf den Hals des Pferdes schauen.'],['Das Pferd spürt','Schaust du hinunter, kippt dein Gewicht nach vorn.']]},
-  {n:'Schulter',p:[900,112],r:[['So','Locker zurück & tief, beide gleich hoch.'],['Fehler','Hochgezogene Schultern.'],['Das Pferd spürt','Deine Spannung läuft über Arm & Zügel bis ins Maul.']]},
-  {n:'Kreuz',p:[866,236],r:[['So','Gerade & beweglich, der untere Rücken schwingt mit.'],['Fehler','Hohlkreuz oder runder Rücken.'],['Das Pferd spürt','Schwingst du mit, kann auch sein Rücken schwingen.']]},
-  {n:'Gesäß',p:[900,372],r:[['So','Beide Gesäßknochen sind gleich belastet, tief im Sattel.'],['Fehler','In der Hüfte einknicken & schief sitzen.'],['Das Pferd spürt','Es tritt dorthin, wo dein Gewicht sitzt.']]},
-  {n:'Absatz',p:[900,722],r:[['So','Unter der Hüfte & der tiefste Punkt des Reiters.'],['Fehler','Fuß weit vorn (Stuhlsitz) oder weit hinten (Spaltsitz).'],['Das Pferd spürt','Nur mit ruhigem Bein versteht es deine Schenkelhilfe.']]}]},
+  {n:'Kopf',p:[619,-68],r:[['So','Aufrecht, der Blick geht über die Pferdeohren voraus.'],['Fehler','Auf den Hals des Pferdes schauen.'],['Das Pferd spürt','Schaust du hinunter, kippt dein Gewicht nach vorn.']]},
+  {n:'Schulter',p:[619,42],r:[['So','Locker zurück & tief, beide gleich hoch.'],['Fehler','Hochgezogene Schultern.'],['Das Pferd spürt','Deine Spannung läuft über Arm & Zügel bis ins Maul.']]},
+  {n:'Kreuz',p:[536,184],r:[['So','Gerade & beweglich, der untere Rücken schwingt mit.'],['Fehler','Hohlkreuz oder runder Rücken.'],['Das Pferd spürt','Schwingst du mit, kann auch sein Rücken schwingen.']]},
+  {n:'Gesäß',p:[619,338],r:[['So','Beide Gesäßknochen sind gleich belastet, tief im Sattel.'],['Fehler','In der Hüfte einknicken & schief sitzen.'],['Das Pferd spürt','Es tritt dorthin, wo dein Gewicht sitzt.']]},
+  {n:'Absatz',p:[626,690],r:[['So','Unter der Hüfte & der tiefste Punkt des Reiters.'],['Fehler','Fuß weit vorn (Stuhlsitz) oder weit hinten (Spaltsitz).'],['Das Pferd spürt','Nur mit ruhigem Bein versteht es deine Schenkelhilfe.']]}]},
  {k:'Hand',v:V.hand,b:()=>reiter('hand'),alt:'Gerade Linie vom Ellbogen über Hand & Zügel zum Pferdemaul',l:[
-  {n:'Ellbogen',p:[930,262],r:[['So','Leicht gewinkelt, locker am Körper.'],['Fehler','Gestreckte Arme oder abstehende Ellbogen.'],['Das Pferd spürt','Der Ellbogen federt, so bleibt die Verbindung weich.']]},
-  {n:'Handgelenk',p:[1064,300],r:[['So','Gerade & weich. Kleine Hilfen kommen von hier.'],['Fehler','Eingedrehte oder flache Hände.'],['Das Pferd spürt','Aus dem Handgelenk ist die Hilfe fein, aus dem Arm grob.']]},
-  {n:'Faust',p:[1096,306],r:[['So','Aufrecht, geschlossen & getragen, der Daumen liegt oben wie ein Dach.'],['Fehler','Offene Finger oder Hände, die sich am Sattel abstützen.'],['Das Pferd spürt','Eine ruhige Faust hält die Verbindung gleichmäßig.']]},
-  {n:'Zügel',p:[1350,380],r:[['So','Ellbogen, Hand & Pferdemaul bilden eine gerade Linie.'],['Fehler','Ziehen oder springende Zügel.'],['Das Pferd spürt','Jedes Nachgeben ist ein Lob, jedes Rucken tut weh.']]}]},
+  {n:'Ellbogen',p:[616,193],r:[['So','Leicht gewinkelt, locker am Körper.'],['Fehler','Gestreckte Arme oder abstehende Ellbogen.'],['Das Pferd spürt','Der Ellbogen federt, so bleibt die Verbindung weich.']]},
+  {n:'Handgelenk',p:[747,214],r:[['So','Gerade & weich. Kleine Hilfen kommen von hier.'],['Fehler','Eingedrehte oder flache Hände.'],['Das Pferd spürt','Aus dem Handgelenk ist die Hilfe fein, aus dem Arm grob.']]},
+  {n:'Faust',p:[790,221],r:[['So','Aufrecht, geschlossen & getragen, der Daumen liegt oben wie ein Dach.'],['Fehler','Offene Finger oder Hände, die sich am Sattel abstützen.'],['Das Pferd spürt','Eine ruhige Faust hält die Verbindung gleichmäßig.']]},
+  {n:'Zügel',p:[1060,263],r:[['So','Ellbogen, Hand & Pferdemaul bilden eine gerade Linie.'],['Fehler','Ziehen oder springende Zügel.'],['Das Pferd spürt','Jedes Nachgeben ist ein Lob, jedes Rucken tut weh.']]}]},
  {k:'Bein',v:V.bein,b:()=>reiter('bein'),alt:'Bein des Reiters am Gurt & verwahrend dahinter',l:[
-  {n:'Oberschenkel',p:[968,432],r:[['So','Flach & lang am Sattel, aus der Hüfte locker.'],['Fehler','Klemmen.'],['Das Pferd spürt','Klemmst du, hebt es dich aus dem Sattel & es wird fest.']]},
-  {n:'Knie',p:[1062,520],r:[['So','Tief & flach am Sattel, ohne Druck.'],['Fehler','Hochgezogenes oder abstehendes Knie.'],['Das Pferd spürt','Mit lockerem Knie kommt dein Unterschenkel ruhig an den Bauch.']]},
-  {n:'Schenkel am Gurt',p:[968,640],r:[['So','Die Wade liegt am Gurt & treibt mit kurzem Druck.'],['Fehler','Bei jedem Schritt klopfen.'],['Das Pferd spürt','„Geh vorwärts.“ Klopfst du immer, hört es nicht mehr hin.']]},
-  {n:'Schenkel dahinter',p:[886,628],r:[['So','Etwa eine Handbreit hinter dem Gurt: der verwahrende Schenkel.'],['Fehler','Zu weit zurück & den Absatz hochziehen.'],['Das Pferd spürt','„Bleib mit der Hinterhand hier.“']]},
-  {n:'Absatz',p:[902,724],r:[['So','Er federt tief, der Fußballen ruht im Bügel.'],['Fehler','Hochgezogener Absatz.'],['Das Pferd spürt','Federt er, bleibt dein ganzes Bein ruhig.']]}]}]}};
+  {n:'Oberschenkel',p:[650,392],r:[['So','Flach & lang am Sattel, aus der Hüfte locker.'],['Fehler','Klemmen.'],['Das Pferd spürt','Klemmst du, hebt es dich aus dem Sattel & es wird fest.']]},
+  {n:'Knie',p:[706,437],r:[['So','Tief & flach am Sattel, ohne Druck.'],['Fehler','Hochgezogenes oder abstehendes Knie.'],['Das Pferd spürt','Mit lockerem Knie kommt dein Unterschenkel ruhig an den Bauch.']]},
+  {n:'Schenkel am Gurt',p:[652,560],r:[['So','Die Wade liegt am Gurt & treibt mit kurzem Druck.'],['Fehler','Bei jedem Schritt klopfen.'],['Das Pferd spürt','„Geh vorwärts.“ Klopfst du immer, hört es nicht mehr hin.']]},
+  {n:'Schenkel dahinter',p:[602,590],r:[['So','Etwa eine Handbreit hinter dem Gurt: der verwahrende Schenkel.'],['Fehler','Zu weit zurück & den Absatz hochziehen.'],['Das Pferd spürt','„Bleib mit der Hinterhand hier.“']]},
+  {n:'Absatz',p:[632,690],r:[['So','Er federt tief, der Fußballen ruht im Bügel.'],['Fehler','Hochgezogener Absatz.'],['Das Pferd spürt','Federt er, bleibt dein ganzes Bein ruhig.']]}]}]}};
 const NOTE={thEq:'Regeln: Österreichische Turnierordnung (ÖTO) 2026, § 102. Es gilt immer die aktuelle Fassung auf oeps.at. Ausrüstung: eigene Zeichnung; Sattel nach einem Foto von ThatPeskyCommoner (Wikimedia Commons, CC BY 3.0). Pferd: Goubaux & Barrier, 1892, gemeinfrei.',
- thSz:'Der Sitz & die Hilfengebung stehen bei R1 bis R6 auf dem Richterblatt. Reiter: eigene Zeichnung. Pferd: Goubaux & Barrier, 1892, gemeinfrei.'};
+ thSz:'Der Sitz & die Hilfengebung stehen bei R1 bis R6 auf dem Richterblatt. Reiter: eigene Zeichnung nach einem <a href="https://commons.wikimedia.org/wiki/File:Julie_de_Deken_2_WDM_Vidauban_2014_GPF_(13060170784)_(2).jpg" target="_blank" rel="noopener">Foto von WDM – World Dressage Masters</a> (<a href="https://creativecommons.org/licenses/by/2.0/deed.de" target="_blank" rel="noopener">CC BY 2.0</a>), Haltung & Kleidung geändert. Sattel nach einem Foto von ThatPeskyCommoner (Wikimedia Commons, CC BY 3.0). Pferd: Hermann Dittrich, gemeinfrei.'};
 const S={thEq:{t:0,i:[0,0,0]},thSz:{t:0,i:[0,0,0]}};
 const $=id=>document.getElementById(id);
 /* ---- Spiel (29.12.2026): vierter Reiter, 10 Fragen. Ausrüstung: Namen; Sitz: eigene Fragen. [Reiter, Punkt, Frage, richtig, falsch, falsch] ---- */

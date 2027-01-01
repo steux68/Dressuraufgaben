@@ -32,3 +32,6 @@ Die alten Patch-Skripte (über 200, bis 29.11.2026) sind gelöscht. Sie stecken 
 
 ## Dittrichs Pferd (30.12.2026)
 Ein Pferd in gleicher Zeichnung von der Seite, von hinten, von oben & der Kopf von vorn: `img/pferd_seite_*`, `pferd_hinten_*`, `pferd_oben_*`, `pferd_kopf_*` (Haut, Muskeln, Skelett). Quelle: Ellenberger, Baum & Dittrich, Bd. 1, 3. Aufl., https://archive.org/details/lo10386503_to0325_880_0000000 (Public Domain Mark). Die drei Seitenansichten liegen deckungsgleich. In `0690_ana-js.js` gehören Bilder mit gleichem `v` zusammen (Ebenen); `hid:true` heißt: keine eigene Kachel. Punkte nach den Buchstaben im Buch gesetzt.
+
+## Reiter in „Sitz des Reiters“ (01.01.2027)
+`img/sitz_reiter.webp` (Rücken & Hand) & `img/sitz_bein.webp` (Bein, mit blassem verwahrendem Schenkel) baut `src/stich_reiter.py` mit den Werkzeugen aus `src/stich.py`. Vorlage: Foto von WDM – World Dressage Masters, CC BY 2.0, Ausschnitt in `img/quellen/reiter_wdm_ausschnitt.jpg`; Haltung & Kleidung geändert, Gesicht neutral. Pferd: Dittrich, Tafel 1. Die Punkte in `1610_ausruestung-sitz.js` gehören zu den Koordinaten des Skripts. Alter Stand: Branch `vor-reiter-foto`.

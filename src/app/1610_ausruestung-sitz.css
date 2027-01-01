@@ -15,6 +15,7 @@ html body #theo .azT .azListe.bits button{flex-direction:column;justify-content:
 html body #theo .azT .azListe.bits svg{width:88px;height:52px}
 html body #theo .azT .azListe button[aria-pressed="true"]{position:relative;background:#cdff3e;font-weight:700;box-shadow:0 2px 6px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06)}
 html body #theo .azT .azNote{margin:12px 8px 0}
+html body #theo .azT .azNote a{color:inherit}
 html body #theo .azT .azBild svg{display:block;width:100%;height:100%}
 html body #theo .azT .azBild .agd{width:12px;height:12px;margin:0;transform:translate(-50%,-50%)}
 html body #theo .azT .azBild .agd.hier{width:18px;height:18px;background:#cdff3e;border:2px solid #1a1a1a;z-index:1}
