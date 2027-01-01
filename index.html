@@ -2332,6 +2332,12 @@ html body #theo .azT .azA button.ok{background:#ebebeb;font-weight:700}
 html body #theo .azT .azA button.bad{color:#e30613}
 html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo .azT .azA button:not(.bad){border-bottom:1px dotted #8a8a86!important}
 html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo .azT .azA button.bad{border:1px dashed #e30613!important}
+/* Körpersprache (01.01.2027): Kacheln mit Bild, zwei Zeilen Text haben Platz; ältere #thBody-Regeln überstimmen */
+html body #theo #thBody.azT .azListe.bits svg{width:100%;height:76px}
+html body #theo #thBody.azT .azListe.bits button{min-height:124px;justify-content:flex-start;line-height:16px}
+html body #theo #thBody.azT .azInfo dt{font-size:12px!important}
+html body #theo #thBody.azT .azInfo dd{line-height:18px!important}
+html #theo #thBody.azT:not([hidden]){gap:0!important}
 </style><style id="feinschliff-css">/* Feinschliff (30.12.2026): nur angleichen, nichts Neues */
 /* 1 Themenseiten: weißer Grund wie überall sonst (vorher grau, nur Sitz & Ausrüstung waren weiß) */
 html body #theo[data-k="w"]{background:#fff}
@@ -2339,7 +2345,7 @@ html body #theo[data-k="w"]{background:#fff}
 html body #theo :is(#thVi .viT,#thVi .viD,#thVi .viH,#thVi .viScore,.tline):not(#z0):not(#z1){margin-left:0!important;margin-right:0!important;padding-left:0!important;padding-right:0!important}
 html body #theo :is(.viCard,.viBar,#thSee .card,#thBody .card,.hiCard,.hiPanel):not(#z0):not(#z1):not(#z2){padding-left:0!important;padding-right:0!important}
 /* Sitz & Ausrüstung: Bild & Liste bis zur Rahmenlinie (siehe 1430), Text darin bei 16 (die Liste rückt ihren Text selbst um 8 ein) */
-html body.chv:not(.bv) .app>#theo:has(#thEq:not([hidden]),#thSz:not([hidden])):not(#z0):not(#z1):not(#z2):not(#z3):not(#z4){margin-left:0!important;margin-right:0!important;padding-left:8px!important;padding-right:8px!important}
+html body.chv:not(.bv) .app>#theo:has(#thEq:not([hidden]),#thSz:not([hidden]),#thBody:not([hidden])):not(#z0):not(#z1):not(#z2):not(#z3):not(#z4){margin-left:0!important;margin-right:0!important;padding-left:8px!important;padding-right:8px!important}
 html body #theo .azT .tline:not(#z0):not(#z1):not(#z2){padding-left:8px!important;padding-right:8px!important}
 /* 3 (die 8 px nach außen stehen in 1430) Bildraster bis zur Rahmenlinie, ohne dass links die Namen abgeschnitten werden */
 html body.chv:not(.bv) #theo :is(#thAna,#thHorse):not([hidden]):not(#z0):not(#z1):not(#z2){padding-left:8px!important;padding-right:8px!important}
@@ -2455,7 +2461,7 @@ html body #bmP #bmT:not(#z0):not(#z1):not(#z2):not(#z3){display:flex;margin:0 0 
 @media (max-height:719px){#bmL i{font-size:16px}#bmL i.on span{width:24px;height:24px;line-height:24px}}
 html body #bmP #bmI:not(#z0):not(#z1){outline:0!important;box-shadow:none!important}
 </style></head><body>
-<meta name="app-version" content="2027-01-01-pferd-1"><script src="common.js?v=2027-01-01-pferd-1"></script><script src="wischen.js?v=2027-01-01-pferd-1" defer></script><script src="schieber.js?v=2027-01-01-pferd-1" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
+<meta name="app-version" content="2027-01-01-koerper-3"><script src="common.js?v=2027-01-01-koerper-3"></script><script src="wischen.js?v=2027-01-01-koerper-3" defer></script><script src="schieber.js?v=2027-01-01-koerper-3" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
 
 <div class="app">
 <header class="head">
@@ -2622,7 +2628,7 @@ html body #bmP #bmI:not(#z0):not(#z1){outline:0!important;box-shadow:none!import
 <div class="tp" id="thVi" hidden aria-label="Das Viereck"></div>
 <div class="tp" id="thHist" hidden><div id="thHl"></div><p class="tline">Eigene Kurztexte, Stand Oktober 2026. „mehr ↗“ öffnet die Quelle.</p></div>
 <div class="tp" id="thQuo" hidden><div id="thZl"></div><p class="tline">Antippen öffnet die Quelle. Übersetzungen ins Deutsche: eigene, wenn nicht anders angegeben.</p></div>
-<div class="tp" id="thBody" hidden></div>
+<div class="tp azT" id="thBody" hidden></div>
 
 <div class="tp" id="thHi" hidden></div>
 <div class="tp azT" id="thSz" hidden></div>
@@ -3338,81 +3344,7 @@ const Z=[
  {i:'WC',who:'Winston Churchill',when:'My Early Life · 1930',q:'Junge Männer wurden oft durch Pferdebesitz oder Pferdewetten ruiniert, aber nie durchs Reiten.',o:'… ruined through owning horses, or through backing horses, but never through riding them.',n:'Das ist wirklich von ihm.',u:'https://richardlangworth.com/horses'}
 ];
 
-const BL=[
- {k:'Ohren',t:'Die Ohren',rows:[
-  ['Nach vorn gerichtet','Das Pferd ist aufmerksam und interessiert an dem, was vor ihm ist.'],
-  ['Zur Seite, locker, hängend','Es ist entspannt, zufrieden oder döst.'],
-  ['Ein Ohr nach hinten, eines vorn','Es hört in zwei Richtungen. Beim Reiten oft: „Ich höre auf dich.“'],
-  ['Eng nach hinten angelegt','Das Pferd ist wütend oder droht. Vorsicht: Tritt oder Biss sind möglich.'],
-  ['Schnelles Drehen & Zucken','Es sucht ein Geräusch und ist unsicher, woher es kommt.']]},
- {k:'Augen',t:'Die Augen',rows:[
-  ['Weich, halb geschlossen','Das Pferd ist entspannt oder schläfrig.'],
-  ['Weit offen, das Weiße sichtbar','Es ist erschrocken oder gestresst. Ruhig bleiben und nicht bedrängen.'],
-  ['Starr, angespannter Blick','Das Pferd ist nervös und sucht einen Ausweg.']]},
- {k:'Maul',t:'Maul & Nüstern',rows:[
-  ['Unterlippe hängt, Kiefer locker','Tiefe Entspannung, das Pferd döst.'],
-  ['Lecken & Kauen','Eine Spannung löst sich oder das Pferd verarbeitet gerade etwas Neues.'],
-  ['Weite Nüstern, feste Lippen','Anspannung, Angst, Schmerz oder große Anstrengung.'],
-  ['Oberlippe hochgezogen (Flehmen)','Das Pferd prüft einen neuen oder starken Geruch.']]},
- {k:'Schweif',t:'Der Schweif',rows:[
-  ['Locker hängend','Das Pferd ist ruhig und fühlt sich wohl.'],
-  ['Hoch getragen','Es ist aufgeregt, aufmerksam und bereit loszulaufen.'],
-  ['Fest eingeklemmt','Angst, Schmerz oder starker Stress.'],
-  ['Kräftiges Schlagen','Ärger oder Ungeduld, im Sommer oft einfach Fliegen.']]},
- {k:'Haltung',t:'Haltung & Beine',rows:[
-  ['Kopf & Hals tief','Das Pferd vertraut dir und ist entspannt.'],
-  ['Kopf hoch, Rücken steif','Es ist alarmiert und bereit zur Flucht.'],
-  ['Ein Hinterhuf locker aufgestellt','Das Pferd ruht und fühlt sich sicher.'],
-  ['Scharren & Stampfen','Ungeduld, Langeweile oder Ärger.']]}
-];
-const OHR=[['img/koerper_ohren_1.jpg','Pferdekopf mit nach vorn gerichteten Ohren'],['img/koerper_ohren_2.jpg','Pferdekopf mit seitlich gestellten Ohren'],['img/koerper_ohren_3.jpg','Pferdekopf mit eng angelegten Ohren']];
-function ohrenBilder(card){const f=document.createElement('div');f.className='ohrfig';OHR.forEach(([u,a])=>{const i=document.createElement('img');i.src=u;i.alt=a;i.loading='lazy';i.width=440;i.height=460;f.appendChild(i);});
- const c=document.createElement('p');c.className='tline ohrcap';c.textContent='Bild: KI-generiert (Gemini) im Auftrag von Steuart Harrison, frei verwendbar.';f.appendChild(c);card.insertBefore(f,card.children[1]);}
-let bli=0;
-function bodyLang(){
- const root=g('thBody');root.innerHTML='';
- root.appendChild(bodyModeSeg());if(bqz){bodyQuiz(root);return;}
- const seg=document.createElement('div');seg.className='anaSeg blseg';
- BL.forEach((b,i)=>{const x=document.createElement('button');x.type='button';x.textContent=b.k;x.setAttribute('aria-pressed',i===bli);x.onclick=()=>{bli=i;[...seg.children].forEach((c,j)=>c.setAttribute('aria-pressed',j===i));fill(i);};seg.appendChild(x);});
- const card=document.createElement('div');card.className='card blcard';
- const note=document.createElement('p');note.className='tline';
- note.textContent='Immer mehrere Zeichen zusammen lesen und das Pferd nie von hinten ansprechen. Nach allgemeinen Verhaltensratgebern (u. a. RSPCA, EQUUS, Horseware), in eigenen Worten.';
- const fill=i=>{const b=BL[i];card.innerHTML='';const h=document.createElement('p');h.className='blt';h.textContent=b.t;card.appendChild(h);
-  const dl=document.createElement('dl');dl.className='bldl';b.rows.forEach(r=>{const dt=document.createElement('dt');dt.textContent=r[0];const dd=document.createElement('dd');dd.textContent=r[1];dl.appendChild(dt);dl.appendChild(dd);});card.appendChild(dl);if(b.k==='Ohren')ohrenBilder(card);};
- root.appendChild(seg);root.appendChild(card);root.appendChild(note);
- const lock=()=>{card.style.minHeight='';let m=0;for(let i=0;i<BL.length;i++){fill(i);m=Math.max(m,card.offsetHeight);}card.style.minHeight=m+'px';fill(bli);};
- fill(bli);lock();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{if(!g('thBody').hidden)lock();});
-}
-
-
-let bqz=false,BQ={l:[],i:0,ok:0,done:false,pick:-1};
-function bodyModeSeg(){const seg=document.createElement('div');seg.className='anaSeg bqseg';
- [['Lernen',false],['Spiel',true]].forEach(a=>{const x=document.createElement('button');x.type='button';x.textContent=a[0];x.setAttribute('aria-pressed',bqz===a[1]);x.onclick=()=>{bqz=a[1];if(bqz)bqStart();bodyLang();};seg.appendChild(x);});return seg;}
-function bqStart(){const all=[];BL.forEach((b,gi)=>b.rows.forEach((r,ri)=>all.push({g:gi,k:b.k,t:b.t,q:r[0],a:r[1]})));
- const sh=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
- BQ.l=sh(all).slice(0,10).map(q=>{const same=sh(all.filter(x=>x.a!==q.a&&x.g===q.g)),oth=sh(all.filter(x=>x.a!==q.a&&x.g!==q.g));
-  const w=same.concat(oth).slice(0,2).map(x=>x.a);const o=sh([q.a].concat(w));q.o=o;q.c=o.indexOf(q.a);return q;});
- BQ.i=0;BQ.ok=0;BQ.done=false;BQ.pick=-1;BQ.h=0;}
-function bodyQuiz(root){
- root.insertAdjacentHTML('beforeend',spKasten(BQ.l.length,BQ.ok,Math.min(BQ.l.length,BQ.i+(BQ.done?1:0))));
- const card=document.createElement('div');card.className='card blcard bqcard';root.appendChild(card);
- const n=BQ.l.length,two=x=>String(x).padStart(2,'0');
- if(BQ.i>=n){card.innerHTML=spErgebnis(BQ.ok,n,'id="bqr"');
-  card.querySelector('#bqr').onclick=()=>{bqStart();bodyLang();};return;}
- const q=BQ.l[BQ.i];
- if(!BQ.h){let m=0;BQ.l.forEach(z=>{card.innerHTML=bqHTML(z,true,z.c,two,n);m=Math.max(m,card.offsetHeight);});BQ.h=m;}
- card.style.minHeight=BQ.h+'px';card.innerHTML=bqHTML(q,BQ.done,BQ.pick,two,n);
- card.querySelectorAll('.bqb').forEach(b=>b.onclick=()=>{if(BQ.done)return;BQ.pick=+b.dataset.i;BQ.done=true;if(BQ.pick===q.c)BQ.ok++;bodyLang();});
- const nx=card.querySelector('#bqn');if(nx)nx.onclick=()=>{BQ.i++;BQ.done=false;BQ.pick=-1;bodyLang();};
-}
-function bqHTML(q,done,pick,two,n){
- let h='<p class="blt">'+q.t+'</p><p class="bqq">'+q.q+'</p><div class="bqo">';
- q.o.forEach((t,i)=>{let c='bqb';if(done){if(i===q.c)c+=' ok';else if(i===pick)c+=' bad';}h+='<button type="button" class="'+c+'" data-i="'+i+'"'+(done?' disabled':'')+'>'+t+(done&&i===q.c?' ✓':'')+'</button>';});
- h+='</div><p class="bqf srq" aria-live="polite">'+(done?(pick===q.c?'Richtig.':'Leider falsch.'):'')+'</p>';
- h+='<div class="bqbar qbar"><span class="qnum">'+(BQ.i+1)+' / '+n+'</span>'+(done?'<button type="button" class="qnext" id="bqn">Weiter</button>':'')+'</div>';
- return h;
-}
-
+/* Körpersprache (01.01.2027): Bilder, Texte & Spiel stehen in 1610_ausruestung-sitz.js */
 const HL=[
 {n:'Halten',g:'Gangarten',h:'TT',s:'FF',l:'HH',t:'Gleichmäßig sitzen, beide Schenkel liegen ruhig am Pferd und verhindern Seitwärtstreten. Steht das Pferd, gibt die Hand leicht nach, die Verbindung bleibt.',w:'Das Pferd soll durch das Treiben an die Hand herangeschoben werden und nicht durch Zug nach hinten stehen bleiben. Ein gutes Halten ist gerade, ruhig und auf allen vier Beinen gleichmäßig belastet.'},
 {n:'Anreiten aus dem Halten',g:'Gangarten',h:'NN',s:'FF',l:'DD',t:'Beide Schenkel treiben. Die Hände geben kurz nach, damit das Pferd vorwärts gehen kann.',w:'Das Pferd soll sofort und ohne Zögern antreten, ohne zu rucken oder zu eilen. Die Hand darf es dabei nicht bremsen.'},
@@ -3665,7 +3597,7 @@ function sub(which){
  g('thStage').hidden=quest||['thsP','thsH','thsZ','thsA','thsB','thsK','thsHi','thsSz','thsEq'].includes(which);
  g('thArena').style.display=which==='thsV'?'none':'';g('thEye').style.display=which==='thsV'?'':'none';
  if(quest&&!wip){const set=which==='thsS'?S:QL();if(QS!==set){QS=set;fillChap();qbag=[];qs=qm=0;g('thQsc').textContent=0;g('thQmx').textContent=0;}}
- if(which==='thsF')showLearn();else if(which==='thsG')ask();else if(which==='thsV')seeMode(vMode);else if(which==='thsH')hist();else if(which==='thsZ')quotes();else if(which==='thsP')horses();else if(which==='thsK')bodyLang();else if(which==='thsHi')hilfen();else if(which==='thsSz'||which==='thsEq')azThema(which.replace('ths','th'));else if(which==='thsA')anaOpen();else if(which==='thsB'&&window.vierOpen)vierOpen();else if(!wip)qask();
+ if(which==='thsF')showLearn();else if(which==='thsG')ask();else if(which==='thsV')seeMode(vMode);else if(which==='thsH')hist();else if(which==='thsZ')quotes();else if(which==='thsP')horses();else if(which==='thsHi')hilfen();else if(which==='thsSz'||which==='thsEq')azThema(which.replace('ths','th'));else if(which==='thsK')azThema('thBody');else if(which==='thsA')anaOpen();else if(which==='thsB'&&window.vierOpen)vierOpen();else if(!wip)qask();
  lockSoon();seeUi();figUi();
 }
 SUBS.forEach(id=>g(id).onclick=()=>sub(id));
@@ -3921,7 +3853,7 @@ GAL.reverse();/* neueste zuerst: neue Eintraege ans Ende der Liste schreiben */
   ['thsEq','Au','Ausrüstung','Trense, Gebisse & Sattel: Namen & Sitz']].forEach(([id,c,n,d])=>{
   const b=document.createElement('button');b.className='tile ready wrow';
   b.innerHTML='<span class="code"></span><span><div class="nm"></div><div class="ds"></div></span><span class="st ready">Öffnen</span>';
-  b.querySelector('.code').textContent=c;{const KB={thsV:'img/kreis_sehen.jpg',thsA:'img/pferd_seite_skelett.jpg',thsB:'img/viereck_real.svg',thsK:'img/koerper_ohren_1.jpg',thsS:'img/situationen_icon.jpg',thsHi:'img/kreis_hilfen.svg',thsSz:'img/kreis_sitz.jpg',thsEq:'img/kreis_ausruestung.jpg',thsP:'img/kreis_pferde.jpg'}[id];const CR={thsA:'#fff url(img/pferd_seite_skelett.jpg) 0% 2%/300% no-repeat',thsB:'#fff url(img/viereck_real.svg) 22% 58%/185% no-repeat',thsK:'#fff url(img/koerper_ohren_1.jpg) 52% 16%/289% no-repeat',thsS:'#fff url(img/situationen_icon.jpg) center/cover no-repeat',thsHi:'#fff url(img/kreis_hilfen.svg) center/cover no-repeat',thsSz:'#fff url(img/kreis_sitz.jpg) center/cover no-repeat',thsEq:'#fff url(img/kreis_ausruestung.jpg) center/cover no-repeat',thsV:'#fff url(img/sehen_real.svg) 50% 50%/118% no-repeat'}[id];if(KB){const cd=b.querySelector('.code');cd.textContent='';cd.setAttribute('role','img');cd.setAttribute('aria-label',n);cd.style.setProperty('background',CR||('#fff url('+KB+') center/cover no-repeat'),'important');}}/* kreisbild */b.querySelector('.nm').textContent=n;b.querySelector('.ds').textContent=d;
+  b.querySelector('.code').textContent=c;{const KB={thsV:'img/kreis_sehen.jpg',thsA:'img/pferd_seite_skelett.jpg',thsB:'img/viereck_real.svg',thsK:'img/kreis_koerper.jpg',thsS:'img/situationen_icon.jpg',thsHi:'img/kreis_hilfen.svg',thsSz:'img/kreis_sitz.jpg',thsEq:'img/kreis_ausruestung.jpg',thsP:'img/kreis_pferde.jpg'}[id];const CR={thsA:'#fff url(img/pferd_seite_skelett.jpg) 0% 2%/300% no-repeat',thsB:'#fff url(img/viereck_real.svg) 22% 58%/185% no-repeat',thsK:'#fff url(img/kreis_koerper.jpg) center/cover no-repeat',thsS:'#fff url(img/situationen_icon.jpg) center/cover no-repeat',thsHi:'#fff url(img/kreis_hilfen.svg) center/cover no-repeat',thsSz:'#fff url(img/kreis_sitz.jpg) center/cover no-repeat',thsEq:'#fff url(img/kreis_ausruestung.jpg) center/cover no-repeat',thsV:'#fff url(img/sehen_real.svg) 50% 50%/118% no-repeat'}[id];if(KB){const cd=b.querySelector('.code');cd.textContent='';cd.setAttribute('role','img');cd.setAttribute('aria-label',n);cd.style.setProperty('background',CR||('#fff url('+KB+') center/cover no-repeat'),'important');}}/* kreisbild */b.querySelector('.nm').textContent=n;b.querySelector('.ds').textContent=d;
   b.onclick=()=>{openWissen();setTimeout(()=>$(id).click(),0);};PW.appendChild(b);});
  /*links-testseiten*/
  [['Gg','Gangarten','Schritt, Trab, Galopp: Fußfolge als Animation von oben','gangarten.html'],['Sk','Skala der Ausbildung','Die sechs Punkte als Treppe mit Phasen und Detailkarte','skala.html'],['Re','Reitsprache','Deutsch – English: 273 Begriffe zum Suchen und Filtern','reitsprache.html'],['Ra','Rassen und Begriffe','Acht Pferderassen, Größenvergleich von 13 Rassen, dazu Hengst, Stute, Wallach, Farben & Abzeichen','rassen.html']].forEach(([c,n,d,u])=>{
@@ -6051,10 +5983,42 @@ thSz:{t:[
   {n:'Knie',p:[706,437],r:[['So','Tief & flach am Sattel, ohne Druck.'],['Fehler','Hochgezogenes oder abstehendes Knie.'],['Das Pferd spürt','Mit lockerem Knie kommt dein Unterschenkel ruhig an den Bauch.']]},
   {n:'Schenkel am Gurt',p:[652,560],r:[['So','Die Wade liegt am Gurt & treibt mit kurzem Druck.'],['Fehler','Bei jedem Schritt klopfen.'],['Das Pferd spürt','„Geh vorwärts.“ Klopfst du immer, hört es nicht mehr hin.']]},
   {n:'Schenkel dahinter',p:[602,590],r:[['So','Etwa eine Handbreit hinter dem Gurt: der verwahrende Schenkel.'],['Fehler','Zu weit zurück & den Absatz hochziehen.'],['Das Pferd spürt','„Bleib mit der Hinterhand hier.“']]},
-  {n:'Absatz',p:[632,690],r:[['So','Er federt tief, der Fußballen ruht im Bügel.'],['Fehler','Hochgezogener Absatz.'],['Das Pferd spürt','Federt er, bleibt dein ganzes Bein ruhig.']]}]}]}};
+  {n:'Absatz',p:[632,690],r:[['So','Er federt tief, der Fußballen ruht im Bügel.'],['Fehler','Hochgezogener Absatz.'],['Das Pferd spürt','Federt er, bleibt dein ganzes Bein ruhig.']]}]}]},
+thBody:{t:[
+ {k:'Ohren',bits:1,foto:1,v:'0 -25 1000 851',l:[
+  {n:'Nach vorn',b:'ohren_vorn',m:'wach',s:'„Da vorn ist etwas Spannendes.“',r:[['Heißt','Es ist aufmerksam & schaut genau dorthin, wo die Ohren hinzeigen.'],['Du','Schau mit: Was hat es entdeckt?']]},
+  {n:'Eines vorn, eines hinten',b:'ohren_geteilt',m:'hoert',s:'„Ich höre in zwei Richtungen.“',r:[['Heißt','Ein Ohr ist vorn, das andere bei dir oder bei etwas hinter ihm.'],['Du','Beim Reiten ein gutes Zeichen: Es hört dir zu.']]},
+  {n:'Zur Seite, locker',b:'ohren_seitlich',m:'ruhig',s:'„Alles gut, ich bin entspannt.“',r:[['Heißt','Es ist ruhig, zufrieden oder müde.'],['Du','Sprich es an, bevor du näher kommst. Es döst vielleicht.']]},
+  {n:'Nach hinten gedreht',b:'ohren_zurueck',m:'hoert',s:'„Ich höre nach hinten.“',r:[['Heißt','Die Ohren zeigen zurück, liegen aber nicht an. Es lauscht.'],['Du','Nicht verwechseln: Erst flach & fest angelegt ist eine Drohung.']]},
+  {n:'Flach angelegt',b:'ohren_flach',m:'warn',s:'„Geh weg, sonst wehre ich mich.“',r:[['Heißt','Es droht. Ein Biss oder Tritt kann folgen.'],['Du','Ruhig Abstand nehmen & einen Erwachsenen holen.']]},
+  {n:'Drehen schnell',b:'ohren_drehen',m:'sucht',s:'„Woher kommt das Geräusch?“',r:[['Heißt','Es sucht ein Geräusch & ist unsicher.'],['Du','Bleib ruhig stehen & sprich leise.']]}]},
+ {k:'Augen',bits:1,foto:1,v:'0 -25 1000 851',l:[
+  {n:'Halb oder ganz zu',b:'augen_zu',m:'ruhig',s:'„Ich bin müde & fühle mich sicher.“',r:[['Heißt','Es döst oder schläft, wie dieses Fohlen.'],['Du','Nicht erschrecken. Erst ansprechen, dann anfassen.']]},
+  {n:'Weit offen, Weiß sichtbar',b:'augen_weit',m:'angst',s:'„Ich bin angespannt oder habe Angst.“',r:[['Heißt','Es ist erschrocken oder gestresst. Der Blick wirkt starr.'],['Du','Nicht bedrängen. Manche Pferde, etwa Appaloosas, zeigen immer etwas Weiß.']]}]},
+ {k:'Maul',bits:1,foto:1,v:'0 -25 1000 851',l:[
+  {n:'Unterlippe hängt',b:'maul_lippe',m:'ruhig',s:'„Ich bin ganz locker.“',r:[['Heißt','Die Muskeln am Maul sind weich, es döst.'],['Du','Lass es ruhen.']]},
+  {n:'Zunge, Lecken & Kauen',b:'maul_zunge',m:'loest',s:'„Meine Anspannung lässt nach.“',r:[['Heißt','Oft löst sich gerade eine Spannung, zum Beispiel nach etwas Neuem.'],['Du','Gib ihm einen Moment Pause.']]},
+  {n:'Weite Nüstern',b:'maul_nuestern',m:'angst',s:'„Ich bin aufgeregt oder außer Atem.“',r:[['Heißt','Es ist aufgeregt, ängstlich oder hat sich angestrengt.'],['Du','Bleibt es auch in Ruhe so: im Stall melden.']]},
+  {n:'Flehmen',b:'maul_flehmen',m:'riecht',s:'„Diesen Geruch prüfe ich genau.“',r:[['Heißt','Es rollt die Oberlippe hoch & prüft einen Geruch. Es lacht nicht.'],['Du','Schau dich um: Was riecht hier neu oder stark?']]},
+  {n:'Gähnen',b:'maul_gaehnen',m:'loest',s:'„Ich bin müde oder werde locker.“',r:[['Heißt','Es ist müde oder eine Spannung lässt nach.'],['Du','Gähnt es sehr oft hintereinander: im Stall melden.']]}]},
+ {k:'Schweif',bits:1,foto:1,v:'0 -25 1000 851',l:[
+  {n:'Hängt locker',b:'schweif_locker',m:'ruhig',s:'„Mir geht es gut.“',r:[['Heißt','Es ist ruhig. In der Bewegung pendelt der Schweif weich mit.'],['Du','So soll er beim Reiten aussehen.']]},
+  {n:'Hoch getragen',b:'schweif_hoch',m:'wach',s:'„Ich bin voller Energie!“',r:[['Heißt','Es ist aufgeregt & bereit loszulaufen.'],['Du','Abstand halten, es kann plötzlich springen.']]},
+  {n:'Schlägt',b:'schweif_schlag',m:'stoert',s:'„Etwas stört mich.“',r:[['Heißt','Am häufigsten Fliegen. Ohne Fliegen: Ärger, Druck oder Unbehagen.'],['Du','Beim Reiten: Hilfen prüfen, Sattel & Gurt ansehen lassen.']]},
+  {n:'Eingeklemmt',b:'schweif_klemm',m:'angst',s:'„Mir ist kalt oder unwohl.“',r:[['Heißt','Es friert, hat Angst oder fühlt sich nicht wohl. Dieses Pony steht im Regen.'],['Du','Ist es warm & trocken & klemmt trotzdem: im Stall melden.']]}]},
+ {k:'Haltung',bits:1,foto:1,v:'0 -25 1000 851',l:[
+  {n:'Kopf tief, döst',b:'haltung_doesen',m:'ruhig',s:'„Ich ruhe mich aus.“',r:[['Heißt','Kopf & Hals sind tief. Oft steht ein Hinterhuf locker auf der Spitze.'],['Du','Von vorn-seitlich kommen & sprechen.']]},
+  {n:'Kopf hoch, fest',b:'haltung_alarm',m:'angst',s:'„Achtung, da ist etwas!“',r:[['Heißt','Es ist alarmiert & könnte fliehen.'],['Du','Ruhig atmen, nicht festhalten wollen & Platz lassen.']]},
+  {n:'Scharren',b:'haltung_scharren',m:'stoert',s:'„Ich habe keine Geduld mehr.“',r:[['Heißt','Ungeduld, Langeweile oder Ärger.'],['Du','Scharrt es lange, auch ohne Grund: im Stall melden.']]},
+  {n:'Steigen',b:'haltung_steigen',m:'warn',s:'„Ich spiele, drohe oder kämpfe.“',r:[['Heißt','Unter Hengsten Spiel oder Kampf, sonst Angst oder Abwehr.'],['Du','Weit weg bleiben. Das ist kein Kunststück.']]},
+  {n:'Ausschlagen',b:'haltung_ausschlagen',m:'warn',s:'„Komm mir hinten nicht zu nah!“',r:[['Heißt','Es wehrt ab oder springt vor Übermut.'],['Du','Nie direkt hinter ein Pferd stellen.']]}]}]}};
 const NOTE={thEq:'Regeln: Österreichische Turnierordnung (ÖTO) 2026, § 102. Es gilt immer die aktuelle Fassung auf oeps.at. Ausrüstung: eigene Zeichnung; Sattel nach einem Foto von ThatPeskyCommoner (Wikimedia Commons, CC BY 3.0). Pferd: Hermann Dittrich, gemeinfrei.',
- thSz:'Der Sitz & die Hilfengebung stehen bei R1 bis R6 auf dem Richterblatt. Reiter: eigene Zeichnung nach einem <a href="https://commons.wikimedia.org/wiki/File:Julie_de_Deken_2_WDM_Vidauban_2014_GPF_(13060170784)_(2).jpg" target="_blank" rel="noopener">Foto von WDM – World Dressage Masters</a> (<a href="https://creativecommons.org/licenses/by/2.0/deed.de" target="_blank" rel="noopener">CC BY 2.0</a>), Haltung & Kleidung geändert. Sattel nach einem Foto von ThatPeskyCommoner (Wikimedia Commons, CC BY 3.0). Pferd: Hermann Dittrich, gemeinfrei.'};
-const S={thEq:{t:0,i:[0,0,0]},thSz:{t:0,i:[0,0,0]}};
+ thSz:'Der Sitz & die Hilfengebung stehen bei R1 bis R6 auf dem Richterblatt. Reiter: eigene Zeichnung nach einem <a href="https://commons.wikimedia.org/wiki/File:Julie_de_Deken_2_WDM_Vidauban_2014_GPF_(13060170784)_(2).jpg" target="_blank" rel="noopener">Foto von WDM – World Dressage Masters</a> (<a href="https://creativecommons.org/licenses/by/2.0/deed.de" target="_blank" rel="noopener">CC BY 2.0</a>), Haltung & Kleidung geändert. Sattel nach einem Foto von ThatPeskyCommoner (Wikimedia Commons, CC BY 3.0). Pferd: Hermann Dittrich, gemeinfrei.',
+ thBody:'Lies immer mehrere Zeichen zusammen, nie nur die Ohren. Das ersetzt keinen Tierarzt: beobachten & melden. Eigene Zeichnungen nach freien Fotos, bearbeitet: <a href="https://doi.org/10.1371/journal.pone.0131738" target="_blank" rel="noopener">Wathan u. a. 2015, EquiFACS, PLoS ONE</a> (CC BY 4.0), <a href="https://commons.wikimedia.org/wiki/File:T%C3%AAte_cheval_bai_Narval_Alfort.jpg" target="_blank" rel="noopener">Jebulon</a> (CC0), <a href="https://commons.wikimedia.org/wiki/File:Marbach_Araberstute_2.jpg" target="_blank" rel="noopener">Xocolatl</a> (CC0), <a href="https://commons.wikimedia.org/wiki/File:Ausschlagende_Stute.jpg" target="_blank" rel="noopener">Xocolatl</a> (gemeinfrei), <a href="https://commons.wikimedia.org/wiki/File:I_..._just_..._can%27t_..._keep_..._my_..._head_..._up_..._-_Flickr_-_exfordy.jpg" target="_blank" rel="noopener">Brian Snelson</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Desatoya_Wild_Horse_Gather_Day_5_(7841711980).jpg" target="_blank" rel="noopener">BLM Nevada</a> (gemeinfrei), <a href="https://commons.wikimedia.org/wiki/File:Horse_muzzle.jpg" target="_blank" rel="noopener">michael warren</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Special_Ring_Flehmen.jpg" target="_blank" rel="noopener">Jean Ogden</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Yawning_horse,_Scotland.jpg" target="_blank" rel="noopener">Rachel C</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Napping_Bailey_(6929067612).jpg" target="_blank" rel="noopener">Heather Moreton 1</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Willowbank_Farm_(8082467537).jpg" target="_blank" rel="noopener">2</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Free_Horse_(95033973).jpeg" target="_blank" rel="noopener">Venturer3</a> (CC BY 3.0), <a href="https://commons.wikimedia.org/wiki/File:Chestnut_young_Turkmen_horse.jpg" target="_blank" rel="noopener">Kerri-Jo Stewart</a> (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:Ponies_(33626082992).jpg" target="_blank" rel="noopener">Rob Mitchell</a> (CC0), <a href="https://commons.wikimedia.org/wiki/File:Horse_-_panoramio_(3).jpg" target="_blank" rel="noopener">prakash dakhara</a> (CC BY 3.0), <a href="https://commons.wikimedia.org/wiki/File:Bonje_in_de_wei_(42158005995).jpg" target="_blank" rel="noopener">Leo Luijten</a> (CC BY 2.0). Ein Bild der geteilten Ohren ist aus zwei Fotos zusammengesetzt.'};
+const S={thEq:{t:0,i:[0,0,0]},thSz:{t:0,i:[0,0,0]},thBody:{t:0,i:[0,0,0,0,0]}};
+const SP=id=>TH[id].t.length; /* Nummer des Reiters „Spiel“ */
+const KP=x=>'<image href="img/koerper_'+x.b+'.webp" x="0" y="0" width="1000" height="800"/>';
+const bild=(t,x)=>t.foto?KP(x):GB[x.b]();
 const $=id=>document.getElementById(id);
 /* ---- Spiel (29.12.2026): vierter Reiter, 10 Fragen. Ausrüstung: Namen; Sitz: eigene Fragen. [Reiter, Punkt, Frage, richtig, falsch, falsch] ---- */
 const SF=[
@@ -6072,38 +6036,41 @@ const SF=[
  [2,2,'Was sagt der Schenkel am Gurt?','„Geh vorwärts.“','„Bleib stehen.“','„Geh rückwärts.“']];
 const mix=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
 function runde(id){let l;
+ if(id==='thBody'){const A=TH.thBody.t.flatMap((t,ti)=>t.l.map((x,i)=>({t:ti,i,x})));l=[3,1,2,2,2].flatMap((n,ti)=>mix(A.filter(z=>z.t===ti)).slice(0,n));
+  l=mix(l).map(z=>{const f=[];mix(A.filter(y=>y.x.m!==z.x.m)).sort((a,b)=>(b.t===z.t)-(a.t===z.t)).forEach(y=>{if(f.length<2&&!f.some(k=>k.x.m===y.x.m))f.push(y);});return {t:z.t,i:z.i,q:'Was sagt dieses Pferd?',a:z.x.s,o:mix([z.x.s].concat(f.map(y=>y.x.s))),w:'<strong>'+z.x.n+':</strong> '+z.x.r[0][1]};});}
+ else
  if(id==='thSz')l=mix(SF).slice(0,10).map(f=>({t:f[0],i:f[1],q:f[2],a:f[3],o:mix(f.slice(3,6)),w:f[6]}));
  else l=mix([3,3,4].flatMap((n,t)=>{const L=TH.thEq.t[t].l,N=L.map(y=>y.n);return mix(N.map((_,i)=>i)).slice(0,n).map(i=>({t,i,q:t===1?'Wie heißt dieses Gebiss?':'Wie heißt dieser Teil?',a:N[i],o:mix([N[i]].concat(mix(N.filter((_,k)=>k!==i)).slice(0,2)))}));}));
  S[id].g={l,n:0,ok:0,von:0,w:-1};}
 const pfeil=(k,d)=>'<button type="button" class="sx-a sx-'+k+'"'+(k==='r'?' data-w="1" aria-label="Weiter"':' aria-label="Zurück"')+(d?' disabled':'')+'><svg viewBox="-12 -12 24 24" aria-hidden="true"><path'+(k==='l'?' transform="rotate(180)"':'')+' d="M5.4 0L-4.6 -4.9L-2.2 0L-4.6 4.9Z"/></svg></button>';
-const reiterLeiste=(id)=>'<div class="anaSeg blseg">'+TH[id].t.map((y,j)=>'<button type="button" data-t="'+j+'" aria-pressed="'+(j===S[id].t)+'">'+y.k+'</button>').join('')+'<button type="button" data-t="3" aria-pressed="'+(S[id].t===3)+'">Spiel</button></div>';
+const reiterLeiste=(id)=>'<div class="anaSeg blseg">'+TH[id].t.map((y,j)=>'<button type="button" data-t="'+j+'" aria-pressed="'+(j===S[id].t)+'">'+y.k+'</button>').join('')+'<button type="button" data-t="'+SP(id)+'" aria-pressed="'+(S[id].t===SP(id))+'">Spiel</button></div>';
 const ortIn=(p,vb)=>'left:'+((p[0]-vb[0])/vb[2]*100).toFixed(2)+'%;top:'+((p[1]-vb[1])/vb[3]*100).toFixed(2)+'%';
 function spiel(id){
  const R=$(id),G=S[id].g,n=G.l.length;let h=reiterLeiste(id)+spKasten(n,G.ok,G.von);
  if(G.n>=n){R.innerHTML=h+spErgebnis(G.ok,n,'data-neu="1"');return;}
  const f=G.l[G.n],t=TH[id].t[f.t],x=t.l[f.i],vb=t.v.split(' ').map(Number),da=G.w>=0,gut=da&&f.o[G.w]===f.a;
  const warum=f.w||x.r[id==='thSz'&&!/^Du|^Dein|sagt/.test(f.q)?2:0][1];
- h+='<div class="azBild azFest'+(da?'':' frage')+'"><svg viewBox="'+t.v+'" role="img" aria-label="'+(t.bits?'Gebiss von vorn':t.alt)+'">'+(t.bits?GB[x.b]():t.b())+'</svg>'+(t.bits||(f.w&&!da)?'':'<span class="agd hier" style="'+ortIn(x.p,vb)+'"></span>')+'</div>'
+ h+='<div class="azBild azFest'+(da?'':' frage')+'"><svg viewBox="'+t.v+'" role="img" aria-label="'+(t.foto?'Pferd, Zeichnung':t.bits?'Gebiss von vorn':t.alt)+'">'+(t.bits?bild(t,x):t.b())+'</svg>'+(t.bits||(f.w&&!da)?'':'<span class="agd hier" style="'+ortIn(x.p,vb)+'"></span>')+'</div>'
   +'<div class="sx-q azF" aria-live="polite">'+(da?'<p class="azW"><strong>'+(gut?'Richtig.':'Leider falsch.')+'</strong> '+warum+'</p>':'<p>'+f.q+'</p>')+pfeil('l',true)+pfeil('r',!da)+'<span class="sx-n" data-n="'+(G.n+1)+' / '+n+'"></span></div>'
   +'<div class="azA sx-opts">'+f.o.map((o,j)=>{const ok=da&&o===f.a,bad=da&&j===G.w&&!ok;return '<button type="button" data-o="'+j+'"'+(ok?' class="ok"':bad?' class="bad"':'')+(da?' disabled':'')+'><span>'+o+'</span>'+(ok?'<b aria-label="richtig">✓</b>':bad?'<b aria-label="falsch">✕</b>':'')+'</button>';}).join('')+'</div>';
  R.innerHTML=h;}
 const info=x=>'<p class="nm">'+x.n+'</p><dl>'+x.r.map(z=>'<dt>'+z[0]+'</dt><dd>'+z[1]+'</dd>').join('')+'</dl>';
 function mal(id){
- if(S[id].t===3){if(!S[id].g)runde(id);spiel(id);return;}
+ if(S[id].t===SP(id)){if(!S[id].g)runde(id);spiel(id);return;}
  const R=$(id),s=S[id],T=TH[id].t,t=T[s.t],i=s.i[s.t],x=t.l[i],vb=t.v.split(' ').map(Number);
  const ort=y=>'left:'+((y.p[0]-vb[0])/vb[2]*100).toFixed(2)+'%;top:'+((y.p[1]-vb[1])/vb[3]*100).toFixed(2)+'%';
  const pkt=t.bits?'':t.l.map((y,j)=>'<span class="agd'+(j===i?' hier':'')+'" style="'+ort(y)+'"></span>').join('');
  R.innerHTML=reiterLeiste(id)
-  +'<div class="azBild"><svg viewBox="'+t.v+'" role="img" aria-label="'+(t.bits?x.n:t.alt)+'">'+(t.bits?GB[x.b]():t.b())+'</svg>'+pkt+'</div>'
+  +'<div class="azBild"><svg viewBox="'+t.v+'" role="img" aria-label="'+(t.bits?x.n:t.alt)+'">'+(t.bits?bild(t,x):t.b())+'</svg>'+pkt+'</div>'
   +'<div class="azInfo" aria-live="polite">'+info(x)+'</div>'
-  +'<div class="azListe'+(t.bits?' bits':'')+'">'+t.l.map((y,j)=>'<button type="button" data-i="'+j+'" aria-pressed="'+(j===i)+'">'+(t.bits?'<svg viewBox="16 70 398 232" aria-hidden="true">'+GB[y.b]()+'</svg>':'')+'<span>'+y.n+'</span></button>').join('')+'</div>'
+  +'<div class="azListe'+(t.bits?' bits':'')+'">'+t.l.map((y,j)=>'<button type="button" data-i="'+j+'" aria-pressed="'+(j===i)+'">'+(t.bits?'<svg viewBox="'+(t.foto?'0 0 1000 800':'16 70 398 232')+'" aria-hidden="true">'+bild(t,y)+'</svg>':'')+'<span>'+y.n+'</span></button>').join('')+'</div>'
   +'<p class="tline azNote">'+NOTE[id]+'</p>';
  const I=R.querySelector('.azInfo');if(R.offsetParent){let m=0;T.forEach(a=>a.l.forEach(y=>{I.innerHTML=info(y);m=Math.max(m,I.offsetHeight);}));I.innerHTML=info(x);I.style.minHeight=m+'px';}
 }
 
 window.azThema=function(id){const R=$(id);if(!R.dataset.on){R.dataset.on='1';R.addEventListener('click',e=>{const s=S[id],b=e.target.closest('button'),t=TH[id].t[s.t];
-  if(s.t===3&&!(b&&b.dataset.t)){const G=s.g;if(!b||b.disabled)return;if(b.dataset.neu)runde(id);else if(b.dataset.w){G.n++;G.w=-1;}else if(b.dataset.o&&G.w<0){G.w=+b.dataset.o;G.von++;const f=G.l[G.n];if(f.o[G.w]===f.a)G.ok++;}else return;mal(id);return;}
-  if(b){if(b.dataset.t){s.t=+b.dataset.t;if(s.t===3&&s.g&&s.g.n>=s.g.l.length)s.g=null;}else if(b.dataset.i)s.i[s.t]=+b.dataset.i;}
+  if(s.t===SP(id)&&!(b&&b.dataset.t)){const G=s.g;if(!b||b.disabled)return;if(b.dataset.neu)runde(id);else if(b.dataset.w){G.n++;G.w=-1;}else if(b.dataset.o&&G.w<0){G.w=+b.dataset.o;G.von++;const f=G.l[G.n];if(f.o[G.w]===f.a)G.ok++;}else return;mal(id);return;}
+  if(b){if(b.dataset.t){s.t=+b.dataset.t;if(s.t===SP(id)&&s.g&&s.g.n>=s.g.l.length)s.g=null;}else if(b.dataset.i)s.i[s.t]=+b.dataset.i;}
   else{const v=e.target.closest('.azBild');if(!v||t.bits)return;const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(v.firstChild.getScreenCTM().inverse());let d=1e9,k=0;t.l.forEach((y,j)=>{const h=Math.hypot(y.p[0]-p.x,y.p[1]-p.y);if(h<d){d=h;k=j;}});s.i[s.t]=k;}
   mal(id);});}mal(id);};
 })();

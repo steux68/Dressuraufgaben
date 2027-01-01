@@ -31,3 +31,9 @@ html body #theo .azT .azA button.ok{background:#ebebeb;font-weight:700}
 html body #theo .azT .azA button.bad{color:#e30613}
 html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo .azT .azA button:not(.bad){border-bottom:1.5px dotted #b8b8b8!important}
 html body:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9):not(#z10):not(#z11):not(#z12):not(#z13) #theo .azT .azA button.bad{border:1px dashed #e30613!important}
+/* Körpersprache (01.01.2027): Kacheln mit Bild, zwei Zeilen Text haben Platz; ältere #thBody-Regeln überstimmen */
+html body #theo #thBody.azT .azListe.bits svg{width:100%;height:76px}
+html body #theo #thBody.azT .azListe.bits button{min-height:124px;justify-content:flex-start;line-height:16px}
+html body #theo #thBody.azT .azInfo dt{font-size:12px!important}
+html body #theo #thBody.azT .azInfo dd{line-height:18px!important}
+html #theo #thBody.azT:not([hidden]){gap:0!important}

@@ -6,7 +6,7 @@
   '.wpr button{position:relative;display:flex;align-items:center;justify-content:center;width:26px;height:26px;padding:0;border:0;border-radius:50%!important;background:rgba(255,255,255,.6)!important;box-shadow:0 0 0 1px rgba(0,0,0,.1)!important;cursor:pointer}'+
   '.wpr button::after{content:"";position:absolute;inset:-9px}.wpr svg{width:22px;height:22px;fill:#3a3c37}';
  document.head.appendChild(css);
- const REIHEN='#thVi .viTabs, #thBody .anaSeg.blseg, #thAna .anaSeg.blseg, div.tabs, #chips';
+ const REIHEN='#thVi .viTabs, #thAna .anaSeg.blseg, div.tabs, #chips';
  const sicht=e=>!!e&&e.getClientRects().length>0&&getComputedStyle(e).visibility!=='hidden';
  const knoepfe=r=>[].filter.call(r.querySelectorAll('button'),sicht);
  const aktiv=bs=>Math.max(0,bs.findIndex(b=>/(^| )on( |$)/.test(b.className)||b.getAttribute('aria-pressed')==='true'||b.getAttribute('aria-selected')==='true'));

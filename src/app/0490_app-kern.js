@@ -661,81 +661,7 @@ const Z=[
  {i:'WC',who:'Winston Churchill',when:'My Early Life · 1930',q:'Junge Männer wurden oft durch Pferdebesitz oder Pferdewetten ruiniert, aber nie durchs Reiten.',o:'… ruined through owning horses, or through backing horses, but never through riding them.',n:'Das ist wirklich von ihm.',u:'https://richardlangworth.com/horses'}
 ];
 
-const BL=[
- {k:'Ohren',t:'Die Ohren',rows:[
-  ['Nach vorn gerichtet','Das Pferd ist aufmerksam und interessiert an dem, was vor ihm ist.'],
-  ['Zur Seite, locker, hängend','Es ist entspannt, zufrieden oder döst.'],
-  ['Ein Ohr nach hinten, eines vorn','Es hört in zwei Richtungen. Beim Reiten oft: „Ich höre auf dich.“'],
-  ['Eng nach hinten angelegt','Das Pferd ist wütend oder droht. Vorsicht: Tritt oder Biss sind möglich.'],
-  ['Schnelles Drehen & Zucken','Es sucht ein Geräusch und ist unsicher, woher es kommt.']]},
- {k:'Augen',t:'Die Augen',rows:[
-  ['Weich, halb geschlossen','Das Pferd ist entspannt oder schläfrig.'],
-  ['Weit offen, das Weiße sichtbar','Es ist erschrocken oder gestresst. Ruhig bleiben und nicht bedrängen.'],
-  ['Starr, angespannter Blick','Das Pferd ist nervös und sucht einen Ausweg.']]},
- {k:'Maul',t:'Maul & Nüstern',rows:[
-  ['Unterlippe hängt, Kiefer locker','Tiefe Entspannung, das Pferd döst.'],
-  ['Lecken & Kauen','Eine Spannung löst sich oder das Pferd verarbeitet gerade etwas Neues.'],
-  ['Weite Nüstern, feste Lippen','Anspannung, Angst, Schmerz oder große Anstrengung.'],
-  ['Oberlippe hochgezogen (Flehmen)','Das Pferd prüft einen neuen oder starken Geruch.']]},
- {k:'Schweif',t:'Der Schweif',rows:[
-  ['Locker hängend','Das Pferd ist ruhig und fühlt sich wohl.'],
-  ['Hoch getragen','Es ist aufgeregt, aufmerksam und bereit loszulaufen.'],
-  ['Fest eingeklemmt','Angst, Schmerz oder starker Stress.'],
-  ['Kräftiges Schlagen','Ärger oder Ungeduld, im Sommer oft einfach Fliegen.']]},
- {k:'Haltung',t:'Haltung & Beine',rows:[
-  ['Kopf & Hals tief','Das Pferd vertraut dir und ist entspannt.'],
-  ['Kopf hoch, Rücken steif','Es ist alarmiert und bereit zur Flucht.'],
-  ['Ein Hinterhuf locker aufgestellt','Das Pferd ruht und fühlt sich sicher.'],
-  ['Scharren & Stampfen','Ungeduld, Langeweile oder Ärger.']]}
-];
-const OHR=[['img/koerper_ohren_1.jpg','Pferdekopf mit nach vorn gerichteten Ohren'],['img/koerper_ohren_2.jpg','Pferdekopf mit seitlich gestellten Ohren'],['img/koerper_ohren_3.jpg','Pferdekopf mit eng angelegten Ohren']];
-function ohrenBilder(card){const f=document.createElement('div');f.className='ohrfig';OHR.forEach(([u,a])=>{const i=document.createElement('img');i.src=u;i.alt=a;i.loading='lazy';i.width=440;i.height=460;f.appendChild(i);});
- const c=document.createElement('p');c.className='tline ohrcap';c.textContent='Bild: KI-generiert (Gemini) im Auftrag von Steuart Harrison, frei verwendbar.';f.appendChild(c);card.insertBefore(f,card.children[1]);}
-let bli=0;
-function bodyLang(){
- const root=g('thBody');root.innerHTML='';
- root.appendChild(bodyModeSeg());if(bqz){bodyQuiz(root);return;}
- const seg=document.createElement('div');seg.className='anaSeg blseg';
- BL.forEach((b,i)=>{const x=document.createElement('button');x.type='button';x.textContent=b.k;x.setAttribute('aria-pressed',i===bli);x.onclick=()=>{bli=i;[...seg.children].forEach((c,j)=>c.setAttribute('aria-pressed',j===i));fill(i);};seg.appendChild(x);});
- const card=document.createElement('div');card.className='card blcard';
- const note=document.createElement('p');note.className='tline';
- note.textContent='Immer mehrere Zeichen zusammen lesen und das Pferd nie von hinten ansprechen. Nach allgemeinen Verhaltensratgebern (u. a. RSPCA, EQUUS, Horseware), in eigenen Worten.';
- const fill=i=>{const b=BL[i];card.innerHTML='';const h=document.createElement('p');h.className='blt';h.textContent=b.t;card.appendChild(h);
-  const dl=document.createElement('dl');dl.className='bldl';b.rows.forEach(r=>{const dt=document.createElement('dt');dt.textContent=r[0];const dd=document.createElement('dd');dd.textContent=r[1];dl.appendChild(dt);dl.appendChild(dd);});card.appendChild(dl);if(b.k==='Ohren')ohrenBilder(card);};
- root.appendChild(seg);root.appendChild(card);root.appendChild(note);
- const lock=()=>{card.style.minHeight='';let m=0;for(let i=0;i<BL.length;i++){fill(i);m=Math.max(m,card.offsetHeight);}card.style.minHeight=m+'px';fill(bli);};
- fill(bli);lock();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{if(!g('thBody').hidden)lock();});
-}
-
-
-let bqz=false,BQ={l:[],i:0,ok:0,done:false,pick:-1};
-function bodyModeSeg(){const seg=document.createElement('div');seg.className='anaSeg bqseg';
- [['Lernen',false],['Spiel',true]].forEach(a=>{const x=document.createElement('button');x.type='button';x.textContent=a[0];x.setAttribute('aria-pressed',bqz===a[1]);x.onclick=()=>{bqz=a[1];if(bqz)bqStart();bodyLang();};seg.appendChild(x);});return seg;}
-function bqStart(){const all=[];BL.forEach((b,gi)=>b.rows.forEach((r,ri)=>all.push({g:gi,k:b.k,t:b.t,q:r[0],a:r[1]})));
- const sh=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
- BQ.l=sh(all).slice(0,10).map(q=>{const same=sh(all.filter(x=>x.a!==q.a&&x.g===q.g)),oth=sh(all.filter(x=>x.a!==q.a&&x.g!==q.g));
-  const w=same.concat(oth).slice(0,2).map(x=>x.a);const o=sh([q.a].concat(w));q.o=o;q.c=o.indexOf(q.a);return q;});
- BQ.i=0;BQ.ok=0;BQ.done=false;BQ.pick=-1;BQ.h=0;}
-function bodyQuiz(root){
- root.insertAdjacentHTML('beforeend',spKasten(BQ.l.length,BQ.ok,Math.min(BQ.l.length,BQ.i+(BQ.done?1:0))));
- const card=document.createElement('div');card.className='card blcard bqcard';root.appendChild(card);
- const n=BQ.l.length,two=x=>String(x).padStart(2,'0');
- if(BQ.i>=n){card.innerHTML=spErgebnis(BQ.ok,n,'id="bqr"');
-  card.querySelector('#bqr').onclick=()=>{bqStart();bodyLang();};return;}
- const q=BQ.l[BQ.i];
- if(!BQ.h){let m=0;BQ.l.forEach(z=>{card.innerHTML=bqHTML(z,true,z.c,two,n);m=Math.max(m,card.offsetHeight);});BQ.h=m;}
- card.style.minHeight=BQ.h+'px';card.innerHTML=bqHTML(q,BQ.done,BQ.pick,two,n);
- card.querySelectorAll('.bqb').forEach(b=>b.onclick=()=>{if(BQ.done)return;BQ.pick=+b.dataset.i;BQ.done=true;if(BQ.pick===q.c)BQ.ok++;bodyLang();});
- const nx=card.querySelector('#bqn');if(nx)nx.onclick=()=>{BQ.i++;BQ.done=false;BQ.pick=-1;bodyLang();};
-}
-function bqHTML(q,done,pick,two,n){
- let h='<p class="blt">'+q.t+'</p><p class="bqq">'+q.q+'</p><div class="bqo">';
- q.o.forEach((t,i)=>{let c='bqb';if(done){if(i===q.c)c+=' ok';else if(i===pick)c+=' bad';}h+='<button type="button" class="'+c+'" data-i="'+i+'"'+(done?' disabled':'')+'>'+t+(done&&i===q.c?' ✓':'')+'</button>';});
- h+='</div><p class="bqf srq" aria-live="polite">'+(done?(pick===q.c?'Richtig.':'Leider falsch.'):'')+'</p>';
- h+='<div class="bqbar qbar"><span class="qnum">'+(BQ.i+1)+' / '+n+'</span>'+(done?'<button type="button" class="qnext" id="bqn">Weiter</button>':'')+'</div>';
- return h;
-}
-
+/* Körpersprache (01.01.2027): Bilder, Texte & Spiel stehen in 1610_ausruestung-sitz.js */
 const HL=[
 {n:'Halten',g:'Gangarten',h:'TT',s:'FF',l:'HH',t:'Gleichmäßig sitzen, beide Schenkel liegen ruhig am Pferd und verhindern Seitwärtstreten. Steht das Pferd, gibt die Hand leicht nach, die Verbindung bleibt.',w:'Das Pferd soll durch das Treiben an die Hand herangeschoben werden und nicht durch Zug nach hinten stehen bleiben. Ein gutes Halten ist gerade, ruhig und auf allen vier Beinen gleichmäßig belastet.'},
 {n:'Anreiten aus dem Halten',g:'Gangarten',h:'NN',s:'FF',l:'DD',t:'Beide Schenkel treiben. Die Hände geben kurz nach, damit das Pferd vorwärts gehen kann.',w:'Das Pferd soll sofort und ohne Zögern antreten, ohne zu rucken oder zu eilen. Die Hand darf es dabei nicht bremsen.'},
@@ -988,7 +914,7 @@ function sub(which){
  g('thStage').hidden=quest||['thsP','thsH','thsZ','thsA','thsB','thsK','thsHi','thsSz','thsEq'].includes(which);
  g('thArena').style.display=which==='thsV'?'none':'';g('thEye').style.display=which==='thsV'?'':'none';
  if(quest&&!wip){const set=which==='thsS'?S:QL();if(QS!==set){QS=set;fillChap();qbag=[];qs=qm=0;g('thQsc').textContent=0;g('thQmx').textContent=0;}}
- if(which==='thsF')showLearn();else if(which==='thsG')ask();else if(which==='thsV')seeMode(vMode);else if(which==='thsH')hist();else if(which==='thsZ')quotes();else if(which==='thsP')horses();else if(which==='thsK')bodyLang();else if(which==='thsHi')hilfen();else if(which==='thsSz'||which==='thsEq')azThema(which.replace('ths','th'));else if(which==='thsA')anaOpen();else if(which==='thsB'&&window.vierOpen)vierOpen();else if(!wip)qask();
+ if(which==='thsF')showLearn();else if(which==='thsG')ask();else if(which==='thsV')seeMode(vMode);else if(which==='thsH')hist();else if(which==='thsZ')quotes();else if(which==='thsP')horses();else if(which==='thsHi')hilfen();else if(which==='thsSz'||which==='thsEq')azThema(which.replace('ths','th'));else if(which==='thsK')azThema('thBody');else if(which==='thsA')anaOpen();else if(which==='thsB'&&window.vierOpen)vierOpen();else if(!wip)qask();
  lockSoon();seeUi();figUi();
 }
 SUBS.forEach(id=>g(id).onclick=()=>sub(id));
