@@ -1,0 +1,10 @@
+/* 01.01.2027 (Steuart): Pferdewissen mit vier Reitern, je drei Themen. Immer drei Zeilen, darum bleibt die Karte gleich hoch */
+html body #p-w>#pwR:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5){display:flex;margin:4px 8px 12px!important;flex:none}
+#pwR button{flex:1 1 0;min-width:0;font:400 14px/24px Carlito,Lato,sans-serif;color:#1a1a1a;cursor:pointer}
+#pwR button[aria-pressed=true]{font-weight:700}
+html body #p-w>.tile.wrow.waus:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5){display:none!important}
+html body #p-w>.tile.wrow:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5){background:#f4f4f2!important}
+html body #p-w>.tile.wrow.wmitte:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5){background:#fff!important}
+/* Übersicht: die vier Gruppen mit ihren Themen */
+#bmP .bmv .bmg i{display:block;font-style:normal}
+#bmP .bmv .bmg i b{display:inline;font-size:14px;font-weight:700;color:#3a3c37}

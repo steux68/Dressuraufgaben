@@ -92,10 +92,14 @@ try:
    pg.goto(f'http://localhost:8765/{f}.html');pg.wait_for_timeout(500);chk(f)
   # Einzelseiten: gleiches Seitenmenü wie auf der Startseite, Sprung in die App
   sys.path.insert(0,os.path.join(root,'src'));from einzelseite_inhalt import JS
-  pg.goto('http://localhost:8765/index.html');pg.wait_for_function("!!window.bmAuf");nur=lambda d:[[k,n,L] for k,n,_,L in d['k']]
+  pg.goto('http://localhost:8765/index.html');pg.wait_for_function("!!window.bmAuf&&document.querySelectorAll('#bmP .bmg').length===5");nur=lambda d:[[k,n,L,g] for k,n,_,L,g in d['k']]
   soll=nur(pg.evaluate(JS))
+  # Reiter im Pferdewissen: vier, je drei Themen, Karte immer gleich hoch
+  pg.evaluate("document.querySelector('nav.tabA [data-k=w]').click()");pg.wait_for_timeout(800)
+  r=pg.evaluate("""[...document.querySelectorAll('#pwR button')].map(b=>{b.click();return [[...document.querySelectorAll('#p-w .tile.wrow')].filter(e=>e.offsetHeight).length,document.getElementById('p-w').offsetHeight]})""")
+  menue(len(r)==4 and all(x[0]==3 for x in r) and len({x[1] for x in r})==1,f'Reiter im Pferdewissen: {r}')
   for f in ['gangarten','rassen','skala','reitsprache']:
-   pg.goto(f'http://localhost:8765/{f}.html');pg.wait_for_function("!!window.bmAuf")
+   pg.goto(f'http://localhost:8765/{f}.html');pg.wait_for_function("!!window.bmAuf&&document.querySelectorAll('#bmP .bmg').length===5")
    menue(nur(pg.evaluate(JS))==soll,f+': Menü anders als auf der Startseite (src/einzelseite_inhalt.py & einzelseite_bauen.py ausführen)')
    menue(pg.evaluate("document.querySelectorAll('#bmG').length")==1,f+': nicht genau eine Lasche')
   pg.click('#bmG');pg.wait_for_timeout(400);pg.evaluate("document.querySelectorAll('#bmP .bmt')[2].click()");pg.wait_for_timeout(3000)

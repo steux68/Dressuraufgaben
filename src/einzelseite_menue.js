@@ -12,4 +12,6 @@ addEventListener("popstate",()=>{if(an){an=false;if(bmAuf())bmZu();}});
 seitenMenue({name:"PASSAGE",merk:"pass_menue_ort",start:geh("index.html"),logo:()=>D.logo,zeichen:k=>D.k.find(x=>x[0]===k)[2],
  kapitel:()=>D.k.map(([k,n,,L])=>[k,n,L.map((t,i)=>[t,geh(k==="w"&&S[t]?S[t]+".html":"index.html#m-"+k+"-"+i)])]),
  innen:()=>true,raus:f=>f(),hier:()=>["w",W.findIndex(t=>S[t]===ich)],titel:()=>false,popup:()=>false});
+/* 01.01.2027: graue Zeile unter jedem Kapitel wie auf der Startseite */
+D.k.forEach(([k,,,,g])=>{const v=document.querySelector('#bmP li[data-k="'+k+'"] .bmv'),b=v.querySelector("b"),w=document.createElement("span"),s=document.createElement("span");w.className="bmtx";s.className="bmg";s.innerHTML=g;b.before(w);w.append(b,s);});
 })();

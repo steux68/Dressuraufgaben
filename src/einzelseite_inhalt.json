@@ -13,7 +13,8 @@
     "R4 · Dressurnadel",
     "R5 · Lizenz R1 · Reitabzeichen",
     "R6 · Lizenzprüfung RD1"
-   ]
+   ],
+   "R1 – R6 · Reiterpass, Reiternadel, Dressurnadel, Lizenz"
   ],
   [
    "w",
@@ -21,19 +22,20 @@
    "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 5.5c3-1.5 5.5-1.5 8 0v14c-2.5-1.5-5-1.5-8 0zM12 5.5c2.5-1.5 5-1.5 8 0v14c-3-1.5-5.5-1.5-8 0\"></path></svg>",
    [
     "Kapitel ansehen",
-    "Das Viereck",
     "Anatomie",
+    "Gangarten",
+    "Rassen und Begriffe",
     "Sehen",
     "Körpersprache",
     "Situationen",
     "Sitz des Reiters",
     "Hilfen",
-    "Ausrüstung",
-    "Gangarten",
     "Skala der Ausbildung",
-    "Reitsprache",
-    "Rassen und Begriffe"
-   ]
+    "Das Viereck",
+    "Ausrüstung",
+    "Reitsprache"
+   ],
+   "<i><b>Pferd: </b>Anatomie · Gangarten · Rassen</i><i><b>Verstehen: </b>Sehen · Körpersprache · Situationen</i><i><b>Reiten: </b>Sitz · Hilfen · Skala</i><i><b>Rüstzeug: </b>Viereck · Ausrüstung · Reitsprache</i>"
   ],
   [
    "g",
@@ -42,7 +44,8 @@
    [
     "Reitkunst und Dressur",
     "Das Pferd"
-   ]
+   ],
+   "Reitkunst &amp; Dressur · Das Pferd"
   ],
   [
    "z",
@@ -52,7 +55,8 @@
     "Alte Meister",
     "Dichter & Denker",
     "Wer hat das wirklich gesagt?"
-   ]
+   ],
+   "Alte Meister · Dichter &amp; Denker · Wer hat das wirklich gesagt?"
   ],
   [
    "m",
@@ -63,7 +67,8 @@
     "Reiten & Prüfungen",
     "Pferde in Österreich",
     "Bilder & Quellen"
-   ]
+   ],
+   "Reiten &amp; Prüfungen · Pferde in Österreich · Bilder &amp; Quellen"
   ]
  ]
 }

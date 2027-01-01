@@ -2422,8 +2422,18 @@ html body #bmP .bmv:not(#z0):not(#z1){height:auto;min-height:58px;padding-top:12
 #bmP .bmv .bmtx b{display:block}
 #bmP .bmv .bmg{display:block;margin-top:4px;font-size:14px;font-weight:400;line-height:18px;color:#6e6e6a;white-space:normal}
 #bmP .bmv[aria-expanded=true] .bmg{display:none}
+</style><style id="wissen-reiter-css">/* 01.01.2027 (Steuart): Pferdewissen mit vier Reitern, je drei Themen. Immer drei Zeilen, darum bleibt die Karte gleich hoch */
+html body #p-w>#pwR:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5){display:flex;margin:4px 8px 12px!important;flex:none}
+#pwR button{flex:1 1 0;min-width:0;font:400 14px/24px Carlito,Lato,sans-serif;color:#1a1a1a;cursor:pointer}
+#pwR button[aria-pressed=true]{font-weight:700}
+html body #p-w>.tile.wrow.waus:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5){display:none!important}
+html body #p-w>.tile.wrow:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5){background:#f4f4f2!important}
+html body #p-w>.tile.wrow.wmitte:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5){background:#fff!important}
+/* Übersicht: die vier Gruppen mit ihren Themen */
+#bmP .bmv .bmg i{display:block;font-style:normal}
+#bmP .bmv .bmg i b{display:inline;font-size:14px;font-weight:700;color:#3a3c37}
 </style></head><body>
-<meta name="app-version" content="2026-12-31-titel-linie-1"><script src="common.js?v=2026-12-31-titel-linie-1"></script><script src="wischen.js?v=2026-12-31-titel-linie-1" defer></script><script src="schieber.js?v=2026-12-31-titel-linie-1" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
+<meta name="app-version" content="2027-01-01-reiter-1"><script src="common.js?v=2027-01-01-reiter-1"></script><script src="wischen.js?v=2027-01-01-reiter-1" defer></script><script src="schieber.js?v=2027-01-01-reiter-1" defer></script><script id="start-top">(function(){try{if("scrollRestoration" in history)history.scrollRestoration="manual";var K="start-seen",LIM=1800000,base=location.pathname+location.search;function get(){try{return +sessionStorage.getItem(K)||0}catch(e){return 0}}function put(){try{sessionStorage.setItem(K,String(Date.now()))}catch(e){}}function stale(){var p=get();return p&&Date.now()-p>LIM}function reset(){try{sessionStorage.removeItem(K)}catch(e){}location.replace(base)}if(stale()&&location.hash){reset();return}put();function back(){if(stale())reset();else put()}setInterval(function(){if(document.visibilityState==="visible")put()},3000);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")put();else back()});addEventListener("pageshow",function(e){if(e.persisted)location.reload();else back()});addEventListener("focus",back);document.addEventListener("resume",back);addEventListener("pagehide",put);}catch(e){}})();</script>
 
 <div class="app">
 <header class="head">
@@ -3896,6 +3906,9 @@ GAL.reverse();/* neueste zuerst: neue Eintraege ans Ende der Liste schreiben */
   b.innerHTML='<span class="code"></span><span><div class="nm"></div><div class="ds"></div></span><span class="st ready">Öffnen</span>';
   b.querySelector('.code').textContent=c;b.querySelector('.nm').textContent=n;b.querySelector('.ds').textContent=d;{const IMG={'gangarten.html':'img/muybridge_galopp.jpg) center 40%','skala.html':'img/zeit/s_versammlung.jpg) center 30%','reitsprache.html':'img/galerie/pferd_arabische_verse_k.jpg) center'}[u];if(IMG){const cd=b.querySelector('.code');cd.textContent='';cd.setAttribute('role','img');cd.setAttribute('aria-label',n);cd.style.setProperty('background','#fff url('+IMG+'/cover no-repeat','important');}}if(u==='rassen.html'){const cd=b.querySelector('.code');cd.textContent='';cd.setAttribute('role','img');cd.setAttribute('aria-label',n);cd.style.setProperty('background','#fff url(img/rassen/titel_klein.webp) center 30%/cover no-repeat','important');}
   b.onclick=()=>{/* 28.11.: ?v= damit Unterseiten nach einem Update nicht aus dem Browser-Speicher kommen */const v=(document.querySelector('meta[name=app-version]')||{}).content||'';location.href=u+(v?'?v='+encodeURIComponent(v):'');};PW.appendChild(b);});
+ /* 01.01.2027 (Steuart): vier Gruppen zu je drei Themen; diese Reihenfolge gilt auch im Seitenmenü (Reiter: 1720_wissen-reiter) */
+ window.PW_GRUPPEN=[['Pferd',['Anatomie','Gangarten','Rassen und Begriffe']],['Verstehen',['Sehen','Körpersprache','Situationen']],['Reiten',['Sitz des Reiters','Hilfen','Skala der Ausbildung']],['Rüstzeug',['Das Viereck','Ausrüstung','Reitsprache']]];
+ PW_GRUPPEN.forEach(([,L],g)=>L.forEach(n=>{const e=[...PW.querySelectorAll('.tile')].find(t=>t.querySelector('.nm').textContent===n);e.dataset.g=g;PW.appendChild(e);}));
  {const ln=document.createElement('p');ln.className='tline intro';const w=document.createElement('span');w.className='inter';w.textContent='interaktiv';{const d=document.createElement('i');d.className='idot';w.prepend(d);}ln.append(w,' Tippe auf Bilder, Punkte & Spiel.');PW.insertBefore(ln,PW.querySelector('.tile'));}
  /* 03 Geschichte, 04 Zitate */
  const PG=mk('p-g','hsec');if(window.THEO_LISTS)THEO_LISTS();
@@ -6185,6 +6198,30 @@ window.azThema=function(id){const R=$(id);if(!R.dataset.on){R.dataset.on='1';R.a
  P.querySelectorAll("li[data-k]").forEach(li=>{const v=li.querySelector(".bmv");if(v.querySelector(".bmg"))return;
   const L=[...li.querySelectorAll(".bmt")].map(x=>x.textContent.trim()).filter(t=>t!=="Kapitel ansehen");
   const s=document.createElement("span");s.className="bmg";s.textContent=li.dataset.k==="a"?"R1 – R6 · Reiterpass, Reiternadel, Dressurnadel, Lizenz":L.join(" · ").replace(/ und /g," & ");
+  if(li.dataset.k==="w"&&window.PW_GRUPPEN){const kurz=x=>x.replace(/^Das | des Reiters| der Ausbildung| und Begriffe/g,"");s.textContent="";
+   PW_GRUPPEN.forEach(([g,T])=>{const z=document.createElement("i"),f=document.createElement("b");f.textContent=g+": ";z.append(f,T.map(kurz).join(" · "));s.append(z);});}
   const t=v.querySelector("b"),w=document.createElement("span");w.className="bmtx";t.before(w);w.append(t,s);});
 })(0);
+</script><script id="wissen-reiter-js">/* 01.01.2027: Reiter im Kapitel Pferdewissen. Antippen, schieben (schieber.js) oder über die Karte wischen.
+   Wer aus einem Thema zurückkommt, steht wieder auf dem Reiter dieses Themas. */
+(function(){
+ const S=document.getElementById("p-w"),G=window.PW_GRUPPEN;if(!S||!G)return;
+ const T=[...S.querySelectorAll(".tile.wrow")],nm=e=>e.querySelector(".nm").textContent,M="pw_reiter";
+ T.forEach((e,i)=>e.classList.toggle("wmitte",i%3===1));
+ const R=document.createElement("div");R.id="pwR";R.setAttribute("role","group");R.setAttribute("aria-label","Themen im Pferdewissen");let k=0;
+ const w=i=>{k=i;T.forEach(e=>e.classList.toggle("waus",+e.dataset.g!==i));[...R.children].forEach((b,a)=>b.setAttribute("aria-pressed",String(a===i)));try{sessionStorage.setItem(M,i);}catch(e){}};
+ G.forEach((g,i)=>{const b=document.createElement("button");b.type="button";b.textContent=g[0];b.onclick=()=>w(i);R.append(b);});
+ S.querySelector(".tline.intro").after(R);
+ /* Start: erster Reiter. Zurück von einer Einzelseite: deren Reiter */
+ const von=/\/(gangarten|rassen|skala|reitsprache)\.html/.exec(document.referrer||"");let m=0;
+ if((window.START_H||"")==="#pferdewissen"){try{m=+sessionStorage.getItem(M)||0;}catch(e){}if(von)m={gangarten:0,rassen:0,skala:2,reitsprache:3}[von[1]];}
+ w(G[m]?m:0);
+ T.forEach(e=>e.addEventListener("click",()=>w(+e.dataset.g)));
+ /* Thema in der App gewechselt oder direkt geöffnet: der Titel sagt, welches es ist */
+ const t=document.getElementById("title");
+ if(t)new MutationObserver(()=>{if(typeof view==="undefined"||view!=="wissen")return;const n=t.textContent.trim().toLowerCase(),e=n&&T.find(e=>{const q=nm(e).toLowerCase();return q===n||q.endsWith(" "+n);});if(e)w(+e.dataset.g);}).observe(t,{childList:true,characterData:true,subtree:true});
+ let x=0,y=0;
+ S.addEventListener("touchstart",e=>{x=e.touches[0].clientX;y=e.touches[0].clientY;},{passive:true});
+ S.addEventListener("touchend",e=>{const c=e.changedTouches[0],a=c.clientX-x,b=c.clientY-y;if(Math.abs(a)>60&&Math.abs(a)>1.5*Math.abs(b)){const i=k+(a<0?1:-1);if(G[i])w(i);}},{passive:true});
+})();
 </script>

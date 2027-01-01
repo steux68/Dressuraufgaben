@@ -21,7 +21,7 @@
   'html body #theo #thVi:not(#_),html body #theo #thAna:not(#_){gap:4px!important}html body #theo .band .sub.schiebt:not(#_):not(#__):not(#___){margin-bottom:0!important}html body #theo #thHi>.schiebt:first-child:not(#_):not(#__):not(#___){margin-bottom:4px!important}'+
   '@media (prefers-reduced-motion:reduce){'+S+'.gleitet::before{transition:none}}';
  document.head.appendChild(css);
- const REIHEN='#seg, .band .sub, .viTabs, .anaSeg, div.tabs, #speed';
+ const REIHEN='#seg, .band .sub, .viTabs, .anaSeg, div.tabs, #speed, #pwR';
  const merk={};let zug=null,gezogen=0;
  const sicht=e=>e.getClientRects().length>0;
  const an=b=>b.getAttribute('aria-pressed')==='true'||b.getAttribute('aria-selected')==='true'||/(^| )(on|act|active)( |$)/.test(b.className);
