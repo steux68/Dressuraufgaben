@@ -1,7 +1,7 @@
 /* Seitenmenü auf den Einzelseiten: gleicher Inhalt wie auf der Startseite (einzelseite_inhalt.json, erzeugt mit src/einzelseite_inhalt.py).
    Ziele in der App laufen über index.html#m-<Kapitel>-<Zeile>; die vier Einzelseiten werden direkt geöffnet. */
 (function(){
-const S={"Gangarten":"gangarten","Skala der Ausbildung":"skala","Reitsprache":"reitsprache","Rassen und Begriffe":"rassen"},ich=location.pathname.split("/").pop().replace(/\.html$/,"");
+const S={"Gangarten":"gangarten","Skala der Ausbildung":"skala","Reitsprache":"reitsprache","Rassen & Begriffe":"rassen"},ich=location.pathname.split("/").pop().replace(/\.html$/,"");
 const W=D.k.find(k=>k[0]==="w")[3],geh=u=>()=>location.replace(u);
 ["l","r"].forEach(s=>{const i=document.createElement("i");i.className="esr "+s;i.setAttribute("aria-hidden","true");document.body.append(i);});
 const st=document.getElementById("step");if(st)st.innerHTML='<svg viewBox="-6 -6 12 12" aria-hidden="true"><path d="M4 0L-3 -3.4L-1.4 0L-3 3.4Z" fill="#3a3c37"/></svg>';

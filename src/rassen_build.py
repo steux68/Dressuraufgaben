@@ -1,7 +1,7 @@
 # Baut rassen.html (Rassen + Begriffe) mit den Schriften aus skala.html. Aufruf: python3 -I src/rassen_build.py
 import re,json
 s=open('skala.html',encoding='utf-8').read()
-pre=s[:s.find('<body>')+6].replace('Skala der Ausbildung – PASSAGE Test','Rassen und Begriffe – PASSAGE')
+pre=s[:s.find('<body>')+6].replace('Skala der Ausbildung – PASSAGE Test','Rassen &amp; Begriffe – PASSAGE')
 CSS='''<style>
 :root{--red:#e30613;--lime:#cdff3e;--line:#b8b8b8;--grey:#f2f2f2;--ink:#1a1a1a}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -49,13 +49,13 @@ GR=[('Geschlecht und Alter',[('Hengst','männliches Pferd, nicht kastriert; wird
 ]
 html=pre+CSS+'''
 <a class="zurueck" href="index.html">← PASSAGE</a>
-<h1>Rassen und Begriffe</h1>
+<h1>Rassen &amp; Begriffe</h1>
 <div class="dot"></div>
 <div class="tabs" role="tablist"><button class="on" data-t="r" role="tab">Rassen</button><button data-t="b" role="tab">Begriffe</button></div>
 <div id="r"><figure class="titel" id="tt"><img src="img/rassen/titel_adam.webp" alt="Tafel mit fünfzehn Pferderassen" decoding="async"><figcaption>Albert Adam: „Tableau des principales races de chevaux“, 1903 · gemeinfrei · Gallica (BnF) / Wikimedia Commons</figcaption></figure>
 <p class="intro">Acht Rassen, die man im Reitstall und in Österreich kennt. Tippe auf eine Rasse.</p><div id="rl"></div></div>
 <div id="b" hidden><div id="bl"></div></div>
-<p class="note">Angaben zu Größe und Herkunft sind Richtwerte. Testseite PASSAGE · Rassen und Begriffe · Entwurf, eigene Formulierung</p>
+<p class="note">Angaben zu Größe und Herkunft sind Richtwerte. Testseite PASSAGE · Rassen &amp; Begriffe · Entwurf, eigene Formulierung</p>
 <script>
 const R=%s, G=%s;
 const $=s=>document.querySelector(s), esc=t=>t.replace(/[&<]/g,c=>({'&':'&amp;','<':'&lt;'}[c]));

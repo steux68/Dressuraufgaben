@@ -69,7 +69,7 @@ $('tx').onkeydown=e=>{if((e.key==='Enter'||e.key===' ')&&quiz&&!shown&&!ende){e.
 /* Ganze Aufgabe: Lektion für Lektion abspielen, ein dunkler Punkt reitet den Weg ab (statt aller Linien übereinander) */
 let laeuft=false,uhrA=0,bild=0;
 const ruhig=matchMedia('(prefers-reduced-motion: reduce)');
-function halt(){if(!laeuft)return;laeuft=false;clearTimeout(uhrA);cancelAnimationFrame(bild);const r=document.getElementById('reiter');if(r)r.remove();$('al').textContent='Ganze Aufgabe';$('al').setAttribute('aria-pressed','false')}
+function halt(){if(!laeuft)return;laeuft=false;clearTimeout(uhrA);cancelAnimationFrame(bild);const r=document.getElementById('reiter');if(r)r.remove();$('al').textContent='Ganze Aufgabe abspielen';$('al').setAttribute('aria-pressed','false')}
 function spielAb(){if(!laeuft)return;cancelAnimationFrame(bild);draw();const s=S[i],w=P.querySelector('path[marker-end]'),L=w?w.getTotalLength():0,D=Math.max(1400,L/300*1000);
 if(L&&!ruhig.matches){const c=document.createElementNS(ns,'circle');c.id='reiter';c.setAttribute('r',4.5);c.style.fill='var(--fg)';const t0=performance.now();
 const z=t=>{if(!laeuft)return;const p=w.getPointAtLength(L*Math.min(1,Math.max(0,(t-t0)/D)));c.setAttribute('cx',p.x);c.setAttribute('cy',p.y);if(!c.isConnected)P.appendChild(c);if(t-t0<D)bild=requestAnimationFrame(z)};bild=requestAnimationFrame(z)}
@@ -118,7 +118,7 @@ const TESTVIEW=['seg','lg','stage','panels'];
 let view='home';
 function show(v){halt();view=v;{const ie=document.getElementById('intro');if(ie)ie.hidden=v!=='intro';}for(const id of ['gal','xyz']){const e=document.getElementById(id);if(e)e.hidden=v!==id;}setTimeout(()=>window.navMark&&navMark());$('info').hidden=true;$('infoBtn').setAttribute('aria-expanded',false);
 $('home').hidden=v!=='home';$('mat').hidden=v!=='mat';$('toprow').hidden=true;$('lockup').hidden=false;if(v!=='home')$('tip').hidden=true;else if(!ls('r2tip'))$('tip').hidden=false;TESTVIEW.forEach(id=>$(id).hidden=v!=='test');$('backBtn').hidden=v==='home'||v==='intro';
-$('title').classList.toggle('home',v!=='test');$('title').textContent=v==='test'?(T.id+' · '+(T.short||T.name)):(v==='mat'?'Materialien':v==='wissen'?'Pferdewissen':v==='gesch'?'Geschichte':v==='intro'?'':v==='gal'?'Galerie':v==='xyz'?'Links':'Dressuraufgaben (R1–R6)');
+$('title').classList.toggle('home',v!=='test');$('title').textContent=v==='test'?(T.id+' · '+(T.short||T.name)):(v==='mat'?'Materialien':v==='wissen'?'Pferdewissen':v==='gesch'?'Geschichte':v==='intro'?'':v==='gal'?'Wunder':v==='xyz'?'Links':'Dressuraufgaben (R1–R6)');
 $('src').textContent=v==='test'&&T.src?T.src:'Dressuraufgaben des Österreichischen Pferdesportverbands (OEPS).';
 /*stand-hinweis*/{const y=v==='test'&&T.src&&(T.src.match(/Stand \d\d\.\d\d\.(\d{4})/)||[])[1];if(y&&+y<=2012)$('src').textContent+=' Das Blatt ist älter: bitte die aktuelle Fassung auf oeps.at prüfen.';}
 $('critBox').hidden=!(v==='test'&&T.crit);if(v==='test'&&T.crit)$('crit').textContent=T.crit;if(window.THEO_READY){THEO.off();THEO.avail(v==='test'?T.id:'')}}
@@ -133,7 +133,7 @@ TESTS.forEach(t=>{const b=document.createElement('button');const ready=!!t.steps
 const bs=+ls('best_'+t.id)||0;
 b.innerHTML='<span class="code"></span><span><div class="nm"></div><div class="ds"></div></span><span class="st"></span>';
 b.querySelector('.code').textContent=t.id;b.querySelector('.nm').textContent=t.name;
-b.querySelector('.ds').textContent=ready?(t.ds+' · '+t.steps.length+' Lektionen'+(bs?' · Beste: '+bs:'')):t.ds;
+b.querySelector('.ds').textContent=ready?(t.ds+' · '+t.steps.length+' Lektionen'+(bs?' · Bestes: '+bs:'')):t.ds;
 const st=b.querySelector('.st');st.textContent=ready?'Lernen':'folgt';st.classList.add(ready?'ready':'soon');
 b.onclick=()=>openTest(t.id);box.appendChild(b);
 const m=MATS.find(x=>x.code===t.id);if(m){b.classList.add('hasl');const r=document.createElement('button');r.className='tile lkrow';
@@ -634,7 +634,7 @@ const H=[
  ['1565','Erste Erwähnung der <b>Spanischen Hofreitschule</b> in Wien.','https://www.srs.at/en/about-us/geschichte'],
  ['1580','Erzherzog Karl II. gründet das Gestüt <b>Lipica</b>, die Heimat der Lipizzaner.','https://www.lipica.org/en/history-of-lipica/'],
  ['1735','Die <b>Winterreitschule</b> in der Wiener Hofburg ist fertig. Dort reitet die Hofreitschule bis heute.',WKE('Spanish Riding School')],
- ['1748','Der Nürnberger Maler und Kupferstecher <b>Johann Daniel Meyer</b> (1713–1752) beginnt sein Tierbuch „Angenehmer und nützlicher Zeit-Vertreib“ (bis 1756). Er zeichnet auch Skelette, darunter ein Pferdeskelett mit einem Menschenskelett als Reiter (zu sehen in der Galerie).','https://commons.wikimedia.org/wiki/File:Meyer_Zeit-Vertreib_1_Tafel_025.jpg'],
+ ['1748','Der Nürnberger Maler und Kupferstecher <b>Johann Daniel Meyer</b> (1713–1752) beginnt sein Tierbuch „Angenehmer und nützlicher Zeit-Vertreib“ (bis 1756). Er zeichnet auch Skelette, darunter ein Pferdeskelett mit einem Menschenskelett als Reiter (zu sehen unter „Wunder“).','https://commons.wikimedia.org/wiki/File:Meyer_Zeit-Vertreib_1_Tafel_025.jpg'],
  ['1832','Die <b>Pferdeeisenbahn</b> Budweis–Linz fährt: Pferde ziehen die Waggons auf Schienen. Sie gilt als erste öffentliche Eisenbahn auf dem europäischen Festland.',WKD('Pferdeeisenbahn Budweis–Linz–Gmunden')],
  ['1878','<b>Eadweard Muybridge</b> fotografiert ein galoppierendes Pferd in schneller Folge. Die Bilder zeigen: Für einen Moment sind alle vier Hufe in der Luft.',WKD('Eadweard Muybridge')],
  ['1912','<b>Dressur</b> ist zum ersten Mal olympisch, in Stockholm.',WKE('Equestrian at the 1912 Summer Olympics')],

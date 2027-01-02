@@ -10,14 +10,15 @@
  const test=()=>TE.find(t=>t.id===Z.t),kachel=t=>[...document.querySelectorAll("#p-w .tile.wrow")].find(e=>e.querySelector(".nm").textContent===t);
  let von=false;
  /* ---------- Schritte: [Schlüssel, Name, Zeile darunter, hingehen] ---------- */
- const SUB={"Anatomie":"Haut, Muskeln & Skelett","Gangarten":"Schritt, Trab & Galopp","Rassen und Begriffe":"Acht Rassen, Farben & Abzeichen","Sehen":"Wie das Pferd sieht","Körpersprache":"Ohren, Augen, Maul & Schweif","Situationen":"Was tust du, wenn …?","Sitz des Reiters":"Rücken, Hand & Bein","Hilfen":"Zügel, Sitz & Schenkel","Skala der Ausbildung":"Die sechs Punkte","Das Viereck":"Buchstaben & Maße","Ausrüstung":"Trense, Gebisse & Sattel","Reitsprache":"Deutsch & English"};
- const th=t=>["w:"+t,t.replace(" und "," & "),SUB[t],()=>{const k=kachel(t);if(!/^(Gangarten|Rassen|Skala|Reitsprache)/.test(t))return k.click();try{sessionStorage.setItem("pa_zielvon","1");}catch(e){}k.click();}];
+ const SUB={"Anatomie":"Haut, Muskeln & Skelett","Gangarten":"Schritt, Trab & Galopp","Rassen & Begriffe":"Acht Rassen, Farben & Abzeichen","Sehen":"Wie das Pferd sieht","Körpersprache":"Ohren, Augen, Maul & Schweif","Situationen":"Was tust du, wenn …?","Sitz des Reiters":"Rücken, Hand & Bein","Hilfen":"Zügel, Sitz & Schenkel","Skala der Ausbildung":"Die sechs Punkte","Das Viereck":"Buchstaben & Maße","Ausrüstung":"Trense, Gebisse & Sattel","Reitsprache":"Deutsch & English"};
+ /* Der gemerkte Schlüssel bleibt beim alten Namen („Rassen und Begriffe“), sonst ginge der Haken verloren */
+ const th=t=>["w:"+t.replace(" & "," und "),t,SUB[t],()=>{const k=kachel(t);if(!/^(Gangarten|Rassen|Skala|Reitsprache)/.test(t))return k.click();try{sessionStorage.setItem("pa_zielvon","1");}catch(e){}k.click();}];
  const auf=f=>()=>{openTest(Z.t);if(f)setTimeout(f,0);};
  const A=()=>{const t=test(),n=t.steps.length,b=+ls("best_"+t.id)||0;return {
   fig:["fig","Figuren","Tour, Wechseln & Wendung",auf(()=>{$("mTheo").click();$("thsF").click();})],
   an:[t.id+":an","Aufgabe ansehen",n+" Lektionen im Viereck",auf()],
   se:[t.id+":se","Selbsttest","Weißt du, was kommt?",auf(()=>{if(!quiz)$("qz").click();})],
-  sp:[t.id+":sp","Spiel",b?"Bestes: "+b+" von "+n+" richtig":"Die richtige Lektion finden",auf(()=>$("mGame").click())],
+  sp:[t.id+":sp","Spiel",b?"Bestes: "+b+" von "+n:"Die richtige Lektion finden",auf(()=>$("mGame").click())],
   fr:["fr","Fragen","Eigene Übungsfragen, nicht vom OEPS",auf(()=>{$("mTheo").click();$("thsQ").click();})]};};
  const tab=k=>()=>{von=false;NAV.querySelector('[data-k="'+k+'"]').click();};
  function weg(){const a=A();

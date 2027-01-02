@@ -1,4 +1,6 @@
 /* 01.01.2027 (Steuart): „Mein Ziel“ statt „Was PASSAGE bietet“: Aufgabe wählen, Schritt für Schritt hindurch. Die Seite benutzt das Pop-up #pzPop (Kopf wie jedes Pop-up) */
+/* Breiter Bildschirm: in der 520-px-Spalte wie jede Seite (--ci aus 1260, sonst 0) */
+#pzPop{padding-inline:var(--ci,0px)}
 html body #pzPop .pzpb:not(#z0):not(#z1):not(#z2):not(#z3){padding:12px 8px 0}
 #pzPop .mz1,#pzPop .mz3{display:flex;align-items:center;gap:12px;padding:0 8px;background:#f4f4f2;height:60px}
 #pzPop .mz2{display:flex;align-items:center;gap:12px;padding:0 8px;height:44px;margin:8px 0 4px}
