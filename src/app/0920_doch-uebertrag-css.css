@@ -17,7 +17,6 @@
 #theo .sub>button:nth-child(n+4){--bt:none}
 :is(.seg,#theo .sub,#thVi .viTabs,.anaSeg,.anapop .anaBar)>button[aria-pressed="true"]{--bc:#cdff3e;font-weight:700!important;color:#222!important;background:var(--bt),var(--bb),var(--bl),var(--bc)!important}
 .anaSeg.blseg,#thVi .viTabs{margin:8px 0!important}
-.anapop .anaBar #aLang>button:first-child{--bl:var(--dv) left top/1px 100% no-repeat}
 /* Chip "Masse" (Viereck): gewaehlt = Lime statt Gelb */
 #thVi .viChip{height:23px;box-sizing:border-box;padding:0 10px!important;border:0!important;font-size:12px!important;font-weight:400;color:#222!important;background:var(--box),#f4f4f2!important}
 #thVi .viChip[aria-pressed="true"]{background:var(--box),#cdff3e!important;font-weight:700}
